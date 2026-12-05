@@ -3466,7 +3466,7 @@
     function xc(j) { return L + colW * (j + 0.5); }
     var bw = Math.min(colW * 0.27, 30);
     function xs(j, s) { return s === 0 ? xc(j) - bw * 0.55 : s === 1 ? xc(j) + bw * 0.55 : xc(j); }
-    if (!opz.senzaEtichette) {
+    if (!opz.senzaEtichette && !opz.senzaScala) {
       for (var q = 0; q <= max; q += u) {
         var mag = q % 10 === 0;
         if (!mag && max > 160) continue;
@@ -3486,7 +3486,7 @@
       });
       assi.appendChild(sv('text', { x: L + PW, y: T + PH + FS * 2.5 + 4, 'text-anchor': 'end', 'font-size': FS - 2, 'font-style': 'italic', fill: stampa ? '#444' : SEPPIA }, 'tempo (anni) →'));
       // finché lo studente non ha deciso quanti anni mettere, l'asse orizzontale resta vuoto: così non suggerisce la risposta
-      if (opz.senzaAnni && opz.attesa) {
+      if (opz.attesa) {
         var fa = FS + 3, la = opz.attesa.length * fa * 0.46 + 36;
         assi.appendChild(sv('rect', { x: L + PW / 2 - la / 2, y: T + PH / 2 - fa * 1.45, width: la, height: fa * 2.3, rx: fa * 1.15, fill: stampa ? '#fff' : CARTA, stroke: stampa ? '#999' : SEPPIA, 'stroke-width': 1 }));
         assi.appendChild(sv('text', { x: L + PW / 2, y: T + PH / 2, 'text-anchor': 'middle', 'font-size': fa, 'font-style': 'italic', fill: inch }, opz.attesa));
@@ -3687,11 +3687,12 @@
       }
       function disegna() {
         // il piano è attivo da subito; finché non scegli scala e anni ne uso di provvisori (che non suggeriscono la risposta)
-        var sc = c.scala.valore() || (v.scalaOk + 40), sl = c.slot.valore() || 'nessuno';
+        var sc = c.scala.valore() || 'nessuna', sl = c.slot.valore() || 'nessuno';
         if (!d || d.max !== sc || d.slot !== sl) {
-          d = disegnaCombinato(v, sl === 'nessuno'
-            ? { interattivo: true, max: sc, slot: 'tutti', senzaAnni: true, attesa: 'Rispondi alla domanda 3 per segnare gli anni' }
-            : { interattivo: true, max: sc, slot: sl }); d.max = sc; d.slot = sl;
+          var noS = sc === 'nessuna', noA = sl === 'nessuno';
+          d = disegnaCombinato(v, { interattivo: true, max: noS ? v.scalaOk : sc, slot: noA ? 'tutti' : sl, senzaScala: noS, senzaAnni: noA,
+            attesa: noS && noA ? 'Rispondi alle domande 2 e 3 per segnare numeri e anni' : noS ? 'Rispondi alla domanda 2 per segnare i numeri' : noA ? 'Rispondi alla domanda 3 per segnare gli anni' : '' });
+          d.max = sc; d.slot = sl;
           piano.innerHTML = ''; piano.appendChild(d.nodo);
           d.nodo.style.cursor = 'ns-resize';
           d.nodo.style.touchAction = 'none';
@@ -3703,7 +3704,7 @@
           };
           d.nodo.addEventListener('pointerdown', function (ev) {
             if (bloccato) return;
-            if (!c.slot.valore()) { stato.textContent = 'Prima rispondi alla domanda 3'; return; }
+            if (!c.slot.valore() || !c.scala.valore()) { stato.textContent = !c.scala.valore() ? 'Prima rispondi alla domanda 2' : 'Prima rispondi alla domanda 3'; return; }
             var p = punta(ev); if (!p) return;
             ev.preventDefault();
             if (modo === 'L') { linea(p.i); return; }
@@ -3713,7 +3714,7 @@
             metti(qs, p.i, p.val);
           });
           d.nodo.addEventListener('pointermove', function (ev) {
-            if (!tiro && !bloccato && modo === 'C' && ev.pointerType === 'mouse' && c.slot.valore()) {      // col mouse si vede prima di premere quale canna si sta per toccare
+            if (!tiro && !bloccato && modo === 'C' && ev.pointerType === 'mouse' && c.slot.valore() && c.scala.valore()) {      // col mouse si vede prima di premere quale canna si sta per toccare
               var ps = d.api.punto(ev.clientX, ev.clientY), nuova = ps ? { s: ps.lato, i: ps.i } : null;
               if ((nuova && nuova.s + nuova.i) !== (sopraCanna && sopraCanna.s + sopraCanna.i)) { sopraCanna = nuova; disegna(); }
               return;
@@ -3731,9 +3732,9 @@
         stato.textContent = nomeSel(); riapriPannello();
       }
       function metti(s, i, x) { if (bloccato) return; sel = { s: s, i: i }; val[s][i] = x; disegna(); }
-      function ritocca(dx) { if (!sel || bloccato || !d || modo === 'L') return; var x = val[sel.s][sel.i]; x = (x == null ? 0 : x) + dx * v.u; metti(sel.s, sel.i, Math.max(0, Math.min(d.max, x))); }
+      function ritocca(dx) { if (!sel || bloccato || !d || modo === 'L' || typeof d.max !== 'number') return; var x = val[sel.s][sel.i]; x = (x == null ? 0 : x) + dx * v.u; metti(sel.s, sel.i, Math.max(0, Math.min(d.max, x))); }
       function tasto(ev) {
-        if (bloccato || !c.slot.valore()) return;
+        if (bloccato || !c.slot.valore() || !c.scala.valore()) return;
         var k = ev.key;
         if (modo === 'L') return;
         if (!sel) sel = { s: modo === 'C' ? 'M' : modo, i: 0 };
