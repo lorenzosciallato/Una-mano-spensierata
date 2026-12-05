@@ -226,6 +226,7 @@
       '.esx-verdetto.preso{color:' + BLU + '}.esx-verdetto.perso{color:' + ROSSO + '}',
       '.night-mode .esx-verdetto.preso{color:#8FB4E8}.night-mode .esx-verdetto.perso{color:#EF9A9A}',
       '.esx-err{color:' + ROSSO + ';margin:0 0 6px;line-height:1.5;max-width:70ch}',
+      '.esx-riass{color:' + BLU + ';margin:0 0 8px;line-height:1.5;max-width:70ch}',
       '.night-mode .esx-err{color:#EF9A9A}',
       '.esx-nota{color:var(--sub);font-size:.9rem;margin:6px 0 0;line-height:1.5}',
       '.esx-serie{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 14px}',
@@ -322,6 +323,7 @@
          : e.tipo === 'densita_simboli' ? DENSITA_S : e.tipo === 'grafico_combinato' ? COMBINATO
          : e.da_costruire ? null : BANCA;
   }
+  var MODO_ULTIMO = null;      // l'ultima scheda scelta (video, allenati, errori, stampa): cambiando esercizio si resta lì
   function esercizio(e, voci) {
     var T = motoreDi(e);
     var box = el('div');
@@ -342,7 +344,7 @@
     var bottoni = {};
     modi.forEach(function (m) {
       var b = el('button', { type: 'button', 'aria-pressed': 'false' }, [el('b', { text: m.n }), el('span', null, [m.t, el('small', { text: m.s })])]);
-      b.addEventListener('click', function () { vai(m.k); });
+      b.addEventListener('click', function () { MODO_ULTIMO = m.k; vai(m.k); });
       bottoni[m.k] = b; bar.appendChild(b);
     });
     box.appendChild(bar);
@@ -358,7 +360,7 @@
       else PannelloStampa(contenuto, voci);
       riapriPannello();
     }
-    vai(conTutorial && !leggi(chiave(e, 'tutorial')) ? 'impara' : 'allena');
+    vai(MODO_ULTIMO && bottoni[MODO_ULTIMO] ? MODO_ULTIMO : conTutorial && !leggi(chiave(e, 'tutorial')) ? 'impara' : 'allena');
     return { nodo: box, ferma: function () { if (ferma) ferma(); } };
   }
 
@@ -586,6 +588,7 @@
         var vecchia = dove.querySelector('.esx-serie'); if (vecchia) dove.replaceChild(testata(), vecchia);
         esito.style.display = ''; esito.innerHTML = '';
         esito.appendChild(el('p', { class: 'esx-verdetto ' + (val.preso ? 'preso' : 'perso'), text: val.preso ? 'Giusto.' : 'Sbagliato.' }));
+        if (val.preso && val.riassunto) esito.appendChild(el('p', { class: 'esx-riass', text: val.riassunto }));
         val.errori.slice(0, 5).forEach(function (x) { esito.appendChild(el('p', { class: 'esx-err', text: x.t })); });
         if (val.nota) esito.appendChild(el('p', { class: 'esx-nota', text: val.nota }));
         var ultimo = stato.i + 1 >= varianti.length;
@@ -1136,11 +1139,18 @@
         if (asse === 'lat') {
           var yG = G.y(p.latG);
           l = sv('line', { x1: px, y1: yG, x2: px, y2: py, stroke: BLU, 'stroke-width': 2.4 });
-          if (p.latM) lab = sv('text', { x: nomeADestra ? px - 7 : px + 7, 'text-anchor': nomeADestra ? 'end' : 'start', y: (py + yG) / 2 + fs * 0.35, 'font-size': fs, fill: BLU, 'font-style': 'italic', 'font-weight': 700, stroke: CARTA, 'stroke-width': 3, 'paint-order': 'stroke' }, pad2(p.latM) + '\u2032');
+          // i primi della latitudine stanno dal lato opposto al tratto della longitudine, così le due scritte non si toccano
+          var latDestra = p.lonM ? G.x(p.lonG) < px : !nomeADestra;
+          if (!latDestra && px - 7 - fs * 2 < G.gx0 + 2) latDestra = true;
+          if (latDestra && px + 7 + fs * 2 > G.gx1 - 2) latDestra = false;
+          if (p.latM) lab = sv('text', { x: latDestra ? px + 7 : px - 7, 'text-anchor': latDestra ? 'start' : 'end', y: (py + yG) / 2 + fs * 0.35, 'font-size': fs, fill: BLU, 'font-style': 'italic', 'font-weight': 700, stroke: CARTA, 'stroke-width': 3, 'paint-order': 'stroke' }, pad2(p.latM) + '\u2032');
         } else {
           var xG = G.x(p.lonG);
           l = sv('line', { x1: xG, y1: py, x2: px, y2: py, stroke: BLU, 'stroke-width': 2.4 });
-          if (p.lonM) lab = sv('text', { x: (px + xG) / 2, y: nomeSopra ? py + fs + 3 : py - 6, 'text-anchor': 'middle', 'font-size': fs, fill: BLU, 'font-style': 'italic', 'font-weight': 700, stroke: CARTA, 'stroke-width': 3, 'paint-order': 'stroke' }, pad2(p.lonM) + '\u2032');
+          // se il tratto dei primi di latitudine è cortissimo e scende sotto il punto, i primi di longitudine vanno sopra la riga
+          var yLat = G.y(p.latG), latCorto = p.latM && yLat > py && yLat - py < fs * 1.6, nomeDalLato = !nomeADestra && xG < px && nomeSopra;
+          var lonSotto = latCorto && !nomeDalLato ? false : nomeSopra;
+          if (p.lonM) lab = sv('text', { x: (px + xG) / 2, y: lonSotto ? py + fs + 3 : py - 6, 'text-anchor': 'middle', 'font-size': fs, fill: BLU, 'font-style': 'italic', 'font-weight': 700, stroke: CARTA, 'stroke-width': 3, 'paint-order': 'stroke' }, pad2(p.lonM) + '\u2032');
         }
         sopra.appendChild(l); traccia(l, anim, t, 60, 700);
         if (lab) { sopra.appendChild(lab); appariDopo(lab, anim, t, 700); }
@@ -1150,7 +1160,9 @@
         var fs = Math.max(12, FS - 3), testo = coord(p.latG, p.latM, v.ns) + '  ' + coord(p.lonG, p.lonM, v.eo);
         var larg = testo.length * fs * 0.56 + 14;
         var cx = Math.max(G.gx0 + 2, Math.min(m.x - larg / 2, G.gx1 - larg - 2));
-        var cy = m.y + FS + 16 + fs > G.gy1 ? m.y - FS - 22 - fs : m.y + FS + 12;
+        // il cartellino va sotto (o sopra) il riquadro del luogo, mai dentro: lì ci sono i tratti e i primi da leggere
+        var y0c = Math.min(G.y(p.latG), G.y(p.latG + 1)), y1c = y0c + G.CELL, hc = fs + 10;
+        var cy = y1c + 6 + hc <= G.gy1 + FS * 0.2 ? y1c + 6 : y0c - 6 - hc >= G.gy0 - 2 ? y0c - 6 - hc : (m.y + FS + 16 + fs > G.gy1 ? m.y - FS - 22 - fs : m.y + FS + 12);
         var g = sv('g');
         g.appendChild(sv('rect', { x: cx, y: cy, width: larg, height: fs + 10, rx: 6, fill: '#fff', stroke: BLU, 'stroke-width': 1.3 }));
         g.appendChild(sv('text', { x: cx + larg / 2, y: cy + fs + 2, 'text-anchor': 'middle', 'font-size': fs, fill: BLU, 'font-weight': 700 }, testo));
@@ -1326,6 +1338,8 @@
       }
       if (!etOk) tuttoOk = false;
       return { preso: tuttoOk, errori: errori, campi: campi, etOk: etOk,
+        riassunto: v.punti.map(function (p) { return p.nome + ': ' + coord(p.latG, p.latM, v.ns) + ', ' + coord(p.lonG, p.lonM, v.eo); }).join(' \u00b7 ')
+          + (v.trappola ? ' \u00b7 Etichetta: c\u2019era ' + v.trappola.falsa + '\u00b0, doveva esserci ' + v.trappola.vera + '\u00b0' : ''),
         nota: (v.citta ? 'Sono le coordinate reali dei due luoghi, arrotondate ai 5 primi. ' : 'Le citt\u00e0 sono immaginarie: conta solo leggere bene il reticolo. ') + 'La correzione accetta 5\u2032 in pi\u00f9 o in meno: \u00e8 una stima a occhio.' };
     },
     procedimento: function (v0) {
@@ -3465,12 +3479,18 @@
     assi.appendChild(sv('path', { d: 'M ' + L + ' ' + (T - 20) + ' l -5 10 l 10 0 z', fill: inch }));
     assi.appendChild(sv('path', { d: 'M ' + (L + PW + 12) + ' ' + (T + PH) + ' l -10 -5 l 0 10 z', fill: inch }));
     if (!opz.senzaEtichette) {
-      anniCol.forEach(function (a, j) {
+      if (!opz.senzaAnni) anniCol.forEach(function (a, j) {
         var manca = v.T[v.anni.indexOf(a)] == null;
         assi.appendChild(sv('text', { x: xc(j), y: T + PH + FS + 7, 'text-anchor': 'middle', 'font-size': FS - (n > 8 ? 2 : 0), fill: manca ? (stampa ? '#777' : SEPPIA) : inch, 'font-style': manca ? 'italic' : null }, String(a)));
         assi.appendChild(sv('line', { x1: xc(j), y1: T + PH, x2: xc(j), y2: T + PH + 5, stroke: inch }));
       });
       assi.appendChild(sv('text', { x: L + PW, y: T + PH + FS * 2.5 + 4, 'text-anchor': 'end', 'font-size': FS - 2, 'font-style': 'italic', fill: stampa ? '#444' : SEPPIA }, 'tempo (anni) →'));
+      // finché lo studente non ha deciso quanti anni mettere, l'asse orizzontale resta vuoto: così non suggerisce la risposta
+      if (opz.senzaAnni && opz.attesa) {
+        var fa = FS + 3, la = opz.attesa.length * fa * 0.46 + 36;
+        assi.appendChild(sv('rect', { x: L + PW / 2 - la / 2, y: T + PH / 2 - fa * 1.45, width: la, height: fa * 2.3, rx: fa * 1.15, fill: stampa ? '#fff' : CARTA, stroke: stampa ? '#999' : SEPPIA, 'stroke-width': 1 }));
+        assi.appendChild(sv('text', { x: L + PW / 2, y: T + PH / 2, 'text-anchor': 'middle', 'font-size': fa, 'font-style': 'italic', fill: inch }, opz.attesa));
+      }
       var leg = [['Maschi', COL_M, 'r'], ['Femmine', COL_F, 'r'], ['Totale', COL_T, 'c']], lx = L + 14;
       leg.forEach(function (x) {
         if (x[2] === 'r') assi.appendChild(sv('rect', { x: lx, y: T - 34, width: 13, height: 13, fill: x[1] }));
@@ -3585,7 +3605,7 @@
       var tav = el('div'), foglio = el('div'), c = {}, sel = null, bloccato = false, modo = 'C', sopraCanna = null;
       var val = { M: v.anni.map(function () { return null; }), F: v.anni.map(function () { return null; }), T: v.anni.map(function () { return null; }) };
       var segmenti = [], scelto = null, d = null;
-      foglio.appendChild(el('h4', { text: 'Costruisci un istogramma per maschi e femmine di ' + v.luogo + ' e raffigura sullo stesso diagramma anche il totale.' }));
+      foglio.appendChild(el('h4', { text: 'Costruisci un istogramma per maschi e femmine nel territorio di ' + v.luogo + ' e raffigura sullo stesso diagramma anche il totale.' }));
       // 1. la tabella con i totali da scrivere
       var tab = el('table', { style: 'border-collapse:collapse;font-size:.95rem;margin:2px 0 12px' });
       tab.appendChild(el('tr', null, ['Anno', 'Maschi', 'Femmine', 'Totale'].map(function (x, k) { return el('th', { style: 'padding:5px 9px;border-bottom:1px solid var(--dust);text-align:' + (k ? 'right' : 'left'), text: x }); })));
@@ -3667,9 +3687,11 @@
       }
       function disegna() {
         // il piano è attivo da subito; finché non scegli scala e anni ne uso di provvisori (che non suggeriscono la risposta)
-        var sc = c.scala.valore() || (v.scalaOk + 40), sl = c.slot.valore() || 'dati';
+        var sc = c.scala.valore() || (v.scalaOk + 40), sl = c.slot.valore() || 'nessuno';
         if (!d || d.max !== sc || d.slot !== sl) {
-          d = disegnaCombinato(v, { interattivo: true, max: sc, slot: sl }); d.max = sc; d.slot = sl;
+          d = disegnaCombinato(v, sl === 'nessuno'
+            ? { interattivo: true, max: sc, slot: 'tutti', senzaAnni: true, attesa: 'Rispondi alla domanda 3 per segnare gli anni' }
+            : { interattivo: true, max: sc, slot: sl }); d.max = sc; d.slot = sl;
           piano.innerHTML = ''; piano.appendChild(d.nodo);
           d.nodo.style.cursor = 'ns-resize';
           d.nodo.style.touchAction = 'none';
@@ -3681,6 +3703,7 @@
           };
           d.nodo.addEventListener('pointerdown', function (ev) {
             if (bloccato) return;
+            if (!c.slot.valore()) { stato.textContent = 'Prima rispondi alla domanda 3'; return; }
             var p = punta(ev); if (!p) return;
             ev.preventDefault();
             if (modo === 'L') { linea(p.i); return; }
@@ -3690,7 +3713,7 @@
             metti(qs, p.i, p.val);
           });
           d.nodo.addEventListener('pointermove', function (ev) {
-            if (!tiro && !bloccato && modo === 'C' && ev.pointerType === 'mouse') {      // col mouse si vede prima di premere quale canna si sta per toccare
+            if (!tiro && !bloccato && modo === 'C' && ev.pointerType === 'mouse' && c.slot.valore()) {      // col mouse si vede prima di premere quale canna si sta per toccare
               var ps = d.api.punto(ev.clientX, ev.clientY), nuova = ps ? { s: ps.lato, i: ps.i } : null;
               if ((nuova && nuova.s + nuova.i) !== (sopraCanna && sopraCanna.s + sopraCanna.i)) { sopraCanna = nuova; disegna(); }
               return;
@@ -3710,7 +3733,7 @@
       function metti(s, i, x) { if (bloccato) return; sel = { s: s, i: i }; val[s][i] = x; disegna(); }
       function ritocca(dx) { if (!sel || bloccato || !d || modo === 'L') return; var x = val[sel.s][sel.i]; x = (x == null ? 0 : x) + dx * v.u; metti(sel.s, sel.i, Math.max(0, Math.min(d.max, x))); }
       function tasto(ev) {
-        if (bloccato) return;
+        if (bloccato || !c.slot.valore()) return;
         var k = ev.key;
         if (modo === 'L') return;
         if (!sel) sel = { s: modo === 'C' ? 'M' : modo, i: 0 };
