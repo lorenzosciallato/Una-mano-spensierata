@@ -184,10 +184,14 @@ header.hero .h1-italic{font-style:italic; color:var(--navy); display:block;}
 #foglio .fg-riga span{flex:none; font-size:13pt; font-weight:500; color:#1A2F4F;}
 
 /* Disclaimer + footer */
-.disclaimer{margin-top:1.6rem; padding:1.4rem; background:var(--ivory-2); border:1px solid var(--dust); border-radius:var(--r-md);}
-.disclaimer h3{font-family:var(--font-display); font-weight:700; font-size:1.05rem; color:var(--ink); margin-bottom:.5rem;}
-.disclaimer h3:not(:first-child){margin-top:1.1rem;}
-.disclaimer p{font-size:.82rem; color:var(--sub); line-height:1.55;}
+.disclaimer{width:95%; max-width:1250px; margin:0 auto 22px; padding:1.1rem 0; display:grid; grid-template-columns:2fr 1fr; gap:2.4rem; border-top:1px solid var(--gold); border-bottom:1px solid var(--gold);}
+.disclaimer h2{font-family:var(--font-display); font-weight:700; font-size:1.02rem; color:var(--ink); margin-bottom:.25rem;}
+.disclaimer p{font-size:.85rem; color:var(--body); line-height:1.55;}
+.disclaimer a{display:inline-flex; align-items:center; gap:.35rem; margin-top:.5rem; font-size:.88rem; font-weight:700; color:var(--navy); text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:4px;}
+.disclaimer a:hover{text-decoration-thickness:2px;}
+.disclaimer a svg{width:15px; height:15px; stroke:currentColor; fill:none; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round;}
+body.night-mode .disclaimer a{color:#8FB4E8;}
+@media(max-width:900px){ .disclaimer{grid-template-columns:1fr; gap:1rem; width:90%;} }
 .footer{max-width:1250px; margin:0 auto; padding:1rem 1.2rem 3rem; display:flex; gap:12px; flex-wrap:wrap; justify-content:center;}
 .foot-badge{display:inline-flex; align-items:center; gap:.5rem; font-size:.8rem; color:var(--ink); text-decoration:none;
   background:#fff; border:1px solid var(--dust); border-radius:var(--r-pill); padding:.55rem 1rem; transition:.2s;}
@@ -235,6 +239,18 @@ body.night-mode #night svg{stroke:var(--gold-lt);}
   <p class="hero-sub">Scegli una materia, aggiungi le date che ti interessano e stampa la tua lista.</p>
 </header>
 
+<section class="disclaimer" aria-label="Avviso sulle date">
+  <div>
+    <h2>Da dove vengono queste date</h2>
+    <p>Le date degli appelli sono raccolte tramite intelligenza artificiale, a scopo puramente informativo e di mutuo aiuto tra studenti. <strong>Non sostituiscono in alcun modo le fonti ufficiali:</strong> gli appelli possono essere spostati, annullati o modificati in qualsiasi momento. Verifica sempre data, ora e aula sul portale ufficiale dell'Ateneo e sugli avvisi dei docenti prima di presentarti a un esame.</p>
+    <a href="https://sis.unimc.it/ListaAppelliOfferta.do" target="_blank" rel="noopener">Apri la bacheca appelli ufficiale UniMC <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  </div>
+  <div>
+    <h2>Hai visto un errore? 🛠️</h2>
+    <p>Costruisco e aggiorno questo sito da solo. Se una data è sbagliata o manca un appello, scrivimi sul gruppo WhatsApp: correggo il prima possibile. Grazie per l'aiuto!</p>
+  </div>
+</section>
+
 <div class="wrap">
   <div class="card content">
     <!-- vista elenco materie -->
@@ -249,13 +265,6 @@ body.night-mode #night svg{stroke:var(--gold-lt);}
         <h2 id="results-title"></h2>
       </div>
       <div id="appelli-list"></div>
-    </div>
-
-    <div class="disclaimer">
-      <h3>Da dove vengono queste date</h3>
-      <p>Le date degli appelli sono a scopo puramente informativo e di mutuo aiuto tra studenti. <strong>Non sostituiscono in alcun modo le fonti ufficiali:</strong> verifica sempre data, ora e aula sul portale ufficiale dell'Ateneo (ESSE3) e sugli avvisi dei docenti prima di presentarti a un esame. Gli appelli possono essere spostati, annullati o modificati in qualsiasi momento.</p>
-      <h3>Hai visto un errore? 🛠️</h3>
-      <p>Costruisco e aggiorno questo sito da solo. Se una data è sbagliata o manca un appello, scrivimi sul gruppo WhatsApp: correggo il prima possibile. Grazie per l'aiuto!</p>
     </div>
   </div>
 
