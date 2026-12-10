@@ -184,14 +184,27 @@ header.hero .h1-italic{font-style:italic; color:var(--navy); display:block;}
 #foglio .fg-riga span{flex:none; font-size:13pt; font-weight:500; color:#1A2F4F;}
 
 /* Disclaimer + footer */
-.disclaimer{width:95%; max-width:1250px; margin:0 auto 22px; padding:1.1rem 0; display:grid; grid-template-columns:2fr 1fr; gap:2.4rem; border-top:1px solid var(--gold); border-bottom:1px solid var(--gold);}
-.disclaimer h2{font-family:var(--font-display); font-weight:700; font-size:1.02rem; color:var(--ink); margin-bottom:.25rem;}
+.disclaimer{width:95%; max-width:1250px; margin:0 auto 22px; display:grid; grid-template-columns:1fr 1fr; gap:14px; align-items:start;}
+.av{background:#fff; border:1px solid var(--dust); border-radius:var(--r-md); transition:border-color .2s, box-shadow .2s;}
+.av:hover, .av.aperto{border-color:var(--gold); box-shadow:var(--shadow-card);}
+.av-testa{display:flex; align-items:center; gap:.7rem; width:100%; padding:.7rem .8rem .7rem 1.1rem; border:none; background:none; text-align:left; cursor:pointer; color:var(--ink);}
+.av-titolo{flex:1; font-family:var(--font-display); font-weight:700; font-size:1.02rem; line-height:1.3;}
+.av-leggi{font-family:var(--font-body); font-size:.82rem; font-weight:700; color:var(--gold-dk);}
+.av-freccia{flex:none; width:30px; height:30px; border-radius:50%; background:var(--navy); color:#F7F4EF; display:flex; align-items:center; justify-content:center; transition:transform .35s;}
+.av-freccia svg{width:16px; height:16px; stroke:currentColor; fill:none; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round;}
+.av.aperto .av-freccia{transform:rotate(180deg);}
+.av-corpo{display:grid; grid-template-rows:0fr; visibility:hidden; opacity:0; transition:grid-template-rows .35s ease, opacity .3s, visibility 0s .35s;}
+.av.aperto .av-corpo{grid-template-rows:1fr; visibility:visible; opacity:1; transition:grid-template-rows .35s ease, opacity .3s;}
+.av-corpo > div{overflow:hidden; min-height:0;}
+.av-testo{padding:.1rem 1.1rem 1rem;}
+body.night-mode .av{background:#1B1E26;}
+body.night-mode .av-leggi{color:#D9BC85;}
 .disclaimer p{font-size:.85rem; color:var(--body); line-height:1.55;}
 .disclaimer a{display:inline-flex; align-items:center; gap:.35rem; margin-top:.5rem; font-size:.88rem; font-weight:700; color:var(--navy); text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:4px;}
 .disclaimer a:hover{text-decoration-thickness:2px;}
 .disclaimer a svg{width:15px; height:15px; stroke:currentColor; fill:none; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round;}
 body.night-mode .disclaimer a{color:#8FB4E8;}
-@media(max-width:900px){ .disclaimer{grid-template-columns:1fr; gap:1rem; width:90%;} }
+@media(max-width:900px){ .disclaimer{grid-template-columns:1fr; gap:8px;} }
 .footer{max-width:1250px; margin:0 auto; padding:1rem 1.2rem 3rem; display:flex; gap:12px; flex-wrap:wrap; justify-content:center;}
 .foot-badge{display:inline-flex; align-items:center; gap:.5rem; font-size:.8rem; color:var(--ink); text-decoration:none;
   background:#fff; border:1px solid var(--dust); border-radius:var(--r-pill); padding:.55rem 1rem; transition:.2s;}
@@ -240,14 +253,18 @@ body.night-mode #night svg{stroke:var(--gold-lt);}
 </header>
 
 <section class="disclaimer" aria-label="Avviso sulle date">
-  <div>
-    <h2>Da dove vengono queste date</h2>
+  <div class="av">
+    <h2><button type="button" class="av-testa" aria-expanded="false" aria-controls="av-1"><span class="av-titolo">Da dove vengono queste date</span><span class="av-leggi">Leggi</span><span class="av-freccia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button></h2>
+    <div class="av-corpo" id="av-1"><div><div class="av-testo">
     <p>Le date degli appelli sono raccolte tramite intelligenza artificiale, a scopo puramente informativo e di mutuo aiuto tra studenti. <strong>Non sostituiscono in alcun modo le fonti ufficiali:</strong> gli appelli possono essere spostati, annullati o modificati in qualsiasi momento. Verifica sempre data, ora e aula sul portale ufficiale dell'Ateneo e sugli avvisi dei docenti prima di presentarti a un esame.</p>
     <a href="https://sis.unimc.it/ListaAppelliOfferta.do" target="_blank" rel="noopener">Apri la bacheca appelli ufficiale UniMC <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div></div></div>
   </div>
-  <div>
-    <h2>Hai visto un errore? 🛠️</h2>
+  <div class="av">
+    <h2><button type="button" class="av-testa" aria-expanded="false" aria-controls="av-2"><span class="av-titolo">Hai visto un errore? 🛠️</span><span class="av-leggi">Leggi</span><span class="av-freccia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button></h2>
+    <div class="av-corpo" id="av-2"><div><div class="av-testo">
     <p>Costruisco e aggiorno questo sito da solo. Se una data è sbagliata o manca un appello, scrivimi sul gruppo WhatsApp: correggo il prima possibile. Grazie per l'aiuto!</p>
+    </div></div></div>
   </div>
 </section>
 
@@ -498,6 +515,13 @@ async function stampaLista(){
   window.print();
 }
 function clearPlan(){ if(userPlan.length && confirm('Svuotare tutta la lista?')){ userPlan=[]; updatePlanner(); } }
+
+// avvisi in cima: si aprono e chiudono dal titolo
+document.querySelectorAll('.av-testa').forEach(t=>t.addEventListener('click',()=>{
+  const si=t.closest('.av').classList.toggle('aperto');
+  t.setAttribute('aria-expanded',si);
+  t.querySelector('.av-leggi').textContent=si?'Chiudi':'Leggi';
+}));
 
 // notte: eredita la preferenza salvata dal sito
 (function(){
