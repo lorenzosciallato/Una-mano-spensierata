@@ -31,7 +31,12 @@
 
         // Scarica dal server tutti i dati della chiave e li versa in localStorage,
         // ma solo se il server ha una versione più recente (o se in locale manca).
+        let umsCloudFatto = null;
+        window.umsCloudPronto = new Promise(r => { umsCloudFatto = r; });
         async function umsCloudPull() {
+            try { await umsCloudPullDentro(); } finally { if (umsCloudFatto) umsCloudFatto(); }
+        }
+        async function umsCloudPullDentro() {
             const chiave = umsGetChiave();
             if (!chiave) return;
             try {
@@ -53,6 +58,30 @@
                 if (Object.keys(srDb).length > 0) {
                     try { localStorage.setItem('ums_sr', JSON.stringify(srDb)); } catch (e) {}
                 }
+                // Lavagne delle stanze (podcast, video, riassunto) e impostazioni di lettura:
+                // si prende la copia online solo se è più recente di quella del dispositivo
+                let prefNuove = false;
+                umsCloudData.forEach(row => {
+                    let c; try { c = JSON.parse(row.content); } catch (e) { return; }
+                    if (!c || typeof c !== 'object') return;
+                    if (row.kind === 'stanza' && String(row.item_id).indexOf(umsLessonKey + '::') === 0) {
+                        const k = 'ums_stanza::' + row.item_id;
+                        let loc = null; try { loc = JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) {}
+                        // copia sul dispositivo scritta prima di questa versione: non si tocca (va online lei)
+                        if (!loc || (loc._t && (+c._t || 0) > (+loc._t || 0))) { try { localStorage.setItem(k, JSON.stringify(c)); } catch (e) {} }
+                    } else if (row.kind === 'pref' && row.item_id === 'lettura') {
+                        const tLoc = +(localStorage.getItem('ums_pref_t') || 0);
+                        if ((+c._t || 0) > tLoc) {
+                            try {
+                                if (c.lettura) localStorage.setItem('ums_lettura', JSON.stringify(c.lettura));
+                                if (c.vista) localStorage.setItem('ums_vista', c.vista);
+                                localStorage.setItem('ums_pref_t', String(c._t));
+                            } catch (e) {}
+                            prefNuove = true;
+                        }
+                    }
+                });
+                if (prefNuove) { try { window.dispatchEvent(new Event('ums:pref')); } catch (e) {} }
                 umsCloudData.forEach(row => {
                     // Riportiamo nei localStorage-key nativi del sito i dati di QUESTA lezione
                     if (row.item_id !== umsLessonKey) return;
@@ -96,6 +125,18 @@
                 items.forEach(it => { umsPending[it.kind + '::' + it.id] = it; });
             }
         }
+
+        window.umsCloudQueue = umsCloudQueue;
+        // Impostazioni di lettura + vista (testo/slide): valgono per tutte le lezioni,
+        // si salvano sul dispositivo e, se connesso, anche online con la chiave
+        window.umsSalvaPref = function () {
+            try {
+                const t = Date.now();
+                localStorage.setItem('ums_pref_t', String(t));
+                let lettura = null; try { lettura = JSON.parse(localStorage.getItem('ums_lettura') || 'null'); } catch (e) {}
+                umsCloudQueue('pref', 'lettura', { lettura: lettura, vista: localStorage.getItem('ums_vista') || '', _t: t });
+            } catch (e) {}
+        };
 
         // Registra la visita alla lezione corrente (data/ora)
         function umsCloudVisit() {
@@ -4684,7 +4725,20 @@ if (!fileDaCaricare) {
         // chi aveva acceso la vecchia "Lettura facilitata" ritrova un testo simile
         else if (localStorage.getItem('ums_lettura_facile') === '1') RD = { font: 1, size: 1, ls: 1, ws: 1, lh: 0, page: 1, bands: 0, letters: 0 };
     } catch (e) {}
-    function salva() { try { var o = copia(RD); o.v = 2; localStorage.setItem(CHIAVE, JSON.stringify(o)); } catch (e) {} }
+    function salva() {
+        try { var o = copia(RD); o.v = 2; localStorage.setItem(CHIAVE, JSON.stringify(o)); } catch (e) {}
+        if (typeof window.umsSalvaPref === 'function') window.umsSalvaPref();
+    }
+    // impostazioni arrivate dalla chiave (scelte su un altro dispositivo)
+    window.addEventListener('ums:pref', function () {
+        try {
+            var sv = JSON.parse(localStorage.getItem(CHIAVE) || 'null');
+            if (!sv) return;
+            RD = copia(VUOTO);
+            for (var k in RD) if (typeof sv[k] === 'number') RD[k] = sv[k];
+            applica();
+        } catch (e) {}
+    });
 
     var X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
     var ICO_VISTA = {

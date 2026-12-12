@@ -839,9 +839,9 @@
     ================================================================ -->
     <!-- Tutto il JavaScript del progetto vive in js/ums.js (vedi README).
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
-    <script src="js/ums.js?v=20261212z"></script>
+    <script src="js/ums.js?v=20261212w2"></script>
     <script src="js/ums-esercizi.js" defer></script>
-    <script src="js/ums-stanza.js?v=20261212x" defer></script>
+    <script src="js/ums-stanza.js?v=20261212w2" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- ================================================================
@@ -1246,9 +1246,21 @@
           else if(quale==='slide'){ cont.classList.add('ums-riass-soloslide'); bOnly.classList.add('on'); }
           else { bSlide.classList.add('on'); }
         }
-        bText.addEventListener('click', function(){ modo('testo'); });
-        bSlide.addEventListener('click', function(){ modo('misto'); });
-        bOnly.addEventListener('click', function(){ modo('slide'); });
+        // la scelta resta per tutte le lezioni (e, con la chiave, su tutti i dispositivi)
+        function scegli(quale){
+          modo(quale);
+          try{ localStorage.setItem('ums_vista', quale); }catch(e){}
+          if(typeof window.umsSalvaPref==='function') window.umsSalvaPref();
+        }
+        bText.addEventListener('click', function(){ scegli('testo'); });
+        bSlide.addEventListener('click', function(){ scegli('misto'); });
+        bOnly.addEventListener('click', function(){ scegli('slide'); });
+        function vistaSalvata(){
+          var v=''; try{ v=localStorage.getItem('ums_vista')||''; }catch(e){}
+          if(v==='testo'||v==='slide'||v==='misto') modo(v);
+        }
+        vistaSalvata();
+        window.addEventListener('ums:pref', vistaSalvata);
       }
     })();
     </script>

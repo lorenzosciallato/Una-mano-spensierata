@@ -35,6 +35,25 @@
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   };
+  // le lavagne partono dopo che sono arrivati gli appunti salvati online (al massimo 6 secondi)
+  function dopoCloud(fn) {
+    var fatto = false; function vai() { if (!fatto) { fatto = true; fn(); } }
+    var p = window.umsCloudPronto;
+    if (!p || typeof p.then !== 'function') return vai();
+    p.then(vai, vai); setTimeout(vai, 6000);
+  }
+  // salva la lavagna sul dispositivo e, con la chiave, anche online.
+  // Online va solo quando qualcosa è cambiato davvero (o la prima volta).
+  function salvaStanza(K, id, stato, ultimo) {
+    var ora = JSON.stringify(stato, function (k, v) { return k === '_t' ? undefined : v; });
+    var pieno = (Array.isArray(stato.lavagna) && stato.lavagna.length) || (Array.isArray(stato.segni) && stato.segni.length);
+    if (ora !== ultimo.v || (!stato._t && pieno)) {
+      stato._t = Date.now(); ultimo.v = ora;
+      ls.set(K, stato);
+      if (typeof window.umsCloudQueue === 'function') window.umsCloudQueue('stanza', id, stato);
+    } else ls.set(K, stato);
+  }
+  function impronta(stato) { return JSON.stringify(stato, function (k, v) { return k === '_t' ? undefined : v; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function mmss(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); }
   function stretto() { return matchMedia('(max-width: 900px)').matches; }
@@ -70,7 +89,7 @@
       var box = iframe && (iframe.closest('.video-container') || iframe.parentElement);
       var wrap = box && box.parentElement && box.parentElement.querySelector('.ums-media-player');
       var media = wrap && wrap.querySelector('audio, video');
-      if (media) { stile(); tr.then(function (s) { monta(tipo, media, wrap, s && Array.isArray(s.paragrafi) && s.paragrafi.length ? s : null, d); }); return; }
+      if (media) { stile(); tr.then(function (s) { dopoCloud(function () { monta(tipo, media, wrap, s && Array.isArray(s.paragrafi) && s.paragrafi.length ? s : null, d); }); }); return; }
       if (Date.now() - inizio < 30000) setTimeout(prova, 250);
     })();
   }
@@ -804,7 +823,8 @@
       }).observe(sezione, { attributes: true, attributeFilter: ['class'] });
     }
 
-    function salva() { ls.set(K, stato); }
+    var ultimoS = { v: impronta(stato) };
+    function salva() { salvaStanza(K, file + '::' + tipo, stato, ultimoS); }
     salva();
     applica(false);
   }
@@ -821,7 +841,7 @@
   (function aspettaRiassunto(n) {
     var griglia = document.getElementById('riass-grid'), cont = document.getElementById('dyn-riassuntone-container');
     var wb = document.getElementById('smart-whiteboard'), note = document.getElementById('riassuntone-notes-widget');
-    if (griglia && cont && wb && note && cont.parentElement && cont.parentElement.parentElement === griglia) { stile(); montaRiassunto(griglia, cont, wb, note); return; }
+    if (griglia && cont && wb && note && cont.parentElement && cont.parentElement.parentElement === griglia) { stile(); dopoCloud(function () { montaRiassunto(griglia, cont, wb, note); }); return; }
     if (n < 150) setTimeout(function () { aspettaRiassunto(n + 1); }, 200);
   })(0);
 
@@ -865,6 +885,7 @@
        tenere le sue righe (salvataggio, sincronizzazione, «Rimuovi»): qui le
        sottolineature e gli appunti si tengono allineati in tutte e due le direzioni. */
     var K = 'ums_stanza::' + file + '::riassunto', stato = ls.get(K) || {};
+    var ultimoR = { v: impronta(stato) };
     var wbBody = document.getElementById('wb-body');
     function righeSito() { return $$('.wb-row', wbBody); }
     function dallaRiga(r) { return { t: 'q', id: r.dataset.hlId, q: ($('.wb-hl-text', r) || {}).textContent || '', c: r.dataset.hlColor || '#FFF176', n: (($('.wb-note-input', r) || {}).value || '').trim() }; }
@@ -880,7 +901,7 @@
       cancella: function (id) { try { if (typeof wbDeleteEntry === 'function') wbDeleteEntry(id); } catch (x) {} },   // eslint-disable-line no-undef
       mostra: function () { if (D.off.indexOf('board') >= 0) { D.off = []; salvaD(); applica(true); } },
       salva: function (a) {
-        stato.lavagna = a; ls.set(K, stato);
+        stato.lavagna = a; salvaStanza(K, file + '::riassunto', stato, ultimoR);
         // gli appunti tornano anche nelle righe del sito e nel vecchio blocco, così salvataggio e sincronizzazione li hanno
         scrivendoNoi = true;
         a.forEach(function (c) {
@@ -892,6 +913,7 @@
         scrivendoNoi = false;
       }
     });
+    if (Array.isArray(stato.lavagna) && !stato._t) salvaStanza(K, file + '::riassunto', stato, ultimoR);   // appunti di prima: vanno anche online
     dettatura([$('[data-a="detta"]', st), $('.ust-mic-giu', st)], foglio, avviso);
     function avviso(t) { try { if (typeof showToast === 'function') showToast(t, 'retry'); } catch (e) {} }   // eslint-disable-line no-undef
     // il sito aggiunge o toglie righe (nuova sottolineatura, «Rimuovi», ripristino all'apertura): la lavagna segue
