@@ -174,6 +174,9 @@
                 const tmp = document.createElement('div');
                 tmp.innerHTML = html || '';
                 tmp.querySelectorAll('.ums-slide-fig').forEach(f => f.remove());
+                // le lettere b d p q colorate (SEZIONE 17) non si salvano: tornano testo
+                tmp.querySelectorAll('span.ums-lt').forEach(s => s.replaceWith(document.createTextNode(s.textContent)));
+                tmp.normalize();
                 return tmp.innerHTML;
             } catch (e) { return html || ''; }
         }
@@ -484,6 +487,7 @@
                         <link rel="preconnect" href="https://fonts.googleapis.com">
                         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
                         <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+                        <style>${(window.umsStampa && window.umsStampa.css()) || ''}</style>
                     </head>
                     <body style="margin:0; background:#fff;">${printContents}
                         <scr` + `ipt>window.onload = () => setTimeout(() => window.print(), 450);</scr` + `ipt>
@@ -3628,6 +3632,7 @@ if (!fileDaCaricare) {
                     '<link rel="preconnect" href="https://fonts.googleapis.com">' +
                     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' +
                     '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">' +
+                    '<style>' + ((window.umsStampa && window.umsStampa.css()) || '') + '</style>' +
                     '</head><body style="margin:0; background:#fff;">' + printContents +
                     '<scr' + 'ipt>window.onload = function(){ setTimeout(function(){ window.print(); }, 450); };</scr' + 'ipt>' +
                     '</body></html>'
@@ -4578,12 +4583,6 @@ if (!fileDaCaricare) {
 })();
 
 // ====================================================================
-// SEZIONE 17 — LETTURA FACILITATA ("Leggi meglio", pensata per DSA)
-// Un pulsante "Aa" fisso sopra quello della notte. Acceso → classe
-// ums-facile sul body (tutto il resto lo fa ums.css, SEZIONE 17).
-// La scelta si ricorda come la modalità notte. Nessuna funzione
-// esistente viene toccata: il blocco è additivo.
-// ====================================================================
 // CONTRASTO ELEVATO — ripristina la scelta salvata e, se l'utente ha
 // impostato "più contrasto" nel sistema, lo attiva da solo. Non tocca
 // nulla per chi non ne ha bisogno.
@@ -4607,70 +4606,374 @@ if (!fileDaCaricare) {
 })();
 
 // ====================================================================
+// SEZIONE 17 — IMPOSTAZIONI DI LETTURA (pannello che entra da destra)
+// Prende il posto della vecchia "Lettura facilitata" (Aa acceso/spento).
+// Il pulsante "Aa" (sopra la luna) e la voce ⚙ Impostazioni della barra
+// del riassunto aprono lo stesso pannello. Dentro: come vedere il
+// riassunto (testo / testo + slide / solo slide, se la lezione ha le
+// slide), carattere, grandezza, spazi tra lettere, parole e righe,
+// colore della pagina, una fascia ogni due righe, b d p q colorate,
+// contrasto elevato. Le scelte valgono su tutto il sito e si ricordano
+// su questo dispositivo. Lo stile è in ums.css, SEZIONE 17.
+// ====================================================================
 (function () {
-    var CHIAVE = 'ums_lettura_facile';
-    var FONT_ID = 'ums-font-facile';
-    var FONT_URL = 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap';
+    var CHIAVE = 'ums_lettura';
+    var FONT = [
+        ['Standard', 'var(--font-body)', "'DM Sans',system-ui,sans-serif"],
+        ['Lexend', "'Lexend','DM Sans',sans-serif"],
+        ['Atkinson', "'Atkinson Hyperlegible','DM Sans',sans-serif"],
+        ['OpenDyslexic', "'OpenDyslexic','DM Sans',sans-serif"]
+    ];
+    var PASSI = ['Normale', 'Medio', 'Grande', 'Molto grande'];
+    var SCALA = {
+        size: ['', '1.16rem', '1.3rem', '1.48rem'],
+        ls: ['', '.04em', '.08em', '.12em'],
+        ws: ['', '.16em', '.3em', '.46em'],
+        lh: ['', '1.95', '2.25', '2.55']
+    };
+    var PAGINE = [['Normale', ''], ['Crema', '#FBF6E9'], ['Giallo tenue', '#FFF8C9'], ['Azzurro tenue', '#EAF2FF'], ['Verde tenue', '#EAFBF1']];
+    var VUOTO = { font: 0, size: 0, ls: 0, ws: 0, lh: 0, page: 0, bands: 0, letters: 0 };
+    var RD = {};
+    function copia(o) { var r = {}; for (var k in o) r[k] = o[k]; return r; }
+    RD = copia(VUOTO);
+    try {
+        var sv = JSON.parse(localStorage.getItem(CHIAVE) || 'null');
+        if (sv) { for (var k in RD) if (typeof sv[k] === 'number') RD[k] = sv[k]; }
+        // chi aveva acceso la vecchia "Lettura facilitata" ritrova un testo simile
+        else if (localStorage.getItem('ums_lettura_facile') === '1') RD = { font: 2, size: 1, ls: 1, ws: 1, lh: 0, page: 1, bands: 0, letters: 0 };
+    } catch (e) {}
+    function salva() { try { localStorage.setItem(CHIAVE, JSON.stringify(RD)); } catch (e) {} }
 
-    function caricaFont() {
-        if (document.getElementById(FONT_ID)) return;
-        var l = document.createElement('link');
-        l.id = FONT_ID; l.rel = 'stylesheet'; l.href = FONT_URL;
-        document.head.appendChild(l);
+    var X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+    var ICO_VISTA = {
+        testo: '<svg viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5h20M5 10h20M5 15h20M5 20h12"/></svg>',
+        misto: '<svg viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h11M4 10h11M4 15h11M4 20h22"/><rect x="18" y="3" width="9" height="13" rx="2"/></svg>',
+        slide: '<svg viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="11" height="8" rx="1.5"/><rect x="16" y="3" width="11" height="8" rx="1.5"/><rect x="3" y="13" width="11" height="8" rx="1.5"/><rect x="16" y="13" width="11" height="8" rx="1.5"/></svg>'
+    };
+    var NOMI_VISTE = ['Solo testo', 'Testo + slide', 'Solo slide', 'Testo + opere', 'Solo opere'];
+
+    /* ---------- b d p q colorate ----------
+       Ogni b, d, p, q dei testi da leggere finisce in un <span> colorato.
+       Le sottolineature e i salvataggi non se ne accorgono: ums.js ripulisce
+       gli span prima di salvare (umsHtmlSenzaSlide) e la selezione viene
+       allargata alla lettera intera prima di sottolineare. */
+    var ZONE = '#dyn-riassuntone-container, .obj-list, #dyn-concetto-fondamentale, #dyn-nota-extra, .factor-card, .flashcard-front h2, .flashcard-back p, .quiz-question, .quiz-option, .modal-paper, .fc-mobile-content, .ust-tr, .rd-prova';
+    var ltOn = false, ltMo = null, ltT = 0;
+    function avvolgi(radice) {
+        var w = document.createTreeWalker(radice, NodeFilter.SHOW_TEXT, {
+            acceptNode: function (n) {
+                var p = n.parentNode;
+                if (!p || p.closest('.ums-lt, script, style, textarea, input, [contenteditable="true"], .notranslate-lt')) return NodeFilter.FILTER_REJECT;
+                return /[bdpq]/.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+            }
+        });
+        var lista = [], n; while ((n = w.nextNode())) lista.push(n);
+        lista.forEach(function (t) {
+            var f = document.createDocumentFragment(), v = t.nodeValue, ult = 0;
+            v.replace(/[bdpq]/g, function (ch, i) {
+                if (i > ult) f.appendChild(document.createTextNode(v.slice(ult, i)));
+                var s = document.createElement('span'); s.className = 'ums-lt ums-lt-' + ch; s.textContent = ch; f.appendChild(s);
+                ult = i + 1; return ch;
+            });
+            if (ult < v.length) f.appendChild(document.createTextNode(v.slice(ult)));
+            if (t.parentNode) t.parentNode.replaceChild(f, t);
+        });
     }
-
-    function applica(on, btn) {
-        document.body.classList.toggle('ums-facile', on);
-        if (on) caricaFont();
-        if (btn) {
-            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-            btn.setAttribute('aria-label', on ? 'Disattiva lettura facilitata' : 'Attiva lettura facilitata');
-            btn.title = on ? 'Lettura facilitata: accesa' : 'Leggi meglio (lettura facilitata)';
+    function svolgi() {
+        var padri = [];
+        document.querySelectorAll('span.ums-lt').forEach(function (s) {
+            var p = s.parentNode; if (!p) return;
+            p.replaceChild(document.createTextNode(s.textContent), s);
+            if (padri.indexOf(p) < 0) padri.push(p);
+        });
+        padri.forEach(function (p) { try { p.normalize(); } catch (e) {} });
+    }
+    function tutteLeZone() { document.querySelectorAll(ZONE).forEach(avvolgi); }
+    function lettere(on) {
+        if (on === ltOn) { if (on) { if (ltMo) ltMo.disconnect(); tutteLeZone(); if (ltMo) ltMo.observe(document.body, { childList: true, subtree: true, characterData: true }); } return; }
+        ltOn = on;
+        if (on) {
+            tutteLeZone();
+            ltMo = new MutationObserver(function () {
+                clearTimeout(ltT);
+                ltT = setTimeout(function () {
+                    if (!ltMo) return;
+                    ltMo.disconnect(); tutteLeZone();
+                    ltMo.observe(document.body, { childList: true, subtree: true, characterData: true });
+                }, 150);
+            });
+            ltMo.observe(document.body, { childList: true, subtree: true, characterData: true });
+        } else {
+            if (ltMo) ltMo.disconnect(); ltMo = null; svolgi();
         }
-        // la carta di Dritti al Sodo cambia forma: riallinea l'altezza
+    }
+    // prima di sottolineare, la selezione si allarga alle lettere colorate che taglia a metà
+    function allarga() {
+        if (!ltOn) return;
+        var sel = window.getSelection(); if (!sel || !sel.rangeCount) return;
+        var r = sel.getRangeAt(0), cambiato = false;
+        var a = r.startContainer.nodeType === 3 ? r.startContainer.parentNode : r.startContainer;
+        var b = r.endContainer.nodeType === 3 ? r.endContainer.parentNode : r.endContainer;
+        if (a && a.classList && a.classList.contains('ums-lt')) { r.setStartBefore(a); cambiato = true; }
+        if (b && b.classList && b.classList.contains('ums-lt')) { r.setEndAfter(b); cambiato = true; }
+        if (cambiato) { sel.removeAllRanges(); sel.addRange(r); }
+    }
+    ['mousedown', 'touchstart', 'click'].forEach(function (ev) {
+        document.addEventListener(ev, function (e) {
+            if (e.target.closest && e.target.closest('#floating-highlighter .hl-add')) allarga();
+        }, { capture: true, passive: true });
+    });
+
+    /* ---------- applica ---------- */
+    var pannello, btn, velo;
+    function applica() {
+        var b = document.body;
+        b.classList.toggle('rd-font', !!RD.font);
+        b.classList.toggle('rd-size', !!RD.size);
+        b.classList.toggle('rd-ls', !!RD.ls);
+        b.classList.toggle('rd-ws', !!RD.ws);
+        b.classList.toggle('rd-lh', !!RD.lh);
+        b.classList.toggle('rd-page', !!RD.page);
+        b.classList.toggle('rd-bands', !!RD.bands);
+        b.classList.toggle('rd-letters', !!RD.letters);
+        b.style.setProperty('--rd-font', FONT[RD.font][1]);
+        b.style.setProperty('--rd-size', SCALA.size[RD.size] || '1.05rem');
+        b.style.setProperty('--rd-ls', SCALA.ls[RD.ls] || 'normal');
+        b.style.setProperty('--rd-ws', SCALA.ws[RD.ws] || 'normal');
+        b.style.setProperty('--rd-lh', SCALA.lh[RD.lh] || '1.7');
+        b.style.setProperty('--rd-page', PAGINE[RD.page][1] || '#fff');
+        lettere(!!RD.letters);
+        var qualcosa = RD.font || RD.size || RD.ls || RD.ws || RD.lh || RD.page || RD.bands || RD.letters;
+        if (btn) {
+            btn.classList.toggle('rd-attive', !!qualcosa);
+            btn.title = qualcosa ? 'Impostazioni di lettura: le tue' : 'Impostazioni di lettura';
+        }
+        if (pannello) {
+            pannello.querySelectorAll('[data-font]').forEach(function (x) { x.setAttribute('aria-pressed', +x.dataset.font === RD.font ? 'true' : 'false'); });
+            pannello.querySelectorAll('[data-page]').forEach(function (x) { x.setAttribute('aria-pressed', +x.dataset.page === RD.page ? 'true' : 'false'); });
+            pannello.querySelectorAll('input[type=range]').forEach(function (x) { x.value = RD[x.dataset.k]; var o = pannello.querySelector('[data-o="' + x.dataset.k + '"]'); if (o) o.textContent = PASSI[RD[x.dataset.k]]; });
+            pannello.querySelector('[data-bands]').checked = !!RD.bands;
+            pannello.querySelector('[data-letters]').checked = !!RD.letters;
+            pannello.querySelector('[data-contrasto]').checked = document.body.classList.contains('ums-contrasto');
+            pannello.querySelector('[data-stampa]').checked = stampaMia();
+        }
+        // la carta di Dritti al Sodo cambia misura: riallinea l'altezza
         try { if (typeof fcAdattaAltezza === 'function') fcAdattaAltezza(); } catch (e) {}
+        try { window.dispatchEvent(new Event('ums:lettura')); } catch (e) {}
     }
 
-    function avvia() {
-        if (document.getElementById('ums-facile-btn')) return;
-        var btn = document.createElement('button');
-        btn.id = 'ums-facile-btn';
-        btn.type = 'button';
-        btn.textContent = 'Aa';
-        btn.classList.add('notranslate'); btn.setAttribute('translate', 'no');   // per Google "Aa" era un automobile club
+    /* ---------- come vedere il riassunto (solo se la lezione ha le slide) ---------- */
+    function visteOriginali() {
+        return Array.prototype.slice.call(document.querySelectorAll('#ums-slide-toggle-box .ums-tg-vista'))
+            .filter(function (x) { return NOMI_VISTE.indexOf((x.textContent || '').trim()) >= 0; });
+    }
+    function disegnaViste() {
+        if (!pannello) return;
+        var box = pannello.querySelector('.rd-viste-box'), griglia = pannello.querySelector('.rd-viste');
+        var v = visteOriginali();
+        box.hidden = !v.length;
+        if (!v.length) return;
+        if (griglia.children.length !== v.length) {
+            griglia.innerHTML = v.map(function (x, i) {
+                var t = (x.textContent || '').trim(), ico = /^Solo testo/.test(t) ? ICO_VISTA.testo : /^Solo/.test(t) ? ICO_VISTA.slide : ICO_VISTA.misto;
+                return '<button type="button" data-vista="' + i + '" aria-pressed="false">' + ico + '<span></span></button>';
+            }).join('');
+            griglia.querySelectorAll('[data-vista] span').forEach(function (s, i) { s.textContent = (v[i].textContent || '').trim(); });
+        }
+        griglia.querySelectorAll('[data-vista]').forEach(function (b, i) { b.setAttribute('aria-pressed', v[i] && v[i].classList.contains('on') ? 'true' : 'false'); });
+    }
+
+    /* ---------- il pannello ---------- */
+    function riga(k, etichetta) {
+        return '<label class="rd-riga rd-in"><span>' + etichetta + '</span><input type="range" min="0" max="3" step="1" data-k="' + k + '" aria-label="' + etichetta + '"><b data-o="' + k + '"></b></label>';
+    }
+    function costruisci() {
+        if (document.getElementById('ums-rd')) return;
+        velo = document.createElement('div'); velo.id = 'ums-rd-velo';
+        pannello = document.createElement('aside');
+        pannello.id = 'ums-rd'; pannello.className = 'notranslate'; pannello.setAttribute('translate', 'no');
+        pannello.setAttribute('role', 'dialog'); pannello.setAttribute('aria-modal', 'true'); pannello.setAttribute('aria-labelledby', 'ums-rd-t');
+        var h = '';
+        h += '<div class="rd-testa"><h2 id="ums-rd-t">Impostazioni</h2><span class="rd-testa-az"><button type="button" class="rd-aiuto" data-tutorial aria-label="Come funziona">?</button><button type="button" class="rd-x" data-chiudi aria-label="Chiudi">' + X + '</button></span></div>';
+        h += '<div class="rd-viste-box" hidden><p class="rd-k rd-primo rd-in">Come vuoi studiare il riassunto</p><div class="rd-viste rd-in" role="group" aria-label="Come vedere il riassunto"></div></div>';
+        h += '<p class="rd-k rd-in">Lettura</p><p class="rd-lead rd-in">Sistema la pagina come leggi meglio. Le scelte restano su questo dispositivo e valgono per tutte le lezioni.</p>';
+        h += '<div class="rd-prova rd-in">La memoria di lavoro trattiene per pochi secondi le informazioni che ci servono mentre ragioniamo.</div>';
+        h += '<p class="rd-k rd-in">Carattere</p><div class="rd-caratteri rd-in">' + FONT.map(function (f, i) { return '<button type="button" data-font="' + i + '" aria-pressed="false" style="font-family:' + (f[2] || f[1]).replace(/"/g, "'") + '">' + f[0] + '</button>'; }).join('') + '</div>';
+        h += '<p class="rd-k rd-in">Misure</p>' + riga('size', 'Grandezza del testo') + riga('ls', 'Spazio tra le lettere') + riga('ws', 'Spazio tra le parole') + riga('lh', 'Spazio tra le righe');
+        h += '<p class="rd-k rd-in">Colore della pagina</p><div class="rd-pagine rd-in">' + PAGINE.map(function (c, i) { return '<button type="button" data-page="' + i + '" aria-pressed="false" title="' + c[0] + '" aria-label="' + c[0] + '" style="background:' + (c[1] || '#fff') + '"></button>'; }).join('') + '</div>';
+        h += '<p class="rd-nota rd-in">Di notte la pagina resta scura.</p>';
+        h += '<p class="rd-k rd-in">Aiuti</p>';
+        h += '<label class="rd-sw rd-in"><input type="checkbox" data-bands><i></i><span>Una fascia colorata ogni due righe, così l’occhio non salta di riga</span></label>';
+        h += '<label class="rd-sw rd-in"><input type="checkbox" data-letters><i></i><span>Colora le lettere che si confondono <em class="rd-bdpq" aria-hidden="true"><b class="ums-lt-b">b</b> <b class="ums-lt-d">d</b> <b class="ums-lt-p">p</b> <b class="ums-lt-q">q</b></em></span></label>';
+        h += '<label class="rd-sw rd-in"><input type="checkbox" data-contrasto><i></i><span>Contrasto elevato: i testi chiari diventano più scuri</span></label>';
+        h += '<p class="rd-k rd-in">Stampa</p>';
+        h += '<label class="rd-sw rd-in"><input type="checkbox" data-stampa><i></i><span>Quando stampo, usa le mie impostazioni (carattere, grandezza e spazi)</span></label>';
+        h += '<button type="button" class="rd-reset rd-in" data-reset>Torna alle impostazioni normali</button>';
+        pannello.innerHTML = h;
+        pannello.querySelectorAll('.rd-in').forEach(function (el, i) { el.style.setProperty('--k', i); });
+        document.body.appendChild(velo); document.body.appendChild(pannello);
+
+        btn = document.createElement('button');
+        btn.id = 'ums-rd-btn'; btn.type = 'button'; btn.textContent = 'Aa';
+        btn.className = 'notranslate'; btn.setAttribute('translate', 'no');   // per Google "Aa" era un automobile club
+        btn.setAttribute('aria-label', 'Impostazioni di lettura'); btn.setAttribute('aria-haspopup', 'dialog');
         document.body.appendChild(btn);
 
-        var salvato = false;
-        try { salvato = localStorage.getItem(CHIAVE) === '1'; } catch (e) {}
-        applica(salvato, btn);
-
-        btn.addEventListener('click', function () {
-            var on = !document.body.classList.contains('ums-facile');
-            applica(on, btn);
-            try { localStorage.setItem(CHIAVE, on ? '1' : '0'); } catch (e) {}
+        btn.addEventListener('click', apri);
+        velo.addEventListener('click', chiudi);
+        pannello.addEventListener('input', function (e) {
+            var t = e.target;
+            if (t.dataset.k) RD[t.dataset.k] = +t.value;
+            if (t.hasAttribute('data-bands')) RD.bands = t.checked ? 1 : 0;
+            if (t.hasAttribute('data-letters')) RD.letters = t.checked ? 1 : 0;
+            if (t.hasAttribute('data-stampa')) stampaMia(t.checked);
+            if (t.hasAttribute('data-contrasto')) {
+                document.body.classList.toggle('ums-contrasto', t.checked);
+                try { localStorage.setItem('ums_contrasto', t.checked ? '1' : '0'); } catch (x) {}
+            }
+            salva(); applica();
         });
-
-        // Su telefono il pulsante "gira" apre normalmente la risposta in un
-        // pannello a parte. In lettura facilitata la risposta compare invece
-        // sotto la domanda: intercettiamo il tocco prima del gestore originale
-        // e giriamo la carta come su PC. A modalità spenta non succede nulla.
-        document.addEventListener('click', function (e) {
-            if (!document.body.classList.contains('ums-facile')) return;
-            var b = e.target && e.target.closest ? e.target.closest('.btn-flip-mobile') : null;
-            if (!b) return;
-            e.stopPropagation(); e.stopImmediatePropagation(); e.preventDefault();
-            var deck = document.getElementById('flashcard-deck');
-            if (deck) deck.classList.toggle('flipped');
+        pannello.addEventListener('click', function (e) {
+            var t = e.target.closest('button'); if (!t) return;
+            if (t.hasAttribute('data-chiudi')) { chiudi(); return; }
+            if (t.hasAttribute('data-tutorial')) { tutorialLettura(); return; }
+            if (t.dataset.font) RD.font = +t.dataset.font;
+            if (t.dataset.page) RD.page = +t.dataset.page;
+            if (t.hasAttribute('data-reset')) RD = copia(VUOTO);
+            if (t.dataset.vista) {
+                var v = visteOriginali()[+t.dataset.vista];
+                if (v) v.click();
+                setTimeout(disegnaViste, 40);
+                return;
+            }
+            salva(); applica();
+        });
+        document.addEventListener('keydown', function (e) {
+            if (!document.body.classList.contains('ums-rd-aperto')) return;
+            if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); chiudi(); return; }
+            if (e.key === 'Tab') {   // il cursore della tastiera resta dentro il pannello
+                var f = Array.prototype.filter.call(pannello.querySelectorAll('button, input'), function (x) { return x.offsetParent !== null; });
+                if (!f.length) return;
+                var a = f[0], z = f[f.length - 1];
+                if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+                else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+            }
         }, true);
+        // le viste compaiono più tardi (le monta lo script delle slide):
+        // si ridisegnano ogni volta che il pannello si apre
+        applica(); disegnaViste();
+    }
+    var ultimoFuoco = null;
+    function apri() {
+        costruisci(); disegnaViste(); applica();
+        ultimoFuoco = document.activeElement;
+        document.body.classList.add('ums-rd-aperto');
+        try { pannello.scrollTop = 0; } catch (e) {}
+        setTimeout(function () { var x = pannello.querySelector('.rd-x'); if (x) x.focus({ preventScroll: true }); }, 60);
+        // la prima volta parte da solo il tutorial
+        var visto = false; try { visto = localStorage.getItem('ums_lettura_tutorial') === '1'; } catch (e) {}
+        if (!visto) setTimeout(tutorialLettura, 650);
     }
 
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', avvia);
-    else avvia();
+    /* ---------- la stampa segue le impostazioni ----------
+       Una sola scelta per tutto il sito (casella già spuntata): le stampe
+       (riassunto, tutti i riassunti, lavagne, schede) usano il carattere,
+       la grandezza e gli spazi scelti qui. Tolta la spunta si torna alla
+       stampa standard. */
+    function stampaMia(v) {
+        if (typeof v === 'boolean') { try { localStorage.setItem('ums_stampa_mia', v ? '1' : '0'); } catch (e) {} return v; }
+        try { return localStorage.getItem('ums_stampa_mia') !== '0'; } catch (e) { return true; }
+    }
+    function personale() { return !!(RD.font || RD.size || RD.ls || RD.ws || RD.lh || RD.letters); }
+    // il CSS da aggiungere in fondo a una stampa ('' se non serve)
+    function cssStampa(forza) {
+        if (!personale() || !(forza === true || stampaMia())) return '';
+        var base = location.href.split('#')[0];
+        function u(f) { try { return new URL('fonts/' + f, base).href; } catch (e) { return 'fonts/' + f; } }
+        var c = '';
+        if (RD.font === 1) c += "@font-face{font-family:'Lexend';font-weight:100 900;src:url(" + u('lexend-latin-wght-normal.woff2') + ")}";
+        if (RD.font === 2) c += "@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;src:url(" + u('atkinson-hyperlegible-latin-400-normal.woff2') + ")}@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;src:url(" + u('atkinson-hyperlegible-latin-700-normal.woff2') + ")}";
+        if (RD.font === 3) c += "@font-face{font-family:'OpenDyslexic';font-weight:400;src:url(" + u('opendyslexic-latin-400-normal.woff2') + ")}@font-face{font-family:'OpenDyslexic';font-weight:700;src:url(" + u('opendyslexic-latin-700-normal.woff2') + ")}";
+        var T = 'p, li, td, blockquote, .cornell-box, .fc-dom, .fc-ris, .ust-pq, .ust-pn, .ust-pf';
+        var r = '';
+        if (RD.font) r += 'font-family:' + FONT[RD.font][1] + ' !important;';
+        if (RD.size) r += 'font-size:' + SCALA.size[RD.size] + ' !important;';
+        if (RD.ls) r += 'letter-spacing:' + SCALA.ls[RD.ls] + ' !important;';
+        if (RD.ws) r += 'word-spacing:' + SCALA.ws[RD.ws] + ' !important;';
+        if (RD.lh) r += 'line-height:' + SCALA.lh[RD.lh] + ' !important;';
+        if (r) c += T + '{' + r + '}';
+        if (RD.font || RD.ls || RD.ws) c += 'p, li{text-align:left !important;hyphens:none !important}';
+        if (RD.font) c += 'h2, h3, h4{font-family:' + FONT[RD.font][1] + ' !important}';
+        if (RD.letters) c += '.ums-lt-b{color:#D35F12 !important}.ums-lt-d{color:#0E8F5C !important}.ums-lt-p{color:#2459D6 !important}.ums-lt-q{color:#B5246F !important}';
+        else c += '.ums-lt{color:inherit !important}';
+        return c;
+    }
+    window.umsStampa = { mia: stampaMia, personale: personale, css: cssStampa };
+
+    /* ---------- un tutorial riusabile (anche dalla stanza di podcast e video) ---------- */
+    function tutorial(o) {
+        var vecchio = document.getElementById('ums-tut'); if (vecchio) vecchio.remove();
+        var m = document.createElement('div'); m.id = 'ums-tut'; m.className = 'notranslate';
+        m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'ums-tut-t');
+        m.innerHTML = '<div class="tut-carta"><div class="tut-arte">' + (o.arte || '') + '</div><div class="tut-testo">' +
+            '<p class="tut-k">' + o.k + '</p><h2 id="ums-tut-t">' + o.titolo + '</h2><ol class="tut-passi">' +
+            o.passi.map(function (p, i) { return '<li style="--k:' + i + '"><i>' + String(i + 1).padStart(2, '0') + '</i><span><b>' + p[0] + '</b> ' + p[1] + '</span></li>'; }).join('') +
+            '</ol><button type="button" class="tut-ok">Ho capito</button></div>' +
+            '<button type="button" class="tut-x" aria-label="Chiudi">' + X + '</button></div>';
+        document.body.appendChild(m);
+        var prima = document.activeElement;
+        requestAnimationFrame(function () { m.classList.add('on'); var ok = m.querySelector('.tut-ok'); if (ok) ok.focus({ preventScroll: true }); });
+        if (o.avvia) o.avvia(m);
+        function chiudiT() { m.classList.remove('on'); document.removeEventListener('keydown', tasto, true); setTimeout(function () { m.remove(); }, 380); if (o.fine) o.fine(); if (prima && prima.focus) try { prima.focus({ preventScroll: true }); } catch (e) {} }
+        function tasto(e) { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); chiudiT(); } }
+        document.addEventListener('keydown', tasto, true);
+        m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.tut-ok, .tut-x')) chiudiT(); });
+        return m;
+    }
+    window.umsTutorial = tutorial;
+
+    function tutorialLettura() {
+        var STATI = [
+            ['DM Sans', 'normal', 'normal', '1.6', '#fff'],
+            ["'Lexend'", 'normal', 'normal', '1.6', '#fff'],
+            ["'Lexend'", '.08em', '.3em', '1.6', '#FBF6E9'],
+            ["'Atkinson Hyperlegible'", '.08em', '.3em', '2.1', '#FBF6E9'],
+            ["'OpenDyslexic'", '.04em', '.16em', '2.1', '#EAF2FF']
+        ];
+        var NOMI = ['Standard', 'Lexend', 'Lexend + spazi', 'Atkinson + righe larghe', 'OpenDyslexic + azzurro'];
+        var arte = '<div class="tut-pagina"><span class="tut-etic"></span><p>La memoria di lavoro trattiene per pochi secondi ci\u00f2 che ci serve mentre ragioniamo.</p></div>';
+        var giro = null;
+        tutorial({
+            k: 'Impostazioni di lettura', titolo: 'Il testo come lo leggi meglio', arte: arte,
+            passi: [
+                ['Scegli il carattere.', 'Lexend, Atkinson e OpenDyslexic sono pensati per chi fatica a leggere: prova e tieni quello che ti stanca meno.'],
+                ['Regola le misure.', 'Grandezza del testo e spazio tra lettere, parole e righe: l\u2019anteprima in alto cambia mentre sposti il cursore.'],
+                ['Colora la pagina.', 'Un fondo crema, giallo, azzurro o verde riduce il riverbero del bianco.'],
+                ['Usa gli aiuti.', 'Una fascia ogni due righe tiene l\u2019occhio sulla riga giusta; b d p q colorate non si confondono pi\u00f9.'],
+                ['Anche in stampa.', 'Quando stampi, il foglio segue queste scelte. Se lo vuoi normale, togli la spunta \u00abQuando stampo, usa le mie impostazioni\u00bb.'],
+                ['Si ricorda da solo.', 'Vale per tutte le lezioni, su questo dispositivo. \u00abTorna alle impostazioni normali\u00bb rimette tutto com\u2019era.']
+            ],
+            avvia: function (m) {
+                var pg = m.querySelector('.tut-pagina'), p = pg.querySelector('p'), et = pg.querySelector('.tut-etic'), i = 0;
+                function passo() { var s = STATI[i % STATI.length]; p.style.fontFamily = s[0] + ",'DM Sans',sans-serif"; p.style.letterSpacing = s[1]; p.style.wordSpacing = s[2]; p.style.lineHeight = s[3]; pg.style.background = s[4]; et.textContent = NOMI[i % NOMI.length]; i++; }
+                passo(); giro = setInterval(passo, 1700);
+            },
+            fine: function () { clearInterval(giro); try { localStorage.setItem('ums_lettura_tutorial', '1'); } catch (e) {} }
+        });
+    }
+    function chiudi() {
+        document.body.classList.remove('ums-rd-aperto');
+        if (ultimoFuoco && ultimoFuoco.focus) try { ultimoFuoco.focus({ preventScroll: true }); } catch (e) {}
+    }
+    window.umsApriLettura = apri;
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', costruisci);
+    else costruisci();
 })();
 
 
 // ====================================================================
-// SEZIONE 18 — UN PARAGRAFO ALLA VOLTA (riassuntone, con "Aa" acceso)
+// SEZIONE 18 — UN PARAGRAFO ALLA VOLTA (riassuntone)
 // Mostra un solo blocco del riassuntone (titolo, paragrafo o check point);
 // tutto il resto è nascosto — come il lettore "Ascolta il riassuntone".
 // Si avanza con Avanti/Indietro o con ← → (↑ ↓ restano liberi per
