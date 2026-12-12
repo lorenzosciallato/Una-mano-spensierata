@@ -427,7 +427,8 @@ function fillSheet(mode){
         <li style="--n:4"><span><b>Devi cambiare la scala altimetrica?</b> Nella guida c'è la parte che spiega come si calcola: seguila e rifai i conti con il tuo spessore.</span></li>
       </ol>
       <button class="btn wide" id="tofiles">Ho capito, vai ai file ${IC.arrow}</button></div>`;
-    setTimeout(()=>$('tofiles') && $('tofiles').focus({preventScroll:true}), 60);
+    body.scrollTop = 0;
+    if(matchMedia('(pointer:fine)').matches) setTimeout(()=>$('tofiles') && $('tofiles').focus({preventScroll:true}), 60);
     return;
   }
   const g = p.files.map((f,i)=>({f,i})).filter(x=>x.f.kind==='guida'), s = p.files.map((f,i)=>({f,i})).filter(x=>x.f.kind!=='guida');
@@ -444,6 +445,7 @@ function fillSheet(mode){
     <div class="label">${s.length>1?'Le sagome · scegli il formato':'Le sagome'}</div>${s.map((x,n)=>row(x,n+1,false)).join('')}
     <div class="hint">${IC.info}<span>Le sagome vanno stampate a <b>grandezza reale</b>: nella finestra di stampa scegli «Dimensioni effettive» o «100%», poi misura col righello la barra da 5 cm sulla prima pagina.</span></div>
     <button class="forget" id="forget">Chiudi con la password su questo dispositivo</button></div>`;
+  body.scrollTop = 0; requestAnimationFrame(()=>{ body.scrollTop = 0; });
 }
 
 async function onUnlock(e){
