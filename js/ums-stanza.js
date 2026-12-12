@@ -1245,3 +1245,148 @@
     var s = document.createElement('style'); s.id = 'ust-stile'; s.textContent = css; document.head.appendChild(s);
   }
 })();
+
+/* ============================================================
+   IL SUPER QUIZ, UNA DOMANDA ALLA VOLTA
+   Al posto della lunga lista: una domanda per volta, con le frecce
+   (sullo schermo e sulla tastiera ← →) per andare avanti e indietro,
+   una striscia di quadratini che mostra dove sei e come sta andando
+   (toccandoli salti a quella domanda) e il risultato alla fine.
+   Le domande restano quelle del sito: qui cambia solo come le vedi.
+============================================================ */
+(function () {
+  'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var RIDUCI = false; try { RIDUCI = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+  var FR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+  function stile() {
+    if (document.getElementById('uq-stile')) return;
+    var css = [
+      '#dyn-super-quiz.uq{display:block}',
+      '#dyn-super-quiz.uq .quiz-card{display:none}',
+      '#dyn-super-quiz.uq .quiz-card.uq-ora{display:block}',
+      '#dyn-super-quiz.uq.uq-rivedi .quiz-card{display:block;margin-bottom:1.2rem}',
+      '#dyn-super-quiz.uq .quiz-card.uq-entra{animation:uqEntra .45s cubic-bezier(.16,1,.3,1)}',
+      '#dyn-super-quiz.uq .quiz-card.uq-entra-sx{animation:uqEntraSx .45s cubic-bezier(.16,1,.3,1)}',
+      '@keyframes uqEntra{from{opacity:0;transform:translateX(34px)}}',
+      '@keyframes uqEntraSx{from{opacity:0;transform:translateX(-34px)}}',
+      '.uq-testa{display:flex;align-items:center;gap:16px;margin:0 0 14px;flex-wrap:wrap}',
+      '.uq-n{font-family:var(--font-display);font-size:1.05rem;color:var(--navy);white-space:nowrap}',
+      '.uq-n b{font-size:1.5rem}',
+      '.uq-seg{flex:1;display:flex;gap:4px;min-width:200px}',
+      '.uq-seg button{flex:1;height:10px;min-width:8px;border:0;border-radius:5px;background:var(--dust);cursor:pointer;padding:0;transition:transform .2s,background .2s}',
+      '.uq-seg button:hover{transform:scaleY(1.5)}',
+      '.uq-seg button.ok{background:#5B9A6B}.uq-seg button.no{background:#C0674F}',
+      '.uq-seg button.qui{box-shadow:0 0 0 2px var(--ivory),0 0 0 4px var(--navy)}',
+      '.uq-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 4px}',
+      '.uq-nav button{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 22px;border-radius:999px;border:1px solid var(--gold);background:#fff;color:var(--navy);font:700 .95rem var(--font-body);cursor:pointer;transition:background .2s,color .2s,transform .3s cubic-bezier(.34,1.56,.64,1)}',
+      '.uq-nav button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
+      '.uq-nav .uq-prec svg{transform:rotate(180deg)}',
+      '.uq-nav .uq-succ{background:var(--navy);color:#fff;border-color:var(--navy)}',
+      '.uq-nav button:hover:not(:disabled){transform:translateY(-2px)}',
+      '.uq-nav button:disabled{opacity:.35;cursor:default}',
+      '.uq-nav .uq-succ.uq-pronto{animation:uqPronto 1.6s ease-in-out 2}',
+      '@keyframes uqPronto{0%,100%{box-shadow:0 0 0 0 rgba(200,169,110,0)}50%{box-shadow:0 0 0 8px rgba(200,169,110,.45)}}',
+      '.uq-tasti{font-size:.74rem;color:var(--sub);text-align:center;flex:1}',
+      '.uq-ris{display:none;text-align:center;padding:34px 20px 26px;border-radius:var(--r-lg);background:var(--ivory);border:1px solid var(--dust);border-top:4px solid var(--gold)}',
+      '#dyn-super-quiz.uq-fine .uq-ris{display:block;animation:uqEntra .5s cubic-bezier(.16,1,.3,1)}',
+      '#dyn-super-quiz.uq-fine .quiz-card,#dyn-super-quiz.uq-fine .uq-nav,#dyn-super-quiz.uq-fine .uq-testa{display:none!important}',
+      '.uq-ris .k{margin:0;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dk)}',
+      '.uq-ris .v{margin:6px 0 4px;font-family:var(--font-display);font-size:3.4rem;line-height:1;color:var(--navy)}',
+      '.uq-ris .v span{font-size:1.4rem;color:var(--sub)}',
+      '.uq-ris .m{margin:8px auto 20px;max-width:34em;color:var(--body)}',
+      '.uq-ris .az{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}',
+      '.uq-ris .az button{height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--gold);background:#fff;color:var(--navy);font:700 .9rem var(--font-body);cursor:pointer}',
+      '.uq-ris .az .pieno{background:var(--navy);color:#fff;border-color:var(--navy)}',
+      '#dyn-super-quiz.uq-rivedi .uq-testa,#dyn-super-quiz.uq-rivedi .uq-nav{display:none}',
+      '.uq-torna{display:none;margin:0 0 14px;height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--gold);background:#fff;color:var(--navy);font:700 .86rem var(--font-body);cursor:pointer}',
+      '#dyn-super-quiz.uq-rivedi .uq-torna{display:inline-flex;align-items:center}',
+      '.night-mode .uq-nav button,.night-mode .uq-ris .az button,.night-mode .uq-torna{background:#20232B;color:#E8E4DC}',
+      '.night-mode .uq-nav .uq-succ,.night-mode .uq-ris .az .pieno{background:var(--gold);color:#14161C;border-color:var(--gold)}',
+      '.night-mode .uq-n{color:#E8E4DC}.night-mode .uq-ris{background:#1C1F27;border-color:#2C3140}.night-mode .uq-ris .v{color:#F2EEE6}',
+      '@media (max-width:600px){.uq-nav button{height:46px;padding:0 16px}.uq-nav button span{display:none}.uq-tasti{display:none}}',
+      '@media (prefers-reduced-motion:reduce){#dyn-super-quiz.uq .quiz-card.uq-entra,#dyn-super-quiz.uq .quiz-card.uq-entra-sx,.uq-nav .uq-succ.uq-pronto{animation:none}}',
+      '@media print{#dyn-super-quiz.uq .quiz-card{display:block!important}.uq-testa,.uq-nav,.uq-ris,.uq-torna{display:none!important}}'
+    ].join('\n');
+    var s = document.createElement('style'); s.id = 'uq-stile'; s.textContent = css; document.head.appendChild(s);
+  }
+
+  function monta(box) {
+    var carte = $$('.quiz-card', box); if (!carte.length) return;
+    stile();
+    box.classList.add('uq'); box.classList.remove('uq-fine', 'uq-rivedi');
+    $$('.uq-testa, .uq-nav, .uq-ris, .uq-torna', box).forEach(function (x) { x.remove(); });
+    var i = 0, n = carte.length;
+    var testa = document.createElement('div'); testa.className = 'uq-testa';
+    testa.innerHTML = '<span class="uq-n"></span><div class="uq-seg" role="group" aria-label="Domande">' + carte.map(function (c, k) { return '<button type="button" data-k="' + k + '" aria-label="Domanda ' + (k + 1) + '"></button>'; }).join('') + '</div>';
+    var nav = document.createElement('div'); nav.className = 'uq-nav';
+    nav.innerHTML = '<button type="button" class="uq-prec">' + FR + '<span>Precedente</span></button><span class="uq-tasti">Puoi usare anche le frecce ← → della tastiera</span><button type="button" class="uq-succ"><span>Successiva</span>' + FR + '</button>';
+    var ris = document.createElement('div'); ris.className = 'uq-ris'; ris.setAttribute('aria-live', 'polite');
+    var torna = document.createElement('button'); torna.type = 'button'; torna.className = 'uq-torna'; torna.textContent = '← Torna al risultato';
+    box.insertBefore(testa, box.firstChild); box.insertBefore(torna, box.firstChild); box.appendChild(nav); box.appendChild(ris);
+    carte.forEach(function (c) { var q = $('.quiz-question', c); if (q && !q.dataset.uq) { q.dataset.uq = '1'; q.textContent = q.textContent.replace(/^\d+\.\s*/, ''); } });
+
+    function esito(c) { return $('.quiz-option-correct-pick', c) ? 'ok' : $('.quiz-option-incorrect-pick', c) ? 'no' : ''; }
+    function vista(verso) {
+      carte.forEach(function (c, k) { c.classList.toggle('uq-ora', k === i); c.classList.remove('uq-entra', 'uq-entra-sx'); });
+      var c = carte[i]; if (verso) { void c.offsetWidth; c.classList.add(verso > 0 ? 'uq-entra' : 'uq-entra-sx'); }
+      $('.uq-n', testa).innerHTML = 'Domanda <b>' + (i + 1) + '</b> di ' + n;
+      $$('.uq-seg button', testa).forEach(function (b, k) { b.className = esito(carte[k]) + (k === i ? ' qui' : ''); });
+      $('.uq-prec', nav).disabled = i === 0;
+      var fatte = carte.filter(esito).length, succ = $('.uq-succ', nav);
+      $('span', succ).textContent = i === n - 1 ? (fatte === n ? 'Vedi il risultato' : 'Successiva') : 'Successiva';
+      succ.disabled = i === n - 1 && fatte < n;
+      succ.classList.toggle('uq-pronto', !!esito(c));
+    }
+    function vai(k, verso) { if (k < 0 || k >= n) return; i = k; vista(verso); tieniInVista(); }
+    function tieniInVista() { var r = testa.getBoundingClientRect(), top = (document.getElementById('ums-topbar') || {}).offsetHeight || 64; if (r.top < top + 6 || r.top > innerHeight * .4) scrollTo({ top: scrollY + r.top - top - 16, behavior: RIDUCI ? 'auto' : 'smooth' }); }
+    function fine() {
+      var ok = carte.filter(function (c) { return esito(c) === 'ok'; }).length;
+      var m = ok === n ? 'Tutte giuste: questa lezione è tua.' : ok >= n * .7 ? 'Ottimo lavoro. Ripassa quelle sbagliate e ci sei.' : ok >= n * .4 ? 'Buona base. Riassunto e Dritti al Sodo ti aiutano a chiudere i buchi.' : 'È un primo giro: rileggi il riassunto e riprova, andrà meglio.';
+      ris.innerHTML = '<p class="k">Il tuo risultato</p><p class="v">' + ok + '<span> / ' + n + '</span></p><p class="m">' + m + '</p><div class="az"><button type="button" data-r="rivedi">Rivedi le risposte</button><button type="button" class="pieno" data-r="rifai">Rifai il quiz</button></div>';
+      box.classList.add('uq-fine'); tieniInVista();
+    }
+    function rifai() {
+      carte.forEach(function (c) {
+        c.dataset.answered = 'false';
+        $$('.quiz-option', c).forEach(function (b) { b.disabled = false; b.classList.remove('quiz-option-correct-pick', 'quiz-option-incorrect-pick', 'quiz-option-reveal-correct'); });
+        var e = $('.quiz-explanation', c); if (e) { e.style.display = 'none'; e.innerHTML = ''; e.className = 'quiz-explanation'; }
+      });
+      box.classList.remove('uq-fine', 'uq-rivedi'); vai(0, 1);
+    }
+    testa.addEventListener('click', function (e) { var b = e.target.closest('[data-k]'); if (b) vai(+b.dataset.k, +b.dataset.k > i ? 1 : -1); });
+    $('.uq-prec', nav).addEventListener('click', function () { vai(i - 1, -1); });
+    $('.uq-succ', nav).addEventListener('click', function () { if (i === n - 1) { if (carte.every(esito)) fine(); } else vai(i + 1, 1); });
+    ris.addEventListener('click', function (e) { var b = e.target.closest('[data-r]'); if (!b) return; if (b.dataset.r === 'rifai') rifai(); else { box.classList.remove('uq-fine'); box.classList.add('uq-rivedi'); torna.scrollIntoView({ block: 'start', behavior: RIDUCI ? 'auto' : 'smooth' }); } });
+    torna.addEventListener('click', function () { box.classList.remove('uq-rivedi'); box.classList.add('uq-fine'); tieniInVista(); });
+    // dopo una risposta si aggiornano i quadratini e «Successiva» si illumina
+    box.addEventListener('click', function (e) { if (e.target.closest('.quiz-option')) setTimeout(function () { vista(0); }, 40); });
+    // le frecce della tastiera, solo quando il quiz è aperto e in vista
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      if (!box.isConnected || box.classList.contains('uq-fine') || box.classList.contains('uq-rivedi')) return;
+      var sez = box.closest('.accordion-content'); if (sez && !sez.classList.contains('active')) return;
+      var r = box.getBoundingClientRect(); if (r.bottom < 80 || r.top > innerHeight - 80) return;
+      var t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (document.querySelector('#ums-tut, body.ums-rd-aperto, .ums-slide-lb.on, #factor-modal.open')) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      if (e.key === 'ArrowRight') $('.uq-succ', nav).click(); else vai(i - 1, -1);
+    }, true);
+    vista(0);
+  }
+
+  (function aspetta(k) {
+    var box = document.getElementById('dyn-super-quiz');
+    if (box && $('.quiz-card', box)) {
+      monta(box);
+      // se il quiz viene ridisegnato (per esempio cambiando lingua), si rimonta
+      if (window.MutationObserver) new MutationObserver(function (ms) {
+        if (ms.some(function (m) { return Array.prototype.some.call(m.addedNodes, function (x) { return x.classList && x.classList.contains('quiz-card'); }); })) monta(box);
+      }).observe(box, { childList: true });
+      return;
+    }
+    if (k < 150) setTimeout(function () { aspetta(k + 1); }, 200);
+  })(0);
+})();
