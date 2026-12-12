@@ -102,12 +102,19 @@ main{flex:1; width:100%; max-width:1280px; margin:0 auto; padding:0 max(20px,env
 .side-body::-webkit-scrollbar-button:single-button{display:block; height:12px; background:var(--ivory-2) no-repeat center/8px;}
 .side-body::-webkit-scrollbar-button:single-button:vertical:decrement{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 6l3-4 3 4z' fill='%237A7770'/%3E%3C/svg%3E");}
 .side-body::-webkit-scrollbar-button:single-button:vertical:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 2l3 4 3-4z' fill='%237A7770'/%3E%3C/svg%3E");}
-.how h2{font-family:var(--font-display); font-weight:900; font-size:1.6rem; color:var(--ink); line-height:1.1; margin:4px 0 14px;}
-.how ol{list-style:none; display:grid; gap:10px; counter-reset:h;}
-.how li{display:grid; grid-template-columns:26px 1fr; gap:12px; font-size:.9rem; line-height:1.45; color:var(--body); counter-increment:h; opacity:0; animation:in .5s var(--ease) forwards; animation-delay:calc(var(--n) * 70ms + 80ms);}
+.noprint{display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; align-items:center; background:var(--green-lt); border-radius:14px; padding:10px 12px; margin:0 0 12px;}
+.noprint p{font-size:.84rem; line-height:1.4; margin:0; color:var(--body);}
+.noprint b{color:var(--ink);}
+.demos{display:flex; align-items:flex-end; gap:6px;}
+.demos img{display:block; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,.25); background:#2A2D33;}
+.demos .dt{height:64px; border-radius:8px;}
+.demos .dp{height:52px;}
+.how h2{font-family:var(--font-display); font-weight:900; font-size:1.4rem; color:var(--ink); line-height:1.1; margin:0 0 10px;}
+.how ol{list-style:none; display:grid; gap:7px; counter-reset:h;}
+.how li{display:grid; grid-template-columns:26px 1fr; gap:12px; font-size:.86rem; line-height:1.4; color:var(--body); counter-increment:h; opacity:0; animation:in .5s var(--ease) forwards; animation-delay:calc(var(--n) * 70ms + 80ms);}
 .how li::before{content:counter(h); width:26px; height:26px; border-radius:50%; display:grid; place-items:center; background:var(--green-lt); color:var(--green); font-weight:700; font-size:.82rem;}
 .how li b{color:var(--ink);}
-.btn.wide{width:100%; margin-top:18px;}
+.btn.wide{width:100%; margin-top:12px;}
 .label.row{display:flex; justify-content:space-between; align-items:center;}
 .howlink{display:inline-flex; align-items:center; gap:5px; font-size:.78rem; font-weight:700; letter-spacing:0; text-transform:none; color:var(--green); padding:4px 6px; border-radius:8px;}
 .howlink:hover{background:var(--green-lt);}
@@ -179,6 +186,13 @@ body.night-mode .doc.main .ic{color:#14161C;}
 .viewer.immersive .bfoot{opacity:0; transform:translateY(100%); pointer-events:none;}
 .book{flex:1; position:relative; display:flex; flex-direction:column; min-height:0; overflow:hidden; user-select:none; -webkit-user-select:none;}
 .stage{flex:1; position:relative; margin:12px max(12px,env(safe-area-inset-right)) 6px max(12px,env(safe-area-inset-left)); perspective:2400px; touch-action:none; min-height:0;}
+.stage.fw{overflow-y:auto; overflow-x:hidden; margin-right:0;}
+.stage.fw::-webkit-scrollbar{width:14px;}
+.stage.fw::-webkit-scrollbar-track{background:#22252b;}
+.stage.fw::-webkit-scrollbar-thumb{background:#6b6f78; border-radius:7px; border:3px solid #22252b;}
+.stage.fw::-webkit-scrollbar-button:single-button{display:block; height:14px; background:#22252b no-repeat center/8px;}
+.stage.fw::-webkit-scrollbar-button:single-button:vertical:decrement{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 6l3-4 3 4z' fill='%23bbb'/%3E%3C/svg%3E");}
+.stage.fw::-webkit-scrollbar-button:single-button:vertical:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 2l3 4 3-4z' fill='%23bbb'/%3E%3C/svg%3E");}
 .leaf{position:absolute; transform-origin:0 50%; transform-style:preserve-3d; backface-visibility:hidden; -webkit-backface-visibility:hidden; will-change:transform;}
 .leaf.anim{transition:transform .5s cubic-bezier(.3,.7,.25,1);}
 .leaf .zoomer{position:absolute; inset:0; transform-origin:0 0; background:#fff; box-shadow:0 6px 28px rgba(0,0,0,.45); border-radius:2px; overflow:hidden;}
@@ -402,6 +416,8 @@ function fillSheet(mode){
     const more = p.files.filter(f=>f.kind!=='guida').length > 1;
     body.innerHTML = `<div class="pane how">
       <h2>Prima di cominciare</h2>
+      <div class="noprint"><div class="demos"><img src="guida-plastico/img/demo_tel.jpg" alt="La guida aperta su un telefono" class="dt"><img src="guida-plastico/img/demo_pc.jpg" alt="La guida aperta su un computer" class="dp"></div>
+        <p><b>Non puoi stampare tante pagine a colori?</b> La guida si legge anche qui, una pagina alla volta: dal telefono o dal tablet la giri col dito, dal computer con le frecce, a pagina grande. Da stampare restano solo le sagome.</p></div>
       <ol>
         <li style="--n:0"><span><b>Scarica la guida e, se puoi, stampala.</b> Leggila con calma e fino in fondo: lì c'è tutto quello che serve per capire bene il lavoro.</span></li>
         <li style="--n:1"><span><b>${more ? 'Scegli il formato delle sagome' : 'Prendi le sagome'}</b>${more ? ' che ti è più comodo (un A3 oppure più fogli A4 da unire),' : ','} scaricalo e stampalo a grandezza reale.</span></li>
@@ -548,7 +564,11 @@ function setModeUI(){
   $('v-next').querySelector('svg').innerHTML = (book ? ICO_LR : ICO_UD)[1];
 }
 async function psize(n){ if(!sizes[n]){ const v = (await vdoc.getPage(n)).getViewport({scale:1}); sizes[n] = [v.width, v.height]; } return sizes[n]; }
-function fit(w, h){ const S = $('stage'), W = S.clientWidth, H = S.clientHeight, k = Math.min(W / w, H / h); return {x:(W - w*k)/2, y:(H - h*k)/2, w:w*k, h:h*k}; }
+const FW = () => matchMedia('(pointer:fine)').matches && $('stage').clientWidth > 700;
+function fit(w, h){ const S = $('stage'), W = S.clientWidth, H = S.clientHeight;
+  S.classList.toggle('fw', FW());
+  if(FW()){ const pw = Math.min(W - 48, 980), k = pw / w; if(h * k <= H - 24) return {x:(W - pw)/2, y:(H - h*k)/2, w:pw, h:h*k}; return {x:(W - pw)/2, y:12, w:pw, h:h*k}; } // computer: pagina larga, si scorre in giù
+  const k = Math.min(W / w, H / h); return {x:(W - w*k)/2, y:(H - h*k)/2, w:w*k, h:h*k}; }
 async function render(n, px){
   const key = n + '@' + px; if(rcache.has(key)) return rcache.get(key);
   const job = (async () => {
@@ -579,7 +599,7 @@ async function buildSides(){
 async function showPage(n){
   if(!vdoc) return; n = Math.max(1, Math.min(vdoc.numPages, n)); bpage = n; resetZoom(true);
   const st = $('stage'), L = await makeLeaf(n); if(n !== bpage) return;
-  st.innerHTML = ''; leaves = {prev:null, cur:L, next:null}; st.append(L); bookUI(); buildSides();
+  st.innerHTML = ''; leaves = {prev:null, cur:L, next:null}; st.append(L); st.scrollTop = 0; bookUI(); buildSides();
 }
 function turn(dir){
   if(busy || !vdoc) return; const N = vdoc.numPages, to = bpage + dir;
@@ -596,7 +616,7 @@ function animate(L, deg, shade, cb){
   let fired = false; const end = () => { if(fired) return; fired = true; L.classList.remove('anim'); cb && cb(); };
   L.addEventListener('transitionend', end, {once:true}); setTimeout(end, 650);
 }
-function done(n){ bpage = n; busy = false; bookUI(); buildSides(); }
+function done(n){ bpage = n; busy = false; $('stage').scrollTop = 0; bookUI(); buildSides(); }
 function nudge(dir){ const L = leaves.cur; if(!L) return; L.animate([{transform:'translateX(0)'},{transform:`translateX(${-dir*14}px)`},{transform:'translateX(0)'}],{duration:260}); }
 /* ingrandimento */
 function applyZoom(){ const z = leaves.cur?.querySelector('.zoomer'); if(z) z.style.transform = zf > 1.001 ? `translate(${zx}px,${zy}px) scale(${zf})` : ''; }
@@ -647,6 +667,7 @@ function endPtr(e){
 }
 let tapT; $('stage').addEventListener('pointerup', endPtr); $('stage').addEventListener('pointercancel', endPtr);
 let wheelT = 0; $('stage').addEventListener('wheel', e => { if(zf > 1.02){ e.preventDefault(); zx -= e.deltaX; zy -= e.deltaY; clampPan(); applyZoom(); return; }
+  if($('stage').classList.contains('fw') && Math.abs(e.deltaY) >= Math.abs(e.deltaX)) return; // sul computer la rotellina scorre la pagina
   const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY; if(Math.abs(d) < 12) return; e.preventDefault(); const now = Date.now(); if(now - wheelT < 450) return; wheelT = now; turn(d > 0 ? 1 : -1); }, {passive:false});
 $('b-prev').onclick = () => turn(-1); $('b-next').onclick = () => turn(1);
 $('b-range').oninput = e => { $('b-num').textContent = e.target.value + ' / ' + vdoc.numPages; };
@@ -655,7 +676,7 @@ let rsT, lastSz = ''; new ResizeObserver(() => { const S = $('stage'), sz = S.cl
 $('v-mode').onclick = () => { const keep = page; mode = mode === 'book' ? 'scroll' : 'book'; store.set('ums_plastico_modo', mode); setModeUI(); $('viewer').classList.remove('immersive');
   if(!vdoc) return; if(mode === 'book') requestAnimationFrame(() => showPage(keep)); else requestAnimationFrame(() => { goPage(keep); $('pages').querySelectorAll('.pg').forEach(el => { const r = el.getBoundingClientRect(); if(r.bottom > -800 && r.top < innerHeight + 800) draw(el); }); }); };
 function bookHint(){ try{ if(store.get('ums_plastico_hint')) return; store.set('ums_plastico_hint','1'); }catch(e){}
-  const h = document.createElement('div'); h.className = 'hintbubble'; h.textContent = matchMedia('(pointer:coarse)').matches ? 'Scorri col dito per girare pagina · tocca due volte per ingrandire' : 'Usa le frecce ← → per girare pagina · doppio clic per ingrandire'; $('book').append(h); setTimeout(() => h.remove(), 4300); }
+  const h = document.createElement('div'); h.className = 'hintbubble'; h.textContent = matchMedia('(pointer:coarse)').matches ? 'Scorri col dito per girare pagina · tocca due volte per ingrandire' : 'Frecce ← → per girare pagina · rotellina per scendere nella pagina'; $('book').append(h); setTimeout(() => h.remove(), 4300); }
 
 /* ---------- eventi ---------- */
 document.addEventListener('click', e => {
