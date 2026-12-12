@@ -4675,7 +4675,7 @@ if (!fileDaCaricare) {
        Le sottolineature e i salvataggi non se ne accorgono: ums.js ripulisce
        gli span prima di salvare (umsHtmlSenzaSlide) e la selezione viene
        allargata alla lettera intera prima di sottolineare. */
-    var ZONE = '#dyn-riassuntone-container, .obj-list, #dyn-concetto-fondamentale, #dyn-nota-extra, .factor-card, .flashcard-front h2, .flashcard-back p, .quiz-question, .quiz-option, .modal-paper, .fc-mobile-content, .ust-tr, .rd-prova';
+    var ZONE = '#dyn-riassuntone-container, .obj-list, #dyn-concetto-fondamentale, #dyn-nota-extra, .factor-card, .flashcard-front h2, .flashcard-back p, .quiz-question, .quiz-option, .quiz-explanation, .modal-paper, .fc-mobile-content, .ust-tr, .rd-prova';
     var ltOn = false, ltMo = null, ltT = 0;
     function avvolgi(radice) {
         var w = document.createTreeWalker(radice, NodeFilter.SHOW_TEXT, {
