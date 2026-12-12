@@ -278,7 +278,7 @@ function toast(t, ms){ const el=$('toast'); el.textContent=t; el.classList.add('
 /* ---------- chiavi e file cifrati ---------- */
 async function decrypt(key, bytes){ return crypto.subtle.decrypt({name:'AES-GCM', iv:bytes.slice(0,12)}, key, bytes.slice(12)); }
 async function tryPassword(p, pw){
-  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw.trim().toLowerCase()), 'PBKDF2', false, ['deriveKey']);
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw.replace(/\s+/g,'').toLowerCase()), 'PBKDF2', false, ['deriveKey']);
   const key = await crypto.subtle.deriveKey({name:'PBKDF2', salt:hexb(p.salt), iterations:D.iter, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, true, ['decrypt']);
   try{ const ok = new TextDecoder().decode(await decrypt(key, hexb(p.check))); if(ok!=='plastico-ok') return null; }catch(e){ return null; }
   return key;
