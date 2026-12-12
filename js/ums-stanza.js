@@ -823,14 +823,56 @@
       clearTimeout(attesaR); attesaR = setTimeout(function () { allinea(nuove); }, nuove.length && pronti ? 30 : 500);
     }).observe(wbBody, { childList: true });
     allinea();
-    // «Un paragrafo alla volta»: quando cambia paragrafo, il riquadro riparte dall'inizio del paragrafo
+    /* «Un paragrafo alla volta» si sfoglia come un libro: se il paragrafo non sta
+       nel riquadro, Avanti (o la freccia →) gira la pagina dentro il paragrafo e
+       solo alla fine passa al paragrafo dopo; Indietro fa il contrario. Niente
+       scorrimento a mano. In questa modalità il riquadro del testo si allarga. */
+    function paraOn() { return document.body.classList.contains('ums-para-on'); }
+    function riga() { var p = $('p', cont) || cont; var lh = parseFloat(getComputedStyle(p).lineHeight); return isFinite(lh) && lh > 10 ? lh : 30; }
+    function passo() { var lh = riga(); return Math.max(lh, Math.floor(cont.clientHeight / lh) * lh - lh); }   // una riga si ripete, per non perdere il filo
+    function inFondo() { return cont.scrollTop + cont.clientHeight >= cont.scrollHeight - 4; }
+    function pagine() { var tot = Math.max(1, Math.ceil((cont.scrollHeight - cont.clientHeight) / passo() - .02) + 1), ora = inFondo() ? tot : Math.min(tot, Math.floor(cont.scrollTop / passo() + .02) + 1); return [ora, tot]; }
+    function segnaPagina() {
+      var nav = document.getElementById('ums-para-nav'); if (!nav) return;
+      var el = $('.ust-pag', nav); if (!el) { el = document.createElement('span'); el.className = 'ust-pag'; var c = $('.ums-para-conta', nav); if (c) c.insertAdjacentElement('afterend', el); else nav.appendChild(el); }
+      var pg = pagine(); el.textContent = pg[1] > 1 ? 'pagina ' + pg[0] + ' di ' + pg[1] : ''; el.hidden = pg[1] < 2;
+    }
+    function gira(verso) { var ps = passo(), n = verso > 0 ? Math.floor(cont.scrollTop / ps + .02) + 1 : Math.ceil(cont.scrollTop / ps - .02) - 1; cont.scrollTo({ top: Math.max(0, n * ps), behavior: RIDUCI ? 'auto' : 'smooth' }); setTimeout(segnaPagina, RIDUCI ? 20 : 380); }
+    var versoUltimo = 1;
+    function intercetta(verso, e) {
+      if (!paraOn() || !st.isConnected) return;
+      if (verso > 0 && !inFondo()) { e.preventDefault(); e.stopImmediatePropagation(); e.stopPropagation(); gira(1); return; }
+      if (verso < 0 && cont.scrollTop > 2) { e.preventDefault(); e.stopImmediatePropagation(); e.stopPropagation(); gira(-1); return; }
+      versoUltimo = verso;   // si cambia paragrafo: lo fa il sito
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.ums-para-next, .ums-para-prev'); if (!b) return;
+      intercetta(b.classList.contains('ums-para-next') ? 1 : -1, e);
+    }, true);
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (document.querySelector('.ums-slide-lb.on, #ums-mappa-overlay.show, #ums-bmc-overlay.show, #ums-esame-overlay.show, #factor-modal.open, #ums-tut, body.ums-rd-aperto') || document.body.classList.contains('ums-read-on')) return;
+      intercetta(e.key === 'ArrowRight' ? 1 : -1, e);
+    }, true);
+    // cambio di paragrafo: si riparte dalla prima pagina (o dall'ultima, se si torna indietro)
     if (window.MutationObserver) {
       var giroP = 0;
       new MutationObserver(function () {
-        if (!document.body.classList.contains('ums-para-on')) return;
-        clearTimeout(giroP); giroP = setTimeout(function () { cont.scrollTop = 0; }, 30);
+        if (!paraOn()) return;
+        clearTimeout(giroP); giroP = setTimeout(function () { cont.scrollTop = versoUltimo < 0 ? cont.scrollHeight : 0; versoUltimo = 1; segnaPagina(); }, 40);
       }).observe(cont, { attributes: true, attributeFilter: ['class'], subtree: true });
+      // in modalità paragrafo il riquadro del testo si allarga (senza toccare la misura salvata)
+      var eraOn = paraOn();
+      new MutationObserver(function () {
+        var on = paraOn(); if (on === eraOn) return; eraOn = on;
+        if (on) { var cf = Math.max(D.cf, .72); banco.style.setProperty('--cf', cf + 'fr'); banco.style.setProperty('--cf2', (1 - cf) + 'fr'); setTimeout(function () { maniglia(); cont.scrollTop = 0; segnaPagina(); }, 60); }
+        else applica(false);
+      }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
     }
+    cont.addEventListener('scroll', function () { if (paraOn()) { clearTimeout(cont._pg); cont._pg = setTimeout(segnaPagina, 120); } }, { passive: true });
+    addEventListener('resize', function () { if (paraOn()) segnaPagina(); });
+
     // nella lavagna si scrive: il pulsante «Sottolinea» lì non serve
     document.addEventListener('selectionchange', function () {
       var sel = getSelection(); if (!sel || !sel.rangeCount) return;
@@ -1070,6 +1112,7 @@
       '.ust-testo #dyn-riassuntone-container{flex:1;min-height:0;max-height:none!important;max-width:none;overflow:auto!important;padding:0 14px 40px 0;border-bottom:0!important}',
       '.ust-testo #dyn-riassuntone-container > *{max-width:68ch}',
       'body.ums-para-on .ust-testo #dyn-riassuntone-container{overflow:auto!important;max-height:none!important}',
+      '.ust-pag{font-size:.8rem;font-weight:700;color:var(--gold-dk);letter-spacing:.04em;white-space:nowrap}','.ust-pag[hidden]{display:none}','body.ums-para-on .ust-testo #dyn-riassuntone-container{scrollbar-width:none}','body.ums-para-on .ust-testo #dyn-riassuntone-container::-webkit-scrollbar{display:none}',
       '.ust-lav{display:flex;flex-direction:column;background-color:#FFFDF8}',
       '.ust-lav .wb-hint{flex:none;margin:0!important;padding:8px 16px!important;border:0!important;border-bottom:1px solid var(--dust)!important;border-radius:0!important;background:#fff!important;text-align:left!important;box-shadow:none!important}',
       '.ust-lav .wb-hint > span{display:none!important}',
