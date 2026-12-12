@@ -454,6 +454,19 @@
                 }
             });
 
+            // gli appunti liberi scritti sotto le sottolineature, nella lavagna accanto al riassunto
+            const liberi = (document.querySelector('#riassuntone-notes-widget .notes-area, textarea.ust-liberi') || {}).value || '';
+            if (liberi.trim()) {
+                const escL = liberi.trim().replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+                printContents += `
+                    <div style="margin: 30px 0 10px; page-break-inside: avoid; break-inside: avoid;">
+                        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 20px; font-weight: 700; color: #1A2F4F; margin: 0; line-height: 1.3;">I miei appunti</h2>
+                        <div style="width: 44px; border-top: 3px solid #C8A96E; margin: 8px 0 14px;"></div>
+                        <p style="font-size: 13.5px; color: #1C1C22; margin: 0; line-height: 1.75; white-space: pre-wrap;">${escL}</p>
+                    </div>
+                `;
+            }
+
             printContents += `
                     <div style="margin-top: 34px; border-top: 4px double #1C1C22; padding-top: 14px; text-align: center;">
                         <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 15px; letter-spacing: -0.02em; color: #1C1C22;">Una Mano <em style="font-style: italic; color: #1A2F4F;">Spensierata</em></div>
@@ -465,7 +478,8 @@
         }
 
         function wbExportPDF() {
-            if (wbCount === 0) { showToast('Nessun concetto da esportare.', 'retry'); return; }
+            const ciSonoAppunti = !!(((document.querySelector('#riassuntone-notes-widget .notes-area, textarea.ust-liberi') || {}).value || '').trim());
+            if (wbCount === 0 && !ciSonoAppunti) { showToast('Nessun concetto da esportare.', 'retry'); return; }
             showToast('Apertura finestra di stampa...', 'success');
             const printContents = wbSheetHTML();
             const iframe = document.createElement('iframe');
@@ -4620,9 +4634,9 @@ if (!fileDaCaricare) {
     var CHIAVE = 'ums_lettura';
     var FONT = [
         ['Standard', 'var(--font-body)', "'DM Sans',system-ui,sans-serif"],
-        ['Lexend', "'Lexend','DM Sans',sans-serif"],
         ['Atkinson', "'Atkinson Hyperlegible','DM Sans',sans-serif"],
-        ['OpenDyslexic', "'OpenDyslexic','DM Sans',sans-serif"]
+        ['OpenDyslexic', "'OpenDyslexic','DM Sans',sans-serif"],
+        ['Comic Neue', "'Comic Neue','DM Sans',sans-serif"]
     ];
     var PASSI = ['Normale', 'Medio', 'Grande', 'Molto grande'];
     var SCALA = {
@@ -4638,11 +4652,15 @@ if (!fileDaCaricare) {
     RD = copia(VUOTO);
     try {
         var sv = JSON.parse(localStorage.getItem(CHIAVE) || 'null');
-        if (sv) { for (var k in RD) if (typeof sv[k] === 'number') RD[k] = sv[k]; }
+        if (sv) {
+            for (var k in RD) if (typeof sv[k] === 'number') RD[k] = sv[k];
+            // prima c'era anche Lexend al posto 1: i numeri dei caratteri scalano di uno
+            if (sv.v !== 2) RD.font = [0, 0, 1, 2, 3][RD.font] || 0;
+        }
         // chi aveva acceso la vecchia "Lettura facilitata" ritrova un testo simile
-        else if (localStorage.getItem('ums_lettura_facile') === '1') RD = { font: 2, size: 1, ls: 1, ws: 1, lh: 0, page: 1, bands: 0, letters: 0 };
+        else if (localStorage.getItem('ums_lettura_facile') === '1') RD = { font: 1, size: 1, ls: 1, ws: 1, lh: 0, page: 1, bands: 0, letters: 0 };
     } catch (e) {}
-    function salva() { try { localStorage.setItem(CHIAVE, JSON.stringify(RD)); } catch (e) {} }
+    function salva() { try { var o = copia(RD); o.v = 2; localStorage.setItem(CHIAVE, JSON.stringify(o)); } catch (e) {} }
 
     var X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
     var ICO_VISTA = {
@@ -4891,9 +4909,9 @@ if (!fileDaCaricare) {
         var base = location.href.split('#')[0];
         function u(f) { try { return new URL('fonts/' + f, base).href; } catch (e) { return 'fonts/' + f; } }
         var c = '';
-        if (RD.font === 1) c += "@font-face{font-family:'Lexend';font-weight:100 900;src:url(" + u('lexend-latin-wght-normal.woff2') + ")}";
-        if (RD.font === 2) c += "@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;src:url(" + u('atkinson-hyperlegible-latin-400-normal.woff2') + ")}@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;src:url(" + u('atkinson-hyperlegible-latin-700-normal.woff2') + ")}";
-        if (RD.font === 3) c += "@font-face{font-family:'OpenDyslexic';font-weight:400;src:url(" + u('opendyslexic-latin-400-normal.woff2') + ")}@font-face{font-family:'OpenDyslexic';font-weight:700;src:url(" + u('opendyslexic-latin-700-normal.woff2') + ")}";
+        if (RD.font === 1) c += "@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;src:url(" + u('atkinson-hyperlegible-latin-400-normal.woff2') + ")}@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;src:url(" + u('atkinson-hyperlegible-latin-700-normal.woff2') + ")}";
+        if (RD.font === 3) c += "@font-face{font-family:'Comic Neue';font-weight:400;src:url(" + u('comic-neue-latin-400-normal.woff2') + ")}@font-face{font-family:'Comic Neue';font-weight:700;src:url(" + u('comic-neue-latin-700-normal.woff2') + ")}";
+        if (RD.font === 2) c += "@font-face{font-family:'OpenDyslexic';font-weight:400;src:url(" + u('opendyslexic-latin-400-normal.woff2') + ")}@font-face{font-family:'OpenDyslexic';font-weight:700;src:url(" + u('opendyslexic-latin-700-normal.woff2') + ")}";
         var T = 'p, li, td, blockquote, .cornell-box, .fc-dom, .fc-ris, .ust-pq, .ust-pn, .ust-pf';
         var r = '';
         if (RD.font) r += 'font-family:' + FONT[RD.font][1] + ' !important;';
@@ -4924,7 +4942,21 @@ if (!fileDaCaricare) {
         var prima = document.activeElement;
         requestAnimationFrame(function () { m.classList.add('on'); var ok = m.querySelector('.tut-ok'); if (ok) ok.focus({ preventScroll: true }); });
         if (o.avvia) o.avvia(m);
-        function chiudiT() { m.classList.remove('on'); document.removeEventListener('keydown', tasto, true); setTimeout(function () { m.remove(); }, 380); if (o.fine) o.fine(); if (prima && prima.focus) try { prima.focus({ preventScroll: true }); } catch (e) {} }
+        function chiudiT() {
+            document.removeEventListener('keydown', tasto, true);
+            if (o.fine) o.fine();
+            // la finestra si rimpicciolisce e vola dentro il suo «?», che poi lampeggia: lì si ritrova il tutorial
+            var q = typeof o.dove === 'function' ? o.dove() : o.dove, carta = m.querySelector('.tut-carta');
+            var visibile = q && q.getBoundingClientRect().width && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (visibile && carta && carta.animate) {
+                var a = carta.getBoundingClientRect(), b = q.getBoundingClientRect();
+                var dx = (b.left + b.width / 2) - (a.left + a.width / 2), dy = (b.top + b.height / 2) - (a.top + a.height / 2);
+                carta.animate([{ transform: 'none', opacity: 1, borderRadius: '32px' }, { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(.04)', opacity: .5, borderRadius: '50%' }], { duration: 620, easing: 'cubic-bezier(.6,0,.3,1)', fill: 'forwards' });
+                setTimeout(function () { m.classList.remove('on'); }, 360);
+                setTimeout(function () { m.remove(); q.classList.remove('ums-q-pulsa'); void q.offsetWidth; q.classList.add('ums-q-pulsa'); setTimeout(function () { q.classList.remove('ums-q-pulsa'); }, 2600); }, 620);
+            } else { m.classList.remove('on'); setTimeout(function () { m.remove(); }, 380); }
+            if (prima && prima.focus) try { prima.focus({ preventScroll: true }); } catch (e) {}
+        }
         function tasto(e) { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); chiudiT(); } }
         document.addEventListener('keydown', tasto, true);
         m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.tut-ok, .tut-x')) chiudiT(); });
@@ -4935,18 +4967,18 @@ if (!fileDaCaricare) {
     function tutorialLettura() {
         var STATI = [
             ['DM Sans', 'normal', 'normal', '1.6', '#fff'],
-            ["'Lexend'", 'normal', 'normal', '1.6', '#fff'],
-            ["'Lexend'", '.08em', '.3em', '1.6', '#FBF6E9'],
+            ["'Atkinson Hyperlegible'", '.08em', '.3em', '1.6', '#FBF6E9'],
             ["'Atkinson Hyperlegible'", '.08em', '.3em', '2.1', '#FBF6E9'],
-            ["'OpenDyslexic'", '.04em', '.16em', '2.1', '#EAF2FF']
+            ["'OpenDyslexic'", '.04em', '.16em', '2.1', '#EAF2FF'],
+            ["'Comic Neue'", '.02em', '.12em', '1.9', '#EAFBF1']
         ];
-        var NOMI = ['Standard', 'Lexend', 'Lexend + spazi', 'Atkinson + righe larghe', 'OpenDyslexic + azzurro'];
+        var NOMI = ['Standard', 'Atkinson + spazi', 'Atkinson + righe larghe', 'OpenDyslexic + azzurro', 'Comic Neue + verde'];
         var arte = '<div class="tut-pagina"><span class="tut-etic"></span><p>La memoria di lavoro trattiene per pochi secondi ci\u00f2 che ci serve mentre ragioniamo.</p></div>';
         var giro = null;
         tutorial({
             k: 'Impostazioni di lettura', titolo: 'Il testo come lo leggi meglio', arte: arte,
             passi: [
-                ['Carattere.', 'Lexend, Atkinson e OpenDyslexic aiutano chi fatica a leggere.'],
+                ['Carattere.', 'Atkinson, OpenDyslexic e Comic Neue aiutano chi fatica a leggere.'],
                 ['Misure.', 'Grandezza del testo e spazio tra lettere, parole e righe.'],
                 ['Colore.', 'Un fondo tenue riduce il riverbero del bianco.'],
                 ['Aiuti.', 'Una fascia ogni due righe; b d p q colorate.'],
@@ -4958,6 +4990,7 @@ if (!fileDaCaricare) {
                 function passo() { var s = STATI[i % STATI.length]; p.style.fontFamily = s[0] + ",'DM Sans',sans-serif"; p.style.letterSpacing = s[1]; p.style.wordSpacing = s[2]; p.style.lineHeight = s[3]; pg.style.background = s[4]; et.textContent = NOMI[i % NOMI.length]; i++; }
                 passo(); giro = setInterval(passo, 1700);
             },
+            dove: function () { return pannello && pannello.querySelector('.rd-aiuto'); },
             fine: function () { clearInterval(giro); try { localStorage.setItem('ums_lettura_tutorial', '1'); } catch (e) {} }
         });
     }

@@ -57,7 +57,7 @@
     <!-- Tutto il CSS del progetto vive in css/ums.css (vedi README).
          DEVE stare DOPO la guardia anti-flash qui sopra: contiene le
          regole che "riaccendono" gli elementi con opacity:1. -->
-    <link rel="stylesheet" href="css/ums.css?v=20261212">
+    <link rel="stylesheet" href="css/ums.css?v=20261212c">
 
     <!-- ================================================================
          NIGHT MODE — BLOCCO ADDITIVO (non modifica il CSS originale)
@@ -839,9 +839,9 @@
     ================================================================ -->
     <!-- Tutto il JavaScript del progetto vive in js/ums.js (vedi README).
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
-    <script src="js/ums.js?v=20261212"></script>
+    <script src="js/ums.js?v=20261212c"></script>
     <script src="js/ums-esercizi.js" defer></script>
-    <script src="js/ums-stanza.js?v=20261212b" defer></script>
+    <script src="js/ums-stanza.js?v=20261212c" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- ================================================================
@@ -1347,6 +1347,24 @@
       .ums-pdf-x{position:absolute;top:14px;right:16px;width:34px;height:34px;border:none;
         background:transparent;font-size:1.6rem;color:var(--sub,#7a7770);cursor:pointer;line-height:1;border-radius:50%}
       .ums-pdf-x:hover{background:rgba(0,0,0,.06)}
+      /* tutta la finestra sta nello schermo: scelte in griglia 2x2, il pulsante Stampa sempre in vista */
+      #ums-pdf-overlay{padding:12px}
+      .ums-pdf-card{max-width:620px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;padding:1.3rem 1.5rem 0}
+      .ums-pdf-brand{display:none}
+      .ums-pdf-card h3{font-size:1.35rem;margin:0 0 .15rem}
+      .ums-pdf-card .ums-pdf-sub{margin:0 0 .9rem;text-align:center;font-size:.86rem}
+      .ums-pdf-card{display:grid;grid-template-columns:1fr 1fr;column-gap:.7rem;align-content:start}
+      .ums-pdf-card > *:not(.ums-pdf-opt):not(.ums-pdf-x){grid-column:1 / -1}
+      .ums-pdf-opt{margin-bottom:.7rem;padding:.75rem .8rem;gap:.65rem;min-width:0}
+      .ums-pdf-opt .ic{width:26px;height:26px}
+      .ums-pdf-opt .ds{font-size:.78rem;line-height:1.35}
+      .ums-pdf-evid{margin:.1rem 0 .6rem}
+      .ums-pdf-savehint{margin:.1rem 0 .4rem;padding:.45rem .7rem;font-size:.78rem}
+      .ums-pdf-actions{position:sticky;bottom:0;margin:0 -1.5rem;padding:.8rem 1.5rem 1rem;background:inherit;
+        background:var(--ivory,#f7f4ef);border-top:1px solid var(--dust,#E8E4DC)}
+      body.night-mode .ums-pdf-actions{background:#1b1e25;border-color:#2C3140}
+      @media (max-width:520px){ .ums-pdf-card{grid-template-columns:1fr} .ums-pdf-opt .ds{display:none} }
+      .ums-pdf-evid[hidden]{display:none!important}
     </style>
     <script>
     (function(){
@@ -2714,6 +2732,13 @@
 .night-mode .ums-stampe-modo{ border-color:#2C3140; background:rgba(200,169,110,.08); }
 .ums-stampe-opt{ display:flex; align-items:flex-start; gap:10px; font-size:.88rem; line-height:1.45; cursor:pointer; }
 .ums-stampe-opt input{ margin-top:3px; width:17px; height:17px; accent-color:var(--gold,#C8A96E); flex:0 0 auto; }
+/* la finestra sta tutta nello schermo: scorre solo l'elenco delle lezioni, Stampa resta in vista */
+#ums-stampe-overlay{ padding:12px; }
+.ums-stampe-card{ display:flex; flex-direction:column; max-height:calc(100vh - 24px); max-height:calc(100dvh - 24px); overflow:hidden; padding:18px 24px; }
+.ums-stampe-card > *{ flex:none; }
+.ums-stampe-card .ums-pdf-brand{ display:none; }
+.ums-stampe-lista{ flex:1 1 auto !important; min-height:80px; overflow:auto; margin:0 0 10px; }
+.ums-stampe-card .ums-pdf-savehint{ margin:0 0 10px; padding:.4rem .7rem; font-size:.78rem; }
 .ums-print-pill{ display:inline-flex; align-items:center; gap:7px; }
 .ums-print-pill svg{ width:1em; height:1em; flex:0 0 auto; }
 /* tre tinte leggermente diverse, coerenti col tema (navy / oro / terracotta tenue) */
