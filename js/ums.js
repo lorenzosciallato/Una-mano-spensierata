@@ -469,7 +469,8 @@
 
             printContents += `
                     <div style="margin-top: 34px; border-top: 4px double #1C1C22; padding-top: 14px; text-align: center;">
-                        <div style="width: 44px; border-top: 2px solid #C8A96E; margin: 0 auto;"></div>
+                        <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 15px; letter-spacing: -0.02em; color: #1C1C22;">Una Mano <em style="font-style: italic; color: #1A2F4F;">Spensierata</em></div>
+                        <div style="width: 44px; border-top: 2px solid #C8A96E; margin: 10px auto 0;"></div>
                     </div>
                 </div>`;
 
@@ -496,7 +497,7 @@
             doc.write(`
                 <html>
                     <head>
-                        <title>Appunti</title>
+                        <title>Appunti — Una Mano Spensierata</title>
                         <link rel="preconnect" href="https://fonts.googleapis.com">
                         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
                         <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -3649,7 +3650,8 @@ if (!fileDaCaricare) {
 
                 printContents +=
                     '<div style="margin-top: 34px; border-top: 4px double #1C1C22; padding-top: 14px; text-align: center;">' +
-                        '<div style="width: 44px; border-top: 2px solid #C8A96E; margin: 0 auto;"></div>' +
+                        '<div style="font-family: \'Playfair Display\', Georgia, serif; font-weight: 900; font-size: 15px; letter-spacing: -0.02em; color: #1C1C22;">Una Mano <em style="font-style: italic; color: #1A2F4F;">Spensierata</em></div>' +
+                        '<div style="width: 44px; border-top: 2px solid #C8A96E; margin: 10px auto 0;"></div>' +
                     '</div>' +
                     '</div>';
 
@@ -3660,7 +3662,7 @@ if (!fileDaCaricare) {
                 var doc = ifr.contentWindow.document;
                 doc.open();
                 doc.write(
-                    '<html><head><title>' + schEsc(titoloMateria || T('Le mie schede')) + '</title>' +
+                    '<html><head><title>' + schEsc(titoloMateria || T('Le mie schede')) + ' \u2014 Una Mano Spensierata</title>' +
                     '<link rel="preconnect" href="https://fonts.googleapis.com">' +
                     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' +
                     '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">' +
