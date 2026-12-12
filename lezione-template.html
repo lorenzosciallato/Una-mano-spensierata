@@ -839,7 +839,7 @@
     ================================================================ -->
     <!-- Tutto il JavaScript del progetto vive in js/ums.js (vedi README).
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
-    <script src="js/ums.js?v=20261212x"></script>
+    <script src="js/ums.js?v=20261212y"></script>
     <script src="js/ums-esercizi.js" defer></script>
     <script src="js/ums-stanza.js?v=20261212x" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
@@ -2102,6 +2102,39 @@
   ::highlight(ums-voce){background-color:#C8A96E;color:#14161C}
   .night-mode ::highlight(ums-voce){background-color:#8FB4E8;color:#14161C}
   body.ums-read-on .ums-lb-cur.ums-kar{cursor:pointer}
+
+  /* ---- Check Point a tutto schermo durante l'ascolto ---- */
+  #ums-cp-ov{position:fixed;left:0;right:0;top:0;bottom:var(--ums-cp-giu,78px);z-index:99999997;display:none;
+    align-items:center;justify-content:center;padding:18px;background:rgba(20,22,28,.62);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  #ums-cp-ov.on{display:flex;animation:umsCpIn .22s ease-out}
+  @keyframes umsCpIn{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}
+  #ums-cp-ov .cp-carta{position:relative;width:min(860px,100%);max-height:100%;display:flex;flex-direction:column;
+    background:var(--ivory,#F7F4EF);border-radius:16px;box-shadow:0 18px 60px rgba(0,0,0,.35);overflow:hidden}
+  #ums-cp-ov .cp-testa{display:flex;align-items:center;gap:12px;padding:16px 64px 12px 26px;border-bottom:1px solid var(--dust,#E5DFD3)}
+  #ums-cp-ov .cp-testa b{white-space:nowrap;font-size:.7rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dk,#9A7A3F)}
+  #ums-cp-ov .cp-testa span{font-family:var(--font-display,'Playfair Display',Georgia,serif);font-weight:700;color:var(--navy,#1A2F4F);font-size:1.05rem}
+  #ums-cp-ov .cp-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:none;border-radius:50%;
+    background:transparent;color:var(--navy,#1A2F4F);font-size:1.6rem;line-height:1;cursor:pointer}
+  #ums-cp-ov .cp-x:hover{background:var(--ivory-dk,#EDE9E0)}
+  #ums-cp-ov .cp-corpo{overflow-y:auto;padding:6px 26px 4px;scrollbar-gutter:stable}
+  #ums-cp-ov .cornell-box{margin:0;background:none;border:none;padding:10px 0 0}
+  #ums-cp-ov .cornell-box .cp-label{display:none}
+  #ums-cp-ov .cornell-question{font-size:1.08rem}
+  #ums-cp-ov .cornell-answer{font-size:1rem;line-height:1.6}
+  #ums-cp-ov .cp-piede{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 26px 16px;border-top:1px solid var(--dust,#E5DFD3)}
+  #ums-cp-ov .cp-piede button{display:inline-flex;align-items:center;gap:.4rem;border:1.5px solid var(--navy,#1A2F4F);border-radius:999px;
+    padding:.5rem 1.05rem;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;background:transparent;color:var(--navy,#1A2F4F)}
+  #ums-cp-ov .cp-piede .cp-avanti{background:var(--navy,#1A2F4F);color:#fff}
+  .night-mode #ums-cp-ov .cp-carta{background:#1b1e25}
+  .night-mode #ums-cp-ov :is(.cp-testa span,.cp-x,.cp-piede button){color:#E8E4DC;border-color:#8FB4E8}
+  .night-mode #ums-cp-ov .cp-piede .cp-avanti{background:#8FB4E8;color:#14161C}
+  body.rd-font #ums-cp-ov .cornell-box :is(p){font-family:var(--rd-font)!important}
+  body.rd-size #ums-cp-ov .cornell-box p{font-size:var(--rd-size)!important}
+  body.rd-ls #ums-cp-ov .cornell-box p{letter-spacing:var(--rd-ls)!important}
+  body.rd-ws #ums-cp-ov .cornell-box p{word-spacing:var(--rd-ws)!important}
+  body.rd-lh #ums-cp-ov .cornell-box p{line-height:var(--rd-lh)!important}
+  body.ums-cp-on #ums-schema{display:none!important}
 </style>
 <script>
 (function(){
@@ -2262,6 +2295,7 @@
     vaiA(0,true);
   }
   function esci(){
+    chiudiCP();
     attivo=false; ferma();
     document.body.classList.remove('ums-read-on');
     elBar.classList.remove('on'); elSchema.classList.remove('on');
@@ -2271,13 +2305,78 @@
   }
   function ferma(){ karaokeFermo(); if(audioEl){ audioEl.pause(); audioEl=null; } mostraFermo(); }
 
-  function vai(d){ vaiA(idx+d, true); }
+  function vai(d){
+    if(cpAperto){ if(d>0) cpAvanti(); else cpIndietro(); return; }
+    if(d>0 && cpDopo(idx)){ apriCP(); return; }
+    vaiA(idx+d, true);
+  }
+
+  // ---- CHECK POINT a tutto schermo ----
+  // Quando si va oltre l'ultimo paragrafo di un macroargomento che ha il
+  // Check Point, la voce si ferma e compaiono le domande. Finché è aperto
+  // non si legge nulla: si richiude con la X, con Esc o con la freccia.
+  var cpAperto=false, cpOv=null;
+  function cpDopo(i){
+    var el=elBlocco(i); if(!el || !blocchi[i]) return null;
+    if(blocchi[i+1] && blocchi[i+1].macro===blocchi[i].macro) return null;  // non è l'ultimo del macro
+    var n=el.nextElementSibling;
+    while(n && n.tagName!=='H3'){
+      if(n.classList && n.classList.contains('cornell-box')) return n;
+      var dentro=n.querySelector && n.querySelector('.cornell-box'); if(dentro) return dentro;
+      n=n.nextElementSibling;
+    }
+    return null;
+  }
+  function titoloMacro(i){
+    var n=elBlocco(i);
+    while(n && n.tagName!=='H3') n=n.previousElementSibling;
+    return n ? n.textContent.trim() : '';
+  }
+  function apriCP(){
+    var box=cpDopo(idx); if(!box) return;
+    ferma();
+    if(!cpOv){
+      cpOv=document.createElement('div'); cpOv.id='ums-cp-ov';
+      cpOv.setAttribute('role','dialog'); cpOv.setAttribute('aria-modal','true'); cpOv.setAttribute('aria-label','Check Point');
+      cpOv.innerHTML='<div class="cp-carta" tabindex="-1"><div class="cp-testa"><b>Check Point</b><span></span></div>'+
+        '<button type="button" class="cp-x" aria-label="Chiudi il Check Point e continua">&times;</button>'+
+        '<div class="cp-corpo"></div>'+
+        '<div class="cp-piede"><button type="button" class="cp-indietro">&larr; Torna al testo</button>'+
+        '<button type="button" class="cp-avanti">Continua &rarr;</button></div></div>';
+      document.body.appendChild(cpOv);
+      cpOv.querySelector('.cp-x').onclick=cpAvanti;
+      cpOv.querySelector('.cp-avanti').onclick=cpAvanti;
+      cpOv.querySelector('.cp-indietro').onclick=cpIndietro;
+    }
+    cpOv.querySelector('.cp-testa span').textContent=titoloMacro(idx);
+    var copia=box.cloneNode(true);
+    copia.querySelectorAll('[id]').forEach(function(x){ x.removeAttribute('id'); });
+    var corpo=cpOv.querySelector('.cp-corpo'); corpo.innerHTML=''; corpo.appendChild(copia); corpo.scrollTop=0;
+    var giu=(elBar&&elBar.offsetHeight)||78; cpOv.style.setProperty('--ums-cp-giu', giu+'px');
+    cpAperto=true; cpOv.classList.add('on'); document.body.classList.add('ums-cp-on');
+    annuncia('Check Point. '+copia.textContent.trim());
+    try{ cpOv.querySelector('.cp-carta').focus({preventScroll:true}); }catch(e){}
+  }
+  function chiudiCP(){
+    if(!cpAperto) return;
+    cpAperto=false;
+    if(cpOv) cpOv.classList.remove('on');
+    document.body.classList.remove('ums-cp-on');
+  }
+  // avanti: si torna sul testo, al macroargomento dopo, e la voce riparte
+  function cpAvanti(){
+    chiudiCP();
+    if(idx < blocchi.length-1) vaiA(idx+1, true);
+  }
+  // indietro: si torna sul paragrafo appena letto, senza ripartire
+  function cpIndietro(){ chiudiCP(); vaiA(idx, false); }
   function inizioMacro(){
     var m=blocchi[idx].macro, i=idx;
     while(i>0 && blocchi[i-1].macro===m) i--;   // primo blocco di questo macro
     vaiA(i,true);
   }
   function vaiA(i,leggi){
+    chiudiCP();
     if(i<0) i=0; if(i>blocchi.length-1) i=blocchi.length-1; idx=i;
     blocchi.forEach(function(b,k){ var e=elBlocco(k); if(e) e.classList.remove('ums-lb-cur'); });
     var b=blocchi[idx]; var el=elBlocco(idx); if(el){ el.classList.add('ums-lb-cur');
@@ -2302,12 +2401,14 @@
   function fineBlocco(){
     karaokeFermo();
     // autoplay: se c'è un paragrafo dopo, ci passo e lo leggo; altrimenti stop
+    if(autoplay && cpDopo(idx)){ mostraFermo(); apriCP(); return; }
     if(autoplay && idx < blocchi.length-1){ vaiA(idx+1, true); return; }
     if(autoplay && idx === blocchi.length-1){ autoplay=false;
       var a=elBar&&elBar.querySelector('.auto'); if(a){ a.classList.remove('on'); a.setAttribute('aria-pressed','false'); } }
     mostraFermo();
   }
   function leggiBlocco(){
+    chiudiCP();
     ferma();
     var b=blocchi[idx];
     audioEl=new Audio(b.audio);
@@ -2317,6 +2418,7 @@
     audioEl.play().then(mostraLeggendo).catch(function(){ mostraFermo(); });
   }
   function playPausa(){
+    if(cpAperto){ cpAvanti(); return; }
     if(audioEl && !audioEl.paused){ audioEl.pause(); mostraFermo(); }
     else if(audioEl && audioEl.paused){ audioEl.play(); mostraLeggendo(); }
     else leggiBlocco();
@@ -2431,7 +2533,7 @@
   }
   // toccando una parola del paragrafo in lettura si ascolta da lì
   document.addEventListener('click', function(e){
-    if(!attivo || !kar || !kar.el || !kar.el.contains(e.target)) return;
+    if(!attivo || cpAperto || !kar || !kar.el || !kar.el.contains(e.target)) return;
     var sel=window.getSelection && String(window.getSelection()); if(sel) return;   // sta sottolineando
     var nodo=null, off=0, c;
     if(document.caretPositionFromPoint){ c=document.caretPositionFromPoint(e.clientX,e.clientY); if(c){ nodo=c.offsetNode; off=c.offset; } }
@@ -2508,6 +2610,11 @@
     if(/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
     // se sta selezionando testo per sottolineare, non rubare le frecce
     var sel=window.getSelection&&window.getSelection().toString();
+    if(cpAperto){
+      if(e.key==='ArrowRight'||e.key==='Escape'||e.key===' '||e.key==='Spacebar'||e.key==='Enter'){ e.preventDefault(); e.stopPropagation(); cpAvanti(); }
+      else if(e.key==='ArrowLeft'){ e.preventDefault(); e.stopPropagation(); cpIndietro(); }
+      return;
+    }
     if(sel){ if(e.key==='Escape'){ esci(); } return; }
     if(e.key==='ArrowRight'){ e.preventDefault(); e.stopPropagation(); vai(1); }
     else if(e.key==='ArrowLeft'){ e.preventDefault(); e.stopPropagation(); vai(-1); }
