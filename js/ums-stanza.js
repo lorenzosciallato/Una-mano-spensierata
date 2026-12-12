@@ -377,11 +377,9 @@
       corpoMedia.innerHTML =
         '<div class="ust-radio">' +
           '<p class="ust-occhiello">Il podcast</p>' +
-          '<p class="ust-titolo"></p>' +
           '<div class="ust-onde" aria-hidden="true">' + barre + '</div>' +
           '<div class="ust-ac" role="group" aria-label="Comandi del podcast">' + comandi(false) + '</div>' +
         '</div>';
-      $('.ust-titolo', corpoMedia).textContent = dati.titolo_lezione || '';
       $('.ust-radio', corpoMedia).appendChild(media);
     }
     lettore();
@@ -1106,6 +1104,7 @@
       /* podcast */
       '.ust-radio{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:24px 26px;color:#fff;background:radial-gradient(120% 90% at 85% 0%,rgba(200,169,110,.28),transparent 60%),linear-gradient(160deg,#22395E,#14213A);overflow:hidden}',
       '.ust-radio audio{display:none}',
+      '.ust-radio .ust-occhiello{color:var(--gold-lt)!important;font-family:var(--font-body)!important;font-size:.68rem!important;letter-spacing:.22em!important;word-spacing:normal!important;line-height:1.4!important;background:none!important}',
       '.ust-occhiello{margin:0;font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-lt)}',
       '.ust-titolo{margin:0;font:700 clamp(1.05rem,1.6vw,1.45rem)/1.2 var(--font-display);color:#fff;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}',
       '.ust-onde{display:flex;align-items:center;gap:4px;height:64px}',
