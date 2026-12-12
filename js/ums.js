@@ -713,7 +713,7 @@ if (!fileDaCaricare) {
             // ----------------------------------------------------------------
             const highlighterBtn = document.createElement('div');
             highlighterBtn.id = 'floating-highlighter';
-            highlighterBtn.innerHTML = '<span class="hl-add"><svg class="ums-ic" aria-hidden="true"><use href="#ic-highlighter"/></svg> Sottolinea</span><span class="hl-remove" id="hl-remove-btn"><svg class="ums-ic" aria-hidden="true"><use href="#ic-x"/></svg> Rimuovi</span>';
+            highlighterBtn.innerHTML = '<span class="hl-copia">Copia</span><span class="hl-add"><svg class="ums-ic" aria-hidden="true"><use href="#ic-highlighter"/></svg> Sottolinea</span><span class="hl-remove" id="hl-remove-btn"><svg class="ums-ic" aria-hidden="true"><use href="#ic-x"/></svg> Rimuovi</span>';
             document.body.appendChild(highlighterBtn);
 
             let currentSelectionRange = null;
@@ -731,17 +731,17 @@ if (!fileDaCaricare) {
                     const parentEl = ancestor.nodeType === 3 ? ancestor.parentElement : ancestor;
                     const insideHL = parentEl.closest('.highlighted-text') !== null;
 
-                    var dentroStudio = document.body.classList.contains('ums-studio-aperto');
+                    var dentroStudio = true;   // sempre coordinate dello schermo: la barretta sta subito sopra la selezione, anche dentro i riquadri che scorrono
                     if (dentroStudio) {
                         // nel pop-up (fixed) uso coordinate del viewport
                         highlighterBtn.style.position = 'fixed';
-                        highlighterBtn.style.top = `${rect.top - 56}px`;
-                        highlighterBtn.style.left = `${rect.left + (rect.width / 2) - 70}px`;
+                        highlighterBtn.style.top = `${rect.top - 52}px`;
+                        highlighterBtn.style.left = `${rect.left + (rect.width / 2) - 110}px`;
                         highlighterBtn.style.zIndex = '99999995';
                     } else {
                         highlighterBtn.style.position = 'absolute';
                         highlighterBtn.style.top = `${rect.top + window.scrollY - 56}px`;
-                        highlighterBtn.style.left = `${rect.left + window.scrollX + (rect.width / 2) - 70}px`;
+                        highlighterBtn.style.left = `${rect.left + window.scrollX + (rect.width / 2) - 110}px`;
                         highlighterBtn.style.zIndex = '';
                     }
                     highlighterBtn.style.display = 'flex';
@@ -755,6 +755,26 @@ if (!fileDaCaricare) {
             });
 
             highlighterBtn.addEventListener('mousedown', e => e.preventDefault());
+            // la barretta è fissata allo schermo: se il testo scorre, sparisce (si riselezionerà)
+            document.addEventListener('scroll', function (e) {
+                if (highlighterBtn.style.display === 'none') return;
+                const sel = window.getSelection();
+                if (!sel || !sel.rangeCount || !sel.toString().trim()) { highlighterBtn.style.display = 'none'; return; }
+                const r = sel.getRangeAt(0).getBoundingClientRect();
+                highlighterBtn.style.top = (r.top - 52) + 'px';
+                highlighterBtn.style.left = Math.max(8, r.left + r.width / 2 - 110) + 'px';
+            }, true);
+
+            // Copia il testo selezionato (la selezione resta, così si può anche sottolineare)
+            highlighterBtn.querySelector('.hl-copia').addEventListener('click', function () {
+                const sel = window.getSelection();
+                const testo = sel ? sel.toString() : '';
+                if (!testo.trim()) return;
+                const b = this;
+                const fatto = function () { b.textContent = 'Copiato'; setTimeout(function () { b.textContent = 'Copia'; highlighterBtn.style.display = 'none'; }, 900); };
+                try { navigator.clipboard.writeText(testo).then(fatto, function () { try { document.execCommand('copy'); } catch (e) {} fatto(); }); }
+                catch (e) { try { document.execCommand('copy'); } catch (x) {} fatto(); }
+            });
 
             // TASK 3 & 4 — Aggiungi sottolineatura con colore attivo + ID univoco + aggiungi alla lavagna
             highlighterBtn.querySelector('.hl-add').addEventListener('click', () => {
@@ -2855,7 +2875,7 @@ if (!fileDaCaricare) {
             // 2) Tap sul pulsante flottante: blocca la perdita di selezione e delega al click originale
             document.addEventListener('touchend', function (e) {
                 const target = e.target && e.target.closest
-                    ? e.target.closest('#floating-highlighter .hl-add, #floating-highlighter .hl-remove')
+                    ? e.target.closest('#floating-highlighter .hl-add, #floating-highlighter .hl-remove, #floating-highlighter .hl-copia')
                     : null;
                 if (target) {
                     e.preventDefault();
@@ -2892,17 +2912,17 @@ if (!fileDaCaricare) {
                     // nel pop-up Studia il contenitore è fixed e la pagina non
                     // scorre: uso le coordinate del viewport (niente scrollY),
                     // altrimenti il pulsante finiva fuori schermo e "spariva".
-                    var dentroStudio = document.body.classList.contains('ums-studio-aperto');
+                    var dentroStudio = true;   // sempre coordinate dello schermo: la barretta sta subito sopra la selezione, anche dentro i riquadri che scorrono
                     if (dentroStudio) {
                         btn.style.position = 'fixed';
                         btn.style.zIndex = '99999995';
-                        btn.style.top = (rect.top - 56) + 'px';
-                        btn.style.left = Math.max(8, rect.left + (rect.width / 2) - 70) + 'px';
+                        btn.style.top = (rect.top - 52) + "px";
+                        btn.style.left = Math.max(8, rect.left + (rect.width / 2) - 110) + 'px';
                     } else {
                         btn.style.position = 'absolute';
                         btn.style.zIndex = '';
                         btn.style.top = (rect.top + window.scrollY - 56) + 'px';
-                        btn.style.left = Math.max(8, rect.left + window.scrollX + (rect.width / 2) - 70) + 'px';
+                        btn.style.left = Math.max(8, rect.left + window.scrollX + (rect.width / 2) - 110) + 'px';
                     }
                     btn.style.display = 'flex';
 

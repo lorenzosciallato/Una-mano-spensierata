@@ -197,7 +197,11 @@
   function selDentro() { var sl = getSelection(); if (!sl || !sl.rangeCount || sl.isCollapsed || !sl.toString().trim()) return null; var r = sl.getRangeAt(0); return foglio.contains(r.commonAncestorContainer) ? r : null; }
   function markDi(n) { var e = n && (n.nodeType === 3 ? n.parentNode : n); return e && e.closest ? e.closest('mark.zn-hl') : null; }
   function mostraBarra() {
-    var r = selDentro(); if (!r) { barra.classList.remove('on'); return; }
+    var r = selDentro();
+    // il vecchio «Sottolinea» sparisce finché la selezione è dentro una qualsiasi lavagna
+    var sg = getSelection(), an = sg && sg.rangeCount ? sg.anchorNode : null, el = an && (an.nodeType === 3 ? an.parentNode : an);
+    document.body.classList.toggle('zn-sel', !!(el && el.closest && el.closest('.ust-sheet')) && !sg.isCollapsed);
+    if (!r) { barra.classList.remove('on'); return; }
     var rr = r.getBoundingClientRect(); if (!rr.width && !rr.height) return;
     barra.classList.toggle('con-togli', !!(markDi(r.startContainer) || markDi(r.endContainer)));
     barra.classList.add('on');
@@ -207,7 +211,7 @@
     var f = document.getElementById('floating-highlighter'); if (f) f.style.display = 'none';
   }
   var tSel = 0;
-  document.addEventListener('selectionchange', function () { clearTimeout(tSel); tSel = setTimeout(mostraBarra, 160); });
+  document.addEventListener('selectionchange', function () { var sl = getSelection(); if (sl && sl.rangeCount && foglio.contains(sl.anchorNode)) document.body.classList.add('zn-sel'); clearTimeout(tSel); tSel = setTimeout(mostraBarra, 160); });
   foglio.addEventListener('scroll', function () { barra.classList.remove('on'); }, { passive: true });
   (foglio.closest('.ust-b') || foglio).addEventListener('scroll', function () { barra.classList.remove('on'); }, { passive: true });
   barra.addEventListener('mousedown', function (e) { e.preventDefault(); });
@@ -1159,6 +1163,7 @@
       '.night-mode mark.zn-hl{color:#1C1C22}',
       '.zn-barra{position:fixed;z-index:100000006;display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--navy);box-shadow:var(--shadow-lift);opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .15s,transform .2s}',
       '.zn-barra.on{opacity:1;pointer-events:auto;transform:none}',
+      'body.zn-sel #floating-highlighter{display:none!important}',
       '.zn-barra button{height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:#fff;font:700 .8rem var(--font-body);cursor:pointer}',
       '.zn-barra button:hover{background:rgba(255,255,255,.14)}',
       '.zn-barra button.oro{background:var(--gold);color:var(--night)}',

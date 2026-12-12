@@ -1140,24 +1140,26 @@
            HIGHLIGHTER (floating button)
         ============================================================ */
         .highlighted-text { padding: 0 2px; border-radius: 3px; }
+        /* la barretta che compare sul testo selezionato: Copia · Sottolinea (· Rimuovi),
+           uguale a quella delle lavagne */
         #floating-highlighter {
             position: absolute; display: none;
+            align-items: center; gap: 4px; padding: 5px; border-radius: 999px;
             background: var(--navy); color: #fff;
-            padding: 8px 16px; border-radius: 50px; cursor: pointer;
-            z-index: 999999; font-size: 0.78rem; font-weight: 700;
-            box-shadow: var(--shadow-lift); font-family: var(--font-body);
-            text-transform: uppercase; letter-spacing: 0.1em;
-            gap: 8px;
+            z-index: 999999; box-shadow: var(--shadow-lift); font-family: var(--font-body);
         }
-        #floating-highlighter:hover { background: var(--navy-lt); }
-        #floating-highlighter .hl-add { cursor: pointer; }
-        #floating-highlighter .hl-remove {
-            cursor: pointer; opacity: 0.7;
-            border-left: 1px solid rgba(255,255,255,0.3);
-            padding-left: 8px; margin-left: 2px;
-            display: none;
+        #floating-highlighter > span {
+            display: inline-flex; align-items: center; gap: 6px;
+            height: 34px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+            font-size: .8rem; font-weight: 700; letter-spacing: normal; text-transform: none;
+            user-select: none; -webkit-user-select: none; transition: background .15s;
         }
-        #floating-highlighter .hl-remove.visible { display: inline; }
+        #floating-highlighter > span:hover { background: rgba(255,255,255,.14); }
+        #floating-highlighter .hl-add { background: var(--gold); color: var(--night); }
+        #floating-highlighter .hl-add:hover { background: var(--gold-lt); }
+        #floating-highlighter .ums-ic { width: 1em; height: 1em; }
+        #floating-highlighter .hl-remove { display: none; }
+        #floating-highlighter .hl-remove.visible { display: inline-flex; }
 
         /* ============================================================
            TASK 4 — SMART WHITEBOARD
@@ -2219,7 +2221,7 @@
 
         /* Il pulsante flottante deve essere comodo da toccare col pollice */
         @media (pointer: coarse){
-            #floating-highlighter{ padding: 12px 18px; font-size: 1rem; }
+            #floating-highlighter > span{ height: 42px; padding: 0 18px; font-size: .95rem; }
         }
 
         /* Testo del riassuntone selezionabile anche dove il browser mobile esita */
