@@ -221,11 +221,22 @@
     }
     function scrivi(t) {
       if (!t) return;
-      var r = punto(), prima = r.startContainer.nodeType === 3 ? r.startContainer.textContent.slice(0, r.startOffset) : '';
+      var r = punto(), pr = document.createRange(); pr.setStart(foglio, 0); pr.setEnd(r.startContainer, r.startOffset); var prima = pr.toString();
       var nodo = document.createTextNode((prima && !/\s$/.test(prima) ? ' ' : '') + t.trim());
       r.insertNode(nodo); r.setStartAfter(nodo); r.collapse(true);
       var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
       foglio.dispatchEvent(new Event('input', { bubbles: true }));
+      segui(nodo);
+    }
+    // la lavagna segue la dettatura: l'ultima parola scritta resta sempre in vista
+    // (sopra il riquadro grigio con le parole che stai ancora dicendo)
+    function segui(nodo) {
+      var sc = foglio.closest('.ust-b') || foglio; if (!nodo || !sc) return;
+      var rg = document.createRange(); rg.selectNodeContents(nodo);
+      var rr = rg.getBoundingClientRect(), sr = sc.getBoundingClientRect(), margine = 96;
+      if (!rr.height) return;
+      if (rr.bottom > sr.bottom - margine) sc.scrollTo({ top: sc.scrollTop + rr.bottom - sr.bottom + margine, behavior: RIDUCI ? 'auto' : 'smooth' });
+      else if (rr.top < sr.top + 8) sc.scrollTo({ top: sc.scrollTop + rr.top - sr.top - 8, behavior: RIDUCI ? 'auto' : 'smooth' });
     }
     btns.forEach(function (btn) {
     btn.addEventListener('mousedown', function (e) { e.preventDefault(); });   // il cursore resta dov'era nella lavagna
@@ -238,6 +249,7 @@
           for (var i = ev.resultIndex; i < ev.results.length; i++) { if (ev.results[i].isFinal) scrivi(ev.results[i][0].transcript); else parz += ev.results[i][0].transcript; }
           if (!provv) { provv = document.createElement('div'); provv.className = 'ust-provv'; provv.setAttribute('aria-live', 'polite'); (foglio.closest('.ust-p') || foglio.parentNode).appendChild(provv); }
           provv.textContent = parz; provv.hidden = !parz;
+          if (parz) { var sl = getSelection(); if (sl && sl.rangeCount && foglio.contains(sl.anchorNode)) { var nn = sl.anchorNode.nodeType === 3 ? sl.anchorNode : (sl.anchorNode.childNodes[sl.anchorOffset - 1] || sl.anchorNode); segui(nn); } }
         };
         rec.onend = function () { stato(false); };
         rec.onerror = function (ev) { stato(false); if (ev.error === 'not-allowed' || ev.error === 'service-not-allowed') avviso('Il microfono è bloccato: consentilo dal lucchetto accanto all’indirizzo del sito.'); };
@@ -1120,6 +1132,21 @@
       '.night-mode .ust-lav textarea.ust-liberi{background-image:linear-gradient(transparent calc(1.8em - 1px),#2C3140 1px)}',
       '.night-mode .ust-testo{background:#1C1F27}',
       '@media (max-width:900px){.ust-testo > div{padding:14px 14px 0}.ust-testo #dyn-riassuntone-container{max-height:none!important;overflow:visible!important}.ust-p[data-p="testo"] .ust-b{height:auto;flex:none;overflow:visible}.ust-p[data-p="board"] .ust-b{height:auto;min-height:46vh}}',
+      /* barre di scorrimento sempre visibili, con le frecce su e giù da cliccare */
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container){overflow-y:scroll;scrollbar-gutter:stable}',
+      '@supports not selector(::-webkit-scrollbar){.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container){scrollbar-width:auto;scrollbar-color:var(--gold) var(--ivory-dk)}}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar{width:16px;display:block}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-track{background:var(--ivory-dk);border-left:1px solid var(--dust)}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-thumb{background:var(--gold);border-radius:8px;border:3px solid var(--ivory-dk);min-height:44px}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-thumb:hover{background:var(--gold-dk)}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:single-button{display:block;height:18px;background-color:var(--ivory-dk);background-repeat:no-repeat;background-position:center;background-size:11px;border-left:1px solid var(--dust)}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:single-button:vertical:decrement{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 12%27%3E%3Cpath d=%27M2.5 8 6 4.2 9.5 8%27 fill=%27none%27 stroke=%27%231A2F4F%27 stroke-width=%271.8%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E")}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:single-button:vertical:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 12%27%3E%3Cpath d=%27M2.5 4 6 7.8 9.5 4%27 fill=%27none%27 stroke=%27%231A2F4F%27 stroke-width=%271.8%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E")}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:single-button:hover{background-color:var(--gold-lt)}',
+      '.night-mode .ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-track,.night-mode .ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:single-button{background-color:#252935;border-color:#2C3140}',
+      '.night-mode .ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-thumb{border-color:#252935}',
+      '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:vertical:start:increment,.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:vertical:end:decrement{display:none}',
+      'body.ums-para-on .ust-testo #dyn-riassuntone-container{overflow-y:visible!important}',
       /* notte */
       '.night-mode .ust-p{background:#1C1F27;border-color:#2C3140}',
       '.night-mode .ust-tr{background:#1C1F27;color:#C9C9D2}',
