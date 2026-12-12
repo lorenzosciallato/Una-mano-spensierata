@@ -357,14 +357,15 @@ async function restore(){
     try{ const k = await crypto.subtle.importKey('raw', unb64(s), 'AES-GCM', true, ['decrypt']); await decrypt(k, hexb(p.check)); keys[p.key]=k; }catch(e){ store.del('ums_plastico_'+p.key); }
   }
 }
-async function getPdf(p, f, onp){
-  if(blobs.has(f.f)) return blobs.get(f.f);
-  const r = await fetch('guida-plastico/f/'+f.f); if(!r.ok) throw new Error('rete');
+async function getPdf(p, f, onp, oriz){
+  const fn = oriz && f.fo ? f.fo : f.f;
+  if(blobs.has(fn)) return blobs.get(fn);
+  const r = await fetch('guida-plastico/f/'+fn); if(!r.ok) throw new Error('rete');
   const total = +r.headers.get('content-length') || f.mb*1e6, rd = r.body.getReader(), parts=[]; let got=0;
   for(;;){ const {done,value} = await rd.read(); if(done) break; parts.push(value); got+=value.length; onp && onp(Math.min(.98, got/total)); }
   const enc = new Uint8Array(got); let o=0; for(const x of parts){ enc.set(x,o); o+=x.length; }
   const blob = new Blob([await decrypt(keys[p.key], enc)], {type:'application/pdf'});
-  onp && onp(1); blobs.set(f.f, blob); return blob;
+  onp && onp(1); blobs.set(fn, blob); return blob;
 }
 
 /* ---------- le sei scatole ---------- */
@@ -417,7 +418,7 @@ function fillSheet(mode){
     body.innerHTML = `<div class="pane how">
       <h2>Prima di cominciare</h2>
       <div class="noprint"><div class="demos"><img src="guida-plastico/img/demo_tel.jpg" alt="La guida aperta su un telefono" class="dt"><img src="guida-plastico/img/demo_pc.jpg" alt="La guida aperta su un computer" class="dp"></div>
-        <p><b>Non puoi stampare tante pagine a colori?</b> La guida si legge anche qui, una pagina alla volta: dal telefono o dal tablet la giri col dito, dal computer con le frecce, a pagina grande. Da stampare restano solo le sagome.</p></div>
+        <p><b>Non puoi stampare tante pagine a colori?</b> La guida si legge anche qui, una pagina alla volta: sul telefono in verticale, col dito; su computer e tablet in orizzontale, a tutto schermo, con le frecce. Da stampare restano solo le sagome.</p></div>
       <ol>
         <li style="--n:0"><span><b>Scarica la guida e, se puoi, stampala.</b> Leggila con calma e fino in fondo: lì c'è tutto quello che serve per capire bene il lavoro.</span></li>
         <li style="--n:1"><span><b>${more ? 'Scegli il formato delle sagome' : 'Prendi le sagome'}</b>${more ? ' che ti è più comodo (un A3 oppure più fogli A4 da unire),' : ','} scaricalo e stampalo a grandezza reale.</span></li>
@@ -491,6 +492,12 @@ async function printPdf(p, f, btn){
 }
 
 /* ---------- visore ---------- */
+let voriz = false;
+// versione orizzontale: computer e tablet messi di lato; telefono e stampa restano in verticale
+function wantOriz(){ if(mode !== 'book' || !vfile || !vfile.f.fo) return false; const w = innerWidth, h = innerHeight; return w >= 700 && w / h > 1.15; }
+async function swapVariant(){ if(!vfile || !vdoc) return; const want = wantOriz(); if(want === voriz) return; const t = ++vtoken, keep = page; voriz = want;
+  try{ const blob = await getPdf(vfile.p, vfile.f, null, voriz); if(t !== vtoken) return; const doc = await pdfjsLib.getDocument({data: new Uint8Array(await blob.arrayBuffer())}).promise; if(t !== vtoken) return;
+    vdoc = doc; rcache.clear(); sizes = {}; if(mode === 'book') showPage(Math.min(keep, doc.numPages)); }catch(e){} }
 let vdoc = null, vfile = null, obs = null, zoom = 1, page = 1, vtoken = 0;
 if(window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'guida-plastico/pdfjs/pdf.worker.min.js';
 async function openViewer(p, f){
@@ -503,9 +510,9 @@ async function openViewer(p, f){
   if(mode === 'book') $('stage').innerHTML = LOAD; else P.innerHTML = LOAD;
   const V = $('viewer'); V.hidden = false; document.body.classList.add('no-scroll');
   requestAnimationFrame(()=>requestAnimationFrame(()=>V.classList.add('on')));
-  let doc;
+  let doc; voriz = wantOriz();
   try{
-    const blob = await getPdf(p, f, q => { const m = $('lm'); if(m) m.style.width = (q*100)+'%'; });
+    const blob = await getPdf(p, f, q => { const m = $('lm'); if(m) m.style.width = (q*100)+'%'; }, voriz);
     if(t !== vtoken) return;
     doc = await pdfjsLib.getDocument({data: new Uint8Array(await blob.arrayBuffer())}).promise;
   }catch(e){ const M = '<div class="loading">Il PDF non si è aperto. Controlla la connessione e riprova.</div>'; if(mode === 'book') $('stage').innerHTML = M; else P.innerHTML = M; return; }
@@ -521,6 +528,10 @@ async function openViewer(p, f){
   }
   if(mode === 'book'){ await showPage(1); bookHint(); } else trackPage();
 }
+async function rebuildScroll(keep){ const P = $('pages'); P.innerHTML = ''; if(obs) obs.disconnect();
+  obs = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting) draw(en.target); }), {root:P, rootMargin:'800px 0px'});
+  for(let n=1; n<=vdoc.numPages; n++){ const v = (await vdoc.getPage(n)).getViewport({scale:1}); const d = document.createElement('div'); d.className = 'pg'; d.dataset.n = n; d.style.aspectRatio = v.width + '/' + v.height; P.appendChild(d); obs.observe(d); }
+  goPage(keep || 1); }
 let navUntil = 0;
 function trackPage(){
   if(!vdoc || Date.now() < navUntil || mode === 'book') return; const P = $('pages'), mid = P.getBoundingClientRect().top + P.clientHeight * .35; let n = 1;
@@ -566,8 +577,8 @@ function setModeUI(){
 async function psize(n){ if(!sizes[n]){ const v = (await vdoc.getPage(n)).getViewport({scale:1}); sizes[n] = [v.width, v.height]; } return sizes[n]; }
 const FW = () => matchMedia('(pointer:fine)').matches && $('stage').clientWidth > 700;
 function fit(w, h){ const S = $('stage'), W = S.clientWidth, H = S.clientHeight;
-  S.classList.toggle('fw', FW());
-  if(FW()){ const pw = Math.min(W - 48, 980), k = pw / w; if(h * k <= H - 24) return {x:(W - pw)/2, y:(H - h*k)/2, w:pw, h:h*k}; return {x:(W - pw)/2, y:12, w:pw, h:h*k}; } // computer: pagina larga, si scorre in giù
+  S.classList.toggle('fw', FW() && h > w * 1.05);
+  if(FW() && h > w * 1.05){ const pw = Math.min(W - 48, 980), k = pw / w; if(h * k <= H - 24) return {x:(W - pw)/2, y:(H - h*k)/2, w:pw, h:h*k}; return {x:(W - pw)/2, y:12, w:pw, h:h*k}; } // computer: pagina larga, si scorre in giù
   const k = Math.min(W / w, H / h); return {x:(W - w*k)/2, y:(H - h*k)/2, w:w*k, h:h*k}; }
 async function render(n, px){
   const key = n + '@' + px; if(rcache.has(key)) return rcache.get(key);
@@ -672,11 +683,12 @@ let wheelT = 0; $('stage').addEventListener('wheel', e => { if(zf > 1.02){ e.pre
 $('b-prev').onclick = () => turn(-1); $('b-next').onclick = () => turn(1);
 $('b-range').oninput = e => { $('b-num').textContent = e.target.value + ' / ' + vdoc.numPages; };
 $('b-range').onchange = e => showPage(+e.target.value);
-let rsT, lastSz = ''; new ResizeObserver(() => { const S = $('stage'), sz = S.clientWidth + 'x' + S.clientHeight; if(sz === lastSz) return; lastSz = sz; if(mode !== 'book' || !vdoc || $('viewer').hidden || busy) return; clearTimeout(rsT); rsT = setTimeout(() => { rcache.clear(); showPage(bpage); }, 220); }).observe($('stage'));
+let rsT, lastSz = ''; new ResizeObserver(() => { const S = $('stage'), sz = S.clientWidth + 'x' + S.clientHeight; if(sz === lastSz) return; lastSz = sz; if(mode !== 'book' || !vdoc || $('viewer').hidden || busy) return; clearTimeout(rsT); rsT = setTimeout(() => { if(wantOriz() !== voriz){ swapVariant(); return; } rcache.clear(); showPage(bpage); }, 220); }).observe($('stage'));
 $('v-mode').onclick = () => { const keep = page; mode = mode === 'book' ? 'scroll' : 'book'; store.set('ums_plastico_modo', mode); setModeUI(); $('viewer').classList.remove('immersive');
-  if(!vdoc) return; if(mode === 'book') requestAnimationFrame(() => showPage(keep)); else requestAnimationFrame(() => { goPage(keep); $('pages').querySelectorAll('.pg').forEach(el => { const r = el.getBoundingClientRect(); if(r.bottom > -800 && r.top < innerHeight + 800) draw(el); }); }); };
+  if(!vdoc) return; if(wantOriz() !== voriz){ swapVariant().then(() => { if(mode !== 'book') rebuildScroll(keep); }); return; }
+  if(mode === 'book') requestAnimationFrame(() => showPage(keep)); else requestAnimationFrame(() => { goPage(keep); $('pages').querySelectorAll('.pg').forEach(el => { const r = el.getBoundingClientRect(); if(r.bottom > -800 && r.top < innerHeight + 800) draw(el); }); }); };
 function bookHint(){ try{ if(store.get('ums_plastico_hint')) return; store.set('ums_plastico_hint','1'); }catch(e){}
-  const h = document.createElement('div'); h.className = 'hintbubble'; h.textContent = matchMedia('(pointer:coarse)').matches ? 'Scorri col dito per girare pagina · tocca due volte per ingrandire' : 'Frecce ← → per girare pagina · rotellina per scendere nella pagina'; $('book').append(h); setTimeout(() => h.remove(), 4300); }
+  const h = document.createElement('div'); h.className = 'hintbubble'; h.textContent = matchMedia('(pointer:coarse)').matches ? 'Scorri col dito per girare pagina · tocca due volte per ingrandire' : 'Frecce ← → per girare pagina · doppio clic per ingrandire'; $('book').append(h); setTimeout(() => h.remove(), 4300); }
 
 /* ---------- eventi ---------- */
 document.addEventListener('click', e => {
