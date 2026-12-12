@@ -82,7 +82,7 @@ main{flex:1; width:100%; max-width:1280px; margin:0 auto; padding:0 max(20px,env
 /* Scheda della provincia */
 .scrim{position:fixed; inset:0; z-index:30; background:rgba(12,16,14,.55); backdrop-filter:blur(4px); display:grid; place-items:center; padding:24px; opacity:0; transition:opacity .35s var(--ease);}
 .scrim.on{opacity:1;}
-.sheet{width:min(980px,100%); max-height:min(680px,calc(100dvh - 48px)); display:grid; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); background:var(--card); border-radius:26px; overflow:hidden; box-shadow:var(--shadow-lift); transform:translateY(24px) scale(.97); transition:transform .45s var(--ease);}
+.sheet{width:min(980px,100%); max-height:min(680px,calc(100dvh - 48px)); display:grid; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); grid-template-rows:minmax(0,1fr); background:var(--card); border-radius:26px; overflow:hidden; box-shadow:var(--shadow-lift); transform:translateY(24px) scale(.97); transition:transform .45s var(--ease);}
 .scrim.on .sheet{transform:none;}
 .sheet .ph{position:relative; min-height:100%; background:var(--ivory-2);}
 .sheet .ph img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
@@ -90,12 +90,28 @@ main{flex:1; width:100%; max-width:1280px; margin:0 auto; padding:0 max(20px,env
 .sheet .ph .cap{position:absolute; left:24px; right:24px; bottom:22px; z-index:1; color:#fff;}
 .sheet .ph .nm{font-family:var(--font-display); font-weight:900; font-size:2.3rem; line-height:1;}
 .sheet .ph .sb{font-size:.92rem; opacity:.9; margin-top:4px;}
-.side{display:flex; flex-direction:column; min-height:0; position:relative;}
+.side{display:flex; flex-direction:column; min-height:0; position:relative; overflow:hidden;}
 .side-head{display:flex; justify-content:space-between; align-items:center; padding:18px 18px 0 26px;}
 .side-head .kicker{margin:0;}
 .x{width:40px; height:40px; border-radius:50%; display:grid; place-items:center; color:var(--sub); transition:background .2s, color .2s, transform .3s var(--ease);}
 .x:hover{background:var(--ivory-2); color:var(--ink); transform:rotate(90deg);}
 .side-body{flex:1; overflow:auto; padding:10px 26px 24px;}
+.side-body::-webkit-scrollbar{width:12px;}
+.side-body::-webkit-scrollbar-track{background:var(--ivory-2);}
+.side-body::-webkit-scrollbar-thumb{background:var(--mist); border-radius:6px; border:2px solid var(--ivory-2);}
+.side-body::-webkit-scrollbar-button:single-button{display:block; height:12px; background:var(--ivory-2) no-repeat center/8px;}
+.side-body::-webkit-scrollbar-button:single-button:vertical:decrement{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 6l3-4 3 4z' fill='%237A7770'/%3E%3C/svg%3E");}
+.side-body::-webkit-scrollbar-button:single-button:vertical:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 2l3 4 3-4z' fill='%237A7770'/%3E%3C/svg%3E");}
+.how h2{font-family:var(--font-display); font-weight:900; font-size:1.6rem; color:var(--ink); line-height:1.1; margin:4px 0 14px;}
+.how ol{list-style:none; display:grid; gap:10px; counter-reset:h;}
+.how li{display:grid; grid-template-columns:26px 1fr; gap:12px; font-size:.9rem; line-height:1.45; color:var(--body); counter-increment:h; opacity:0; animation:in .5s var(--ease) forwards; animation-delay:calc(var(--n) * 70ms + 80ms);}
+.how li::before{content:counter(h); width:26px; height:26px; border-radius:50%; display:grid; place-items:center; background:var(--green-lt); color:var(--green); font-weight:700; font-size:.82rem;}
+.how li b{color:var(--ink);}
+.btn.wide{width:100%; margin-top:18px;}
+.label.row{display:flex; justify-content:space-between; align-items:center;}
+.howlink{display:inline-flex; align-items:center; gap:5px; font-size:.78rem; font-weight:700; letter-spacing:0; text-transform:none; color:var(--green); padding:4px 6px; border-radius:8px;}
+.howlink:hover{background:var(--green-lt);}
+.howlink svg{width:15px; height:15px;}
 .pane{animation:paneIn .45s var(--ease) both;}
 @keyframes paneIn{from{opacity:0; transform:translateY(10px);}}
 
@@ -330,9 +346,9 @@ function closeSheet(){
   if(t){ const ch = t.querySelector('.chip'); ch.className = 'chip' + (open?' open':''); ch.innerHTML = open ? IC.open+'Aperta' : IC.lock+'Con password'; t.focus({preventScroll:true}); }
   cur = null;
 }
-function fillSheet(){
+function fillSheet(mode){
   const p = cur, open = !!keys[p.key], body = $('s-body');
-  $('s-kick').textContent = open ? 'I tuoi file' : 'Provincia di '+p.name;
+  $('s-kick').textContent = !open ? 'Provincia di '+p.name : mode==='how' ? 'Come si usa' : 'I tuoi file';
   if(!open){
     body.innerHTML = `<div class="pane lock">
       <h2>Scrivi la password</h2>
@@ -345,6 +361,21 @@ function fillSheet(){
       <p class="msg" id="msg" role="alert"></p></div>`;
     return;
   }
+  if(mode==='how'){
+    const more = p.files.filter(f=>f.kind!=='guida').length > 1;
+    body.innerHTML = `<div class="pane how">
+      <h2>Prima di cominciare</h2>
+      <ol>
+        <li style="--n:0"><span><b>Scarica la guida e, se puoi, stampala.</b> Leggila con calma e fino in fondo: lì c'è tutto quello che serve per capire bene il lavoro.</span></li>
+        <li style="--n:1"><span><b>${more ? 'Scegli il formato delle sagome' : 'Prendi le sagome'}</b>${more ? ' che ti è più comodo (un A3 oppure più fogli A4 da unire),' : ','} scaricalo e stampalo a grandezza reale.</span></li>
+        <li style="--n:2"><span><b>Ritaglia le sagome</b>, unisci i fogli dove serve e ricalcale sul cartone o sul materiale che hai scelto: avrai gli strati pronti da incollare.</span></li>
+        <li style="--n:3"><span><b>Guarda bene la scala altimetrica e lo spessore degli strati</b> che usa la guida. Se la guida prevede strati da 1 cm e tu usi un cartone da 2 mm, uno strato non basta, e la scala altimetrica della guida non sarà quella del plastico che costruisci davvero.</span></li>
+        <li style="--n:4"><span><b>Devi cambiare la scala altimetrica?</b> Nella guida c'è la parte che spiega come si calcola: seguila e rifai i conti con il tuo spessore.</span></li>
+      </ol>
+      <button class="btn wide" id="tofiles">Ho capito, vai ai file ${IC.arrow}</button></div>`;
+    setTimeout(()=>$('tofiles') && $('tofiles').focus({preventScroll:true}), 60);
+    return;
+  }
   const g = p.files.map((f,i)=>({f,i})).filter(x=>x.f.kind==='guida'), s = p.files.map((f,i)=>({f,i})).filter(x=>x.f.kind!=='guida');
   const row = ({f,i}, n, main) => `<div class="doc ${main?'main':''}" style="--n:${n}">
       <span class="ic">${main?IC.book:IC.layers}</span><span class="t">${esc(main?'La guida passo passo':f.label.replace(/^Sagome\s*/,'').replace(/^./,c=>c.toUpperCase()))}</span>
@@ -355,7 +386,7 @@ function fillSheet(){
         <button class="act" data-a="pr" data-i="${i}">${IC.pr}Stampa<i class="bar"></i></button>
       </div></div>`;
   body.innerHTML = `<div class="pane">
-    <div class="label">La guida</div>${g.map((x,n)=>row(x,n,true)).join('')}
+    <div class="label row"><span>La guida</span><button class="howlink" id="howlink">${IC.info}Come si usa</button></div>${g.map((x,n)=>row(x,n,true)).join('')}
     <div class="label">${s.length>1?'Le sagome · scegli il formato':'Le sagome'}</div>${s.map((x,n)=>row(x,n+1,false)).join('')}
     <div class="hint">${IC.info}<span>Le sagome vanno stampate a <b>grandezza reale</b>: nella finestra di stampa scegli «Dimensioni effettive» o «100%», poi misura col righello la barra da 5 cm sulla prima pagina.</span></div>
     <button class="forget" id="forget">Chiudi con la password su questo dispositivo</button></div>`;
@@ -369,7 +400,7 @@ async function onUnlock(e){
   const key = await tryPassword(p, inp.value);
   go.disabled = false; go.textContent = 'Apri';
   if(!key){ msg.textContent = 'Password sbagliata. Controlla di averla scritta bene.'; const f = inp.closest('.field'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake'); inp.select(); return; }
-  await remember(p, key); fillSheet(); toast('Aperta. Adesso puoi sfogliare, scaricare e stampare.');
+  await remember(p, key); fillSheet('how');
 }
 
 /* ---------- scarica e stampa ---------- */
@@ -469,6 +500,8 @@ document.addEventListener('click', e => {
   const a = e.target.closest('.act');
   if(a && cur){ const f = cur.files[+a.dataset.i]; if(a.dataset.a==='view') openViewer(cur, f); else if(a.dataset.a==='dl') download(cur, f, a); else printPdf(cur, f, a); return; }
   if(e.target.closest('#eye')){ const i = $('pw'), show = i.type==='password'; i.type = show?'text':'password'; $('eye').innerHTML = show?IC.eyeoff:IC.eye; $('eye').setAttribute('aria-label', show?'Nascondi la password':'Mostra la password'); i.focus(); return; }
+  if(e.target.closest('#tofiles') && cur){ fillSheet(); return; }
+  if(e.target.closest('#howlink') && cur){ fillSheet('how'); return; }
   if(e.target.closest('#forget') && cur){ delete keys[cur.key]; store.del('ums_plastico_'+cur.key); fillSheet(); setTimeout(()=>$('pw')&&$('pw').focus(), 50); toast('Chiusa. Per riaprirla serve di nuovo la password.'); }
 });
 document.addEventListener('submit', e => { if(e.target.id==='pwf') onUnlock(e); });
