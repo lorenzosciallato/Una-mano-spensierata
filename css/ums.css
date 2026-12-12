@@ -3632,11 +3632,12 @@ header #custom-lang-selector{ pointer-events: auto; }
    ==================================================================== */
 
 /* i caratteri pensati per chi fatica a leggere: file nostri, niente Google */
-@font-face{ font-family:'Lexend'; font-style:normal; font-display:swap; font-weight:100 900; src:url(../fonts/lexend-latin-wght-normal.woff2) format('woff2-variations'), url(../fonts/lexend-latin-wght-normal.woff2) format('woff2'); }
 @font-face{ font-family:'Atkinson Hyperlegible'; font-style:normal; font-display:swap; font-weight:400; src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2'); }
 @font-face{ font-family:'Atkinson Hyperlegible'; font-style:normal; font-display:swap; font-weight:700; src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2'); }
 @font-face{ font-family:'OpenDyslexic'; font-style:normal; font-display:swap; font-weight:400; src:url(../fonts/opendyslexic-latin-400-normal.woff2) format('woff2'); }
 @font-face{ font-family:'OpenDyslexic'; font-style:normal; font-display:swap; font-weight:700; src:url(../fonts/opendyslexic-latin-700-normal.woff2) format('woff2'); }
+@font-face{ font-family:'Comic Neue'; font-style:normal; font-display:swap; font-weight:400; src:url(../fonts/comic-neue-latin-400-normal.woff2) format('woff2'); }
+@font-face{ font-family:'Comic Neue'; font-style:normal; font-display:swap; font-weight:700; src:url(../fonts/comic-neue-latin-700-normal.woff2) format('woff2'); }
 
 :root{ --font-facile: var(--font-body); }
 
@@ -3921,6 +3922,13 @@ body.rd-letters .flashcard-front .ums-lt-q{ color: #FF9FCF !important; }
     background: rgba(255,255,255,.92); color: var(--navy); cursor: pointer; display: grid; place-items: center;
 }
 #ums-tut .tut-x svg{ width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.4; fill: none; }
+/* il «?» lampeggia quando il tutorial ci vola dentro: lì si riapre */
+.ums-q-pulsa{ animation: umsQPulsa 2.6s ease; }
+@keyframes umsQPulsa{
+    0%, 100%{ box-shadow: 0 0 0 0 rgba(200,169,110,0); }
+    15%, 45%, 75%{ box-shadow: 0 0 0 7px rgba(200,169,110,.55); background: var(--gold); color: var(--night); }
+    30%, 60%, 90%{ box-shadow: 0 0 0 2px rgba(200,169,110,.2); }
+}
 /* l'anteprima animata del tutorial di lettura */
 .tut-pagina{
     position: relative; width: 100%; max-width: 340px; padding: 38px 24px 24px; border-radius: 18px; background: #fff;

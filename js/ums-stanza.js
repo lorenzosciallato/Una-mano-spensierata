@@ -629,7 +629,7 @@
       else passi.push(['Scrivi mentre ' + (isVideo ? 'guardi.' : 'ascolti.'), 'La lavagna è il tuo quaderno.']);
       passi.push(
         ['Si salva da solo.', 'Su questo dispositivo.']);
-      if (window.umsTutorial) window.umsTutorial({ k: tipo === 'video' ? 'Video sintesi' : 'Il podcast', titolo: 'La tua stanza di studio', arte: arte(), passi: passi, fine: function () { ls.set('ums_stanza_tutorial', 1); } });
+      if (window.umsTutorial) window.umsTutorial({ k: tipo === 'video' ? 'Video sintesi' : 'Il podcast', titolo: 'La tua stanza di studio', arte: arte(), passi: passi, dove: function () { return $('[data-a="aiuto"]', st); }, fine: function () { ls.set('ums_stanza_tutorial', 1); } });
     }
     // la prima volta che la stanza si vede davvero, il tutorial parte da solo
     if (!ls.get('ums_stanza_tutorial') && window.IntersectionObserver) {
@@ -654,6 +654,166 @@
 
     function salva() { ls.set(K, stato); }
     salva();
+    applica(false);
+  }
+
+  /* =================================================================
+     IL RIASSUNTO NELLA STESSA STANZA
+     Testo del riassunto a sinistra, lavagna a destra (al posto del
+     vecchio blocco appunti). La lavagna è la stessa di sempre: le frasi
+     sottolineate ci arrivano con la freccia per l'appunto, sotto si
+     scrive liberamente. Salvataggi, sincronizzazione e stampa restano
+     quelli del sito: qui cambiano solo il posto e l'aspetto.
+     I due riquadri si scambiano, si allargano e si nascondono.
+  ================================================================= */
+  (function aspettaRiassunto(n) {
+    var griglia = document.getElementById('riass-grid'), cont = document.getElementById('dyn-riassuntone-container');
+    var wb = document.getElementById('smart-whiteboard'), note = document.getElementById('riassuntone-notes-widget');
+    if (griglia && cont && wb && note && cont.parentElement && cont.parentElement.parentElement === griglia) { stile(); montaRiassunto(griglia, cont, wb, note); return; }
+    if (n < 150) setTimeout(function () { aspettaRiassunto(n + 1); }, 200);
+  })(0);
+
+  function montaRiassunto(griglia, cont, wb, noteBox) {
+    if (document.querySelector('.ust[data-tipo="riassunto"]')) return;
+    var KL = 'ums_stanza_disposizione2::riassunto';
+    var NOMI = { testo: 'Riassunto', board: 'Lavagna' };
+    var colonna = cont.parentElement, suggerimento = griglia.querySelector('.wb-hint');
+    var area = noteBox.querySelector('.notes-area');
+
+    var st = document.createElement('div');
+    st.className = 'ust'; st.dataset.tipo = 'riassunto';
+    st.innerHTML =
+      '<div class="ust-barra"><div class="ust-occhi" role="group" aria-label="Mostra o nascondi i riquadri"></div>' +
+        '<div class="ust-azioni"><button type="button" class="ust-pill ust-pill-vuota" data-a="ordine">Rimetti in ordine</button><button type="button" class="ust-aiuto" data-a="aiuto" aria-label="Come funziona">?</button></div></div>' +
+      '<div class="ust-banco">' +
+        '<section class="ust-p" data-p="testo" aria-label="Riassunto"><div class="ust-h">' + PRESA + '<b>Riassunto</b><span class="ust-sub">Seleziona una frase per sottolinearla</span></div><div class="ust-b ust-testo"></div></section>' +
+        '<section class="ust-p" data-p="board" aria-label="Lavagna"><div class="ust-h">' + PRESA + '<b>Lavagna</b><span class="ust-sub" data-conta></span><button type="button" class="ust-hbtn" data-a="copia">Copia</button><button type="button" class="ust-hbtn ust-hbtn-oro" data-a="stampa">Stampa / PDF</button></div><div class="ust-b ust-lav"></div></section>' +
+        '<div class="ust-maniglia ust-mv" data-m="col" role="separator" aria-orientation="vertical" aria-label="Allarga o stringi le colonne" tabindex="0"><i></i></div>' +
+        '<div class="ust-maniglia ust-mh" data-m="row" hidden><i></i></div>' +
+      '</div>';
+    griglia.parentNode.insertBefore(st, griglia);
+    var banco = $('.ust-banco', st), corpoT = $('.ust-testo', st), lav = $('.ust-lav', st);
+
+    // sposto i pezzi veri: niente copie, così tutto quello che già funziona continua a funzionare
+    corpoT.appendChild(colonna);
+    if (suggerimento) lav.appendChild(suggerimento);
+    lav.appendChild(wb);
+    if (area) {
+      area.classList.add('ust-liberi');
+      area.placeholder = 'Scrivi qui liberamente, come su un quaderno. Sottolinea una frase del riassunto e arriva qui sopra, con una freccia per il tuo appunto.';
+      lav.appendChild(area);
+      var cresci = function () { area.style.height = 'auto'; area.style.height = Math.max(160, area.scrollHeight) + 'px'; };
+      area.addEventListener('input', cresci); setTimeout(cresci, 400);
+    }
+    griglia.style.display = 'none'; griglia.setAttribute('aria-hidden', 'true');
+    // la vecchia finestra «Studia con la lavagna» non serve più: questa è la stessa cosa, sempre aperta
+    (function nascondiStudia(k) { var b = document.getElementById('ums-studio-btn'); if (b) b.style.display = 'none'; else if (k < 60) setTimeout(function () { nascondiStudia(k + 1); }, 300); })(0);
+
+    function conta() {
+      var n = $$('#wb-body .wb-row').length;
+      $('[data-conta]', st).textContent = n ? n + (n === 1 ? ' sottolineatura' : ' sottolineature') : 'Scrivi o sottolinea';
+    }
+    conta();
+    if (window.MutationObserver) new MutationObserver(conta).observe(document.getElementById('wb-body'), { childList: true });
+
+    st.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-a]'); if (!b) return;
+      var a = b.dataset.a;
+      if (a === 'stampa') { try { if (typeof wbExportPDF === 'function') wbExportPDF(); } catch (x) {} }   // eslint-disable-line no-undef
+      if (a === 'copia') {
+        var t = $$('#wb-body .wb-row').map(function (r) { var q = ($('.wb-hl-text', r) || {}).textContent || '', n = (($('.wb-note-input', r) || {}).value || '').trim(); return '“' + q + '”' + (n ? '\n→ ' + n : ''); });
+        if (area && area.value.trim()) t.push(area.value.trim());
+        try { navigator.clipboard.writeText(t.join('\n\n')).then(function () { b.textContent = 'Copiato'; setTimeout(function () { b.textContent = 'Copia'; }, 1600); }, function () {}); } catch (x) {}
+      }
+      if (a === 'ordine') { D = { order: ['testo', 'board'], off: [], cf: .62 }; salvaD(); applica(true); }
+      if (a === 'aiuto') tutorial();
+    });
+
+    /* ---------- disposizione: scambia, allarga, nascondi ---------- */
+    var D = ls.get(KL);
+    if (!D || !Array.isArray(D.order) || D.order.length !== 2) D = { order: ['testo', 'board'], off: [], cf: .62 };
+    function salvaD() { ls.set(KL, D); }
+    function applica(anima) {
+      var vis = D.order.filter(function (id) { return D.off.indexOf(id) < 0; });
+      var prima = {}; if (anima) $$('.ust-p', banco).forEach(function (p) { prima[p.dataset.p] = p.getBoundingClientRect(); });
+      banco.dataset.posti = vis.length;
+      banco.style.setProperty('--cf', D.cf + 'fr'); banco.style.setProperty('--cf2', (1 - D.cf) + 'fr');
+      $$('.ust-p', banco).forEach(function (p) { var on = vis.indexOf(p.dataset.p) >= 0; p.classList.toggle('spento', !on); p.style.gridArea = on ? ['a', 'b'][vis.indexOf(p.dataset.p)] : ''; });
+      $('.ust-occhi', st).innerHTML = D.order.map(function (id) { var off = D.off.indexOf(id) >= 0; return '<button type="button" data-occhio="' + id + '" aria-pressed="' + !off + '" class="' + (off ? 'spento' : '') + '">' + (off ? IC.occhio0 : IC.occhio) + '<span>' + NOMI[id] + '</span></button>'; }).join('');
+      if (anima && !RIDUCI) $$('.ust-p', banco).forEach(function (p) {
+        var a = prima[p.dataset.p]; if (!a || !a.width || p.classList.contains('spento') || !p.animate) return;
+        var b = p.getBoundingClientRect(); if (!b.width) return;
+        p.style.transformOrigin = 'top left';
+        p.animate([{ transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + (a.width / b.width) + ',' + (a.height / b.height) + ')' }, { transform: 'none' }], { duration: 440, easing: 'cubic-bezier(.2,.7,.2,1)' });
+      });
+      setTimeout(maniglia, anima ? 480 : 40);
+    }
+    function maniglia() {
+      var mv = $('.ust-mv', banco), vis = D.order.filter(function (id) { return D.off.indexOf(id) < 0; });
+      mv.hidden = stretto() || vis.length < 2; if (mv.hidden) return;
+      var B = banco.getBoundingClientRect(), A = $('.ust-p[data-p="' + vis[0] + '"]', banco).getBoundingClientRect(), C = $('.ust-p[data-p="' + vis[1] + '"]', banco).getBoundingClientRect();
+      mv.style.left = ((A.right + C.left) / 2 - B.left) + 'px'; mv.style.top = (A.top - B.top) + 'px'; mv.style.height = A.height + 'px';
+    }
+    if (window.ResizeObserver) new ResizeObserver(maniglia).observe(banco);
+    addEventListener('resize', maniglia);
+    var mv = $('.ust-mv', banco);
+    mv.addEventListener('pointerdown', function (e) {
+      e.preventDefault(); mv.setPointerCapture(e.pointerId); mv.classList.add('presa'); banco.classList.add('ridimensiona', 'r-col');
+      function sposta(ev) { var B = banco.getBoundingClientRect(); D.cf = Math.max(.3, Math.min(.78, (ev.clientX - B.left) / B.width)); banco.style.setProperty('--cf', D.cf + 'fr'); banco.style.setProperty('--cf2', (1 - D.cf) + 'fr'); maniglia(); }
+      function molla() { mv.removeEventListener('pointermove', sposta); mv.classList.remove('presa'); banco.classList.remove('ridimensiona', 'r-col'); salvaD(); }
+      mv.addEventListener('pointermove', sposta); mv.addEventListener('pointerup', molla, { once: true }); mv.addEventListener('pointercancel', molla, { once: true });
+    });
+    mv.addEventListener('dblclick', function () { D.cf = .62; salvaD(); applica(true); });
+    mv.addEventListener('keydown', function (e) { var d = { ArrowLeft: -.03, ArrowRight: .03 }[e.key]; if (!d) return; e.preventDefault(); D.cf = Math.max(.3, Math.min(.78, D.cf + d)); salvaD(); applica(false); });
+    $('.ust-occhi', st).addEventListener('click', function (e) {
+      var b = e.target.closest('[data-occhio]'); if (!b) return;
+      var id = b.dataset.occhio, i = D.off.indexOf(id);
+      if (i >= 0) D.off.splice(i, 1); else { if (D.off.length >= 1) return; D.off.push(id); }
+      salvaD(); applica(true);
+    });
+    banco.addEventListener('pointerdown', function (e) {
+      if (stretto()) return;
+      var h = e.target.closest('.ust-h'); if (!h || e.target.closest('button')) return;
+      var p = h.closest('.ust-p'), fant = document.createElement('div'), dest = null;
+      fant.className = 'ust-fantasma'; fant.textContent = NOMI[p.dataset.p]; document.body.appendChild(fant);
+      p.classList.add('preso'); banco.classList.add('trascina');
+      function m(ev) { fant.style.left = ev.clientX + 'px'; fant.style.top = ev.clientY + 'px'; fant.style.opacity = 1; var u = document.elementFromPoint(ev.clientX, ev.clientY), d = u && u.closest('.ust-p:not(.spento)'); if (dest && dest !== d) dest.classList.remove('meta'); dest = d && d !== p && banco.contains(d) ? d : null; if (dest) dest.classList.add('meta'); }
+      function su() { removeEventListener('pointermove', m); banco.classList.remove('trascina'); p.classList.remove('preso'); fant.remove(); if (dest) { dest.classList.remove('meta'); D.order.reverse(); salvaD(); applica(true); } }
+      addEventListener('pointermove', m); addEventListener('pointerup', su, { once: true }); e.preventDefault();
+    });
+    // una nuova sottolineatura: la lavagna si riaccende (se era spenta) e il cursore va sull'appunto accanto alla freccia
+    var pronti = false; setTimeout(function () { pronti = true; }, 3000);   // non durante il ripristino all'apertura
+    if (window.MutationObserver) new MutationObserver(function (ms) {
+      var nuova = null; ms.forEach(function (x) { Array.prototype.forEach.call(x.addedNodes, function (n) { if (n.classList && n.classList.contains('wb-row')) nuova = n; }); });
+      if (!nuova || !pronti) return;
+      if (D.off.indexOf('board') >= 0) { D.off = []; salvaD(); applica(true); }
+      setTimeout(function () {
+        var inp = $('.wb-note-input', nuova); if (!inp) return;
+        try { inp.focus({ preventScroll: true }); } catch (x) {}
+        var lr = lav.getBoundingClientRect(), nr = nuova.getBoundingClientRect();
+        if (nr.bottom > lr.bottom || nr.top < lr.top) lav.scrollTo({ top: lav.scrollTop + nr.top - lr.top - 20, behavior: RIDUCI ? 'auto' : 'smooth' });
+        nuova.classList.add('entra');
+      }, 80);
+    }).observe(document.getElementById('wb-body'), { childList: true });
+
+    function tutorial() {
+      var passi = [];
+      if (!stretto()) passi.push(['Allarga o stringi.', 'Trascina la maniglia dorata; doppio clic per tornare com’era.'], ['Scambia.', 'Trascina un riquadro dalla sua barra sopra l’altro.'], ['Mostra o nascondi.', 'Con gli occhi in alto.']);
+      passi.push(['Sottolinea.', 'Seleziona una frase del riassunto e premi «Sottolinea»: finisce nella lavagna.'], ['Scrivi.', 'Accanto alla freccia l’appunto della frase, sotto quello che vuoi.'], ['Stampa.', 'La lavagna diventa un foglio di ripasso.']);
+      var arte = '<svg viewBox="0 0 320 240" role="img" aria-label="Riassunto e lavagna affiancati"><g><rect x="8" y="8" rx="12" height="224" fill="#F7F4EF" stroke="#E8E4DC"><animate attributeName="width" dur="6s" repeatCount="indefinite" values="180;120;220;180" keyTimes="0;.33;.66;1"/></rect><rect x="8" y="8" rx="7" height="14" fill="#1A2F4F"><animate attributeName="width" dur="6s" repeatCount="indefinite" values="180;120;220;180" keyTimes="0;.33;.66;1"/></rect></g>' +
+        '<g><rect y="8" rx="12" height="224" fill="#F7F4EF" stroke="#E8E4DC"><animate attributeName="x" dur="6s" repeatCount="indefinite" values="196;136;236;196" keyTimes="0;.33;.66;1"/><animate attributeName="width" dur="6s" repeatCount="indefinite" values="116;176;76;116" keyTimes="0;.33;.66;1"/></rect><rect y="8" rx="7" height="14" fill="#C8A96E"><animate attributeName="x" dur="6s" repeatCount="indefinite" values="196;136;236;196" keyTimes="0;.33;.66;1"/><animate attributeName="width" dur="6s" repeatCount="indefinite" values="116;176;76;116" keyTimes="0;.33;.66;1"/></rect></g>' +
+        '<rect y="90" width="4" height="60" rx="2" fill="#E8D5AA"><animate attributeName="x" dur="6s" repeatCount="indefinite" values="190;130;230;190" keyTimes="0;.33;.66;1"/></rect></svg>';
+      if (window.umsTutorial) window.umsTutorial({ k: 'Il Riassuntone', titolo: 'Riassunto e lavagna, fianco a fianco', arte: arte, passi: passi, dove: function () { return $('[data-a="aiuto"]', st); }, fine: function () { ls.set('ums_stanza_tutorial_riass', 1); } });
+    }
+    if (!ls.get('ums_stanza_tutorial_riass') && window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (en) { if (en.some(function (x) { return x.isIntersecting && x.intersectionRatio > .35; }) && !document.getElementById('ums-tut')) { io.disconnect(); setTimeout(tutorial, 500); } }, { threshold: [.35] });
+      io.observe(banco);
+    }
+    var sezione = st.closest('.accordion-content');
+    if (sezione && window.MutationObserver) {
+      var aperta = sezione.classList.contains('active');
+      new MutationObserver(function () { var ora = sezione.classList.contains('active'); if (ora && !aperta && !stretto()) setTimeout(function () { st.scrollIntoView({ behavior: RIDUCI ? 'auto' : 'smooth', block: 'start' }); }, 420); aperta = ora; }).observe(sezione, { attributes: true, attributeFilter: ['class'] });
+    }
     applica(false);
   }
 
@@ -686,6 +846,7 @@
       '.ust-h{flex:none;display:flex;align-items:center;gap:10px;height:46px;padding:0 10px 0 14px;color:#fff;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}',
       '.ust-p[data-p="media"] .ust-h{background:var(--navy)}',
       '.ust-p[data-p="tr"] .ust-h{background:var(--navy-lt)}',
+      '.ust-p[data-p="testo"] .ust-h{background:var(--navy-lt)}',
       '.ust-p[data-p="board"] .ust-h{background:var(--gold);color:var(--night)}',
       '.ust-h b{font:700 1rem var(--font-display);white-space:nowrap}',
       '.ust-sub{flex:1;min-width:0;font-size:.74rem;font-weight:600;opacity:.78;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
@@ -785,6 +946,39 @@
       '.zn-x{flex:none;width:22px;height:22px;margin-top:2px;border:0;border-radius:50%;background:transparent;color:var(--sub);cursor:pointer;display:grid;place-items:center}',
       '.zn-x svg{width:12px;height:12px;stroke:currentColor;stroke-width:2.4;fill:none}.zn-x:hover{background:rgba(26,47,79,.1)}',
       '.zn-a{display:inline-block;margin:0 6px 0 10px;color:var(--gold-dk);font-weight:800}',
+      /* riassunto nella stanza */
+      '.ust-testo{display:flex;flex-direction:column;overflow:hidden;padding:0}',
+      '.ust-testo > div{flex:1;min-height:0;display:flex;flex-direction:column;padding:16px 24px 0}',
+      '.ust-testo #ums-slide-toggle-box{flex:none}',
+      '.ust-testo #dyn-riassuntone-container{flex:1;min-height:0;max-height:none!important;max-width:none;overflow:auto!important;padding:0 14px 40px 0;border-bottom:0!important}',
+      '.ust-testo #dyn-riassuntone-container > *{max-width:68ch}',
+      '.ust-lav{display:flex;flex-direction:column;background-color:#FFFDF8}',
+      '.ust-lav .wb-hint{flex:none;margin:0!important;padding:8px 16px!important;border:0!important;border-bottom:1px solid var(--dust)!important;border-radius:0!important;background:#fff!important;text-align:left!important;box-shadow:none!important}',
+      '.ust-lav .wb-hint > span{display:none!important}',
+      '.ust-lav .hl-palette-row{margin:0!important;display:flex;align-items:center;gap:10px;flex-wrap:wrap}',
+      '.ust-lav .hl-palette-micro{font-size:.68rem;color:var(--sub);letter-spacing:.06em}','.ust-lav .hl-palette-row{justify-content:flex-start!important}','.ust-lav .hl-palette-swatches{display:flex;gap:8px}',
+      '.ust-lav #smart-whiteboard{flex:none;height:auto!important;max-height:none!important;margin:0!important;border:0!important;box-shadow:none!important;background:transparent!important;border-radius:0!important;padding:0!important;display:block!important;position:static!important}',
+      '.ust-lav .wb-header,.ust-lav .wb-footer,.ust-lav .wb-scroll-btns{display:none!important}',
+      '.ust-lav .wb-body-wrap{border:0!important;position:static!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:0!important;background:transparent!important}',
+      '.ust-lav .wb-body{border:0!important;position:static!important;inset:auto!important;max-height:none!important;height:auto!important;overflow:visible!important;padding:12px 18px 0!important;background:transparent!important}',
+      '.ust-lav .wb-vuota{display:none!important}',
+      '.ust-lav .wb-row{display:flex!important;flex-wrap:wrap;align-items:flex-start;gap:6px 8px;margin:4px 0 10px!important;padding:0!important;border:0!important;background:transparent!important;position:relative}',
+      '.ust-lav .wb-hl-swatch{display:none!important}',
+      '.ust-lav .wb-hl-text{flex:0 1 auto;max-width:100%;padding:5px 12px!important;border-radius:10px!important;font-weight:600;color:var(--ink)!important;line-height:1.5!important;font-size:.95rem!important;margin:0!important;box-shadow:inset 4px 0 0 rgba(0,0,0,.12)}',
+      '.ust-lav .wb-note-container{flex:1 1 220px;display:flex!important;align-items:flex-start;gap:8px;margin:0!important;padding:0!important}',
+      '.ust-lav .wb-note-arrow{color:var(--gold-dk)!important;font-weight:800;font-size:1.05rem;line-height:1.7}',
+      '.ust-lav .wb-note-input{flex:1;border:0!important;background:transparent!important;font:inherit;font-size:.98rem!important;line-height:1.7!important;color:var(--ink)!important;padding:2px 0!important;min-height:0;resize:none;outline:none;box-shadow:none!important}',
+      '.ust-lav .wb-del-btn{position:static!important;flex:none;order:5;margin-left:auto;width:22px;height:22px;border-radius:50%;border:0;background:transparent;color:var(--sub);cursor:pointer;line-height:1;font-size:1.1rem;padding:0}',
+      '.ust-lav textarea.ust-liberi{flex:1 0 auto;display:block;width:100%;min-height:160px;margin:0;border:0;outline:none;resize:none;padding:8px 18px 30px;font:inherit;font-size:1rem;line-height:1.8;color:var(--ink);background-color:transparent;background-image:linear-gradient(transparent calc(1.8em - 1px),var(--dust) 1px);background-size:100% 1.8em;background-position:0 8px;background-attachment:local;box-shadow:none;border-radius:0}',
+      '.ust-lav textarea.ust-liberi::placeholder{color:var(--sub)}',
+      '.ust-lav .wb-row.entra .wb-hl-text{animation:znEntra .5s cubic-bezier(.16,1,.3,1)}',
+      '@media (min-width:901px){body:has(.ust[data-tipo="riassunto"]) #ums-wb-chip{display:none!important}}',
+      '.night-mode .ust-lav{background-color:#181B22}',
+      '.night-mode .ust-lav .wb-hint{background:#1C1F27;border-color:#2C3140}',
+      '.night-mode .ust-lav .wb-note-input,.night-mode .ust-lav textarea.ust-liberi{color:#E8E4DC!important}',
+      '.night-mode .ust-lav textarea.ust-liberi{background-image:linear-gradient(transparent calc(1.8em - 1px),#2C3140 1px)}',
+      '.night-mode .ust-testo{background:#1C1F27}',
+      '@media (max-width:900px){.ust-testo > div{padding:14px 14px 0}.ust-testo #dyn-riassuntone-container{max-height:none!important;overflow:visible!important}.ust-p[data-p="testo"] .ust-b{height:auto;flex:none;overflow:visible}.ust-p[data-p="board"] .ust-b{height:auto;min-height:46vh}}',
       /* notte */
       '.night-mode .ust-p{background:#1C1F27;border-color:#2C3140}',
       '.night-mode .ust-tr{background:#1C1F27;color:#C9C9D2}',
