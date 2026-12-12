@@ -823,6 +823,14 @@
       clearTimeout(attesaR); attesaR = setTimeout(function () { allinea(nuove); }, nuove.length && pronti ? 30 : 500);
     }).observe(wbBody, { childList: true });
     allinea();
+    // «Un paragrafo alla volta»: quando cambia paragrafo, il riquadro riparte dall'inizio del paragrafo
+    if (window.MutationObserver) {
+      var giroP = 0;
+      new MutationObserver(function () {
+        if (!document.body.classList.contains('ums-para-on')) return;
+        clearTimeout(giroP); giroP = setTimeout(function () { cont.scrollTop = 0; }, 30);
+      }).observe(cont, { attributes: true, attributeFilter: ['class'], subtree: true });
+    }
     // nella lavagna si scrive: il pulsante «Sottolinea» lì non serve
     document.addEventListener('selectionchange', function () {
       var sel = getSelection(); if (!sel || !sel.rangeCount) return;
@@ -1061,6 +1069,7 @@
       '.ust-testo #ums-slide-toggle-box{flex:none}',
       '.ust-testo #dyn-riassuntone-container{flex:1;min-height:0;max-height:none!important;max-width:none;overflow:auto!important;padding:0 14px 40px 0;border-bottom:0!important}',
       '.ust-testo #dyn-riassuntone-container > *{max-width:68ch}',
+      'body.ums-para-on .ust-testo #dyn-riassuntone-container{overflow:auto!important;max-height:none!important}',
       '.ust-lav{display:flex;flex-direction:column;background-color:#FFFDF8}',
       '.ust-lav .wb-hint{flex:none;margin:0!important;padding:8px 16px!important;border:0!important;border-bottom:1px solid var(--dust)!important;border-radius:0!important;background:#fff!important;text-align:left!important;box-shadow:none!important}',
       '.ust-lav .wb-hint > span{display:none!important}',
