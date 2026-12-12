@@ -839,9 +839,9 @@
     ================================================================ -->
     <!-- Tutto il JavaScript del progetto vive in js/ums.js (vedi README).
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
-    <script src="js/ums.js?v=20261212s"></script>
+    <script src="js/ums.js?v=20261212x"></script>
     <script src="js/ums-esercizi.js" defer></script>
-    <script src="js/ums-stanza.js?v=20261212v" defer></script>
+    <script src="js/ums-stanza.js?v=20261212x" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- ================================================================
@@ -1698,10 +1698,11 @@
         // diagramma spinto al foglio dopo).
         var testaHTML = (modo==='mappa') ? '' :
           '<div class="pdf-head">'+
+            '<div class="pdf-brand"><div class="wm">Una Mano <em>Spensierata</em></div></div>'+
             '<h1>'+titolo+'</h1></div>';
 
         var html =
-          '<html><head><title>'+titolo+'</title>'+
+          '<html><head><title>'+titolo+' \u2014 Una Mano Spensierata</title>'+
           '<link rel="preconnect" href="https://fonts.googleapis.com">'+
           '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'+
           '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">'+
@@ -2920,7 +2921,7 @@
   }
   function testaLezione(m){
     return '<div class="lez-head"><div class="pdf-brand"><div class="wm">Una Mano <em>Spensierata</em></div>'+
-      '<div class="dom">unamanospensierata.com</div></div>'+
+      '</div>'+
       '<div class="et">'+esc(nomeMateria())+' \u00b7 Lezione '+m.n+'</div>'+
       '<h1>'+esc(m.titolo)+'</h1></div>';
   }
@@ -2969,7 +2970,7 @@
       corpo=scelte.map(function(m){
         return '<section class="lez">'+testaLezione(m)+
           riassuntoneHTML(m.dati)+
-          '<p class="pie">unamanospensierata.com</p></section>';
+          '</section>';
       }).join('');
     } else if(modo==='slide'){
       corpo=scelte.map(function(m){
@@ -2979,14 +2980,14 @@
           ? urls.map(function(u){ return '<div class="sl"><img src="'+u+'" alt="Slide"></div>'; }).join('')
           : '<p class="vuoto">Questa lezione non ha slide.</p>';
         return '<section class="lez">'+testaLezione(m)+imgs+
-          '<p class="pie">unamanospensierata.com</p></section>';
+          '</section>';
       }).join('');
     } else {
       corpo=scelte.map(function(m){
         var svg=(window.__umsMappaGenDa && m.dati)?window.__umsMappaGenDa(m.dati):'';
         var dis = svg ? '<div class="mp">'+svg+'</div>' : '<p class="vuoto">Questa lezione non ha una mappa.</p>';
         return '<section class="lez">'+testaLezione(m)+dis+
-          '<p class="pie">unamanospensierata.com</p></section>';
+          '</section>';
       }).join('');
     }
     var css=testaComune()+

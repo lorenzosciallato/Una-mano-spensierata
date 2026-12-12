@@ -266,7 +266,7 @@
       var html = '<!doctype html><html lang="it"><head><meta charset="utf-8"><title>' + esc(titolo) + ' — Lavagna · Una Mano Spensierata</title>' +
         '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet"><style>' + css + '</style></head><body>' +
         '<div class="testa"><div class="wm">Una Mano <em>Spensierata</em></div><div class="k">' + cosa + ' · Lavagna</div></div><h1>' + esc(titolo) + '</h1><div class="sb"></div>' + corpo +
-        '<p class="pie">unamanospensierata.com</p><scr' + 'ipt>window.onload=function(){setTimeout(function(){window.print();},500);};</scr' + 'ipt></body></html>';
+        '<scr' + 'ipt>window.onload=function(){setTimeout(function(){window.print();},500);};</scr' + 'ipt></body></html>';
       var f = document.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.title = 'Stampa'; f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
       document.body.appendChild(f); var dd = f.contentWindow.document; dd.open(); dd.write(html); dd.close();
       setTimeout(function () { try { f.remove(); } catch (x) {} }, 20000);
