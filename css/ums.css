@@ -3868,6 +3868,18 @@ body.rd-bands.night-mode :is(#dyn-riassuntone-container p, .obj-list li, .modal-
     background-image: repeating-linear-gradient(transparent 0 1lh, rgba(255,255,255,.07) 1lh 2lh) !important;
     background-origin: content-box !important; background-clip: content-box !important;
 }
+/* flashcard: la fascia ogni due righe sta sopra il riquadro bianco e scorre insieme al testo
+   (prima il bianco spariva e il testo, scorrendo, finiva sopra il disegno) */
+html body.rd-bands .flashcard-back p:not(#_), html body.rd-bands .flashcard-front h2:not(#_){
+    background-color: transparent !important;
+    background-image: repeating-linear-gradient(transparent 0 1lh, rgba(26,47,79,.09) 1lh 2lh), linear-gradient(rgba(255,255,255,.97), rgba(255,255,255,.97)) !important;
+    background-origin: content-box, padding-box !important;
+    background-clip: content-box, padding-box !important;
+    background-attachment: local, scroll !important;
+}
+html body.rd-bands.night-mode .flashcard-back p:not(#_), html body.rd-bands.night-mode .flashcard-front h2:not(#_){
+    background-image: repeating-linear-gradient(transparent 0 1lh, rgba(26,47,79,.09) 1lh 2lh), linear-gradient(rgba(255,255,255,.97), rgba(255,255,255,.97)) !important;
+}
 
 /* b d p q in quattro colori: le lettere che più spesso si scambiano */
 body.rd-letters .ums-lt-b, .rd-bdpq .ums-lt-b{ color: #D35F12 !important; }
