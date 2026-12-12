@@ -5030,6 +5030,8 @@ if (!fileDaCaricare) {
             if (tag === 'FIGURE' || tag === 'IMG' || tag === 'SCRIPT' || tag === 'STYLE' || tag === 'BUTTON') continue;
             if (!el.textContent || !el.textContent.trim()) continue;
             if (el.querySelector && el.querySelector('img, figure') && !el.querySelector('p, li')) continue;
+            // il titolo del macroargomento non è una tappa a sé: compare una volta sola, sopra il primo paragrafo
+            if (tag === 'H3') continue;
             out.push(el);
         }
         return out;
@@ -5042,9 +5044,10 @@ if (!fileDaCaricare) {
         if (idx >= bl.length) idx = bl.length - 1;
         if (idx < 0) idx = 0;
         var cur = bl[idx];
-        // il titolo del macroargomento resta visibile sopra il paragrafo
-        var titolo = null;
-        for (var k = idx; k >= 0; k--) { if (bl[k].tagName === 'H3') { titolo = bl[k]; break; } }
+        // il titolo del macroargomento si vede una volta sola: sopra il PRIMO paragrafo che lo segue
+        var titolo = null, prima = cur.previousElementSibling;
+        while (prima && bl.indexOf(prima) < 0 && prima.tagName !== 'H3') prima = prima.previousElementSibling;
+        if (prima && prima.tagName === 'H3') titolo = prima;
         for (var i = 0; i < c.children.length; i++) {
             var el = c.children[i];
             var vis = (el === cur || el === titolo);
