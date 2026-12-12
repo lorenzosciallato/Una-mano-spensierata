@@ -839,7 +839,7 @@
     ================================================================ -->
     <!-- Tutto il JavaScript del progetto vive in js/ums.js (vedi README).
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
-    <script src="js/ums.js?v=20261212y"></script>
+    <script src="js/ums.js?v=20261212z"></script>
     <script src="js/ums-esercizi.js" defer></script>
     <script src="js/ums-stanza.js?v=20261212x" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
@@ -2117,7 +2117,20 @@
   #ums-cp-ov .cp-x{position:absolute;top:10px;right:12px;width:42px;height:42px;border:none;border-radius:50%;
     background:transparent;color:var(--navy,#1A2F4F);font-size:1.6rem;line-height:1;cursor:pointer}
   #ums-cp-ov .cp-x:hover{background:var(--ivory-dk,#EDE9E0)}
-  #ums-cp-ov .cp-corpo{overflow-y:auto;padding:6px 26px 4px;scrollbar-gutter:stable}
+  #ums-cp-ov .cp-corpo{outline:none;padding:6px 12px 4px 26px;min-height:0;flex:1 1 auto}
+  #ums-cp-ov .cp-corpo{overflow-y:scroll;scrollbar-gutter:stable}
+  @supports not selector(::-webkit-scrollbar){#ums-cp-ov .cp-corpo{scrollbar-width:auto;scrollbar-color:var(--gold) var(--ivory-dk)}}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar{width:16px;display:block}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-track{background:var(--ivory-dk);border-left:1px solid var(--dust)}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-thumb{background:var(--gold);border-radius:8px;border:3px solid var(--ivory-dk);min-height:44px}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-thumb:hover{background:var(--gold-dk)}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-button:single-button{display:block;height:18px;background-color:var(--ivory-dk);background-repeat:no-repeat;background-position:center;background-size:11px;border-left:1px solid var(--dust)}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-button:single-button:vertical:decrement{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 12%27%3E%3Cpath d=%27M2.5 8 6 4.2 9.5 8%27 fill=%27none%27 stroke=%27%231A2F4F%27 stroke-width=%271.8%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E")}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-button:single-button:vertical:increment{background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 12%27%3E%3Cpath d=%27M2.5 4 6 7.8 9.5 4%27 fill=%27none%27 stroke=%27%231A2F4F%27 stroke-width=%271.8%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E")}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-button:single-button:hover{background-color:var(--gold-lt)}
+  .night-mode #ums-cp-ov .cp-corpo::-webkit-scrollbar-track,.night-mode #ums-cp-ov .cp-corpo::-webkit-scrollbar-button:single-button{background-color:#252935;border-color:#2C3140}
+  .night-mode #ums-cp-ov .cp-corpo::-webkit-scrollbar-thumb{border-color:#252935}
+  #ums-cp-ov .cp-corpo::-webkit-scrollbar-button:vertical:start:increment,#ums-cp-ov .cp-corpo::-webkit-scrollbar-button:vertical:end:decrement{display:none}
   #ums-cp-ov .cornell-box{margin:0;background:none;border:none;padding:10px 0 0}
   #ums-cp-ov .cornell-box .cp-label{display:none}
   #ums-cp-ov .cornell-question{font-size:1.08rem}
@@ -2340,7 +2353,7 @@
       cpOv.setAttribute('role','dialog'); cpOv.setAttribute('aria-modal','true'); cpOv.setAttribute('aria-label','Check Point');
       cpOv.innerHTML='<div class="cp-carta" tabindex="-1"><div class="cp-testa"><b>Check Point</b><span></span></div>'+
         '<button type="button" class="cp-x" aria-label="Chiudi il Check Point e continua">&times;</button>'+
-        '<div class="cp-corpo"></div>'+
+        '<div class="cp-corpo" tabindex="-1"></div>'+
         '<div class="cp-piede"><button type="button" class="cp-indietro">&larr; Torna al testo</button>'+
         '<button type="button" class="cp-avanti">Continua &rarr;</button></div></div>';
       document.body.appendChild(cpOv);
@@ -2355,7 +2368,7 @@
     var giu=(elBar&&elBar.offsetHeight)||78; cpOv.style.setProperty('--ums-cp-giu', giu+'px');
     cpAperto=true; cpOv.classList.add('on'); document.body.classList.add('ums-cp-on');
     annuncia('Check Point. '+copia.textContent.trim());
-    try{ cpOv.querySelector('.cp-carta').focus({preventScroll:true}); }catch(e){}
+    try{ corpo.focus({preventScroll:true}); }catch(e){}
   }
   function chiudiCP(){
     if(!cpAperto) return;
