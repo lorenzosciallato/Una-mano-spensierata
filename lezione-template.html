@@ -57,7 +57,7 @@
     <!-- Tutto il CSS del progetto vive in css/ums.css (vedi README).
          DEVE stare DOPO la guardia anti-flash qui sopra: contiene le
          regole che "riaccendono" gli elementi con opacity:1. -->
-    <link rel="stylesheet" href="css/ums.css?v=20261212t">
+    <link rel="stylesheet" href="css/ums.css?v=20261212u">
 
     <!-- ================================================================
          NIGHT MODE — BLOCCO ADDITIVO (non modifica il CSS originale)
@@ -2043,8 +2043,10 @@
   /* ---- lettura: paragrafo corrente ingrandito e in evidenza, gli altri attenuati ---- */
   body.ums-read-on #dyn-riassuntone-container{ /* resa amichevole DSA/ipovedenti */
     text-align:left !important; letter-spacing:.012em; word-spacing:.06em;}
-  body.ums-read-on .ums-lb{transition:opacity .3s ease}
-  body.ums-read-on .ums-lb:not(.ums-lb-cur){opacity:.3}
+  body.ums-read-on .ums-lb{transition:opacity .35s ease, filter .35s ease}
+  /* mentre la voce legge, il resto del testo diventa una macchia grigia illeggibile: non distrae */
+  body.ums-read-on .ums-lb:not(.ums-lb-cur){opacity:.28;filter:blur(5px) grayscale(1);user-select:none}
+  body.ums-read-on .ums-lb:not(.ums-lb-cur) .highlighted-text{background:none!important}
   .ums-lb-cur{
     background:rgba(200,169,110,.18);
     box-shadow:-7px 0 0 0 var(--gold,#C8A96E);
