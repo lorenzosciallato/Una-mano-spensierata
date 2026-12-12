@@ -3837,7 +3837,7 @@ body:is(.rd-ls, .rd-ws, .rd-font) .content-card :is(p, li){ text-align: left !im
 body.rd-font .content-card :is(p, li) :is(em, i){ font-style: normal !important; font-weight: 700; }
 
 /* il colore della pagina (solo di giorno: di notte resta il buio) */
-body.rd-page:not(.night-mode) :is(.content-card .accordion-content, .modal-paper, .fc-mobile-content, #ums-studio-overlay .ums-studio-sx, .ust-tr, .ust-sheet){
+body.rd-page:not(.night-mode) :is(.content-card .accordion-content:not(:has(.ust)), .modal-paper, .fc-mobile-content, #ums-studio-overlay .ums-studio-sx, .ust-tr, .ust-testo){
     background-color: var(--rd-page) !important;
 }
 body.rd-page:not(.night-mode) :is(.quiz-option, .factor-card, .cornell-box){ background-color: color-mix(in srgb, var(--rd-page) 65%, #fff) !important; }
