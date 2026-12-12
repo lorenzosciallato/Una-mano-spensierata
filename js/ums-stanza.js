@@ -82,7 +82,7 @@
     if (!griglia || griglia.parentNode.querySelector('.ust[data-tipo="' + tipo + '"]')) return;
     var isVideo = media.tagName === 'VIDEO';
     var K = 'ums_stanza::' + file + '::' + tipo;
-    var KL = 'ums_stanza_disposizione::' + tipo;
+    var KL = 'ums_stanza_disposizione2::' + tipo;
     var stato = ls.get(K) || {};
     var NOMI = { media: isVideo ? 'Video' : 'Lettore', tr: 'Trascrizione', board: 'Lavagna' };
     var TITOLO = tipo === 'video' ? 'La video sintesi' : 'Il podcast della lezione';
@@ -469,7 +469,7 @@
 
     /* ---------- i riquadri: scambia, allarga, nascondi ---------- */
     var TUTTI = ['media', 'tr', 'board'];
-    var BASE = tipo === 'video' ? { order: ['media', 'tr', 'board'], off: [], cf: .6, rf: .52 } : { order: ['tr', 'media', 'board'], off: [], cf: .6, rf: .6 };
+    var BASE = tipo === 'video' ? { order: ['media', 'tr', 'board'], off: [], cf: .6, rf: .52 } : { order: ['tr', 'board', 'media'], off: [], cf: .6, rf: .76 };
     var D = (function () {
       var s = ls.get(KL);
       if (s && Array.isArray(s.order) && s.order.length === 3 && TUTTI.every(function (x) { return s.order.indexOf(x) >= 0; }))
@@ -479,8 +479,10 @@
     var AREE = { 3: ['a', 'b', 'c'], 2: ['a', 'b'], 1: ['a'] };
     function salvaD() { ls.set(KL, D); }
     function foto() { var f = {}; $$('.ust-p', banco).forEach(function (p) { if (!p.classList.contains('spento')) f[p.dataset.p] = p.getBoundingClientRect(); }); return f; }
+    // senza trascrizione il suo riquadro non esiste proprio: restano video (o lettore) e lavagna
+    function spenti() { return trascr ? D.off : D.off.concat(['tr']); }
     function applica(anima) {
-      var vis = D.order.filter(function (id) { return D.off.indexOf(id) < 0; }), prima = anima ? foto() : null;
+      var vis = D.order.filter(function (id) { return spenti().indexOf(id) < 0; }), prima = anima ? foto() : null;
       banco.dataset.posti = vis.length;
       banco.style.setProperty('--cf', D.cf + 'fr'); banco.style.setProperty('--cf2', (1 - D.cf) + 'fr');
       banco.style.setProperty('--rf', D.rf + 'fr'); banco.style.setProperty('--rf2', (1 - D.rf) + 'fr');
@@ -488,7 +490,7 @@
         var id = p.dataset.p, on = vis.indexOf(id) >= 0;
         p.classList.toggle('spento', !on); p.style.gridArea = on ? AREE[vis.length][vis.indexOf(id)] : '';
       });
-      $('.ust-occhi', st).innerHTML = D.order.map(function (id) {
+      $('.ust-occhi', st).innerHTML = D.order.filter(function (id) { return trascr || id !== 'tr'; }).map(function (id) {
         var off = D.off.indexOf(id) >= 0;
         return '<button type="button" data-occhio="' + id + '" aria-pressed="' + !off + '" class="' + (off ? 'spento' : '') + '">' + (off ? IC.occhio0 : IC.occhio) + '<span>' + NOMI[id] + '</span></button>';
       }).join('');
@@ -506,7 +508,7 @@
     // le maniglie si mettono sul confine fra i riquadri visibili
     function maniglie() {
       var mv = $('.ust-mv', banco), mh = $('.ust-mh', banco);
-      var vis = D.order.filter(function (id) { return D.off.indexOf(id) < 0; });
+      var vis = D.order.filter(function (id) { return spenti().indexOf(id) < 0; });
       mv.hidden = mh.hidden = true;
       if (stretto() || vis.length < 2) return;
       var B = banco.getBoundingClientRect();
@@ -548,7 +550,7 @@
       var b = e.target.closest('[data-occhio]'); if (!b) return;
       var id = b.dataset.occhio, i = D.off.indexOf(id);
       if (i >= 0) D.off.splice(i, 1);
-      else { if (3 - D.off.length <= 1) { avviso('Almeno un riquadro resta acceso.'); return; } D.off.push(id); }
+      else { if (D.order.filter(function (x) { return spenti().indexOf(x) < 0; }).length <= 1) { avviso('Almeno un riquadro resta acceso.'); return; } D.off.push(id); }
       salvaD(); applica(true);
     });
     // scambio: si prende un riquadro dalla sua barra e lo si lascia su un altro
@@ -618,13 +620,15 @@
     function tutorial() {
       var passi = [];
       if (!stretto()) passi.push(
-        ['Scambia i riquadri.', 'Prendi un riquadro dalla sua barra colorata e lascialo sopra un altro: si scambiano di posto.'],
-        ['Allarga o stringi.', 'Trascina le maniglie dorate fra un riquadro e l’altro. Con un doppio clic tornano come prima.'],
-        ['Mostra o nascondi.', 'Con gli occhi in alto spegni un riquadro: gli altri si allargano. «Rimetti in ordine» riporta tutto all’inizio.']);
+        ['Scambia.', 'Trascina un riquadro dalla sua barra sopra un altro.'],
+        ['Allarga o stringi.', 'Trascina le maniglie dorate; doppio clic per tornare com’era.'],
+        ['Mostra o nascondi.', 'Con gli occhi in alto; «Rimetti in ordine» riporta tutto all’inizio.']);
+      if (trascr) passi.push(
+        ['Sottolinea.', 'Seleziona nella trascrizione e premi «Sottolinea»: finisce nella lavagna.'],
+        ['Riparti da una parola.', 'Toccala e ' + (isVideo ? 'il video riparte' : 'la voce riparte') + ' da lì.']);
+      else passi.push(['Scrivi mentre ' + (isVideo ? 'guardi.' : 'ascolti.'), 'La lavagna è il tuo quaderno.']);
       passi.push(
-        ['Sottolinea.', 'Seleziona un pezzo della trascrizione e premi «Sottolinea»: arriva nella lavagna, con una freccia per scriverci accanto.'],
-        ['Riparti da una parola.', 'Tocca una parola della trascrizione e ' + (isVideo ? 'il video riparte' : 'la voce riparte') + ' da quel punto.'],
-        ['Si salva da solo.', 'Disposizione, sottolineature e appunti restano su questo dispositivo.']);
+        ['Si salva da solo.', 'Su questo dispositivo.']);
       if (window.umsTutorial) window.umsTutorial({ k: tipo === 'video' ? 'Video sintesi' : 'Il podcast', titolo: 'La tua stanza di studio', arte: arte(), passi: passi, fine: function () { ls.set('ums_stanza_tutorial', 1); } });
     }
     // la prima volta che la stanza si vede davvero, il tutorial parte da solo
@@ -635,6 +639,17 @@
         }
       }, { threshold: [.35] });
       io.observe(banco);
+    }
+
+    // quando si apre la sezione, la stanza si sistema sotto la barra in alto: tutta in vista, senza scorrere
+    var sezione = st.closest('.accordion-content');
+    if (sezione && window.MutationObserver) {
+      var aperta = sezione.classList.contains('active');
+      new MutationObserver(function () {
+        var ora = sezione.classList.contains('active');
+        if (ora && !aperta && !stretto()) setTimeout(function () { st.scrollIntoView({ behavior: RIDUCI ? 'auto' : 'smooth', block: 'start' }); }, 420);
+        aperta = ora;
+      }).observe(sezione, { attributes: true, attributeFilter: ['class'] });
     }
 
     function salva() { ls.set(K, stato); }
@@ -648,8 +663,8 @@
   function stile() {
     if (document.getElementById('ust-stile')) return;
     var css = [
-      '.ust{margin:0 0 6px;font-family:var(--font-body);color:var(--body);--ust-h:clamp(560px,80vh,880px)}',
-      '.ust[data-tipo="podcast"]{--ust-h:clamp(580px,84vh,920px)}',
+      '.ust{margin:0 0 6px;font-family:var(--font-body);color:var(--body);--ust-h:max(440px,calc(100vh - var(--topbar-h,62px) - 92px));scroll-margin-top:calc(var(--topbar-h,62px) + 14px)}',
+      '@supports (height:100dvh){.ust{--ust-h:max(440px,calc(100dvh - var(--topbar-h,62px) - 92px))}}',
       '.ust-barra{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px}',
       '.ust-occhi,.ust-azioni{display:flex;gap:6px;flex-wrap:wrap;align-items:center}',
       '.ust-occhi button{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 15px 0 11px;border-radius:999px;border:1px solid var(--navy);background:var(--navy);color:#fff;font:700 .8rem var(--font-body);cursor:pointer;transition:background .2s,color .2s,border-color .2s}',
@@ -733,6 +748,17 @@
       '.ust-c-grande{width:60px;height:60px;background:var(--gold);color:var(--night);box-shadow:0 10px 26px -8px rgba(200,169,110,.8);transition:transform .3s cubic-bezier(.34,1.56,.64,1)}',
       '.ust-c-grande:hover{background:var(--gold-lt);transform:scale(1.06)}.ust-c-grande svg{width:26px;height:26px}',
       '.ust-radio .ust-volr{width:56px}',
+      /* lettore basso e largo (in fondo alla stanza): tutto su una riga */
+      '.ust[data-tipo="podcast"] .ust-media{container-type:size}',
+      '@container (max-height:300px){',
+      '.ust-radio{flex-direction:row;align-items:center;gap:26px;padding:12px 26px}',
+      '.ust-occhiello,.ust-onde{display:none}',
+      '.ust-titolo{flex:0 1 280px;font-size:1.05rem;-webkit-line-clamp:2}',
+      '.ust-ac{flex:1;flex-direction:row;align-items:center;gap:22px}',
+      '.ust-ac-tempo{flex:1;order:2}.ust-ac-tasti{order:1;gap:6px;justify-content:flex-start}',
+      '.ust-c-grande{width:52px;height:52px}',
+      '}',
+      '@container (max-height:300px) and (max-width:720px){.ust-titolo{display:none}}',
       /* trascrizione */
       '.ust-tr{padding:10px 22px 60px;font-size:1.02rem;line-height:1.85;color:var(--body);background:#fff}',
       '.ust-tr p{margin:0 0 12px;padding:6px 10px;border-radius:10px;transition:background-color .4s,box-shadow .4s}',

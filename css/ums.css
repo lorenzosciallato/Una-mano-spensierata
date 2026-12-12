@@ -3931,8 +3931,19 @@ body.rd-letters .flashcard-front .ums-lt-q{ color: #FF9FCF !important; }
     position: absolute; top: 12px; left: 24px; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
     color: var(--gold-dk); font-family: var(--font-body);
 }
+/* il tutorial sta sempre tutto nello schermo, senza scorrere */
+#ums-tut .tut-carta{ max-height: calc(100dvh - 24px); }
+#ums-tut .tut-testo{ padding: clamp(16px, 3vh, 30px) clamp(18px, 2.4vw, 32px); }
+#ums-tut h2{ font-size: clamp(1.25rem, 3.4vh, 2rem); margin: 4px 0 clamp(6px, 1.4vh, 14px); }
+#ums-tut .tut-passi li{ padding: clamp(5px, 1vh, 10px) 0; font-size: clamp(.84rem, 1.9vh, .94rem); line-height: 1.4; }
+#ums-tut .tut-ok{ height: clamp(42px, 6vh, 52px); margin-top: clamp(8px, 1.4vh, 14px); }
+#ums-tut .tut-arte{ min-height: 0; }
 @media (max-width: 760px){
     #ums-tut .tut-carta{ grid-template-columns: 1fr; }
+    #ums-tut .tut-arte{ max-height: 30dvh; }
+    #ums-tut .tut-arte svg{ max-height: calc(30dvh - 44px); }
+    #ums-tut .tut-pagina{ padding: 30px 18px 16px; }
+    #ums-tut .tut-pagina p{ font-size: 1rem; }
     #ums-tut .tut-arte{ min-height: 0; padding: 22px; }
     #ums-tut .tut-testo{ padding: 22px 20px; }
 }

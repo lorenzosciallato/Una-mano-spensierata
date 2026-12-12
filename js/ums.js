@@ -4946,12 +4946,12 @@ if (!fileDaCaricare) {
         tutorial({
             k: 'Impostazioni di lettura', titolo: 'Il testo come lo leggi meglio', arte: arte,
             passi: [
-                ['Scegli il carattere.', 'Lexend, Atkinson e OpenDyslexic sono pensati per chi fatica a leggere: prova e tieni quello che ti stanca meno.'],
-                ['Regola le misure.', 'Grandezza del testo e spazio tra lettere, parole e righe: l\u2019anteprima in alto cambia mentre sposti il cursore.'],
-                ['Colora la pagina.', 'Un fondo crema, giallo, azzurro o verde riduce il riverbero del bianco.'],
-                ['Usa gli aiuti.', 'Una fascia ogni due righe tiene l\u2019occhio sulla riga giusta; b d p q colorate non si confondono pi\u00f9.'],
-                ['Anche in stampa.', 'Quando stampi, il foglio segue queste scelte. Se lo vuoi normale, togli la spunta \u00abQuando stampo, usa le mie impostazioni\u00bb.'],
-                ['Si ricorda da solo.', 'Vale per tutte le lezioni, su questo dispositivo. \u00abTorna alle impostazioni normali\u00bb rimette tutto com\u2019era.']
+                ['Carattere.', 'Lexend, Atkinson e OpenDyslexic aiutano chi fatica a leggere.'],
+                ['Misure.', 'Grandezza del testo e spazio tra lettere, parole e righe.'],
+                ['Colore.', 'Un fondo tenue riduce il riverbero del bianco.'],
+                ['Aiuti.', 'Una fascia ogni due righe; b d p q colorate.'],
+                ['Stampa.', 'Il foglio segue le tue scelte. Togli la spunta per quello normale.'],
+                ['Si ricorda.', 'Vale per tutte le lezioni, su questo dispositivo.']
             ],
             avvia: function (m) {
                 var pg = m.querySelector('.tut-pagina'), p = pg.querySelector('p'), et = pg.querySelector('.tut-etic'), i = 0;
