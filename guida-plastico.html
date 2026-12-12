@@ -603,33 +603,36 @@ function bookUI(){
   const N = vdoc.numPages; $('v-pg').textContent = bpage + ' / ' + N; $('b-num').textContent = bpage + ' / ' + N;
   $('b-range').max = N; $('b-range').value = bpage; $('b-prev').disabled = bpage <= 1; $('b-next').disabled = bpage >= N; page = bpage;
 }
+let gen = 0; // cambia a ogni spostamento: chi arriva in ritardo (una pagina disegnata lenta, un foglio che stava girando) si ferma
+function sweep(){ const st = $('stage'); [...st.children].forEach(c => { if(c !== leaves.cur && c !== leaves.prev && c !== leaves.next) c.remove(); }); }
 async function buildSides(){
-  const n = bpage, N = vdoc.numPages, st = $('stage');
-  if(n < N){ const L = await makeLeaf(n + 1); if(n !== bpage) return; L.classList.add('wait'); leaves.next?.remove(); leaves.next = L; st.prepend(L); }
-  if(n > 1){ const L = await makeLeaf(n - 1); if(n !== bpage) return; L.classList.add('wait'); L.style.transform = 'rotateY(-100deg)'; leaves.prev?.remove(); leaves.prev = L; st.append(L); }
+  const n = bpage, N = vdoc.numPages, st = $('stage'), tk = gen;
+  if(n < N){ const L = await makeLeaf(n + 1); if(tk !== gen) return; L.classList.add('wait'); leaves.next?.remove(); leaves.next = L; st.prepend(L); }
+  if(n > 1){ const L = await makeLeaf(n - 1); if(tk !== gen) return; L.classList.add('wait'); L.style.transform = 'rotateY(-100deg)'; leaves.prev?.remove(); leaves.prev = L; st.append(L); }
   for(const k of [n + 2, n - 2]) if(k >= 1 && k <= N) psize(k).then(([w, h]) => render(k, Math.round(fit(w, h).w * DPR())));
 }
 async function showPage(n){
-  if(!vdoc) return; n = Math.max(1, Math.min(vdoc.numPages, n)); bpage = n; resetZoom(true);
-  const st = $('stage'), L = await makeLeaf(n); if(n !== bpage) return;
-  st.innerHTML = ''; leaves = {prev:null, cur:L, next:null}; st.append(L); st.scrollTop = 0; bookUI(); buildSides();
+  if(!vdoc) return; n = Math.max(1, Math.min(vdoc.numPages, n)); const tk = ++gen; resetZoom(true);
+  const st = $('stage'); let L; try{ L = await makeLeaf(n); }catch(e){ if(tk === gen) busy = false; return; } if(tk !== gen) return;
+  busy = false; bpage = n; st.innerHTML = ''; leaves = {prev:null, cur:L, next:null}; st.append(L); st.scrollTop = 0; bookUI(); buildSides();
 }
 function turn(dir){
-  if(busy || !vdoc) return; const N = vdoc.numPages, to = bpage + dir;
+  if(busy || !vdoc) return; const N = vdoc.numPages, cur = leaves.cur;
+  const here = cur && cur.isConnected ? +cur.dataset.n : bpage, to = here + dir; // si parte sempre dal foglio che si vede davvero
   if(to < 1 || to > N){ nudge(dir); return; }
   if(zf > 1.02){ resetZoom(); }
   const side = dir > 0 ? leaves.next : leaves.prev;
-  if(!side){ showPage(to); return; }
-  busy = true; const cur = leaves.cur;
-  if(dir > 0){ side.classList.remove('wait'); animate(cur, -100, 1, () => { cur.remove(); leaves.prev?.remove(); cur.classList.add('wait'); cur.querySelector('.shade').style.opacity = 0; leaves.prev = cur; $('stage').append(cur); leaves.cur = side; leaves.next = null; done(to); }); }
-  else { side.classList.remove('wait'); animate(side, 0, 0, () => { leaves.next?.remove(); cur.classList.add('wait'); leaves.next = cur; leaves.cur = side; leaves.prev = null; $('stage').prepend(cur); done(to); }); }
+  if(!cur || !cur.isConnected || !side || !side.isConnected || +side.dataset.n !== to){ showPage(to); return; }
+  busy = true; const tk = ++gen;
+  if(dir > 0){ side.classList.remove('wait'); animate(cur, -100, 1, () => { if(tk !== gen) return; cur.remove(); leaves.prev?.remove(); cur.classList.add('wait'); cur.querySelector('.shade').style.opacity = 0; leaves.prev = cur; $('stage').append(cur); leaves.cur = side; leaves.next = null; done(to); }); }
+  else { side.classList.remove('wait'); animate(side, 0, 0, () => { if(tk !== gen) return; leaves.next?.remove(); cur.classList.add('wait'); leaves.next = cur; leaves.cur = side; leaves.prev = null; $('stage').prepend(cur); done(to); }); }
 }
 function animate(L, deg, shade, cb){
   L.classList.add('anim'); void L.offsetWidth; L.style.transform = `rotateY(${deg}deg)`; L.querySelector('.shade').style.opacity = shade;
   let fired = false; const end = () => { if(fired) return; fired = true; L.classList.remove('anim'); cb && cb(); };
   L.addEventListener('transitionend', end, {once:true}); setTimeout(end, 650);
 }
-function done(n){ bpage = n; busy = false; $('stage').scrollTop = 0; bookUI(); buildSides(); }
+function done(n){ bpage = n; busy = false; sweep(); $('stage').scrollTop = 0; bookUI(); buildSides(); }
 function nudge(dir){ const L = leaves.cur; if(!L) return; L.animate([{transform:'translateX(0)'},{transform:`translateX(${-dir*14}px)`},{transform:'translateX(0)'}],{duration:260}); }
 /* ingrandimento */
 function applyZoom(){ const z = leaves.cur?.querySelector('.zoomer'); if(z) z.style.transform = zf > 1.001 ? `translate(${zx}px,${zy}px) scale(${zf})` : ''; }
