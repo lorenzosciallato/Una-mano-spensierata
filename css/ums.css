@@ -3621,14 +3621,27 @@ header #custom-lang-selector{ pointer-events: auto; }
         }
 
 /* ====================================================================
-   SEZIONE 17 — LETTURA FACILITATA ("Leggi meglio", pensata per DSA)
-   Tutto vive sotto body.ums-facile: a modalità spenta queste regole
-   non esistono e il sito resta identico. Il pulsante è #ums-facile-btn,
-   creato da ums.js (SEZIONE 17) sopra il pulsante notte.
+   SEZIONE 17 — IMPOSTAZIONI DI LETTURA (pannello che entra da destra)
+   Prende il posto della vecchia "Lettura facilitata" (Aa acceso/spento).
+   Chi legge sceglie carattere, grandezza, spazi, colore della pagina,
+   una fascia ogni due righe, le lettere b d p q colorate e, se la
+   lezione ha le slide, come vedere il riassunto. Il pannello è creato
+   da ums.js (SEZIONE 17). Ogni regolazione ha la sua classe sul body
+   (rd-font, rd-size, rd-ls, rd-ws, rd-lh, rd-page, rd-bands, rd-letters):
+   finché resta su "Normale" quella parte del sito non cambia di un pixel.
    ==================================================================== */
 
-/* ---- il pulsante "Aa" ---- */
-#ums-facile-btn{
+/* i caratteri pensati per chi fatica a leggere: file nostri, niente Google */
+@font-face{ font-family:'Lexend'; font-style:normal; font-display:swap; font-weight:100 900; src:url(../fonts/lexend-latin-wght-normal.woff2) format('woff2-variations'), url(../fonts/lexend-latin-wght-normal.woff2) format('woff2'); }
+@font-face{ font-family:'Atkinson Hyperlegible'; font-style:normal; font-display:swap; font-weight:400; src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2'); }
+@font-face{ font-family:'Atkinson Hyperlegible'; font-style:normal; font-display:swap; font-weight:700; src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2'); }
+@font-face{ font-family:'OpenDyslexic'; font-style:normal; font-display:swap; font-weight:400; src:url(../fonts/opendyslexic-latin-400-normal.woff2) format('woff2'); }
+@font-face{ font-family:'OpenDyslexic'; font-style:normal; font-display:swap; font-weight:700; src:url(../fonts/opendyslexic-latin-700-normal.woff2) format('woff2'); }
+
+:root{ --font-facile: var(--font-body); }
+
+/* ---- il pulsante "Aa": apre il pannello ---- */
+#ums-rd-btn{
     position: fixed; bottom: 84px; right: 24px;
     z-index: 9999998;
     width: 52px; height: 52px; border-radius: 50%;
@@ -3639,151 +3652,300 @@ header #custom-lang-selector{ pointer-events: auto; }
     cursor: pointer;
     box-shadow: var(--shadow-lift);
     display: flex; align-items: center; justify-content: center;
-    transition: transform 0.2s, background 0.3s, border-color 0.3s;
+    transition: transform .2s, background .3s, border-color .3s, opacity .3s;
 }
-#ums-facile-btn:hover{ transform: scale(1.08); border-color: var(--gold); }
-#ums-facile-btn:active{ transform: scale(0.96); }
-#ums-facile-btn[aria-pressed="true"]{
-    background: var(--gold); color: var(--night); border-color: var(--gold);
+#ums-rd-btn:hover{ transform: scale(1.08); border-color: var(--gold); }
+#ums-rd-btn:active{ transform: scale(0.96); }
+#ums-rd-btn.rd-attive{ background: var(--gold); color: var(--night); border-color: var(--gold); }
+#ums-rd-btn.rd-attive::after{
+    content: ""; position: absolute; top: 6px; right: 6px; width: 9px; height: 9px; border-radius: 50%;
+    background: var(--navy); box-shadow: 0 0 0 2px var(--gold);
 }
-.night-mode #ums-facile-btn{ background: #1E212A; color: #E8E4DC; border-color: #2C3140; }
-.night-mode #ums-facile-btn[aria-pressed="true"]{ background: var(--gold); color: var(--night); }
+.night-mode #ums-rd-btn{ background: #1E212A; color: #E8E4DC; border-color: #2C3140; }
+.night-mode #ums-rd-btn.rd-attive{ background: var(--gold); color: var(--night); }
+body.ums-rd-aperto #ums-rd-btn{ opacity: 0; pointer-events: none; }
 @media (max-width: 900px){
-    #ums-facile-btn{ bottom: calc(138px + env(safe-area-inset-bottom, 0px)); }
+    #ums-rd-btn{ bottom: calc(138px + env(safe-area-inset-bottom, 0px)); }
 }
 
-/* ---- il testo ---- */
-body.ums-facile{ --font-facile: 'Atkinson Hyperlegible', 'DM Sans', system-ui, sans-serif; }
+/* ---- il velo dietro e il pannello ---- */
+#ums-rd-velo{
+    position: fixed; inset: 0; z-index: 99999997;
+    background: rgba(15,17,23,.38);
+    -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+    opacity: 0; pointer-events: none; transition: opacity .45s ease;
+}
+body.ums-rd-aperto #ums-rd-velo{ opacity: 1; pointer-events: auto; }
+#ums-rd{
+    position: fixed; z-index: 99999998; top: 0; right: 0; bottom: 0;
+    width: min(440px, 100vw);
+    background: var(--ivory); color: var(--ink);
+    padding: 24px 26px 44px; overflow-y: auto; overscroll-behavior: contain;
+    transform: translateX(104%); visibility: hidden;
+    transition: transform .6s cubic-bezier(.16,1,.3,1), box-shadow .6s, visibility 0s linear .6s;
+    font-family: var(--font-body);
+    border-left: 1px solid var(--dust);
+}
+body.ums-rd-aperto #ums-rd{
+    transform: none; visibility: visible;
+    box-shadow: -30px 0 80px rgba(15,17,23,.28);
+    transition: transform .6s cubic-bezier(.16,1,.3,1), box-shadow .6s, visibility 0s;
+}
+.night-mode #ums-rd{ background: #15181F; color: #E8E4DC; border-left-color: #2C3140; }
+/* le voci entrano una dopo l'altra quando il pannello si apre */
+body.ums-rd-aperto #ums-rd .rd-in{ animation: rdIn .55s cubic-bezier(.16,1,.3,1) backwards; animation-delay: calc(var(--k, 0) * 45ms + 120ms); }
+@keyframes rdIn{ from{ opacity: 0; transform: translateX(26px); } }
 
-/* carattere più leggibile su tutto il contenuto della lezione
-   (il marchio nella barra in alto resta com'è) */
-body.ums-facile .content-card,
-body.ums-facile .content-card *:not(svg):not(use),
-body.ums-facile .modal-paper, body.ums-facile .modal-paper *,
-body.ums-facile .fc-mobile-content, body.ums-facile .fc-mobile-content *,
-body.ums-facile .flashcard-front h2, body.ums-facile .flashcard-back p{
-    font-family: var(--font-facile) !important;
+.rd-testa{ display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.rd-testa h2{ font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; letter-spacing: -.01em; color: var(--navy); margin: 0; }
+.night-mode .rd-testa h2{ color: #F2EEE6; }
+.rd-x{
+    width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--dust);
+    background: #fff; color: var(--navy); cursor: pointer; display: grid; place-items: center;
+    transition: transform .3s cubic-bezier(.34,1.56,.64,1), background .2s;
+}
+.rd-x:hover{ transform: rotate(90deg); background: var(--navy); color: #fff; }
+.rd-x svg{ width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; }
+.night-mode .rd-x{ background: #20232B; color: #E8E4DC; border-color: #3A3F4B; }
+
+.rd-k{
+    margin: 26px 0 10px; font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--gold-dk);
+}
+.night-mode .rd-k{ color: var(--gold); }
+.rd-k.rd-primo{ margin-top: 16px; }
+.rd-lead{ margin: 0 0 16px; font-size: .93rem; line-height: 1.55; color: var(--sub); }
+.night-mode .rd-lead{ color: #A9A9B4; }
+
+/* anteprima: si aggiorna mentre si regola */
+.rd-prova{
+    padding: 18px 20px; border-radius: 16px; border: 1px solid var(--dust);
+    background: var(--rd-page, #fff); color: #1F1E1C;
+    font-family: var(--rd-font, var(--font-body));
+    font-size: var(--rd-size, 1.05rem);
+    letter-spacing: var(--rd-ls, normal);
+    word-spacing: var(--rd-ws, normal);
+    line-height: var(--rd-lh, 1.7);
+    transition: background-color .3s;
+}
+.night-mode .rd-prova{ background: #0F1117; color: #E8E4DC; border-color: #2C3140; }
+
+/* come vedere il riassunto: tre pulsanti affiancati */
+.rd-viste{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 5px; border-radius: 16px; background: var(--ivory-dk); }
+.night-mode .rd-viste{ background: #20232B; }
+.rd-viste button{
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    padding: 12px 6px 10px; border: 0; border-radius: 12px; background: transparent; color: var(--sub);
+    font-family: var(--font-body); font-size: .8rem; font-weight: 700; cursor: pointer;
+    transition: background .25s, color .25s, transform .3s cubic-bezier(.34,1.56,.64,1);
+}
+.rd-viste button svg{ width: 30px; height: 24px; }
+.rd-viste button:hover{ color: var(--navy); }
+.rd-viste button[aria-pressed="true"]{ background: #fff; color: var(--navy); box-shadow: 0 4px 14px rgba(15,17,23,.10); }
+.night-mode .rd-viste button:hover{ color: #E8E4DC; }
+.night-mode .rd-viste button[aria-pressed="true"]{ background: #0F1117; color: var(--gold); }
+
+/* caratteri */
+.rd-caratteri{ display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.rd-caratteri button{
+    height: 54px; border: 1px solid var(--dust); border-radius: 12px; background: #fff; color: var(--ink);
+    font-size: 1.02rem; cursor: pointer;
+    transition: background .2s, color .2s, border-color .2s, transform .3s cubic-bezier(.34,1.56,.64,1);
+}
+.rd-caratteri button:hover{ transform: translateY(-2px); border-color: var(--gold); }
+.rd-caratteri button[aria-pressed="true"]{ background: var(--navy); color: #fff; border-color: var(--navy); }
+.night-mode .rd-caratteri button{ background: #20232B; color: #E8E4DC; border-color: #3A3F4B; }
+.night-mode .rd-caratteri button[aria-pressed="true"]{ background: var(--gold); color: var(--night); border-color: var(--gold); }
+
+/* cursori */
+.rd-riga{ display: grid; grid-template-columns: 1fr 104px; gap: 4px 14px; align-items: center; margin-bottom: 14px; cursor: pointer; }
+.rd-riga span{ grid-column: 1 / -1; font-size: .92rem; font-weight: 700; color: var(--ink); }
+.night-mode .rd-riga span{ color: #E8E4DC; }
+.rd-riga input{ width: 100%; height: 28px; accent-color: var(--navy); cursor: pointer; }
+.night-mode .rd-riga input{ accent-color: var(--gold); }
+.rd-riga b{ font-size: .78rem; font-weight: 700; text-align: center; padding: 7px 6px; border-radius: 8px; background: var(--ivory-dk); color: var(--navy); }
+.night-mode .rd-riga b{ background: #20232B; color: #E8E4DC; }
+
+/* colore della pagina */
+.rd-pagine{ display: flex; gap: 10px; flex-wrap: wrap; }
+.rd-pagine button{
+    width: 46px; height: 46px; border-radius: 50%; border: 0; cursor: pointer;
+    box-shadow: inset 0 0 0 1px #CFC9BC;
+    transition: transform .3s cubic-bezier(.34,1.56,.64,1), box-shadow .2s;
+}
+.rd-pagine button:hover{ transform: scale(1.1); }
+.rd-pagine button[aria-pressed="true"]{ box-shadow: inset 0 0 0 3px var(--navy), 0 0 0 3px rgba(26,47,79,.18); }
+.night-mode .rd-pagine button[aria-pressed="true"]{ box-shadow: inset 0 0 0 3px var(--gold), 0 0 0 3px rgba(200,169,110,.25); }
+.rd-nota{ margin: 8px 0 0; font-size: .8rem; color: var(--sub); line-height: 1.5; }
+
+/* interruttori */
+.rd-sw{ display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: #fff; border: 1px solid var(--dust); cursor: pointer; font-size: .93rem; font-weight: 600; color: var(--ink); line-height: 1.4; }
+.night-mode .rd-sw{ background: #20232B; border-color: #3A3F4B; color: #E8E4DC; }
+.rd-sw input{ position: absolute; opacity: 0; pointer-events: none; }
+.rd-sw i{ flex: none; position: relative; width: 42px; height: 24px; border-radius: 999px; background: var(--mist); transition: background .25s; }
+.rd-sw i::after{ content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .3s cubic-bezier(.34,1.56,.64,1); }
+.rd-sw input:checked + i{ background: var(--navy); }
+.night-mode .rd-sw input:checked + i{ background: var(--gold); }
+.rd-sw input:checked + i::after{ transform: translateX(18px); }
+.rd-sw input:focus-visible + i{ outline: 2px solid var(--gold); outline-offset: 2px; }
+.rd-sw em{ font-style: normal; margin-left: 2px; letter-spacing: .06em; }
+.rd-sw em b{ font-weight: 800; }
+
+.rd-reset{
+    margin-top: 26px; height: 48px; padding: 0 22px; border-radius: 999px;
+    border: 1px solid var(--gold); background: transparent; color: var(--navy);
+    font-family: var(--font-body); font-size: .9rem; font-weight: 700; cursor: pointer;
+    transition: background .2s, color .2s;
+}
+.rd-reset:hover{ background: var(--navy); color: #fff; border-color: var(--navy); }
+.night-mode .rd-reset{ color: #E8E4DC; }
+
+/* ================= cosa cambia sul testo ================= */
+/* il carattere: su tutto ciò che si legge (titoli di sezione e barre restano del sito) */
+body.rd-font .content-card :is(p, li, h3, h4, blockquote, td, th, figcaption, .cornell-box, .quiz-question, .quiz-option, .factor-card strong, .factor-card small),
+body.rd-font :is(#dyn-concetto-fondamentale, #dyn-nota-extra),
+body.rd-font .modal-paper :is(p, li, h2, h3),
+body.rd-font .fc-mobile-content, body.rd-font .fc-mobile-content *,
+body.rd-font :is(.flashcard-front h2, .flashcard-back p),
+body.rd-font :is(.ust-tr p, .ust-sheet, .ust-sheet *),
+body.rd-font #ums-studio-overlay #dyn-riassuntone-container :is(p, li, h3){
+    font-family: var(--rd-font) !important;
+}
+/* corpo del testo */
+body.rd-size .content-card :is(p, li, .cornell-box, .quiz-question, .quiz-option, .factor-card strong, .factor-card small),
+body.rd-size :is(#dyn-concetto-fondamentale, #dyn-nota-extra),
+body.rd-size .modal-paper :is(p, li),
+body.rd-size .fc-mobile-content, body.rd-size .fc-mobile-content p,
+body.rd-size .flashcard-back p,
+body.rd-size :is(.ust-tr p, .ust-sheet){
+    font-size: var(--rd-size) !important;
+}
+body.rd-size .flashcard-front h2{ font-size: calc(var(--rd-size) * 1.2) !important; }
+body.rd-ls :is(.content-card :is(p, li, h3, .cornell-box, .quiz-question, .quiz-option, .factor-card strong, .factor-card small), #dyn-concetto-fondamentale, #dyn-nota-extra, .modal-paper :is(p, li), .fc-mobile-content, .flashcard-front h2, .flashcard-back p, .ust-tr p, .ust-sheet){
+    letter-spacing: var(--rd-ls) !important;
+}
+body.rd-ws :is(.content-card :is(p, li, h3, .cornell-box, .quiz-question, .quiz-option, .factor-card strong, .factor-card small), #dyn-concetto-fondamentale, #dyn-nota-extra, .modal-paper :is(p, li), .fc-mobile-content, .flashcard-front h2, .flashcard-back p, .ust-tr p, .ust-sheet){
+    word-spacing: var(--rd-ws) !important;
+}
+body.rd-lh :is(.content-card :is(p, li, .cornell-box, .quiz-option), #dyn-concetto-fondamentale, #dyn-nota-extra, .modal-paper :is(p, li), .fc-mobile-content p, .flashcard-back p, .ust-tr p, .ust-sheet){
+    line-height: var(--rd-lh) !important;
+}
+/* con gli spazi più larghi il testo non va più giustificato e non si spezza */
+body:is(.rd-ls, .rd-ws, .rd-font) .content-card :is(p, li){ text-align: left !important; hyphens: none !important; -webkit-hyphens: none !important; }
+/* corsivi: con i caratteri per dislessia diventano grassetti (il corsivo affatica) */
+body.rd-font .content-card :is(p, li) :is(em, i){ font-style: normal !important; font-weight: 700; }
+
+/* il colore della pagina (solo di giorno: di notte resta il buio) */
+body.rd-page:not(.night-mode) :is(.content-card .accordion-content, .modal-paper, .fc-mobile-content, #ums-studio-overlay .ums-studio-sx, .ust-tr, .ust-sheet){
+    background-color: var(--rd-page) !important;
+}
+body.rd-page:not(.night-mode) :is(.quiz-option, .factor-card, .cornell-box){ background-color: color-mix(in srgb, var(--rd-page) 65%, #fff) !important; }
+body.rd-page:not(.night-mode) .content-card :is(p, li){ color: #1F1E1C; }
+
+/* una fascia ogni due righe: l'occhio non salta di riga */
+body.rd-bands:not(.night-mode) :is(#dyn-riassuntone-container p, .obj-list li, .modal-paper p, .flashcard-back p, .ust-tr p, .rd-prova, #dyn-concetto-fondamentale, #dyn-nota-extra){
+    background-image: repeating-linear-gradient(transparent 0 1lh, rgba(26,47,79,.09) 1lh 2lh) !important;
+    background-origin: content-box !important; background-clip: content-box !important;
+}
+body.rd-bands.night-mode :is(#dyn-riassuntone-container p, .obj-list li, .modal-paper p, .flashcard-back p, .ust-tr p, .rd-prova){
+    background-image: repeating-linear-gradient(transparent 0 1lh, rgba(255,255,255,.07) 1lh 2lh) !important;
+    background-origin: content-box !important; background-clip: content-box !important;
 }
 
-/* corpo del testo: più grande, più arioso, righe corte, mai giustificato */
-body.ums-facile .content-card p,
-body.ums-facile .content-card li,
-body.ums-facile .content-card .cornell-box,
-body.ums-facile .content-card .obj-box,
-body.ums-facile .content-card .quiz-question,
-body.ums-facile .content-card .quiz-option,
-body.ums-facile .content-card .factor-card strong,
-body.ums-facile .content-card .factor-card small,
-body.ums-facile .modal-paper p, body.ums-facile .modal-paper li,
-body.ums-facile .fc-mobile-content, body.ums-facile .fc-mobile-content p{
-    font-size: 1.18rem !important;   /* ~19px: Rello 2013 consiglia 18pt */
-    line-height: 1.6 !important;     /* l'interlinea alta non ha prove: moderata */
-    letter-spacing: 0.05em !important; /* Zorzi 2012: +2.5pt su 14pt ≈ 0.05-0.06em */
-    word-spacing: 0.18em !important;   /* BDA: spazio tra parole ≥ 3.5× quello tra lettere */
-    text-align: left !important;
-    hyphens: none !important; -webkit-hyphens: none !important;
-}
-/* i due riquadri "Concetto fondamentale" e "Nota extra" non contengono
-   paragrafi: prendono le stesse regole del corpo */
-body.ums-facile #dyn-concetto-fondamentale,
-body.ums-facile #dyn-nota-extra{
-    font-size: 1.18rem !important; line-height: 1.6 !important;
-    letter-spacing: 0.05em !important; word-spacing: 0.18em !important;
-    text-align: left !important; max-width: 55ch;
-}
-body.ums-facile .content-card p,
-body.ums-facile .content-card li{ max-width: 55ch; } /* righe corte: Schneps 2013, -50% salti indietro */
-body.ums-facile .content-card p{ margin-bottom: 1.4em !important; }
-body.ums-facile .content-card li{ margin-bottom: 0.6em !important; }
-body.ums-facile .content-card h3{ line-height: 1.45 !important; letter-spacing: 0.02em !important; }
-/* il riassuntone ha già un limite di larghezza (68ch): lo stringiamo un filo */
-body.ums-facile #dyn-riassuntone-container{ max-width: 55ch; }
-/* troppi grassetti nel corpo affaticano: li lasciamo appena marcati */
-body.ums-facile .content-card p strong{ font-weight: 600; }
+/* b d p q in quattro colori: le lettere che più spesso si scambiano */
+body.rd-letters .ums-lt-b, .rd-bdpq .ums-lt-b{ color: #D35F12 !important; }
+body.rd-letters .ums-lt-d, .rd-bdpq .ums-lt-d{ color: #0E8F5C !important; }
+body.rd-letters .ums-lt-p, .rd-bdpq .ums-lt-p{ color: #2459D6 !important; }
+body.rd-letters .ums-lt-q, .rd-bdpq .ums-lt-q{ color: #B5246F !important; }
+body.rd-letters.night-mode .ums-lt-b{ color: #FF9A55 !important; }
+body.rd-letters.night-mode .ums-lt-d{ color: #4FE0A0 !important; }
+body.rd-letters.night-mode .ums-lt-p{ color: #8DB6FF !important; }
+body.rd-letters.night-mode .ums-lt-q{ color: #FF8CC6 !important; }
+.ums-lt{ font-weight: inherit; }
+body.rd-letters .flashcard-front .ums-lt-b{ color: #FFB27A !important; }
+body.rd-letters .flashcard-front .ums-lt-d{ color: #6EF0B4 !important; }
+body.rd-letters .flashcard-front .ums-lt-p{ color: #A9C8FF !important; }
+body.rd-letters .flashcard-front .ums-lt-q{ color: #FF9FCF !important; }
 
-/* sfondo crema al posto del bianco (solo di giorno) */
-/* crema SOLO sulle superfici di lettura (dentro le sezioni aperte):
-   la carta intera resta com'è, così la copertina non si vela */
-body.ums-facile:not(.night-mode) .accordion-content,
-body.ums-facile:not(.night-mode) .quiz-option,
-body.ums-facile:not(.night-mode) .modal-paper,
-body.ums-facile:not(.night-mode) .fc-mobile-content{ background: #FBF6E9 !important; }
-body.ums-facile:not(.night-mode) .content-card p,
-body.ums-facile:not(.night-mode) .content-card li{ color: #2B2A28; }
+/* ---- pulsante "?" nella testata del pannello ---- */
+.rd-testa-az{ display: flex; gap: 8px; }
+.rd-aiuto{
+    width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold); background: transparent;
+    color: var(--gold-dk); font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; cursor: pointer;
+    transition: background .2s, color .2s;
+}
+.rd-aiuto:hover{ background: var(--gold); color: var(--night); }
+.night-mode .rd-aiuto{ color: var(--gold); }
 
-/* ---- DRITTI AL SODO rifatte: niente immagine, niente giro 3D.
-   La domanda sta sopra, la risposta compare sotto quando si "gira". ---- */
-body.ums-facile .flashcard-wrapper{
-    height: auto !important; perspective: none;
+/* ---- tutorial (usato dal pannello di lettura e dalla stanza di podcast e video) ---- */
+#ums-tut{
+    position: fixed; inset: 0; z-index: 100000005; display: grid; place-items: center; padding: 20px;
+    background: rgba(15,17,23,.55); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    opacity: 0; transition: opacity .35s ease;
 }
-body.ums-facile .flashcard-inner{
-    transform: none !important; transform-style: flat;
-    transition: none; box-shadow: none;
-    background: transparent;
+#ums-tut.on{ opacity: 1; }
+#ums-tut .tut-carta{
+    position: relative; width: min(940px, 100%); max-height: calc(100vh - 40px); overflow: auto;
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    background: var(--ivory); color: var(--ink); border-radius: var(--r-xl); border-top: 4px solid var(--gold);
+    box-shadow: 0 40px 90px -30px rgba(0,0,0,.55);
+    transform: translateY(18px) scale(.97); transition: transform .55s cubic-bezier(.16,1,.3,1);
 }
-body.ums-facile .flashcard-front,
-body.ums-facile .flashcard-back{
-    position: static !important; height: auto !important;
-    transform: none !important; backface-visibility: visible;
-    display: block; padding: 0; overflow: visible;
-    background: transparent !important;
-    justify-content: flex-start;
+#ums-tut.on .tut-carta{ transform: none; }
+.night-mode #ums-tut .tut-carta{ background: #1C1F27; color: #E8E4DC; }
+#ums-tut .tut-arte{ background: var(--navy); display: grid; place-items: center; padding: 28px; min-height: 240px; }
+#ums-tut .tut-arte svg{ display: block; width: 100%; max-width: 360px; height: auto; }
+#ums-tut .tut-testo{ padding: 30px 32px; }
+#ums-tut .tut-k{ margin: 0; font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-dk); }
+.night-mode #ums-tut .tut-k{ color: var(--gold); }
+#ums-tut h2{ margin: 8px 0 14px; font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.1; color: var(--navy); }
+.night-mode #ums-tut h2{ color: #F2EEE6; }
+#ums-tut .tut-passi{ list-style: none; margin: 0; padding: 0; }
+#ums-tut .tut-passi li{
+    display: flex; gap: 14px; padding: 10px 0; border-top: 1px solid var(--dust); font-size: .94rem; line-height: 1.5; color: var(--body);
+    animation: rdIn .5s cubic-bezier(.16,1,.3,1) backwards; animation-delay: calc(var(--k) * 70ms + 200ms);
 }
-body.ums-facile .flashcard-front::before,
-body.ums-facile .flashcard-back::before{ display: none !important; }
-body.ums-facile .flashcard-front h2,
-body.ums-facile .flashcard-back p{
-    box-shadow: none; width: 100%; max-width: none !important;
-    border-radius: var(--r-lg);
-    text-align: left !important;
-    max-height: none !important; overflow: visible !important;
+.night-mode #ums-tut .tut-passi li{ border-color: #2C3140; color: #C9C9D2; }
+#ums-tut .tut-passi li:first-child{ border-top: 0; }
+#ums-tut .tut-passi i{ flex: none; font-style: normal; font-family: var(--font-display); font-weight: 700; color: var(--gold-dk); padding-top: 1px; }
+#ums-tut .tut-passi b{ color: var(--ink); }
+.night-mode #ums-tut .tut-passi b{ color: #F2EEE6; }
+#ums-tut .tut-ok{
+    margin-top: 14px; width: 100%; height: 52px; border: 0; border-radius: 999px; background: var(--navy); color: #fff;
+    font-family: var(--font-body); font-size: 1rem; font-weight: 700; cursor: pointer; transition: transform .3s cubic-bezier(.34,1.56,.64,1);
 }
-body.ums-facile .flashcard-front h2{
-    background: var(--navy); color: #fff;
-    font-size: 1.35rem !important; font-weight: 700;
-    line-height: 1.55 !important; letter-spacing: 0.02em;
-    padding: 1.4rem 1.6rem;
-    margin: 0 !important;
+#ums-tut .tut-ok:hover{ transform: translateY(-2px); }
+.night-mode #ums-tut .tut-ok{ background: var(--gold); color: var(--night); }
+#ums-tut .tut-x{
+    position: absolute; top: 14px; right: 14px; width: 38px; height: 38px; border-radius: 50%; border: 0;
+    background: rgba(255,255,255,.92); color: var(--navy); cursor: pointer; display: grid; place-items: center;
 }
-body.ums-facile .flashcard-front h2::before{
-    content: "Domanda"; display: block;
-    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--gold-lt); margin-bottom: 0.5rem;
+#ums-tut .tut-x svg{ width: 16px; height: 16px; stroke: currentColor; stroke-width: 2.4; fill: none; }
+/* l'anteprima animata del tutorial di lettura */
+.tut-pagina{
+    position: relative; width: 100%; max-width: 340px; padding: 38px 24px 24px; border-radius: 18px; background: #fff;
+    box-shadow: 0 20px 50px -20px rgba(0,0,0,.6); transition: background-color .6s ease;
 }
-body.ums-facile .flashcard-back{ display: none; }
-body.ums-facile .flashcard-wrapper.flipped .flashcard-back{ display: block; }
-body.ums-facile .flashcard-back p{
-    background: #FBF6E9; color: #2B2A28;
-    border: 1px solid var(--gold-lt); border-top: 4px solid var(--gold);
-    border-radius: 0 0 var(--r-lg) var(--r-lg);
-    font-size: 1.18rem !important; line-height: 1.6 !important;
-    letter-spacing: 0.05em !important; word-spacing: 0.18em !important;
-    padding: 1.4rem 1.6rem; margin-top: -6px;
+.tut-pagina p{ margin: 0; color: #1F1E1C; font-size: 1.12rem; transition: letter-spacing .6s ease, word-spacing .6s ease, line-height .6s ease; }
+.tut-etic{
+    position: absolute; top: 12px; left: 24px; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--gold-dk); font-family: var(--font-body);
 }
-body.ums-facile .flashcard-back p::before{
-    content: "Risposta"; display: block;
-    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--gold-dk); margin-bottom: 0.5rem;
+@media (max-width: 760px){
+    #ums-tut .tut-carta{ grid-template-columns: 1fr; }
+    #ums-tut .tut-arte{ min-height: 0; padding: 22px; }
+    #ums-tut .tut-testo{ padding: 22px 20px; }
 }
-/* schermata di partenza: stessa carta, ma non si "gira" */
-body.ums-facile #fc-start-screen .flashcard-front h2{ text-align: center !important; }
-body.ums-facile #fc-start-screen .flashcard-front h2::before{ display: none; }
-/* su telefono il pulsante "gira" non sta più appeso in fondo alla carta */
-@media (max-width: 900px){
-    body.ums-facile .flashcard-front h2{ font-size: 1.15rem !important; margin: 0 !important; }
-    body.ums-facile .btn-flip-mobile{
-        position: static !important; display: block !important;
-        margin: 14px auto 0; width: 100%;
-    }
-    /* la risposta non deve sovrapporsi al pulsante "gira" */
-    body.ums-facile .flashcard-back p{ margin-top: 12px; border-radius: var(--r-lg); }
+
+@media (prefers-reduced-motion: reduce){
+    #ums-rd, body.ums-rd-aperto #ums-rd, #ums-rd-velo{ transition: none; }
+    #ums-tut, #ums-tut .tut-carta{ transition: none; } #ums-tut .tut-passi li{ animation: none; }
+    body.ums-rd-aperto #ums-rd .rd-in{ animation: none; }
 }
-/* notte: carta scura, niente crema */
-body.ums-facile.night-mode .flashcard-back p{ background: #1C1F27; color: #E8E4DC; border-color: #2C3140; border-top-color: var(--gold); }
-body.ums-facile.night-mode .flashcard-front h2{ background: #0F1117; color: #fff; }
+@media print{ #ums-rd, #ums-rd-velo, #ums-rd-btn{ display: none !important; } }
 
 
-/* ---- UN PARAGRAFO ALLA VOLTA (riassuntone, solo con "Aa" acceso) ---- */
+/* ---- UN PARAGRAFO ALLA VOLTA (riassuntone) ---- */
 #ums-para-btn{
     display: inline-flex; align-items: center; gap: 7px;
     margin: 0 0 14px; padding: .5rem .95rem;

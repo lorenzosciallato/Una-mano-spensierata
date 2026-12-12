@@ -57,7 +57,7 @@
     <!-- Tutto il CSS del progetto vive in css/ums.css (vedi README).
          DEVE stare DOPO la guardia anti-flash qui sopra: contiene le
          regole che "riaccendono" gli elementi con opacity:1. -->
-    <link rel="stylesheet" href="css/ums.css">
+    <link rel="stylesheet" href="css/ums.css?v=20261212">
 
     <!-- ================================================================
          NIGHT MODE — BLOCCO ADDITIVO (non modifica il CSS originale)
@@ -839,9 +839,9 @@
     ================================================================ -->
     <!-- Tutto il JavaScript del progetto vive in js/ums.js (vedi README).
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
-    <script src="js/ums.js"></script>
+    <script src="js/ums.js?v=20261212"></script>
     <script src="js/ums-esercizi.js" defer></script>
-    <script src="js/ums-karaoke.js" defer></script>
+    <script src="js/ums-stanza.js?v=20261212" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- ================================================================
@@ -1431,7 +1431,7 @@
               '<label class="ums-pdf-evid"><input type="checkbox" id="ums-pdf-evid-chk"> Mantieni le mie evidenziazioni</label>'+
               '<p class="ums-pdf-evid-nota" id="ums-pdf-evid-nota" hidden>Per stampare i colori: nella finestra di stampa apri <b>Altre impostazioni</b> e attiva <b>Grafica di sfondo</b>. Senza, il browser stampa il testo ma non gli sfondi colorati.</p>'+
               '<p class="ums-pdf-savehint">Vuoi salvarlo invece di stamparlo? Nella finestra che si apre, alla voce <b>Destinazione</b> scegli <b>Salva come PDF</b> e premi <b>Salva</b>.</p>'+
-              '<label class="ums-pdf-evid"><input type="checkbox" id="ums-pdf-facile-chk"> Lettura facilitata (carattere pi\u00f9 grande, righe corte \u2014 consuma pi\u00f9 pagine)</label>'+
+              '<label class="ums-pdf-evid ums-pdf-mia" hidden><input type="checkbox" id="ums-pdf-facile-chk"> Stampa con le mie impostazioni di lettura (carattere, grandezza e spazi scelti in \u00abAa\u00bb)</label>'+
               '<div class="ums-pdf-actions">'+
                 '<button class="act-print" type="button">'+
                   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg> Stampa PDF</button>'+
@@ -1453,6 +1453,8 @@
             var nota=document.getElementById('ums-pdf-evid-nota');
             if(nota) nota.hidden = !this.checked;
           });
+          var chkMia = document.getElementById('ums-pdf-facile-chk');
+          chkMia.addEventListener('change', function(){ if(window.umsStampa) window.umsStampa.mia(this.checked); });
           ov.querySelector('.act-print').addEventListener('click', function(){
             var evid = document.getElementById('ums-pdf-evid-chk').checked;
             var facile = document.getElementById('ums-pdf-facile-chk').checked;
@@ -1461,6 +1463,14 @@
           });
 
         }
+        // la casella "le mie impostazioni di lettura" compare solo se ne hai
+        // scelte; è spuntata finché non la togli (la scelta si ricorda)
+        (function(){
+          var S=window.umsStampa, lab=ov.querySelector('.ums-pdf-mia'), chk=document.getElementById('ums-pdf-facile-chk');
+          if(!lab||!chk) return;
+          var c = !!(S && S.personale());
+          lab.hidden = !c; chk.checked = c && S.mia();
+        })();
         // PULSANTI INTELLIGENTI — ogni opzione compare solo se la lezione ha
         // davvero quel materiale. Chi ha solo il riassuntone non si trova
         // davanti a quattro scelte di cui tre stampano un foglio vuoto.
@@ -1557,16 +1567,6 @@
         return s || 'Lezione';
       }
 
-      // CSS lettura facilitata IDENTICO alla modalità "Aa" del sito
-      // (Atkinson Hyperlegible, 1.18rem, interlinea 1.6, spaziatura lettere
-      // 0.05em, spazio parole 0.18em, righe ~55 caratteri, testo a sinistra)
-      function cssLetturaFacile(){
-        return 'body{font-family:\'Atkinson Hyperlegible\',\'DM Sans\',system-ui,sans-serif;'+
-            'font-size:1.38rem;line-height:1.7;letter-spacing:.05em;word-spacing:.18em}'+
-          'p{max-width:52ch;text-align:left;margin:0 0 1.3rem}'+
-          'h3{font-size:1.5rem;line-height:1.4;letter-spacing:.02em;margin:1.9rem 0 .8rem}'+
-          '.cornell-box{margin:1.4rem 0}';
-      }
       function stampa(modo, conEvidenziazioni, scarica, facile){
         var cont = document.getElementById('dyn-riassuntone-container');
         if(!cont) return;
@@ -1666,8 +1666,9 @@
             'font-size:11pt;line-height:1.3;color:#1a2f4f;margin:0 0 2px}'+
           '.fc-ris{font-size:9.8pt;line-height:1.4;color:#25242a;margin:0;white-space:pre-line}';
 
-        // lettura facilitata: appendo le regole "Aa" DOPO, così vincono
-        if(facile && (modo==='completo' || modo==='testo')){ css += cssLetturaFacile(); }
+        // le impostazioni di lettura scelte in "Aa" (se la casella è spuntata):
+        // le regole vanno DOPO, così vincono. Non servono su sola mappa / sole slide.
+        if(facile && modo!=='mappa' && modo!=='slide' && window.umsStampa){ css += window.umsStampa.css(true); }
 
         // Intestazione col marchio e il nome della materia: su tutto tranne
         // la stampa della sola mappa (li' mangiava una pagina intera, con il
@@ -2769,8 +2770,7 @@
         '<button type="button" class="nessuna">Deseleziona tutte</button>'+
       '</div>'+
       '<div class="ums-stampe-modo">'+
-        '<label class="ums-stampe-opt"><input type="radio" name="ums-lettura" value="standard" checked> <span><b>Lettura standard</b> \u2014 compatta, paragrafi distanziati (meno pagine).</span></label>'+
-        '<label class="ums-stampe-opt"><input type="radio" name="ums-lettura" value="facile"> <span><b>Lettura facilitata</b> \u2014 carattere pi\u00f9 grande e righe corte, per chi fa fatica a leggere <i>(consuma pi\u00f9 pagine)</i>.</span></label>'+
+        '<label class="ums-stampe-opt"><input type="checkbox" id="ums-stampe-mia"> <span><b>Stampa con le mie impostazioni di lettura</b> \u2014 carattere, grandezza e spazi scelti in \u00abAa\u00bb. Togli la spunta per la stampa standard.</span></label>'+
       '</div>'+
       '<p class="ums-stampe-stato"></p>'+
       '<div class="ums-stampe-lista"></div>'+
@@ -2804,7 +2804,13 @@
     }
     ov.querySelector('.primario').textContent = 'Stampa';
     var modoBox = ov.querySelector('.ums-stampe-modo');
-    if(modoBox) modoBox.style.display = (modo==='riass') ? 'flex' : 'none';
+    var S=window.umsStampa, mie=!!(S && S.personale());
+    if(modoBox){
+      modoBox.hidden = !(modo==='riass' && mie);
+      modoBox.style.display = (modo==='riass' && mie) ? 'flex' : 'none';
+      var c=modoBox.querySelector('#ums-stampe-mia');
+      if(c){ c.checked = mie && S.mia(); if(!c._ok){ c._ok=1; c.addEventListener('change', function(){ if(window.umsStampa) window.umsStampa.mia(this.checked); }); } }
+    }
   }
   function segna(v){
     if(!lez) return;
@@ -2883,17 +2889,6 @@
       'h3{margin:1.5rem 0 .6rem}'+
       '.cornell-box{margin:1.1rem 0}';
   }
-  // lettura FACILITATA: come la modalità "Aa" del sito — carattere più
-  // grande, righe corte, più aria fra righe e paragrafi. Consuma più pagine.
-  function cssFacile(){
-    // IDENTICO alla modalità "Aa": Atkinson, 1.18rem, interlinea 1.6,
-    // spaziatura lettere .05em, spazio parole .18em, righe ~55 caratteri.
-    return 'body{font-family:\'Atkinson Hyperlegible\',\'DM Sans\',system-ui,sans-serif;'+
-        'font-size:1.38rem;line-height:1.7;letter-spacing:.05em;word-spacing:.18em}'+
-      'p{max-width:52ch;text-align:left;margin:0 0 1.3rem}'+
-      'h3{font-size:1.5rem;line-height:1.4;letter-spacing:.02em;margin:1.9rem 0 .8rem}'+
-      '.cornell-box{margin:1.4rem 0;padding:1rem 1.2rem}';
-  }
   function testaLezione(m){
     return '<div class="lez-head"><div class="pdf-brand"><div class="wm">Una Mano <em>Spensierata</em></div>'+
       '<div class="dom">unamanospensierata.com</div></div>'+
@@ -2937,9 +2932,8 @@
     });
     if(!scelte.length) return;
     var materia=nomeMateria();
-    var lettura='standard';
-    var sel=ov.querySelector('input[name="ums-lettura"]:checked');
-    if(sel) lettura=sel.value;
+    var chkM=ov.querySelector('#ums-stampe-mia');
+    var mia=!!(chkM && !chkM.closest('[hidden]') && chkM.checked);
     var titoloDoc=(modo==='riass'?'Riassunti':(modo==='slide'?'Slide':'Mappe'))+' \u2014 '+materia;
     var corpo='';
     if(modo==='riass'){
@@ -2968,7 +2962,8 @@
     }
     var css=testaComune()+
       ((modo==='mappe'||modo==='slide')?'@media print{@page{size:A4 landscape}} .sl{break-inside:avoid;page-break-inside:avoid;margin:0 0 10mm;text-align:center} .sl img{max-width:100%;max-height:170mm;height:auto;border:1px solid #e5d6bd;border-radius:6px}':'')+
-      (modo==='riass' && lettura==='facile' ? cssFacile() : cssStandard());
+      cssStandard()+
+      (modo==='riass' && mia && window.umsStampa ? window.umsStampa.css(true) : '');
     var w=window.open('','_blank');
     if(!w) return;
     w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>'+esc(titoloDoc)+'</title>'+
@@ -3087,38 +3082,22 @@ body.night-mode .ums-studio-dx .wb-hint{ background:rgba(143,180,232,.08); }
 #ums-studio-btn svg{ width:1.05em; height:1.05em; flex:0 0 auto; }
 
 /* --- pop-up Studia: controlli fissi sopra il pop-up + lavagna piena --- */
-body.ums-studio-aperto #ums-facile-btn{ display:none !important; }
+body.ums-studio-aperto #ums-rd-btn{ display:none !important; }
 body.ums-studio-aperto #ums-read-bar{ z-index:99999996 !important; }
 body.ums-studio-aperto #floating-highlighter{ z-index:99999997 !important; }
 /* il riassuntone nel pop-up scorre nella colonna sinistra */
 .ums-studio-sx #dyn-riassuntone-container{ max-height:none; overflow:visible; }
 
 
-/* ===== FIX pop-up Studia: Aa dentro il pop-up, ascolta non copre i colori, inverti ===== */
-/* 1) Aa deve raggiungere il riassuntone anche quando è nel pop-up (fuori da .content-card).
-      Ricalco le stesse regole della lettura facilitata, mirate al container. */
-body.ums-facile #ums-studio-overlay #dyn-riassuntone-container,
-body.ums-facile #ums-studio-overlay #dyn-riassuntone-container *:not(svg):not(use){
-  font-family: var(--font-facile) !important;
-}
-body.ums-facile #ums-studio-overlay #dyn-riassuntone-container p,
-body.ums-facile #ums-studio-overlay #dyn-riassuntone-container li,
-body.ums-facile #ums-studio-overlay #dyn-riassuntone-container .cornell-box{
-  font-size: 1.32rem !important;      /* nel pop-up c'è spazio: un filo più grande */
-  line-height: 1.7 !important;
-  letter-spacing: 0.05em !important;
-  word-spacing: 0.18em !important;
-  text-align: left !important;
-  hyphens: none !important; -webkit-hyphens: none !important;
-  max-width: 60ch;
-}
-body.ums-facile #ums-studio-overlay #dyn-riassuntone-container h3{
-  line-height: 1.45 !important; letter-spacing: 0.02em !important;
-}
-/* crema SOLO dietro il testo (colonna sinistra), non sulla lavagna, solo di giorno */
-body.ums-facile:not(.night-mode) #ums-studio-overlay .ums-studio-sx{ background:#FBF6E9 !important; }
-body.ums-facile:not(.night-mode) #ums-studio-overlay #dyn-riassuntone-container p,
-body.ums-facile:not(.night-mode) #ums-studio-overlay #dyn-riassuntone-container li{ color:#2B2A28; }
+/* ===== FIX pop-up Studia: impostazioni di lettura dentro il pop-up, ascolta non copre i colori, inverti ===== */
+/* 1) le impostazioni di lettura (ums.css, SEZIONE 17) devono raggiungere il
+      riassuntone anche nel pop-up, che sta fuori da .content-card */
+body.rd-size #ums-studio-overlay #dyn-riassuntone-container :is(p, li, .cornell-box){ font-size: var(--rd-size) !important; }
+body.rd-ls #ums-studio-overlay #dyn-riassuntone-container :is(p, li, h3, .cornell-box){ letter-spacing: var(--rd-ls) !important; }
+body.rd-ws #ums-studio-overlay #dyn-riassuntone-container :is(p, li, h3, .cornell-box){ word-spacing: var(--rd-ws) !important; }
+body.rd-lh #ums-studio-overlay #dyn-riassuntone-container :is(p, li, .cornell-box){ line-height: var(--rd-lh) !important; }
+body:is(.rd-ls, .rd-ws, .rd-font) #ums-studio-overlay #dyn-riassuntone-container :is(p, li){ text-align: left !important; hyphens: none !important; -webkit-hyphens: none !important; }
+body.rd-page:not(.night-mode) #ums-studio-overlay #dyn-riassuntone-container :is(p, li){ color:#1F1E1C; }
 
 /* 2) quando "Ascolta" è attivo, la sua barra sta in basso: alzo la fascia
       istruzioni+colori sopra di essa, così i colori restano visibili */
@@ -3441,91 +3420,24 @@ body.night-mode .ums-menu-pop .vista-on{ background:rgba(143,180,232,.16); }
       .replace(/\bums-tg-vista\b/g,'').replace(/\bon\b/g,'').replace(/\bums-print-pill\b/g,'')
       .replace(/\bums-pill-\S+/g,'').trim();
 
-    // ========== ⚙ IMPOSTAZIONI — creata SEMPRE (contiene Lettura facilitata,
-    // e le viste Solo testo/Testo+slide/Solo slide se la lezione ha le slide) ==========
-    var mImp=creaMenu('ums-menu-imp', ICON_GEAR+' <span>Impostazioni</span>', modelloBase);
-    // 1) Lettura facilitata (sempre presente)
-    var vFac=document.createElement('button'); vFac.type='button';
-    vFac.innerHTML='<span>Lettura facilitata</span>';
-    function segnaFac(){ vFac.classList.toggle('vista-on', document.body.classList.contains('ums-facile')); }
-    vFac.addEventListener('click', function(){
-      var aa=document.getElementById('ums-facile-btn');
-      if(aa){ aa.click(); } else {
-        var on=!document.body.classList.contains('ums-facile');
-        document.body.classList.toggle('ums-facile', on);
-        try{ localStorage.setItem('ums_lettura_facile', on?'1':'0'); }catch(e){}
-      }
-      setTimeout(segnaFac,30);
-    });
-    mImp.pop.appendChild(vFac);
-    setTimeout(segnaFac,50);
-    // 1-bis) Contrasto elevato — scurisce i testi tenui per chi fatica a leggere.
-    //   Non cambia nulla per chi non l'attiva. Si ricorda la scelta.
-    var vContr=document.createElement('button'); vContr.type='button';
-    vContr.innerHTML='<span>Contrasto elevato</span>';
-    function segnaContr(){ vContr.classList.toggle('vista-on', document.body.classList.contains('ums-contrasto')); }
-    vContr.addEventListener('click', function(){
-      var on=!document.body.classList.contains('ums-contrasto');
-      document.body.classList.toggle('ums-contrasto', on);
-      try{ localStorage.setItem('ums_contrasto', on?'1':'0'); }catch(e){}
-      segnaContr();
-    });
-    mImp.pop.appendChild(vContr);
-    setTimeout(segnaContr,50);
-    tg.appendChild(mImp.wrap);
-    // 2) le viste (Solo testo / Testo+slide / Solo slide) vengono aggiunte al
-    //    menu ⚙ APPENA compaiono. Le viste sono montate da un altro script con
-    //    tempi variabili: invece di riprovare a tempo (che a volte si arrendeva
-    //    → "a volte c'è, a volte no"), le aspetto con un osservatore PERMANENTE.
-    function aggiungiViste(){
-      if(mImp.pop.querySelector('.ums-vista-voce')) return true;   // già fatte
-      var viste=Array.prototype.slice.call(tg.querySelectorAll('.ums-tg-vista'))
-        .filter(function(x){ return ['Solo testo','Testo + slide','Solo slide','Testo + opere','Solo opere'].indexOf((x.textContent||'').trim())>=0; });
-      if(!viste.length) return false;   // non ancora pronte: riproverà l'osservatore
-      var tit=document.createElement('div'); tit.className='voce-tit'; tit.textContent='Come vedere il riassunto';
-      mImp.pop.insertBefore(tit, mImp.pop.firstChild);
-      var dopoTit=tit.nextSibling;
-      viste.forEach(function(v){
-        var voce=document.createElement('button'); voce.type='button'; voce.className='ums-vista-voce';
-        voce.textContent=(v.textContent||'').trim();
-        function segnaAttiva(){
-          Array.prototype.forEach.call(mImp.pop.querySelectorAll('.ums-vista-voce'), function(b){ b.classList.remove('vista-on'); });
-          if(v.classList.contains('on')) voce.classList.add('vista-on');
-        }
-        voce.addEventListener('click', function(){ v.click(); setTimeout(segnaAttiva,30); });
-        mImp.pop.insertBefore(voce, dopoTit);
-        setTimeout(segnaAttiva,50);
+    // ========== ⚙ IMPOSTAZIONI — apre il pannello di lettura che entra da destra
+    // (ums.js, SEZIONE 17): dentro ci sono anche le viste Solo testo /
+    // Testo + slide / Solo slide, il contrasto e tutte le regolazioni del testo ==========
+    var wImp=document.createElement('div'); wImp.className='ums-menu-wrap';
+    var bImp=document.createElement('button'); bImp.type='button'; bImp.id='ums-menu-imp';
+    bImp.className=(modelloBase||'')+' ums-menu-btn ums-bar-pill'; bImp.innerHTML=ICON_GEAR+' <span>Impostazioni</span>';
+    bImp.setAttribute('aria-haspopup','dialog');
+    bImp.addEventListener('click', function(e){ e.stopPropagation(); chiudiTuttiMenu(null); if(window.umsApriLettura) window.umsApriLettura(); });
+    wImp.appendChild(bImp); tg.appendChild(wImp);
+    // i pulsanti delle viste restano nascosti nella barra (si scelgono dal pannello):
+    // compaiono con tempi variabili, quindi un osservatore permanente li tiene nascosti
+    function nascondiViste(){
+      Array.prototype.forEach.call(tg.querySelectorAll('.ums-tg-vista'), function(v){
+        if(['Solo testo','Testo + slide','Solo slide','Testo + opere','Solo opere'].indexOf((v.textContent||'').trim())>=0) v.style.display='none';
       });
-      var sep=document.createElement('div'); sep.className='sep';
-      mImp.pop.insertBefore(sep, dopoTit);
-      viste.forEach(function(v){ v.style.display='none'; });
-      // sincronizzo il segno di spunta con la vista attiva (default: Testo + slide)
-      function sincronizzaViste(){
-        var voci=mImp.pop.querySelectorAll('.ums-vista-voce');
-        Array.prototype.forEach.call(voci, function(voce){
-          var vv=viste.filter(function(x){ return (x.textContent||'').trim()===(voce.textContent||'').trim(); })[0];
-          voce.classList.toggle('vista-on', !!(vv && vv.classList.contains('on')));
-        });
-      }
-      sincronizzaViste(); setTimeout(sincronizzaViste,150); setTimeout(sincronizzaViste,600);
-      // se cambia la vista attiva (anche da fuori), aggiorno la spunta
-      if('MutationObserver' in window){
-        viste.forEach(function(v){ new MutationObserver(sincronizzaViste).observe(v,{attributes:true,attributeFilter:['class']}); });
-      }
-      return true;
     }
-    // provo subito; se non ci sono ancora, un osservatore permanente le aggiunge
-    // appena vengono create (niente più lotteria)
-    if('MutationObserver' in window){
-      // osservatore PERMANENTE: se le viste non ci sono ancora le aggiunge appena
-      // compaiono, e se sparissero e ricomparissero le rimette (il guard interno
-      // evita i doppioni). Niente disconnect → niente lotteria.
-      var moViste=new MutationObserver(function(){ aggiungiViste(); });
-      moViste.observe(tg, { childList:true, subtree:true });
-    }
-    // rete di sicurezza aggiuntiva: ritenta a tempo per i primi 30s
-    var giriRete=0;
-    (function rete(){ aggiungiViste(); if(giriRete++<60) setTimeout(rete,500); })();
+    nascondiViste();
+    if('MutationObserver' in window) new MutationObserver(nascondiViste).observe(tg, { childList:true, subtree:true });
     riordina();
 
     // ========== 🖨 STAMPA (menu unico) ==========
