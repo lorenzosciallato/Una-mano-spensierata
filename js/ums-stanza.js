@@ -256,17 +256,17 @@
       });
       if (!corpo) corpo = '<p class="ust-pf">La lavagna è vuota.</p>';
       var css = '@page{margin:18mm 16mm}body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:#1C1C22;-webkit-print-color-adjust:exact;print-color-adjust:exact}' +
-        '.testa{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #1A2F4F;padding-bottom:12px}' +
+        '.testa{display:flex;justify-content:flex-end;align-items:flex-end;border-bottom:3px solid #1A2F4F;padding-bottom:12px}' +
         '.wm{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:18px;color:#1C1C22}.wm em{color:#1A2F4F}.k{font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#9A7A3F;text-align:right}' +
         'h1{font-family:"Playfair Display",Georgia,serif;font-size:24px;line-height:1.15;margin:20px 0 4px;color:#1A2F4F}.sb{width:56px;height:4px;background:#C8A96E;margin:12px 0 22px}' +
         '.ust-pi{display:flex;gap:14px;margin:0 0 14px;break-inside:avoid}.ust-pn{font-family:"Playfair Display",Georgia,serif;font-size:17px;color:#9A7A3F;min-width:26px;text-align:right}' +
         '.ust-pi>div{flex:1;border-left:4px solid #C8A96E;padding:0 0 10px 14px;border-bottom:1px solid #EFE8DB}.ust-pq{font-weight:700;font-size:14px;line-height:1.5;margin:0 0 5px;color:#1A2F4F}.ust-pnota{font-size:12.5px;line-height:1.6;margin:0;white-space:pre-wrap}' +
         '.ust-pf{white-space:pre-wrap;font-size:13px;line-height:1.75;margin:0 0 14px}.pie{margin-top:30px;border-top:2px solid #1A2F4F;padding-top:10px;font-size:9.5px;color:#7A7770;text-align:center}' +
         ((window.umsStampa && window.umsStampa.css()) || '');
-      var html = '<!doctype html><html lang="it"><head><meta charset="utf-8"><title>' + esc(titolo) + ' — Lavagna · Una Mano Spensierata</title>' +
+      var html = '<!doctype html><html lang="it"><head><meta charset="utf-8"><title>' + esc(titolo) + ' — Lavagna</title>' +
         '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet"><style>' + css + '</style></head><body>' +
-        '<div class="testa"><div class="wm">Una Mano <em>Spensierata</em></div><div class="k">' + cosa + ' · Lavagna</div></div><h1>' + esc(titolo) + '</h1><div class="sb"></div>' + corpo +
-        '<p class="pie">unamanospensierata.com</p><scr' + 'ipt>window.onload=function(){setTimeout(function(){window.print();},500);};</scr' + 'ipt></body></html>';
+        '<div class="testa"><div class="k">' + cosa + ' · Lavagna</div></div><h1>' + esc(titolo) + '</h1><div class="sb"></div>' + corpo +
+        '<scr' + 'ipt>window.onload=function(){setTimeout(function(){window.print();},500);};</scr' + 'ipt></body></html>';
       var f = document.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.title = 'Stampa'; f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
       document.body.appendChild(f); var dd = f.contentWindow.document; dd.open(); dd.write(html); dd.close();
       setTimeout(function () { try { f.remove(); } catch (x) {} }, 20000);
