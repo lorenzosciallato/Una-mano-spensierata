@@ -841,7 +841,7 @@
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
     <script src="js/ums.js?v=20261212c"></script>
     <script src="js/ums-esercizi.js" defer></script>
-    <script src="js/ums-stanza.js?v=20261212f" defer></script>
+    <script src="js/ums-stanza.js?v=20261212g" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- ================================================================
@@ -1651,6 +1651,11 @@
           (modo!=='mappa' ? '@page mappa{size:A4 landscape;margin:10mm}' : '')+
           '*{box-sizing:border-box}'+
           'body{margin:0;font-family:\'DM Sans\',system-ui,sans-serif;color:#1c1c22;line-height:1.6}'+
+          // lo sfondo del sito, velato, su ogni pagina (come nella stampa della lista esami):
+          // si vede se nella finestra di stampa è spuntata «Grafica di sfondo»
+          'html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:'+
+            'linear-gradient(rgba(247,244,239,.83),rgba(247,244,239,.83)),'+
+            'url('+new URL('img/sfondo-giappone-1600.png', location.href).href+') center/cover no-repeat fixed #F7F4EF}'+
           '.pdf-brand{text-align:center;margin:0 0 4px}'+
           '.pdf-brand .wm{font-family:\'Playfair Display\',Georgia,serif;font-weight:900;'+
             'font-size:1.15rem;letter-spacing:-.02em;color:#1c1c22}'+

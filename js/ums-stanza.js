@@ -206,10 +206,11 @@
     }
 
   /* ---------- dettatura: si parla e gli appunti si scrivono da soli ---------- */
-  function dettatura(btn, foglio, avviso) {
+  function dettatura(btns, foglio, avviso) {
+    btns = [].concat(btns).filter(Boolean);   // più pulsanti (in alto e in basso) comandano la stessa dettatura
     var SR = window.SpeechRecognition || window.webkitSpeechRecognition, rec = null, attivo = false, provv = null;
-    if (!SR) { btn.addEventListener('click', function () { avviso('La dettatura funziona con Chrome, Edge e Safari: con questo browser scrivi a mano.'); }); return; }
-    function stato(on) { attivo = on; btn.classList.toggle('in-ascolto', on); btn.setAttribute('aria-pressed', on ? 'true' : 'false'); btn.querySelector('span').textContent = on ? 'Ti ascolto… tocca per fermare' : 'Detta'; if (!on && provv) { provv.remove(); provv = null; } }
+    if (!SR) { btns.forEach(function (btn) { btn.addEventListener('click', function () { avviso('La dettatura funziona con Chrome, Edge e Safari: con questo browser scrivi a mano.'); }); }); return; }
+    function stato(on) { attivo = on; btns.forEach(function (btn) { btn.classList.toggle('in-ascolto', on); btn.setAttribute('aria-pressed', on ? 'true' : 'false'); var sp = btn.querySelector('span'); if (sp) sp.textContent = on ? (btn.dataset.on || 'Ti ascolto… tocca per fermare') : (btn.dataset.off || 'Detta'); }); if (!on && provv) { provv.remove(); provv = null; } }
     // il testo dettato va dove c'è il cursore nella lavagna; se il cursore è altrove, in fondo
     function punto() {
       var sel = getSelection();
@@ -226,6 +227,7 @@
       var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
       foglio.dispatchEvent(new Event('input', { bubbles: true }));
     }
+    btns.forEach(function (btn) {
     btn.addEventListener('mousedown', function (e) { e.preventDefault(); });   // il cursore resta dov'era nella lavagna
     btn.addEventListener('click', function () {
       if (attivo && rec) { rec.stop(); return; }
@@ -242,6 +244,7 @@
         rec.start(); stato(true);
         if (foglio.classList.contains('vuota')) { foglio.focus({ preventScroll: true }); }
       } catch (x) { stato(false); avviso('La dettatura non è partita: riprova.'); }
+    });
     });
   }
 
@@ -769,6 +772,10 @@
     foglio.className = 'ust-sheet'; foglio.contentEditable = 'true'; foglio.spellcheck = true;
     foglio.dataset.vuota = 'Scrivi qui liberamente, come su un quaderno. Sottolinea una frase del riassunto e arriva qui, con una freccia per il tuo appunto.';
     lav.appendChild(foglio);
+    // il microfono anche in basso, sempre a portata, accanto a quello che stai scrivendo
+    var piede = document.createElement('div'); piede.className = 'ust-piede';
+    piede.innerHTML = '<button type="button" class="ust-mic ust-mic-giu" data-on="Ti ascolto… tocca per fermare" data-off="Detta i tuoi appunti" aria-pressed="false">' + MIC + '<span>Detta i tuoi appunti</span></button>';
+    $('.ust-p[data-p="board"]', st).appendChild(piede);
     griglia.style.display = 'none'; griglia.setAttribute('aria-hidden', 'true');
     // la vecchia finestra «Studia con la lavagna» non serve più: questa è la stessa cosa, sempre aperta
     (function nascondiStudia(k) { var b = document.getElementById('ums-studio-btn'); if (b) b.style.display = 'none'; else if (k < 60) setTimeout(function () { nascondiStudia(k + 1); }, 300); })(0);
@@ -804,7 +811,7 @@
         scrivendoNoi = false;
       }
     });
-    dettatura($('[data-a="detta"]', st), foglio, avviso);
+    dettatura([$('[data-a="detta"]', st), $('.ust-mic-giu', st)], foglio, avviso);
     function avviso(t) { try { if (typeof showToast === 'function') showToast(t, 'retry'); } catch (e) {} }   // eslint-disable-line no-undef
     // il sito aggiunge o toglie righe (nuova sottolineatura, «Rimuovi», ripristino all'apertura): la lavagna segue
     var pronti = false, attesaR = 0; setTimeout(function () { pronti = true; allinea(); }, 3500);
@@ -1006,10 +1013,16 @@
       '.ust-mic.in-ascolto{background:#C0392B;color:#fff;animation:ustMic 1.4s ease-in-out infinite}',
       '@keyframes ustMic{0%,100%{box-shadow:0 0 0 0 rgba(192,57,43,.5)}50%{box-shadow:0 0 0 6px rgba(192,57,43,0)}}',
       '.ust-p{container-type:inline-size}',
-      '@container (max-width:470px){.ust-h .ust-sub{display:none}.ust-mic span{display:none}.ust-mic{padding:0 8px}}',
+      '@container (max-width:470px){.ust-h .ust-sub{display:none}.ust-h .ust-mic span{display:none}.ust-h .ust-mic{padding:0 8px}}',
       '@container (max-width:330px){.ust-h [data-a="copia"]{display:none}}',
       '.ust-provv{position:absolute;left:14px;right:14px;bottom:14px;z-index:3;padding:10px 14px;border-radius:12px;background:var(--navy);color:#fff;font-size:.9rem;line-height:1.5;box-shadow:var(--shadow-lift);font-style:italic}',
       '.ust-provv[hidden]{display:none}',
+      '.ust-piede{flex:none;display:flex;justify-content:center;padding:10px 14px;border-top:1px solid var(--dust);background:#fff}',
+      '.ust-mic-giu{height:44px;padding:0 20px 0 16px;border-radius:999px;border:1px solid var(--gold);background:var(--ivory);color:var(--navy);font:700 .86rem var(--font-body);cursor:pointer;transition:background .2s,color .2s}',
+      '.ust-mic-giu:hover{background:var(--navy);color:#fff;border-color:var(--navy)}',
+      '.ust-mic-giu svg{width:18px;height:18px}',
+      '.night-mode .ust-piede{background:#1C1F27;border-color:#2C3140}.night-mode .ust-mic-giu{background:#20232B;color:#E8E4DC}',
+      '.ust-p[data-p="board"] .ust-provv{bottom:76px}',
       '.ust-lav{position:relative}.ust-lav .ust-sheet{flex:1 0 auto;min-height:60%;overflow:visible;background-color:transparent}',
       '.ust-b{flex:1;min-height:0;overflow:auto}',
       '.ust-p[data-p="board"]{position:relative}',
