@@ -609,7 +609,11 @@
       mostra: function () { if (D.off.indexOf('board') >= 0) { D.off.splice(D.off.indexOf('board'), 1); applica(true); } }
     });
     var aggiungiSegno = L.aggiungi, serializza = L.serializza;
-    dettatura($('[data-a="detta"]', st), foglio, avviso);
+    // il microfono anche in fondo alla lavagna, come nel riassunto
+    var piede = document.createElement('div'); piede.className = 'ust-piede';
+    piede.innerHTML = '<button type="button" class="ust-mic ust-mic-giu" data-on="Ti ascolto… tocca per fermare" data-off="Detta i tuoi appunti" aria-pressed="false">' + MIC + '<span>Detta i tuoi appunti</span></button>';
+    $('.ust-p[data-p="board"]', st).appendChild(piede);
+    dettatura([$('[data-a="detta"]', st), $('.ust-mic-giu', st)], foglio, avviso);
 
     /* ---------- copia e stampa della lavagna ---------- */
     function testoLavagna() { return L.righe().map(function (c) { return c.t === 'q' ? '“' + c.q + '”' + (c.n ? '\n→ ' + senzaSegni(c.n) : '') : senzaSegni(c.x); }).join('\n\n'); }
