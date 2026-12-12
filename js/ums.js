@@ -4338,9 +4338,11 @@ if (!fileDaCaricare) {
             clearTimeout(timerCard); timerCard = null;
             ov.classList.remove('gatto-in');
             gattoBox.classList.remove('gatto-anima', 'gatto-carica');
-            try { ov.querySelector('.ums-bmc-close').focus(); } catch (e) {}
+            try { ov.querySelector('.ums-bmc-close').focus({ preventScroll: true }); } catch (e) {}
         };
         gattoBox.addEventListener('click', vaiAllaCard);
+        // la pagina resta esattamente dove stavi leggendo, sia aprendo sia chiudendo
+        let restaQui = null;
 
         const chiudi = function () {
             clearTimeout(timerCard); timerCard = null;
@@ -4348,7 +4350,8 @@ if (!fileDaCaricare) {
             gattoBox.classList.remove('gatto-anima', 'gatto-carica');
             document.body.classList.remove('ums-noscroll');
             document.removeEventListener('keydown', suEsc);
-            if (btn) btn.focus();
+            if (btn) try { btn.focus({ preventScroll: true }); } catch (e) {}
+            if (restaQui) { const y = restaQui; window.scrollTo(y[0], y[1]); requestAnimationFrame(function () { window.scrollTo(y[0], y[1]); }); restaQui = null; }
         };
         const suEsc = function (e) { if (e.key === 'Escape') chiudi(); };
         var fumetto = gattoBox.querySelector('.gatto-fumetto');
@@ -4364,6 +4367,7 @@ if (!fileDaCaricare) {
             timerCard = setTimeout(vaiAllaCard, 4400);
         };
         const apri = function () {
+            restaQui = [window.scrollX, window.scrollY];
             ov.classList.add('show');
             document.body.classList.add('ums-noscroll');
             document.addEventListener('keydown', suEsc);
@@ -4373,7 +4377,7 @@ if (!fileDaCaricare) {
             // (la rarità "1 volta su 4" è gestita da chi apre il pop-up, non qui)
             if (riduci || gattoOk === false) {
                 ov.classList.remove('gatto-in');
-                ov.querySelector('.ums-bmc-close').focus();
+                ov.querySelector('.ums-bmc-close').focus({ preventScroll: true });
                 return;
             }
             // scelgo un gatto A CASO e ancoro la nuvoletta al SUO muso
