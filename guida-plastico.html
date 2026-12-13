@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Una Mano Spensierata | Guida per il plastico</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -249,9 +249,18 @@ body.night-mode .doc.main .ic{color:#14161C;}
   .vbtn{min-width:36px; padding:0 8px;}
   .vlabel{display:none;}
 }
+@media(max-width:720px){
+  .sheet[data-mode="how"]{grid-template-rows:auto;}
+  .sheet[data-mode="how"] .ph{display:none;}
+  .sheet[data-mode="how"] .side{max-height:92dvh;}
+}
 @media(max-width:520px){
   .grid{grid-template-columns:1fr; grid-auto-rows:190px;}
 }
+body.kb .scrim{padding-bottom:var(--kb,0px); align-items:end;}
+body.kb .sheet{grid-template-rows:64px auto; max-height:calc(var(--vvh,100dvh) - 8px);}
+body.kb .sheet .ph .sb{display:none;} body.kb .sheet .ph .nm{font-size:1.3rem;} body.kb .sheet .ph .cap{bottom:10px;}
+body.kb .side{max-height:calc(var(--vvh,100dvh) - 72px);}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important; animation-delay:0ms!important; transition-duration:.01ms!important;}
 }
@@ -416,8 +425,25 @@ function closeSheet(){
   if(t){ const ch = t.querySelector('.chip'); ch.className = 'chip' + (open?' open':''); ch.innerHTML = open ? IC.open+'Aperta' : IC.lock+'Con password'; t.focus({preventScroll:true}); }
   cur = null;
 }
+// tastiera del telefono: misura quanto schermo resta libero e tiene visibile la casella dove si scrive
+(function(){
+  const vv = window.visualViewport; if(!vv) return;
+  const upd = () => {
+    const kb = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+    const typing = document.activeElement && document.activeElement.id === 'pw';
+    const open = kb > 90 || (typing && vv.height < 520 && matchMedia('(pointer:coarse)').matches);
+    document.documentElement.style.setProperty('--kb', kb + 'px');
+    document.documentElement.style.setProperty('--vvh', vv.height + 'px');
+    document.body.classList.toggle('kb', !!open && innerWidth <= 720);
+    if(typing) setTimeout(() => { try{ document.activeElement.scrollIntoView({block:'center'}); }catch(e){} }, 60);
+  };
+  vv.addEventListener('resize', upd); vv.addEventListener('scroll', upd);
+  document.addEventListener('focusin', e => { if(e.target.id === 'pw'){ setTimeout(upd, 80); setTimeout(upd, 350); } });
+  document.addEventListener('focusout', () => setTimeout(upd, 120));
+})();
 function fillSheet(mode){
   const p = cur, open = !!keys[p.key], body = $('s-body');
+  document.querySelector('.sheet').dataset.mode = !open ? 'lock' : (mode==='how' ? 'how' : 'files');
   $('s-kick').textContent = !open ? 'Provincia di '+p.name : mode==='how' ? 'Come si usa' : 'I tuoi file';
   if(!open){
     body.innerHTML = `<div class="pane lock">
