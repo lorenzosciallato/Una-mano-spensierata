@@ -839,9 +839,9 @@
     ================================================================ -->
     <!-- Tutto il JavaScript del progetto vive in js/ums.js (vedi README).
          Google Translate DEVE caricare dopo: la sua callback è definita lì. -->
-    <script src="js/ums.js?v=20261212w2"></script>
+    <script src="js/ums.js?v=20261213a"></script>
     <script src="js/ums-esercizi.js" defer></script>
-    <script src="js/ums-stanza.js?v=20261212w2" defer></script>
+    <script src="js/ums-stanza.js?v=20261213a" defer></script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- ================================================================
@@ -2108,6 +2108,18 @@
   .night-mode #ums-read-bar .play{background:#8FB4E8;color:#14161C;border-color:#8FB4E8}
   .night-mode #ums-read-bar .sep{background:#3a3f4b}
   .night-mode #ums-read-bar .vel{color:#c9c9d2}
+  /* telefono: barra compatta, solo icone, su due righe basse */
+  @media (max-width:600px){
+    #ums-read-bar{gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}
+    #ums-read-bar .sep{display:none}
+    #ums-read-bar button{min-height:42px;min-width:42px;padding:0 8px;border-radius:10px;font-size:0;gap:0}
+    #ums-read-bar svg{width:20px;height:20px}
+    #ums-read-bar .play{min-width:64px}
+    #ums-read-bar .vel-giu,#ums-read-bar .vel-su{min-width:38px;font-size:1.15rem;padding:0 6px}
+    #ums-read-bar .vel{min-width:40px;font-size:.85rem}
+    #ums-read-bar .pos{min-width:0;font-size:.82rem}
+    #ums-read-bar .esci{font-size:.85rem}
+  }
   @media (prefers-reduced-motion:reduce){ .ums-lb,.ums-lb-cur{transition:none} }
 
   /* ---- karaoke: la parola che la voce sta dicendo (non modifica il testo) ---- */

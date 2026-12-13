@@ -226,7 +226,10 @@
     barra.classList.add('on');
     var w = barra.offsetWidth || 220;
     barra.style.left = Math.max(8, Math.min(innerWidth - w - 8, rr.left + rr.width / 2 - w / 2)) + 'px';
-    barra.style.top = (rr.top > 60 ? rr.top - 48 : rr.bottom + 8) + 'px';
+    // sul telefono sotto la selezione (sopra c'è il menu del telefono), lasciando spazio ai cursori
+    var tocco = matchMedia('(pointer:coarse)').matches, giu = rr.bottom + 34;
+    if (tocco && giu + 50 < innerHeight - 90) barra.style.top = giu + 'px';
+    else barra.style.top = (rr.top > 60 ? rr.top - 48 : rr.bottom + 8) + 'px';
     var f = document.getElementById('floating-highlighter'); if (f) f.style.display = 'none';
   }
   var tSel = 0;
@@ -346,6 +349,22 @@
     });
   }
 
+  /* sul telefono la lavagna resta chiusa: si apre (e si richiude) toccando la sua barra */
+  function lavagnaATocco(st) {
+    var p = $('.ust-p[data-p="board"]', st), h = p && $('.ust-h', p); if (!h) return;
+    var tit = $('b', h), giu = document.createElement('span'); giu.className = 'ust-apri'; giu.setAttribute('aria-hidden', 'true'); h.appendChild(giu);
+    function segna() { var on = p.classList.contains('aperta'); h.setAttribute('aria-expanded', on ? 'true' : 'false'); giu.textContent = on ? 'Chiudi' : 'Tocca per aprire'; }
+    h.setAttribute('role', 'button'); h.tabIndex = 0; segna();
+    function alterna(e) {
+      if (!matchMedia('(max-width:900px)').matches) return;
+      if (e.target.closest('button')) return;
+      p.classList.toggle('aperta'); segna();
+      if (p.classList.contains('aperta')) setTimeout(function () { p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+    }
+    h.addEventListener('click', alterna);
+    h.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); alterna(e); } });
+  }
+
   /* =================================================================
      LA STANZA
   ================================================================= */
@@ -379,7 +398,7 @@
         '<div class="ust-maniglia ust-mv" data-m="col" role="separator" aria-orientation="vertical" aria-label="Allarga o stringi le colonne" tabindex="0"><i></i></div>' +
         '<div class="ust-maniglia ust-mh" data-m="row" role="separator" aria-orientation="horizontal" aria-label="Allarga o stringi le righe" tabindex="0"><i></i></div>' +
       '</div>';
-    griglia.parentNode.insertBefore(st, griglia);
+    griglia.parentNode.insertBefore(st, griglia); lavagnaATocco(st);
     griglia.style.display = 'none'; griglia.setAttribute('aria-hidden', 'true');
 
     var banco = $('.ust-banco', st), corpoMedia = $('.ust-media', st), trBox = $('.ust-tr', st), foglio = $('.ust-sheet', st), torna = $('.ust-torna', st);
@@ -863,7 +882,7 @@
         '<div class="ust-maniglia ust-mv" data-m="col" role="separator" aria-orientation="vertical" aria-label="Allarga o stringi le colonne" tabindex="0"><i></i></div>' +
         '<div class="ust-maniglia ust-mh" data-m="row" hidden><i></i></div>' +
       '</div>';
-    griglia.parentNode.insertBefore(st, griglia);
+    griglia.parentNode.insertBefore(st, griglia); lavagnaATocco(st);
     var banco = $('.ust-banco', st), corpoT = $('.ust-testo', st), lav = $('.ust-lav', st);
 
     // il testo vero si sposta nel riquadro di sinistra: tutto quello che già funziona continua a funzionare
@@ -1081,6 +1100,7 @@
       '.ust-p{container-type:inline-size}',
       '@container (max-width:470px){.ust-h .ust-sub{display:none}.ust-h .ust-mic span{display:none}.ust-h .ust-mic{padding:0 8px}}',
       '@container (max-width:330px){.ust-h [data-a="copia"]{display:none}}',
+      '.ust-apri{display:none}',
       '.ust-provv{position:absolute;left:14px;right:14px;bottom:14px;z-index:3;padding:10px 14px;border-radius:12px;background:var(--navy);color:#fff;font-size:.9rem;line-height:1.5;box-shadow:var(--shadow-lift);font-style:italic}',
       '.ust-provv[hidden]{display:none}',
       '.ust-piede{flex:none;display:flex;justify-content:center;padding:10px 14px;border-top:1px solid var(--dust);background:#fff}',
@@ -1266,6 +1286,13 @@
       '.ust-p[data-p="media"]{order:-1}',
       '.ust[data-tipo="video"] .ust-schermo{aspect-ratio:16/9;flex:none}',
       '.ust-p[data-p="tr"] .ust-b{height:58vh;flex:none}.ust-p[data-p="board"] .ust-b{height:46vh;flex:none}',
+      '.ust[data-tipo="podcast"] .ust-media{container-type:normal;flex:none;height:auto;overflow:visible}',
+      '.ust-p[data-p="board"]:not(.aperta) > :not(.ust-h){display:none!important}',
+      '.ust-p[data-p="board"]:not(.aperta) .ust-h .ust-hbtn,.ust-p[data-p="board"]:not(.aperta) .ust-h .ust-sub{display:none}',
+      '.ust-p[data-p="board"] .ust-h{cursor:pointer}',
+      '.ust-apri{display:inline-flex;margin-left:auto;padding:0 12px;height:30px;align-items:center;border-radius:999px;background:var(--navy);color:#fff;font:700 .74rem var(--font-body);white-space:nowrap}',
+      '.ust-p[data-p="board"].aperta .ust-apri{background:rgba(26,47,79,.12);color:var(--night)}',
+      '.ust-aiuto,#ums-rd .rd-aiuto{display:none!important}',
       '.ust-radio{padding:20px}.ust-h{cursor:default}.ust-presa{display:none}.ust-pill-vuota{display:none}',
       '.ust-vc{opacity:1;transform:none;flex-wrap:wrap}.ust-volr,.ust-vol{display:none}',
       '}',

@@ -776,7 +776,7 @@ if (!fileDaCaricare) {
                     if (dentroStudio) {
                         // nel pop-up (fixed) uso coordinate del viewport
                         highlighterBtn.style.position = 'fixed';
-                        highlighterBtn.style.top = `${rect.top - 52}px`;
+                        highlighterBtn.style.top = umsBarraTop(rect) + 'px';
                         highlighterBtn.style.left = `${rect.left + (rect.width / 2) - 110}px`;
                         highlighterBtn.style.zIndex = '99999995';
                     } else {
@@ -795,6 +795,12 @@ if (!fileDaCaricare) {
                 }
             });
 
+            // sul telefono la barretta va sotto la selezione (sopra c'è il menu del telefono)
+            function umsBarraTop(r) {
+                var giu = r.bottom + 34;
+                if (matchMedia('(pointer:coarse)').matches && giu + 50 < innerHeight - 90) return giu;
+                return r.top - 52;
+            }
             highlighterBtn.addEventListener('mousedown', e => e.preventDefault());
             // la barretta è fissata allo schermo: se il testo scorre, sparisce (si riselezionerà)
             document.addEventListener('scroll', function (e) {
@@ -802,7 +808,7 @@ if (!fileDaCaricare) {
                 const sel = window.getSelection();
                 if (!sel || !sel.rangeCount || !sel.toString().trim()) { highlighterBtn.style.display = 'none'; return; }
                 const r = sel.getRangeAt(0).getBoundingClientRect();
-                highlighterBtn.style.top = (r.top - 52) + 'px';
+                highlighterBtn.style.top = umsBarraTop(r) + 'px';
                 highlighterBtn.style.left = Math.max(8, r.left + r.width / 2 - 110) + 'px';
             }, true);
 
@@ -2957,7 +2963,8 @@ if (!fileDaCaricare) {
                     if (dentroStudio) {
                         btn.style.position = 'fixed';
                         btn.style.zIndex = '99999995';
-                        btn.style.top = (rect.top - 52) + "px";
+                        var giuT = rect.bottom + 34;
+                        btn.style.top = ((matchMedia('(pointer:coarse)').matches && giuT + 50 < innerHeight - 90) ? giuT : rect.top - 52) + "px";
                         btn.style.left = Math.max(8, rect.left + (rect.width / 2) - 110) + 'px';
                     } else {
                         btn.style.position = 'absolute';
@@ -4822,7 +4829,17 @@ if (!fileDaCaricare) {
 
     /* ---------- applica ---------- */
     var pannello, btn, velo;
+    /* sul telefono il testo resta quello normale: le scelte valgono su tablet e computer */
+    function telefono() { return matchMedia('(max-width:900px)').matches; }
     function applica() {
+        if (!telefono()) return applicaDentro();
+        var vero = RD;
+        RD = Object.assign({}, RD, { font: 0, size: 0, ls: 0, ws: 0, lh: 0, page: 0, bands: 0, letters: 0 });
+        try { applicaDentro(); } finally { RD = vero; }
+    }
+    var tRd = 0, eraTel = telefono();
+    window.addEventListener('resize', function () { clearTimeout(tRd); tRd = setTimeout(function () { if (telefono() !== eraTel) { eraTel = telefono(); applica(); } }, 200); });
+    function applicaDentro() {
         var b = document.body;
         b.classList.toggle('rd-font', !!RD.font);
         b.classList.toggle('rd-size', !!RD.size);
@@ -4961,6 +4978,7 @@ if (!fileDaCaricare) {
     }
     var ultimoFuoco = null;
     function apri() {
+        if (telefono()) { loSapevi(); return; }
         costruisci(); disegnaViste(); applica();
         ultimoFuoco = document.activeElement;
         document.body.classList.add('ums-rd-aperto');
@@ -5008,6 +5026,8 @@ if (!fileDaCaricare) {
 
     /* ---------- un tutorial riusabile (anche dalla stanza di podcast e video) ---------- */
     function tutorial(o) {
+        // sul telefono i tutorial non si mostrano: lì la stanza funziona in un altro modo
+        if (matchMedia('(max-width:900px)').matches) return null;
         var vecchio = document.getElementById('ums-tut'); if (vecchio) vecchio.remove();
         var m = document.createElement('div'); m.id = 'ums-tut'; m.className = 'notranslate';
         m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'ums-tut-t');
@@ -5077,6 +5097,60 @@ if (!fileDaCaricare) {
         if (ultimoFuoco && ultimoFuoco.focus) try { ultimoFuoco.focus({ preventScroll: true }); } catch (e) {}
     }
     window.umsApriLettura = apri;
+
+    /* telefono: al posto del pannello, un avviso con il sito dentro un computer e un tablet */
+    function loSapevi() {
+        var v = document.getElementById('ums-sapevi'); if (v) v.remove();
+        if (!document.getElementById('ums-sapevi-css')) {
+            var st = document.createElement('style'); st.id = 'ums-sapevi-css';
+            st.textContent =
+                '#ums-sapevi{position:fixed;inset:0;z-index:100000010;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(20,22,28,.55);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);opacity:0;transition:opacity .25s}' +
+                '#ums-sapevi.on{opacity:1}' +
+                '#ums-sapevi .sv-carta{width:min(420px,100%);background:var(--ivory,#F7F4EF);border-radius:22px;padding:22px 22px 18px;box-shadow:0 20px 60px rgba(0,0,0,.35);text-align:center;transform:translateY(18px) scale(.97);transition:transform .35s cubic-bezier(.16,1,.3,1)}' +
+                '#ums-sapevi.on .sv-carta{transform:none}' +
+                '#ums-sapevi svg{display:block;width:100%;height:auto;margin:0 auto 14px}' +
+                '#ums-sapevi .sv-k{margin:0 0 4px;font:800 .7rem var(--font-body,sans-serif);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dk,#9A7A3F)}' +
+                '#ums-sapevi h2{margin:0 0 8px;font:700 1.35rem var(--font-display,Georgia,serif);color:var(--navy,#1A2F4F)}' +
+                '#ums-sapevi p.sv-t{margin:0 0 16px;font:500 .95rem/1.55 var(--font-body,sans-serif);color:var(--body,#3A3A3A)}' +
+                '#ums-sapevi button{height:46px;padding:0 28px;border:0;border-radius:999px;background:var(--navy,#1A2F4F);color:#fff;font:700 .92rem var(--font-body,sans-serif);cursor:pointer}' +
+                '.night-mode #ums-sapevi .sv-carta{background:#1C1F27}.night-mode #ums-sapevi h2{color:#F2EEE6}.night-mode #ums-sapevi p.sv-t{color:#C9C9D2}.night-mode #ums-sapevi button{background:#8FB4E8;color:#14161C}' +
+                '#ums-sapevi .sv-a{animation:svFont 5.1s infinite}' +
+                '@keyframes svFont{0%,30%{font-family:Georgia,serif}33%,63%{font-family:"Comic Neue","Comic Sans MS",cursive}66%,100%{font-family:Arial,sans-serif}}' +
+                '@media (prefers-reduced-motion:reduce){#ums-sapevi,#ums-sapevi .sv-carta{transition:none}#ums-sapevi .sv-a{animation:none}}';
+            document.head.appendChild(st);
+        }
+        // una pagina del sito in miniatura (barra blu, titolo, righe di testo, il pulsante Aa)
+        function pagina(x, y, w, h, grande) {
+            var r = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="#FFFDF8"/>' +
+                '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + (h * .14) + '" fill="#1A2F4F"/>' +
+                '<rect x="' + (x + w * .08) + '" y="' + (y + h * .24) + '" width="' + (w * .5) + '" height="' + (h * .07) + '" rx="2" fill="#C8A96E"/>';
+            for (var i = 0; i < 5; i++) r += '<rect x="' + (x + w * .08) + '" y="' + (y + h * (.40 + i * .1)) + '" width="' + (w * (i % 2 ? .62 : .78)) + '" height="' + (h * .035) + '" rx="1.5" fill="#B9B3A6"/>';
+            var cx = x + w * .84, cy = y + h * .8, rr = grande ? 11 : 8;
+            r += '<circle cx="' + cx + '" cy="' + cy + '" r="' + rr + '" fill="#fff" stroke="#C8A96E" stroke-width="1.5"/>' +
+                '<text class="sv-a" x="' + cx + '" y="' + (cy + rr * .38) + '" text-anchor="middle" font-size="' + (rr * 1.05) + '" font-weight="700" fill="#1A2F4F">Aa</text>';
+            return r;
+        }
+        var arte = '<svg viewBox="0 0 320 170" aria-hidden="true">' +
+            // computer
+            '<rect x="20" y="14" width="196" height="124" rx="9" fill="#14161C"/>' + pagina(28, 22, 180, 108, true) +
+            '<path d="M6 140h224l-12 12H18z" fill="#2C3140"/><rect x="98" y="140" width="40" height="4" rx="2" fill="#4A5060"/>' +
+            // tablet
+            '<rect x="214" y="46" width="94" height="118" rx="11" fill="#14161C" stroke="#F7F4EF" stroke-width="3"/>' + pagina(222, 56, 78, 98, false) +
+            '<circle cx="261" cy="160" r="1.8" fill="#4A5060"/>' +
+            '</svg>';
+        v = document.createElement('div'); v.id = 'ums-sapevi'; v.className = 'notranslate';
+        v.setAttribute('role', 'dialog'); v.setAttribute('aria-modal', 'true'); v.setAttribute('aria-labelledby', 'ums-sapevi-t');
+        v.innerHTML = '<div class="sv-carta">' + arte + '<p class="sv-k">Lo sapevi?</p><h2 id="ums-sapevi-t">Da tablet o PC il testo lo scegli tu</h2>' +
+            '<p class="sv-t">Aprendo il sito da un tablet o da un computer, con Aa puoi cambiare carattere, grandezza, spazi tra lettere e righe e colore della pagina. Sul telefono il testo resta così, per stare comodo nello schermo.</p>' +
+            '<button type="button" class="sv-ok">Ho capito</button></div>';
+        document.body.appendChild(v);
+        var prima = document.activeElement;
+        requestAnimationFrame(function () { v.classList.add('on'); v.querySelector('.sv-ok').focus({ preventScroll: true }); });
+        function via() { document.removeEventListener('keydown', tasto, true); v.classList.remove('on'); setTimeout(function () { v.remove(); }, 300); if (prima && prima.focus) try { prima.focus({ preventScroll: true }); } catch (e) {} }
+        function tasto(e) { if (e.key === 'Escape') { e.preventDefault(); via(); } }
+        document.addEventListener('keydown', tasto, true);
+        v.addEventListener('click', function (e) { if (e.target === v || e.target.closest('.sv-ok')) via(); });
+    }
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', costruisci);
     else costruisci();
