@@ -73,7 +73,7 @@ body.night-mode .steps li::before{color:#14161C;}
 
 /* Le sei scatole */
 main{flex:1; width:100%; max-width:1280px; margin:0 auto; padding:0 max(20px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left)); display:flex; min-height:0;}
-.grid{flex:1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); grid-auto-rows:minmax(200px,1fr); gap:16px;}
+.grid{flex:1; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); grid-auto-rows:minmax(200px,1fr); gap:16px;}
 .tile{position:relative; overflow:hidden; border-radius:var(--r-lg); background:var(--ivory-2); box-shadow:var(--shadow-card); text-align:left; display:block; isolation:isolate; opacity:0; transform:translateY(14px); animation:in .7s var(--ease) forwards; animation-delay:calc(var(--n) * 70ms + 120ms);}
 .tile img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .9s var(--ease); z-index:-2;}
 .tile::after{content:''; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg, rgba(10,14,12,0) 38%, rgba(10,14,12,.78) 100%);}
