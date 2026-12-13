@@ -465,7 +465,7 @@ function fillSheet(mode){
         <p><b>Non puoi stampare tante pagine a colori?</b> La guida si legge anche qui, una pagina alla volta: sul telefono in verticale, col dito; su computer e tablet in orizzontale, a tutto schermo, con le frecce. Da stampare restano solo le sagome.</p></div>
       <ol>
         <li style="--n:0"><span><b>Scarica la guida e, se puoi, stampala.</b> Leggila con calma e fino in fondo: lì c'è tutto quello che serve per capire bene il lavoro.</span></li>
-        <li style="--n:1"><span>${more ? '<b>Scegli il file delle sagome.</b> Cambiano la grandezza del plastico e i fogli da stampare: nella guida, la tabella dei formati dice per ogni file quanto viene grande il plastico e quanti fogli servono.' : '<b>Prendi il file delle sagome.</b>'} Prima di stampare guarda su che fogli va (A3 o A4), quanti sono e se vanno uniti tra loro: in quel caso, all’inizio del file c’è la pagina che spiega come si uniscono. Stampa sempre a grandezza reale.</span></li>
+        <li style="--n:1"><span>${more ? '<b>Scegli il file delle sagome.</b> Cambiano la grandezza del plastico e i fogli da stampare: nella guida, la tabella dei formati dice per ogni file quanto viene grande il plastico e quanti fogli servono.' : '<b>Prendi il file delle sagome.</b>'} Prima di stampare guarda su che fogli va (A3 o A4), quanti sono e se vanno uniti tra loro: in quel caso, all’inizio del file c’è la pagina che spiega come si uniscono. Quando stampi, nella finestra di stampa scegli «Dimensioni effettive» oppure «100%», mai «Adatta alla pagina»: così le sagome escono della misura giusta.</span></li>
         <li style="--n:2"><span><b>Ritaglia le sagome</b>, unisci i fogli dove serve e ricalcale sul cartone o sul materiale che hai scelto: avrai gli strati pronti da incollare.</span></li>
         <li style="--n:3"><span><b>Guarda bene la scala altimetrica e lo spessore degli strati</b> che usa la guida. Se la guida prevede strati da 1 cm e tu usi un cartone da 2 mm, uno strato non basta, e la scala altimetrica della guida non sarà quella del plastico che costruisci davvero.</span></li>
         <li style="--n:4"><span><b>Devi cambiare la scala altimetrica?</b> Nella guida c'è la parte che spiega come si calcola: seguila e rifai i conti con il tuo spessore.</span></li>
@@ -487,7 +487,7 @@ function fillSheet(mode){
   body.innerHTML = `<div class="pane">
     <div class="label row"><span>La guida</span><button class="howlink" id="howlink">${IC.info}Come si usa</button></div>${g.map((x,n)=>row(x,n,true)).join('')}
     <div class="label">${s.length>1?'Le sagome · scegli il formato':'Le sagome'}</div>${s.map((x,n)=>row(x,n+1,false)).join('')}
-    <div class="hint">${IC.info}<span>Le sagome vanno stampate a <b>grandezza reale</b>: nella finestra di stampa scegli «Dimensioni effettive» o «100%», poi misura col righello la barra da 5 cm sulla prima pagina.</span></div>
+    <div class="hint">${IC.info}<span>Le sagome vanno stampate <b>senza ingrandirle né rimpicciolirle</b>: nella finestra di stampa scegli «Dimensioni effettive» o «100%», poi misura col righello la barra di controllo sulla prima pagina: deve essere lunga 5 cm.</span></div>
     <button class="forget" id="forget">Chiudi con la password su questo dispositivo</button></div>`;
   body.scrollTop = 0; requestAnimationFrame(()=>{ body.scrollTop = 0; });
 }
