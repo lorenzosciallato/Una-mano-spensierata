@@ -385,7 +385,9 @@ function titleCase(s){
 function chiave(mat,a){ return [mat,a.data,a.ora,a.tipo||'',a.gruppo||''].join('|'); }
 function inLista(mat,a){ const k=chiave(mat,a); return userPlan.findIndex(p=>chiave(p.mat,p)===k); }
 function giorno(a){ const d=toDate(a.data); return '<span class="ap-giorno"><b>'+d.getDate()+'</b><span>'+MESI[d.getMonth()].slice(0,3)+'</span></span>'; }
-function dettagli(a){ return 'ore '+esc(a.ora)+(a.tipo?' · '+esc(a.tipo):'')+(a.gruppo?' · cognomi '+esc(a.gruppo):''); }
+// le date di marzo sono riservate ai fuori corso
+function fuoriCorso(a){ return toDate(a.data).getMonth()===2; }
+function dettagli(a){ return 'ore '+esc(a.ora)+(a.tipo?' · '+esc(a.tipo):'')+(a.gruppo?' · cognomi '+esc(a.gruppo):'')+(fuoriCorso(a)?' · <span class="p-avviso">solo fuori corso</span>':''); }
 
 function showMat(m){
   matAperta=m;
@@ -476,7 +478,7 @@ function toDate(d){const p=d.split('/');return new Date(p[2],p[1]-1,p[0]);}
 function goBack(){ matAperta=null; document.getElementById('main-view').style.display='block'; document.getElementById('results').style.display='none'; }
 
 function testoLista(){
-  return 'Il mio piano esami — Una Mano Spensierata\n\n'+listaOrdinata().map(p=>'• '+titleCase(p.mat)+': '+p.data+' ore '+p.ora+(p.tipo?', '+p.tipo.toLowerCase():'')+(p.doc?' ('+titleCase(p.doc)+')':'')).join('\n');
+  return 'Il mio piano esami — Una Mano Spensierata\n\n'+listaOrdinata().map(p=>'• '+titleCase(p.mat)+': '+p.data+' ore '+p.ora+(p.tipo?', '+p.tipo.toLowerCase():'')+(p.doc?' ('+titleCase(p.doc)+')':'')+(fuoriCorso(p)?' — solo fuori corso':'')).join('\n');
 }
 function copyPlan(){
   const b=document.getElementById('btn-copia');
