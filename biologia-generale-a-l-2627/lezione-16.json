@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Sistema immunitari",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dall'evoluzione del riconoscimento self/non-self alle risposte innate, adattative, vaccini e disfunzioni immunitarie",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere l'origine evolutiva del riconoscimento tra self e non-self a partire dagli organismi unicellulari.",
+      "Distinguere il funzionamento e l'integrazione delle tre linee di difesa dell'organismo umano.",
+      "Analizzare i meccanismi cellulari e molecolari dell'immunità innata e di quella adattativa.",
+      "Spiegare il funzionamento dei diversi tipi di vaccini e il concetto di immunità di gregge.",
+      "Riconoscere le principali patologie immunitarie (malattie autoimmuni, allergie e immunodeficienze) e smascherare la disinformazione."
+    ],
+    "concetto_fondamentale": "Il sistema immunitario protegge l'organismo distinguendo ciò che gli appartiene (self) da ciò che è estraneo (non-self) attraverso tre linee di difesa — barriere chimico-fisiche, immunità innata e immunità adattativa — che agiscono contemporaneamente e in modo coordinato.",
+    "nota_extra": "Ricorda che la suddivisione in tre linee di difesa serve solo a facilitare lo studio: nella realtà fisiologica tutte le componenti lavorano insieme in parallelo, con tempi di attivazione e gradi di specificità differenti.",
+    "domande_autovalutazione": [
+      "In che modo l'interazione tra protisti predatori e prede illustra la base evolutiva del riconoscimento self/non-self?",
+      "Quali sono le principali barriere chimico-fisiche dell'organismo e come collaborano con l'apparato digerente e respiratorio?",
+      "Quali fasi caratterizzano la risposta infiammatoria dell'immunità innata in seguito a una ferita?",
+      "Come si differenziano i linfociti B e T per origine, maturazione e ruolo nella risposta immunitaria adattativa?",
+      "Qual è la struttura di un anticorpo e in che modo le regioni costante e variabile ne determinano la funzione?",
+      "Che differenza passa tra i vaccini tradizionali, quelli a mRNA e quelli a subunità proteiche, e quali meccanismi distinguono malattie autoimmuni, allergie e immunodeficienze?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "self-non-self-e-barriere",
+      "titolo_breve": "1. Riconoscimento self/non-self e barriere",
+      "sottotitolo": "Dalle proteine di membrana dei protisti alla prima linea di difesa chimico-fisica dell'organismo.",
+      "titolo_esteso": "1. Riconoscimento self/non-self e barriere",
+      "testo_modale": "<p>La capacità di distinguere ciò che appartiene al proprio organismo (<strong>self</strong>) da ciò che è estraneo (<strong>non-self</strong>) ha radici evolutive antichissime, già presenti nei protisti unicellulari. Nei protisti predatori, recettori chimici di membrana riconoscono le proteine tipiche della stessa specie evitando attacchi reciproci, mentre individuano strutture diverse sulle prede come i parameci.</p><p>Nell'uomo, la <strong>prima linea di difesa</strong> contro i patogeni è costituita da barriere fisiche e chimiche che agiscono insieme alle altre difese:</p><ul><li><strong>Pelle integra:</strong> le cellule epiteliali strettamente a contatto impediscono fisicamente l'ingresso di microrganismi.</li><li><strong>Secrezioni antimicrobiche:</strong> lacrime e saliva contengono sostanze antivirali e antibatteriche; il muco intrappola i patogeni.</li><li><strong>Acidità gastrica e ciglia:</strong> le cellule ciliate delle vie aeree spingono il muco carico di patogeni verso la faringe per essere deglutito e distrutto dal pH molto basso dello stomaco.</li><li><strong>Cerume:</strong> sostanza appiccicosa che intrappola gli agenti estranei nel canale uditivo.</li></ul>"
+    },
+    {
+      "id": "immunita-innata-infiammazione",
+      "titolo_breve": "2. Immunità innata e infiammazione",
+      "sottotitolo": "Risposta rapida e aspecifica basata su fagociti, citochine, istamina e processo infiammatorio.",
+      "titolo_esteso": "2. Immunità innata e infiammazione",
+      "testo_modale": "<p>Quando un patogeno supera le barriere esterne attraverso una ferita o una mucosa, si attiva in pochi minuti l'<strong>immunità innata</strong> (o aspecifica/generale). Pur non riconoscendo in modo mirato il singolo agente, distingue ciò che è estraneo tramite gli <strong>antigeni non-self</strong> e reagisce in maniera identica contro qualunque invasore.</p><p>La risposta infiammatoria si articola in passaggi coordinati:</p><ul><li><strong>Segnalazione:</strong> macrofagi e globuli bianchi identificano il patogeno e rilasciano proteine segnale chiamate <strong>citochine</strong>, mentre i basofili liberano <strong>istamina</strong>.</li><li><strong>Vasodilatazione e permeabilità:</strong> l'istamina dilata i capillari e ne aumenta la permeabilità, favorendo l'afflusso di sangue e il passaggio dei <strong>neutrofili</strong> nei tessuti.</li><li><strong>Fagocitosi e sintomi:</strong> i fagociti inglobano e distruggono i patogeni (movimento ameboide); arrossamento, calore, gonfiore e dolore segnalano l'infiammazione, mentre l'eventuale accumulo di cellule e batteri morti forma il <strong>pus</strong>.</li><li><strong>Riparazione:</strong> le <strong>piastrine</strong> contribuiscono infine alla cicatrizzazione della ferita.</li></ul>"
+    },
+    {
+      "id": "immunita-adattativa-anticorpi",
+      "titolo_breve": "3. Immunità adattativa e anticorpi",
+      "sottotitolo": "Linfociti B e T, struttura a Y degli anticorpi, cellule della memoria e risposta secondaria.",
+      "titolo_esteso": "3. Immunità adattativa e anticorpi",
+      "testo_modale": "<p>Se l'immunità innata non riesce a fermare l'infezione, interviene l'<strong>immunità adattativa</strong> (o specifica), più lenta ad attivarsi (ore o giorni) ma estremamente mirata e capace di generare una <strong>memoria immunologica</strong> duratura.</p><p>I protagonisti sono due classi di globuli bianchi prodotti negli organi linfatici:</p><ul><li><strong>Linfociti B:</strong> maturano nel midollo osseo (<em>bone</em>) e mediano l'<strong>immunità umorale</strong> rilasciando <strong>anticorpi</strong> nei liquidi corporei (sangue, linfa, liquido tissutale).</li><li><strong>Linfociti T:</strong> maturano nel timo; i <strong>T helper</strong> stimolano i linfociti B e i citotossici, mentre i <strong>T citotossici</strong> (affiancati dalle cellule <strong>Natural Killer</strong>) eliminano cellule infettate da virus o mutate.</li></ul><p>Gli anticorpi sono proteine a forma di Y composte da quattro catene polipeptidiche, dotate di una <strong>regione variabile</strong> (che lega in modo chiave-serratura uno specifico antigene) e di una <strong>regione costante</strong> (riconosciuta dai fagociti). Al secondo incontro con lo stesso antigene, le <strong>cellule della memoria</strong> attivano una risposta secondaria molto più rapida e intensa.</p>"
+    },
+    {
+      "id": "vaccini-e-patologie-immunitarie",
+      "titolo_breve": "4. Vaccini e patologie immunitarie",
+      "sottotitolo": "Strategie vaccinali, immunità di gregge, malattie autoimmuni, allergie e immunodeficienze.",
+      "titolo_esteso": "4. Vaccini e patologie immunitarie",
+      "testo_modale": "<p>La <strong>vaccinazione</strong> induce un'immunità attiva a lungo termine stimolando la memoria immunologica senza causare la malattia grave. Oltre ai vaccini tradizionali (patogeni attenuati, inattivati o loro antigeni), i <strong>vaccini a mRNA</strong> forniscono alle cellule l'istruzione genetica temporanea per produrre una proteina virale innocua (come la proteina Spike) che viene riconosciuta come non-self. Quando un'alta quota della popolazione è immunizzata si realizza l'<strong>immunità di gregge</strong>, che ostacola la circolazione del patogeno.</p><p>Il sistema immunitario può però presentare gravi disfunzioni:</p><ul><li><strong>Malattie autoimmuni:</strong> i globuli bianchi attaccano cellule self dell'organismo, come nel <strong>diabete di tipo 1</strong> (cellule pancreatiche produttrici di insulina), nella <strong>celiachia</strong> (atrofia dei villi intestinali in risposta al glutine) e nel <strong>morbo di Crohn</strong>.</li><li><strong>Allergie:</strong> reazioni infiammatorie eccessive verso allergeni non patogeni (pollini, polvere, punture d'insetto), fino allo <strong>shock anafilattico</strong> potenzialmente mortale per soffocamento.</li><li><strong>Immunodeficienze:</strong> risposte assenti o insufficienti, sia acquisite (<strong>AIDS</strong> causato dal virus <strong>HIV</strong>) sia genetiche (<strong>SCID</strong>, la malattia del bambino nella bolla).</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Origini evolutive del riconoscimento self/non-self e barriere chimico-fisiche",
+      "testo": "Il sistema immunitario dei vertebrati e dell'uomo affonda le proprie radici evolutive nei meccanismi di riconoscimento cellulare già presenti negli organismi unicellulari. Così come gli ormoni hanno avuto come precursori i feromoni unicellulari, anche la capacità di distinguere ciò che appartiene a sé stessi (self) da ciò che è estraneo (non-self) deriva da strategie utilizzate dai protisti ancestrali a livello di specie. Un esempio emblematico è offerto dall'interazione predatore-preda tra protisti: un ciliato predatore dotato di proboscide paralizza e uccide il paramecio per nutrirsene, ma non attacca mai gli individui della propria specie, nemmeno quando entra in contatto fisico con loro. Questo comportamento non dipende da un'attività cerebrale, bensì da proteine intrinseche presenti sulla membrana cellulare e da recettori chimici che riconoscono la struttura compatibile della medesima specie, trattando invece come preda qualsiasi cellula dotata di una configurazione superficiale diversa. La prova sperimentale di questo principio si ottiene trattando i predatori con un enzima capace di rimuovere tali proteine intrinseche di membrana: privati del marcatore di riconoscimento, i predatori non si identificano più come appartenenti alla stessa specie e iniziano ad attaccarsi tra loro. Nell'organismo umano, questo stesso principio di distinzione tra self e non-self sostiene tutte le difese immunitarie, articolate per comodità didattica in tre linee che in realtà operano simultaneamente. La prima linea di difesa è formata dalle barriere fisiche e chimiche. L'apparato tegumentario rappresenta il primo ostacolo meccanico: le cellule epiteliali della pelle sono strettamente aderenti tra loro e impediscono l'ingresso dei patogeni finché il tessuto resta integro, privo di tagli o lacerazioni. A questa protezione si affiancano le mucose e diverse secrezioni chimiche: la sudorazione, il muco, le lacrime e la saliva contengono sostanze ed enzimi ad azione antibatterica e antivirale. Proprio per l'azione antibatterica della saliva, la vecchia credenza popolare di urinare sulle ferite è priva di fondamento ed è dannosa, poiché l'urina non uccide i batteri ma ne contiene a sua volta, aggravando il rischio di infezione. Un ruolo cruciale spetta inoltre all'apparato digerente e a quello respiratorio: le cellule ciliate del naso e della gola intrappolano polveri, pollini e patogeni nel muco e li spingono verso la faringe per farli deglutire, convogliandoli nello stomaco dove il pH molto basso delle secrezioni acide elimina quasi tutti i microrganismi ingeriti. Infine, nel canale uditivo, il cerume agisce come sostanza appiccicosa che cattura i patogeni, aumentando la propria secrezione in caso di otite come reazione difensiva dell'orecchio.",
+      "check_points": [
+        {
+          "domanda": "Cosa dimostra l'esperimento di rimozione delle proteine di membrana nei protisti predatori?",
+          "risposta": "L'esperimento dimostra che il riconoscimento tra individui della stessa specie si basa su specifiche proteine intrinseche presenti sulla membrana cellulare. Quando un enzima elimina queste proteine, i recettori chimici dei predatori non riescono più a identificare i propri simili come self. Di conseguenza, i protisti perdono la capacità di autoriconoscimento di specie e iniziano ad attaccarsi reciprocamente come se fossero prede."
+        },
+        {
+          "domanda": "Perché le tre linee di difesa non vanno considerate compartimenti separati?",
+          "risposta": "La divisione in barriere chimico-fisiche, immunità aspecifica e immunità specifica è una schematizzazione utile solo per lo studio. Nella fisiologia reale dell'organismo, tutte e tre le componenti agiscono contemporaneamente contro i patogeni. Ciò che cambia tra l'una e l'altra non è l'isolamento temporale assoluto, ma la velocità di intervento e il grado di specificità della risposta."
+        },
+        {
+          "domanda": "In che modo collaborano le mucose ciliate delle vie aeree e lo stomaco nella prima linea di difesa?",
+          "risposta": "Le mucose del naso e della gola intrappolano pollini, polveri e microrganismi patogeni impedendo loro di raggiungere le vie respiratorie inferiori. Le cellule ciliate spostano poi questo materiale verso la faringe affinché venga deglutito. Una volta giunti nello stomaco, i patogeni vengono esposti alle secrezioni acide a pH molto basso, che li eliminano e li digeriscono."
+        }
+      ]
+    },
+    {
+      "titolo": "Sistema linfatico, immunità innata e processo infiammatorio",
+      "testo": "Quando un patogeno riesce a superare le barriere esterne attraverso una ferita, gli occhi, la bocca o le orecchie, interviene la seconda linea di difesa: l'immunità innata, detta anche aspecifica o generale. Il termine aspecifica non indica un'assenza totale di riconoscimento, poiché queste difese devono comunque distinguere ciò che è estraneo e potenzialmente pericoloso da ciò che è proprio dell'organismo; significa piuttosto che la risposta attivata è identica indipendentemente dal tipo di patogeno e si innesca con estrema rapidità, nell'arco di pochi minuti. Il sistema immunitario è costituito essenzialmente da linfociti e altri globuli bianchi che si sviluppano, circolano e risiedono negli organi e nei canali del sistema linfatico, oltre che nel flusso sanguigno e nei tessuti. I linfonodi filtrano la linfa e producono nuove cellule immunitarie: durante un'infezione, come un raffreddore o un'influenza, queste ghiandole aumentano la propria attività e si ingrossano, risultando palpabili per esempio sotto il collo. Nell'immunità innata operano diversi tipi cellulari. I neutrofili, i macrofagi e le cellule dendritiche sono fagociti (dal greco fagos, mangiare) incaricati di inglobare e demolire i patogeni; inoltre, macrofagi e cellule dendritiche svolgono un ruolo di ponte verso l'immunità adattativa partecipando alla presentazione dell'antigene, ossia di quella struttura molecolare caratteristica del patogeno che consente al sistema immunitario di identificarlo. A questi si affiancano le cellule Natural Killer (NK), che uccidono direttamente le cellule dell'organismo già infettate. La risposta innata a una lesione, come il graffio di un gatto o il taglio con un coltello contaminato, si sviluppa in tre fasi principali. Nella prima fase i globuli bianchi presenti nei tessuti adiacenti riconoscono gli antigeni non-self sulla superficie di batteri o virus. Nella seconda fase rilasciano proteine segnale chiamate citochine, che richiamano rinforzi immunitari verso il sito dell'infezione, mentre i basofili liberano istamina, un mediatore chimico che provoca la vasodilatazione dei capillari e ne aumenta la permeabilità, permettendo a più sangue e ai neutrofili di passare dai vasi ai tessuti. Nella terza fase i fagociti raggiungono il sito spostandosi tramite movimenti ameboidi — analoghi a quelli osservabili al microscopio in un'ameba di stagno che insegue e fagocita batteri o lieviti — e distruggono gli invasori. Questo processo genera i quattro sintomi classici dell'infiammazione: arrossamento, sensazione di calore locale, gonfiore (dovuto anche alla rottura dei capillari e al maggiore afflusso ematico) e dolore (trasmesso dalle terminazioni nervose al sistema nervoso centrale). Se l'immunità innata elimina rapidamente i patogeni, l'infezione passa inosservata senza febbre; se invece molti globuli bianchi muoiono a causa delle tossine batteriche, i residui di patogeni e leucociti morti si accumulano formando il pus. Al termine dell'eliminazione dei patogeni, le piastrine avviano la cicatrizzazione e la pelle si rigenera.",
+      "check_points": [
+        {
+          "domanda": "Perché il termine 'immunità aspecifica' può risultare parzialmente fuorviante?",
+          "risposta": "Anche l'immunità innata possiede un certo grado di riconoscimento, perché deve comunque saper distinguere gli antigeni non-self dei patogeni dalle cellule sane dell'organismo. Viene chiamata aspecifica o generale solo perché il tipo di risposta che mette in atto è identico per qualsiasi agente estraneo, senza costruire difese su misura per un singolo microrganismo. Proprio per evitare equivoci, diversi testi preferiscono definirla immunità generale o innata."
+        },
+        {
+          "domanda": "Qual è il ruolo congiunto di citochine e istamina durante l'infiammazione?",
+          "risposta": "Le citochine sono proteine segnale rilasciate dalle cellule immunitarie al contatto con il patogeno per richiamare altri globuli bianchi nella zona colpita e attivare ulteriori difese. L'istamina, secreta dai basofili, provoca la vasodilatazione dei capillari aumentando l'afflusso di sangue e rende le pareti vascolari più permeabili. Questa combinazione permette ai neutrofili di uscire dal circolo sanguigno e raggiungere rapidamente il tessuto infetto."
+        },
+        {
+          "domanda": "Che cosa rappresenta il pus in una ferita infetta e come si conclude il processo di guarigione?",
+          "risposta": "Il pus è una sostanza biancastra che si forma quando la risposta infiammatoria è intensa e molti globuli bianchi muoiono nel tentativo di fagocitare patogeni provvisti di tossine. Esso è composto dall'accumulo di residui di batteri morti e di globuli bianchi morti. Una volta che tutti i patogeni sono stati eliminati, la risposta infiammatoria si arresta e le piastrine intervengono per favorire la cicatrizzazione e la rigenerazione della pelle."
+        }
+      ]
+    },
+    {
+      "titolo": "Immunità adattativa: linfociti B, linfociti T, anticorpi e memoria immunologica",
+      "testo": "Se le strategie dell'immunità innata non bastano ad arrestare l'infezione, si attiva la terza linea di difesa: l'immunità adattativa o specifica. Rispetto alla risposta innata, essa presenta tre caratteristiche distintive: un riconoscimento dell'antigene altamente specifico, l'impiego di cellule e molecole mirate contro quell'unico tipo di patogeno (con tempi di preparazione più lunghi, che possono richiedere ore o alcuni giorni) e lo sviluppo di una memoria immunologica. I protagonisti di questa difesa sono due tipi di linfociti: i linfociti B, che si sviluppano a livello del midollo osseo (dall'inglese bone), e i linfociti T, che maturano e vengono filtrati nel timo. L'immunità umorale, mediata dai linfociti B, protegge l'organismo da patogeni e tossine presenti nei liquidi corporei come sangue, linfa e liquido tissutale attraverso il rilascio di anticorpi. Gli anticorpi non sono cellule, bensì molecole proteiche formate da quattro catene polipeptidiche unite in una caratteristica struttura a forma di Y. Ogni anticorpo possiede una regione costante, identica per tutti gli anticorpi della stessa classe e deputata al riconoscimento da parte dei globuli bianchi, e una regione variabile, unica per ciascun anticorpo, che si adatta all'antigene come una serratura alla propria chiave. L'organismo dispone già potenzialmente di miliardi di anticorpi diversi pronti a riconoscere anche antigeni mai incontrati prima, il che spiega perché sia possibile somministrare insieme vaccini multipli come il trivalente o l'esavalente. Gli anticorpi agiscono attraverso più meccanismi coordinati: neutralizzano i patogeni legandosi alle loro proteine di superficie e impedendo loro di entrare nelle cellule (ad esempio bloccando l'ingresso di un batterio nei globuli rossi); segnalano i patogeni ai fagociti tramite la regione costante; agglutinano gli antigeni formando agglomerati che ne ostacolano la replicazione; richiamano le proteine del complemento, capaci di perforare le membrane cellulari batteriche causandone la morte; infine, marcano le cellule infettate che espongono antigeni in membrana per farle distruggere dalle cellule Natural Killer. Accanto ai linfociti B operano i linfociti T. I linfociti T helper non uccidono direttamente le cellule infette, ma coordinano la risposta stimolando i linfociti B a produrre anticorpi e attivando i linfociti T citotossici. Questi ultimi, insieme alle cellule NK, eliminano sia le cellule infettate da virus sia le cellule mutate o cancerogene che non vengono più riconosciute come self. Al primo contatto con un antigene si sviluppa la risposta primaria, in cui le cellule effettrici eliminano il patogeno mentre una piccola quota di linfociti si trasforma in cellule della memoria latenti. In caso di un successivo incontro con lo stesso antigene, queste cellule della memoria innescano una risposta secondaria molto più rapida, intensa ed efficace.",
+      "check_points": [
+        {
+          "domanda": "Come funziona la struttura a Y degli anticorpi in termini di regione costante e regione variabile?",
+          "risposta": "Gli anticorpi sono proteine composte da quattro catene polipeptidiche che formano una Y con due porzioni funzionali distinte. La regione variabile cambia forma da un anticorpo all'altro per legarsi in modo esclusivo, come una serratura con la propria chiave, allo specifico antigene di un dato patogeno. La regione costante è invece uguale per tutti gli anticorpi della stessa classe e serve da segnale di aggancio per i fagociti."
+        },
+        {
+          "domanda": "Qual è la differenza di ruolo tra linfociti T helper e linfociti T citotossici?",
+          "risposta": "I linfociti T helper svolgono una funzione di coordinamento e non distruggono direttamente le cellule bersaglio, ma stimolano i linfociti B a produrre anticorpi e attivano i linfociti T citotossici. I linfociti T citotossici agiscono invece in prima persona eliminando le cellule dell'organismo che sono state infettate da patogeni intracellulari come i virus. Inoltre, essi possono distruggere cellule cancerogene o mutate che hanno perso i normali marcatori self."
+        },
+        {
+          "domanda": "Cosa distingue la risposta immunitaria primaria da quella secondaria?",
+          "risposta": "La risposta primaria avviene al primo contatto con un antigene sconosciuto e richiede più tempo perché le cellule effettrici devono riconoscere l'invasore ed essere prodotte in quantità adeguata per eliminarlo. Durante questa fase vengono generate anche cellule della memoria che restano latenti nell'organismo. Se lo stesso patogeno si ripresenta in futuro, le cellule della memoria attivano una risposta secondaria nettamente più veloce e vigorosa."
+        }
+      ]
+    },
+    {
+      "titolo": "Vaccinazioni, immunità di gregge, immunità attiva e passiva",
+      "testo": "La vaccinazione sfrutta la memoria immunologica per conferire all'organismo una protezione a lungo termine contro determinate patologie, preparandolo a riconoscere l'agente infettivo prima ancora di ammalarsi in forma grave. Nel corso del tempo sono state sviluppate diverse strategie vaccinali. I vaccini tradizionali utilizzano microrganismi interi attenuati (indeboliti, così da non provocare la malattia o causarne solo una forma lieve) oppure inattivati, o ancora singoli componenti e antigeni disgregati del patogeno: iniettati nell'organismo, questi elementi attivano i globuli bianchi e generano cellule della memoria pronte a intervenire al momento di un'eventuale infezione naturale. Una tecnologia più recente, impiegata su larga scala durante l'emergenza legata a SARS-CoV-2, è rappresentata dai vaccini a RNA messaggero (mRNA). Questi vaccini non contengono né il virus attenuato né parti proteiche già pronte del patogeno, ma la sequenza genetica di mRNA necessaria alle cellule umane per sintetizzare temporaneamente un singolo antigene virale, come la proteina Spike situata sul capside del virus. L'mRNA non entra nel nucleo e non altera il genoma cellulare: viene tradotto dai ribosomi e poi degradato. La proteina Spike così prodotta viene riconosciuta dal sistema immunitario come non-self, stimolando la formazione di anticorpi specifici senza poter causare la malattia perché manca il resto del virus. Nei casi in cui un virus muti frequentemente, il vaccino può non impedire del tutto il contagio, ma prepara il sistema immunitario a evitare le forme gravi della patologia. Un'ulteriore strategia, adottata ad esempio nel vaccino Novavax, consiste nell'iniettare direttamente la proteina Spike isolata; poiché una proteina libera perderebbe la propria struttura terziaria e quaternaria denaturandosi e risultando inefficace, essa viene ingegnerizzata legandola a nanoparticelle di zucchero che ne preservano la conformazione antigenica. Sul piano collettivo, l'efficacia delle campagne vaccinali si esprime nell'immunità di gregge: quando la quasi totalità di una popolazione è immunizzata (tramite vaccino o guarigione), il patogeno fatica a trovare individui suscettibili e la catena di trasmissione si interrompe, proteggendo anche i pochi soggetti non immuni. Infine, si distingue tra immunità attiva, generata direttamente dall'organismo in seguito a un'infezione naturale o a una vaccinazione, e immunità passiva, ottenuta trasferendo anticorpi già formati (immunoglobuline) da un individuo immune a uno non immune, una pratica rara e costosa non applicabile su intere popolazioni.",
+      "check_points": [
+        {
+          "domanda": "Come agiscono i vaccini a mRNA rispetto ai vaccini tradizionali?",
+          "risposta": "I vaccini tradizionali introducono nell'organismo patogeni attenuati, inattivati o loro frammenti antigenici affinché il sistema immunitario impari a riconoscerli. I vaccini a mRNA forniscono invece solo l'istruzione genetica temporanea ai ribosomi delle nostre cellule per produrre una singola proteina virale, come la proteina Spike. Tale proteina viene poi riconosciuta come estranea generando anticorpi specifici senza introdurre il virus intero né modificare il genoma nucleare."
+        },
+        {
+          "domanda": "Perché per utilizzare direttamente la proteina Spike in un vaccino è stato necessario legarla a nanoparticelle?",
+          "risposta": "Le proteine svolgono la loro funzione biologica e antigenica grazie alla loro precisa conformazione tridimensionale, data dalle strutture terziaria e quaternaria. Se la proteina Spike venisse isolata e iniettata da sola, tenderebbe a svolgersi e a denaturarsi, diventando irriconoscibile rispetto all'antigene originale del virus. Legandola a nanoparticelle di zucchero si riesce invece a stabilizzarne la forma e a mantenerne l'efficacia vaccinale."
+        },
+        {
+          "domanda": "Su quale meccanismo si basa l'immunità di gregge e che differenza c'è tra immunità attiva e passiva?",
+          "risposta": "L'immunità di gregge si realizza quando la maggior parte della popolazione è immune a una malattia ben riconosciuta dal sistema immunitario, impedendo al patogeno di passare facilmente da una persona all'altra e bloccandone la diffusione. L'immunità attiva è prodotta direttamente dal proprio sistema immunitario tramite infezione naturale o vaccinazione. L'immunità passiva deriva invece dal trasferimento diretto di anticorpi già pronti da un soggetto immune a uno non immune ed è una pratica rara e costosa."
+        }
+      ]
+    },
+    {
+      "titolo": "Disfunzioni del sistema immunitario e analisi della disinformazione scientifica",
+      "testo": "Il sistema immunitario può andare incontro a tre principali categorie di alterazioni: malattie autoimmuni, allergie e immunodeficienze. Nelle malattie autoimmuni il meccanismo di riconoscimento tra self e non-self si guasta e i globuli bianchi attaccano cellule sane del proprio corpo scambiandole per estranee. Un esempio è il diabete di tipo 1, in cui i leucociti distruggono le cellule endocrine del pancreas deputate alla produzione di insulina; venendo a mancare questo ormone, il glucosio non viene più rimosso efficacemente dal sangue e il paziente deve ricorrere a iniezioni di insulina esogena. Un altro caso è la celiachia, in cui l'assimilazione del glutine scatena una risposta infiammatoria che porta i globuli bianchi ad attaccare i villi e i microvilli intestinali fino a provocarne l'atrofia; un'ulteriore patologia autoimmune dell'intestino è il morbo di Crohn. Le allergie rappresentano invece risposte erronee ed eccessive in soggetti ipersensibili contro sostanze di per sé non patogene, dette allergeni, come pollini, polveri o veleno di vespe, api e ragni. L'attivazione immunitaria verso questi allergeni scatena i sintomi tipici dell'infiammazione (produzione di muco, arrossamento, febbre), ma nei casi più gravi può evolvere in uno shock anafilattico: una reazione innata esplosiva e potenzialmente mortale in cui il gonfiore delle ghiandole linfatiche e dei tessuti del collo ostruisce le vie respiratorie causando soffocamento. È proprio per scongiurare eventuali reazioni anafilattiche immediate che dopo ogni vaccinazione si attende nello studio medico per quindici o venti minuti. Nelle immunodeficienze, al contrario, il sistema immunitario riconosce i patogeni ma produce una risposta assente o insufficiente. Possono essere acquisite, come l'AIDS causato dal virus HIV che si replica nelle cellule e compromette progressivamente le difese fino a renderle incapaci di contenere le infezioni, oppure innate su base genetica, come la SCID (nota come malattia del bambino nella bolla), in cui una mutazione impedisce la produzione di determinati linfociti, quali i linfociti T, esponendo il paziente a rischi mortali anche per un comune raffreddore. Infine, sul piano della corretta informazione scientifica, è fondamentale conoscere la storia della bufala sul presunto legame tra vaccino esavalente e autismo, originata da uno studio del medico Wakefield: inchieste giornalistiche hanno dimostrato che l'annuncio era falso ed era legato a interessi economici personali per screditare i vaccini tradizionali e vendere preparati omeopatici inefficaci. Per distinguere una notizia autentica da una bufala occorre sempre verificare la presenza di fonti ufficiali e autorevoli anziché fidarsi di affermazioni assertive prive di riscontri. Il biologo Richard Dawkins, nel libro Il gene egoista del 1976, ha descritto efficacemente la circolazione di queste idee attraverso il concetto di meme: un'entità di informazione non fisica che si replica, si fonde e muta nel tempo come un organismo biologico, nascendo talvolta per scherzo (come la falsa notizia delle vipere lanciate dagli elicotteri) o per tornaconto economico, dove il profitto prevale sulla verità.",
+      "check_points": [
+        {
+          "domanda": "Che differenza esiste tra una malattia autoimmune e una reazione allergica?",
+          "risposta": "Nelle malattie autoimmuni il sistema immunitario commette un errore di riconoscimento contro il self, attaccando e distruggendo cellule sane del proprio organismo come avviene nel diabete di tipo 1 o nella celiachia. Nelle allergie, invece, la risposta immunitaria si attiva in modo sproporzionato contro sostanze esterne ma non patogene, chiamate allergeni, come i pollini o la polvere. Nei soggetti ipersensibili questa reazione può sfociare in uno shock anafilattico pericoloso per la respirazione."
+        },
+        {
+          "domanda": "Come si distinguono le immunodeficienze acquisite da quelle genetiche?",
+          "risposta": "Nelle immunodeficienze il sistema immunitario riesce a riconoscere i patogeni, ma la sua risposta difensiva è assente o insufficiente. Le forme acquisite derivano da fattori esterni successivi alla nascita, come l'infezione da virus HIV che provoca l'AIDS indebolendo progressivamente le difese. Le forme genetiche o innate, come la SCID detta malattia del bambino nella bolla, dipendono invece da mutazioni ereditarie che impediscono la produzione di linfociti essenziali come i linfociti T."
+        },
+        {
+          "domanda": "In che modo il concetto di meme di Richard Dawkins aiuta a capire la diffusione delle bufale scientifiche?",
+          "risposta": "Coniato da Dawkins nel 1976, il termine meme indica un'unità di informazione non fisica che si trasmette da una mente all'altra comportandosi come un'entità biologica. Proprio come un organismo, una notizia falsa si diffonde, si fonde con altre voci e muta rapidamente nel corso dei mesi fino a diventare irriconoscibile rispetto all'origine. Riconoscere questo meccanismo, insieme alla verifica delle fonti ufficiali, permette di smascherare bufale nate per scherzo o per interesse economico, come quella sui vaccini e l'autismo."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Qual è l'origine evolutiva del riconoscimento tra self e non-self?",
+      "back": "Il riconoscimento tra ciò che appartiene all'organismo (self) e ciò che è estraneo (non-self) deriva dai meccanismi di riconoscimento cellulare già presenti nei protisti ancestrali unicellulari. Osservando l'interazione tra un protista predatore ciliato provvisto di proboscide e una preda come il paramecio, si nota che i predatori paralizzano e mangiano il paramecio ma non si attaccano mai tra loro, neppure quando entrano in contatto. Ciò avviene perché sulla loro membrana cellulare sono presenti proteine intrinseche che i recettori chimici riconoscono come appartenenti alla stessa specie, mentre le strutture diverse del paramecio lo identificano come preda. Se un enzima rimuove tali proteine intrinseche di membrana, i predatori perdono questa capacità di riconoscimento e si attaccano reciprocamente. Su questa base evolutiva poggia anche il nostro sistema immunitario."
+    },
+    {
+      "front": "Quali sono le principali barriere chimico-fisiche della prima linea di difesa?",
+      "back": "La prima linea di difesa comprende l'apparato tegumentario, le mucose e diverse secrezioni chimiche che ostacolano l'ingresso dei patogeni operando insieme alle altre difese corporee. La pelle integra costituisce una barriera fisica efficace grazie alle cellule epiteliali strettamente a contatto tra loro, che lasciano passare i microrganismi solo in presenza di tagli o ferite. Sul piano chimico intervengono la sudorazione, il muco secreto dalle ghiandole, le lacrime e soprattutto la saliva, ricche di sostanze antivirali e antibatteriche (al contrario dell'urina, che contiene batteri e non disinfetta le ferite). Inoltre, le cellule ciliate del naso e della gola spingono il muco carico di polveri e patogeni verso la faringe per essere deglutito e distrutto dal pH molto basso dello stomaco, mentre il cerume intrappola i patogeni nel canale uditivo."
+    },
+    {
+      "front": "Che funzione svolgono il sistema linfatico, i linfonodi, i linfociti B e i linfociti T?",
+      "back": "Il sistema immunitario è formato principalmente da linfociti e altri globuli bianchi che si sviluppano e risiedono negli organi del sistema linfatico, spostandosi tra i canali linfatici, il sangue e i tessuti. I linfonodi filtrano la linfa e producono nuove cellule immunitarie: durante un'infezione come il raffreddore o l'influenza aumentano la produzione cellulare e si ingrossano, risultando spesso palpabili sotto il collo. I due principali tipi di linfociti prendono il nome dal loro luogo di maturazione: i linfociti B (da bone, osso) si sviluppano nel midollo osseo all'interno delle ossa e della colonna vertebrale, mentre i linfociti T maturano e vengono filtrati nel timo, una ghiandola linfoide collegata anche al sistema endocrino. Insieme coordinano le difese specifiche dell'organismo."
+    },
+    {
+      "front": "Come si svolge la risposta infiammatoria nell'immunità innata?",
+      "back": "Quando un patogeno supera la pelle attraverso una ferita, come il graffio di un gatto o un taglio, l'immunità innata reagisce in pochi minuti in modo identico contro qualsiasi invasore. Nella prima fase, macrofagi e globuli bianchi riconoscono gli antigeni non-self presenti sulla superficie di batteri o virus. Nella seconda fase rilasciano citochine, proteine segnale che richiamano altre cellule immunitarie, mentre i basofili liberano istamina, provocando vasodilatazione e aumento della permeabilità dei capillari per far affluire più sangue e neutrofili nei tessuti. Nella terza fase i fagociti raggiungono i microrganismi con movimenti ameboidi e li distruggono. Ciò genera arrossamento, calore, gonfiore e dolore; i residui di batteri e globuli bianchi morti possono formare il pus, prima che le piastrine favoriscano la cicatrizzazione."
+    },
+    {
+      "front": "Che cosa sono gli anticorpi e quali azioni svolgono contro i patogeni?",
+      "back": "Gli anticorpi non sono cellule, ma proteine dell'immunità umorale rilasciate dai linfociti B nei liquidi corporei (sangue, linfa e liquido tissutale). Sono formati da quattro catene polipeptidiche disposte a Y, con una regione costante uguale per tutta la classe — riconosciuta dai globuli bianchi — e una regione variabile unica che si lega a uno specifico antigene come una serratura alla propria chiave. L'organismo possiede già miliardi di potenziali anticorpi pronti anche per antigeni mai incontrati. Essi agiscono in più modi: neutralizzano i patogeni impedendo loro di entrare nelle cellule (ad esempio bloccando i batteri fuori dai globuli rossi), li segnalano ai fagociti tramite la regione costante, li agglutinano in ammassi che ne bloccano la replicazione, richiamano le proteine del complemento che perforano le membrane batteriche e marcano le cellule infettate per le cellule Natural Killer."
+    },
+    {
+      "front": "Qual è la differenza tra risposta primaria, risposta secondaria e ruolo dei linfociti T?",
+      "back": "Nell'immunità adattativa, la risposta primaria si verifica al primo incontro con un antigene: le cellule effettrici riconoscono e contribuiscono a eliminare il patogeno in un arco di tempo di ore o alcuni giorni, generando al contempo cellule della memoria che restano latenti nell'organismo. Se lo stesso antigene si ripresenta a distanza di tempo, le cellule della memoria innescano una risposta secondaria molto più rapida, intensa ed efficace. In questo processo risultano fondamentali anche i linfociti T: i linfociti T helper non uccidono direttamente le cellule infette, ma stimolano i linfociti B a secernere anticorpi e attivano i linfociti T citotossici. Questi ultimi, insieme alle cellule Natural Killer, distruggono le cellule infettate da virus o le cellule mutate e cancerogene non più riconosciute come self."
+    },
+    {
+      "front": "Come funzionano i vaccini tradizionali, quelli a mRNA e quelli a subunità proteica?",
+      "back": "La vaccinazione crea una memoria immunologica a lungo termine preparando il sistema immunitario prima dell'incontro con il patogeno naturale. I vaccini tradizionali somministrano microrganismi attenuati o inattivati, oppure loro antigeni e componenti disgregati, stimolando i globuli bianchi senza provocare la malattia grave. I vaccini a mRNA, sviluppati per SARS-CoV-2, non contengono né il virus né sue proteine pronte, ma l'RNA messaggero che istruisce temporaneamente i ribosomi cellulari a tradurre l'antigene virale (la proteina Spike) senza integrarsi nel genoma nucleare; riconosciuta come non-self, la proteina induce la produzione di anticorpi. Un'altra strategia, usata da Novavax, inietta direttamente la proteina Spike legata a nanoparticelle di zucchero per evitare che si svolga e si denaturi perdendo la propria struttura tridimensionale."
+    },
+    {
+      "front": "Che differenza c'è tra immunità di gregge, immunità attiva e immunità passiva?",
+      "back": "L'immunità di gregge è una protezione collettiva che si ottiene quando la maggior parte degli individui di una popolazione è immune a una determinata malattia, grazie alla vaccinazione o a un'infezione pregressa. In questa condizione il virus o il batterio incontra continuamente persone che lo eliminano subito senza trasmetterlo, interrompendo la catena del contagio e proteggendo indirettamente anche chi non è immune. Sul piano individuale si distingue tra immunità attiva e passiva: l'immunità attiva è generata direttamente dall'organismo stesso in risposta a un'infezione naturale o a una vaccinazione, con sviluppo di memoria immunologica; l'immunità passiva si ottiene invece trasferendo direttamente anticorpi già formati (immunoglobuline) da un individuo immune a uno non immune, una pratica rara e troppo costosa per essere applicata su larga scala."
+    },
+    {
+      "front": "Quali sono le differenze tra malattie autoimmuni, allergie e immunodeficienze?",
+      "back": "Le tre principali patologie del sistema immunitario derivano da errori opposti di funzionamento. Nelle malattie autoimmuni i globuli bianchi attaccano erroneamente cellule self dell'organismo: accade nel diabete di tipo 1 (distruzione delle cellule endocrine del pancreas che producono insulina, rendendo necessario somministrare insulina esogena), nella celiachia (infiammazione al glutine con attacco e atrofia dei villi intestinali) e nel morbo di Crohn. Nelle allergie il sistema immunitario reagisce in modo eccessivo contro allergeni innocui e non patogeni come pollini, polvere o punture d'insetto, potendo provocare uno shock anafilattico mortale per soffocamento da gonfiore delle vie del collo. Nelle immunodeficienze, invece, il patogeno è riconosciuto ma la risposta è assente o insufficiente, come nell'AIDS acquisito da HIV o nella SCID genetica."
+    },
+    {
+      "front": "Perché la tesi sul legame tra vaccini e autismo è una bufala e cosa c'entra il concetto di meme?",
+      "back": "La falsa notizia secondo cui il vaccino esavalente provocherebbe l'autismo nacque da un annuncio del medico Wakefield, successivamente smentito più volte dalla comunità scientifica. Un'inchiesta giornalistica rivelò che Wakefield aveva costruito questa affermazione insieme alla madre di un bambino autistico per tornaconto economico personale, al fine di screditare i vaccini tradizionali e vendere propri vaccini omeopatici inefficaci. Per individuare le bufale occorre verificare la presenza di fonti ufficiali e autorevoli rispetto ad affermazioni prive di riscontri. Il biologo Richard Dawkins, nel libro Il gene egoista del 1976, ha descritto la circolazione di queste idee con il concetto di meme: un'unità di informazione non fisica che si diffonde, si fonde e muta come un'entità biologica, alimentata da scherzi o interessi economici."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In un esperimento di laboratorio, alcuni protisti predatori vengono trattati con un enzima capace di rimuovere le proteine intrinseche dalla loro membrana cellulare e subito dopo iniziano ad attaccarsi tra loro. Quale meccanismo spiega questo comportamento?",
+      "opzioni": [
+        {
+          "testo": "L'enzima danneggia i recettori interni delle prede, impedendo ai predatori di individuare i parameci nella miscela.",
+          "corretta": false
+        },
+        {
+          "testo": "Senza le proteine superficiali tipiche della propria specie, i recettori chimici non riconoscono più i simili come self.",
+          "corretta": true
+        },
+        {
+          "testo": "La sostanza enzimatica stimola la risposta infiammatoria dei protisti, trasformando una difesa aspecifica in attacco reciproco.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I protisti predatori si riconoscono come appartenenti alla stessa specie grazie a specifiche proteine intrinseche presenti sulla membrana cellulare, lette da recettori chimici come segnale self. Rimuovendo queste proteine, i predatori perdono la capacità di identificare i propri simili e li trattano come prede non-self. Il terzo distrattore è insidioso perché richiama l'infiammazione e l'immunità aspecifica, ma questi processi appartengono agli organismi complessi dotati di tessuti e globuli bianchi, non ai protisti unicellulari."
+    },
+    {
+      "domanda": "Un bambino si procura una piccola escoriazione giocando all'aperto e un adulto suggerisce di disinfettarla con l'urina anziché lavarla, sostenendo una vecchia credenza popolare. Perché questa pratica è controproducente rispetto al ruolo protettivo della saliva?",
+      "opzioni": [
+        {
+          "testo": "L'urina è priva di azione battericida e ospita microrganismi che possono infettare la ferita, mentre la saliva contiene enzimi antibatterici.",
+          "corretta": true
+        },
+        {
+          "testo": "L'urina possiede un pH acido analogo a quello gastrico che danneggia le cellule epiteliali, ostacolando la chiusura della lesione.",
+          "corretta": false
+        },
+        {
+          "testo": "L'urina attiva eccessivamente i linfociti T citotossici locali, mentre la saliva stimola soltanto le cellule ciliate della mucosa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La saliva svolge una reale funzione difensiva di prima linea perché contiene enzimi e sostanze con azione antibatterica molto pronunciata. Al contrario, l'urina non possiede sostanze capaci di uccidere i batteri e ne contiene invece diversi che aumentano il rischio di infezione sulla pelle lesa. Il secondo distrattore può trarre in inganno perché associa erroneamente l'acidità protettiva dello stomaco all'apparato escretore, ma il pH molto basso come barriera contro i patogeni riguarda le secrezioni gastriche."
+    },
+    {
+      "domanda": "Durante una giornata ventosa piena di pollini e polveri sottili, una persona inala numerosi microrganismi attraverso il naso e la gola senza sviluppare un'infezione polmonare. Quale sequenza collaborativa impedisce ai patogeni di colonizzare le vie aeree?",
+      "opzioni": [
+        {
+          "testo": "Le ghiandole linfatiche del collo producono anticorpi direttamente nel muco nasale, neutralizzando gli invasori prima della deglutizione.",
+          "corretta": false
+        },
+        {
+          "testo": "I macrofagi alveolari migrano lungo la trachea mediante movimento ameboide e li espellono all'esterno tramite la saliva.",
+          "corretta": false
+        },
+        {
+          "testo": "Le cellule ciliate spingono il muco carico di particelle verso la faringe per farlo deglutire, esponendo i patogeni al pH basso dello stomaco.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nella prima linea di difesa, le mucose del naso e della gola intrappolano pollini, polveri e patogeni, mentre le cellule ciliate li spostano verso la faringe affinché vengano deglutiti e distrutti dalle secrezioni acide dello stomaco. Questo esempio mostra come apparato respiratorio e digerente collaborino nella protezione chimico-fisica. La prima opzione è il distrattore più insidioso perché mescola elementi veri della lezione, ma i linfonodi del collo filtrano la linfa e producono cellule immunitarie, non secernono anticorpi nel muco nasale."
+    },
+    {
+      "domanda": "Qualche giorno dopo il graffio di un gatto, la ferita appare arrossata, calda, gonfia e lascia fuoriuscire una sostanza biancastra. Come si collegano i meccanismi dell'immunità innata a questi due fenomeni?",
+      "opzioni": [
+        {
+          "testo": "Le citochine restringono i capillari per bloccare i batteri sul posto, mentre le piastrine si accumulano formando il liquido biancastro.",
+          "corretta": false
+        },
+        {
+          "testo": "L'istamina dilata i capillari favorendo l'afflusso di sangue e neutrofili, i cui residui morti insieme ai batteri generano il pus.",
+          "corretta": true
+        },
+        {
+          "testo": "I linfociti B rilasciano immunoglobuline che riscaldano il tessuto leso, trasformando le tossine virali in agglomerati bianchi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Durante la risposta infiammatoria, i basofili rilasciano istamina che provoca vasodilatazione e aumenta la permeabilità dei capillari, permettendo a più sangue e ai neutrofili di raggiungere il tessuto e causando calore, arrossamento e gonfiore. Quando i globuli bianchi muoiono fagocitando batteri provvisti di tossine, i residui cellulari e batterici si accumulano formando il pus. Il primo distrattore è insidioso perché inverte l'effetto sui capillari e attribuisce alle piastrine la formazione del pus, quando invece esse intervengono nella fase finale per la cicatrizzazione."
+    },
+    {
+      "domanda": "Confrontando l'immunità innata e l'immunità adattativa, un errore frequente è pensare che l'immunità aspecifica non effettui alcun riconoscimento. Qual è invece la differenza reale che distingue i due meccanismi?",
+      "opzioni": [
+        {
+          "testo": "L'immunità innata agisce esclusivamente sulle barriere epiteliali esterne, mentre quella adattativa interviene soltanto dopo la formazione del pus.",
+          "corretta": false
+        },
+        {
+          "testo": "L'immunità innata produce cellule della memoria a breve termine, mentre quella adattativa genera anticorpi identici per ogni microrganismo.",
+          "corretta": false
+        },
+        {
+          "testo": "L'immunità innata riconosce ciò che è estraneo reagendo in modo uguale contro qualunque patogeno, mentre quella adattativa costruisce difese mirate.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Anche l'immunità innata deve possedere un certo grado di riconoscimento per individuare gli antigeni non-self, ma viene definita aspecifica o generale perché attiva una risposta identica e rapida per qualsiasi patogeno. L'immunità adattativa richiede invece tempi più lunghi (ore o giorni) per preparare linfociti e anticorpi specifici contro quel singolo invasore e lasciare una memoria immunologica. La seconda opzione è fuorviante perché inverte le caratteristiche chiave delle due risposte, attribuendo memoria all'innata e uniformità all'adattativa."
+    },
+    {
+      "domanda": "Quando un virus penetra all'interno di una cellula ospite per replicarsi, i suoi antigeni non risultano più esposti direttamente nel circolo sanguigno. In che modo il sistema immunitario riesce comunque a eliminare l'infezione intracellulare?",
+      "opzioni": [
+        {
+          "testo": "La cellula espone in membrana il complesso legato all'anticorpo, permettendo alle cellule Natural Killer e ai linfociti T citotossici di distruggerla.",
+          "corretta": true
+        },
+        {
+          "testo": "Gli anticorpi attraversano la membrana plasmatica grazie alla loro regione costante, disgregando il capside virale dentro il citoplasma.",
+          "corretta": false
+        },
+        {
+          "testo": "I linfociti T helper fagocitano direttamente la cellula infetta, impedendo ai linfociti B di sprecare risorse nella risposta umorale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Poiché il virus si nasconde dentro la cellula ospite, l'organismo deve eliminare l'intera cellula infettata: la presentazione sulla membrana cellulare consente alle cellule Natural Killer e ai linfociti T citotossici di riconoscerla e distruggerla. Il terzo distrattore è particolarmente insidioso perché cita una cellula reale dell'immunità adattativa, i linfociti T helper, i quali però non uccidono direttamente le cellule infette ma coordinano la risposta stimolando i linfociti B e i citotossici."
+    },
+    {
+      "domanda": "Nel progettare un vaccino basato esclusivamente sulla proteina Spike isolata di un virus, i ricercatori devono legarla a nanoparticelle di zucchero anziché iniettarla libera. Quale conseguenza si verificherebbe senza questo accorgimento?",
+      "opzioni": [
+        {
+          "testo": "La proteina libera entrerebbe nel nucleo delle cellule umane alterando il genoma, come avviene nei vaccini a RNA messaggero.",
+          "corretta": false
+        },
+        {
+          "testo": "La proteina isolata si svolgerebbe denaturandosi e perdendo la forma tridimensionale necessaria per essere riconosciuta come antigene efficace.",
+          "corretta": true
+        },
+        {
+          "testo": "La proteina verrebbe subito tradotta dai ribosomi in RNA messaggero, perdendo la capacità di stimolare i linfociti B.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le proteine svolgono la propria funzione biologica e antigenica grazie alle strutture terziaria e quaternaria che ne determinano la forma esatta. Se la proteina Spike fosse iniettata da sola, si denaturerebbe perdendo la conformazione originale del virus e risultando inutile per l'immunizzazione; le nanoparticelle di zucchero servono proprio a stabilizzarla. Il primo distrattore sfrutta una falsa credenza comune, poiché nemmeno l'mRNA dei vaccini entra nel nucleo per modificare la sequenza genetica cellulare."
+    },
+    {
+      "domanda": "In un reparto ospedaliero viene somministrato a un paziente infetto del sangue contenente immunoglobuline già formate, mentre il resto della popolazione viene vaccinato contro lo stesso patogeno. Che differenza passa tra le due protezioni?",
+      "opzioni": [
+        {
+          "testo": "Il paziente riceve un'immunità passiva immediata ma priva di memoria propria, mentre i vaccinati sviluppano un'immunità attiva duratura.",
+          "corretta": true
+        },
+        {
+          "testo": "Il paziente sviluppa un'immunità di gregge individuale, mentre i vaccinati ottengono una difesa temporanea senza coinvolgere i linfociti B.",
+          "corretta": false
+        },
+        {
+          "testo": "Le immunoglobuline iniettate stimolano i linfociti T nel timo più dei vaccini, ma non possono circolare nel sistema linfatico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il trasferimento diretto di anticorpi già pronti da un soggetto immune a uno non immune realizza un'immunità passiva, pratica rara e costosa che fornisce difesa immediata senza però attivare le cellule della memoria del ricevente. La vaccinazione, come l'infezione naturale, genera invece un'immunità attiva perché spinge il sistema immunitario della persona a produrre i propri anticorpi e la memoria immunologica. Il secondo distrattore confonde il livello collettivo dell'immunità di gregge con una condizione del singolo paziente."
+    },
+    {
+      "domanda": "Dopo una puntura di vespa, una persona sviluppa un rapido rigonfiamento della gola che ostacola la respirazione, mentre un'altra persona con diabete di tipo 1 necessita di insulina esogena quotidiana. Quale distinzione descrive correttamente le due condizioni?",
+      "opzioni": [
+        {
+          "testo": "Entrambe sono immunodeficienze acquisite in cui il sistema immunitario non riesce a riconoscere l'agente estraneo né a produrre anticorpi.",
+          "corretta": false
+        },
+        {
+          "testo": "La reazione alla vespa è una malattia autoimmune contro i tessuti del collo, mentre il diabete deriva da un'allergia alimentare al glucosio.",
+          "corretta": false
+        },
+        {
+          "testo": "La puntura scatena una reazione allergica acuta verso un allergene fino allo shock anafilattico, mentre il diabete deriva dall'attacco autoimmune alle cellule pancreatiche.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nel primo caso un soggetto ipersensibile reagisce in modo esplosivo a un allergene non patogeno (il veleno della vespa) andando incontro a shock anafilattico, dove il gonfiore delle strutture del collo può bloccare la respirazione. Nel diabete di tipo 1 si verifica invece una malattia autoimmune, in cui i globuli bianchi scambiano le cellule self del pancreas per estranee e le distruggono impedendo la produzione di insulina. Il secondo distrattore è insidioso perché attribuisce al glucosio il ruolo di allergene, invertendo causa ed effetto della patologia pancreatica."
+    },
+    {
+      "domanda": "Leggendo online un articolo privo di riferimenti ufficiali che collega un vaccino pediatrico all'autismo, uno studente ricorda il caso Wakefield e il concetto biologico di meme formulato da Dawkins. Quale conclusione metodologica è più coerente?",
+      "opzioni": [
+        {
+          "testo": "L'articolo merita credito perché i memi biologici rappresentano scoperte mediche tramandate oralmente prima della pubblicazione ufficiale.",
+          "corretta": false
+        },
+        {
+          "testo": "L'assenza di fonti autorevoli suggerisce una bufala che, come un meme, può mutare e diffondersi per interessi economici o scherzo.",
+          "corretta": true
+        },
+        {
+          "testo": "Il caso Wakefield dimostrò che i vaccini esavalenti vanno sostituiti con preparati omeopatici per evitare mutazioni virali annuali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Un'affermazione assertiva priva di fonti ufficiali e autorevoli ha un'alta probabilità di essere una bufala, proprio come la falsa notizia sul legame tra vaccino esavalente e autismo costruita da Wakefield per interessi economici legati alla vendita di vaccini omeopatici inefficaci. Richiamando Dawkins, queste informazioni si comportano come memi, entità non fisiche che si replicano e mutano nel tempo alterando il contenuto originario. Il terzo distrattore è insidioso perché riprende parole reali del caso Wakefield, ma ne capovolge completamente l'esito scientifico e giornalistico."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
