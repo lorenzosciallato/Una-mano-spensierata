@@ -540,9 +540,23 @@ body.instant #appview, body.instant #topbar, body.instant #top-controls{transiti
   body.app-mode .brand-tagline{opacity:0 !important;}
   #brandStage, #brand, #hero-extras, #appview, #topbar, #top-controls{transition:none !important;}
 }
+
+/* materie dell'anno accademico precedente mostrate nell'annualità nuova: champagne, ben distinte */
+.subj-card.subj-vecchia{background:linear-gradient(160deg,#FBF1DC 0%,#EFDDB6 100%) !important; border:1px solid #D2B276 !important; border-left:5px solid #B8945A !important;}
+.subj-card.subj-vecchia .subj-name{color:#1A2440 !important;}
+.subj-card.subj-vecchia .subj-meta{color:#8A6A33 !important;}
+.subj-card.subj-vecchia .subj-glyph{color:#B8945A !important;}
+.subj-card.subj-vecchia .subj-chevron{color:#8A6A33 !important;}
+html.natale:not(.xn-semplice) .subj-card.subj-vecchia{background:linear-gradient(160deg,#FBF1DC 0%,#EFDDB6 100%) !important; border:1px solid #D2B276 !important; border-left:5px solid #B8945A !important;}
+html.natale:not(.xn-semplice) .subj-card.subj-vecchia .subj-name{color:#1A2440 !important;}
+html.natale:not(.xn-semplice) .subj-card.subj-vecchia .subj-meta{color:#8A6A33 !important;}
+html.natale:not(.xn-semplice) .subj-card.subj-vecchia .subj-glyph{color:#B8945A !important;}
+html.natale:not(.xn-semplice) .subj-card.subj-vecchia .subj-chevron{color:#8A6A33 !important;}
+.subj-annata{display:inline-block; margin-bottom:4px; padding:2px 9px 3px; border-radius:99px;
+  background:#1A2440; color:#F1E2BE; font-family:var(--font-body); font-size:.62rem; font-weight:700; letter-spacing:.14em;}
 </style>
-<link rel="stylesheet" href="css/ums-natale.css?v=20261217g">
-<script src="js/ums-natale.js?v=20261217g"></script>
+<link rel="stylesheet" href="css/ums-natale.css?v=20261217h">
+<script src="js/ums-natale.js?v=20261217h"></script>
 </head>
 <body class="splash">
 <!-- ================================================================
@@ -822,8 +836,7 @@ const courses = [
   { name: "Educazione Motoria (26/27)", lezioni: { count: 16, urlTemplate: "lezione-template.html?file=educazione-motoria-2627/lezione-{n}.json" } },
   { name: "Pedagogia Generale (26/27)", lezioni: { count: 14, urlTemplate: "lezione-template.html?file=pedagogia-generale-2627/lezione-{n}.json" } },
   { name: "Psicologia dello Sviluppo (26/27)", lezioni: { count: 15, urlTemplate: "lezione-template.html?file=psicologia-dello-sviluppo-2627/lezione-{n}.json" } },
-  { name: "Sociologia dell'Educazione (26/27)", lezioni: { count: 15, urlTemplate: "lezione-template.html?file=sociologia-dell-educazione-2627/lezione-{n}.json" } },
-  { name: "Storia Contemporanea (26/27)", lezioni: { count: 3, urlTemplate: "lezione-template.html?file=storia-contemporanea-2627/lezione-{n}.json" } }
+  { name: "Sociologia dell'Educazione (26/27)", lezioni: { count: 15, urlTemplate: "lezione-template.html?file=sociologia-dell-educazione-2627/lezione-{n}.json" } }
 ];
 
 const chevronSVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
@@ -947,7 +960,8 @@ function scegliAnnualitaIniziale(){
 function cardCorso(c, i){
   const hasLezioni = !!c.lezioni;
   const el = document.createElement(hasLezioni ? 'button' : 'a');
-  el.className = 'subj-card';
+  const vecchia = annualitaCorrente && annualitaCorrente !== ANNUALITA_BASE && annualitaDi(c) === ANNUALITA_BASE;
+  el.className = 'subj-card' + (vecchia ? ' subj-vecchia' : '');
   el.dataset.search = normalizza(nomePulito(c.name));
   if (hasLezioni){ el.type = 'button'; el.addEventListener('click', () => openCourse(c)); }
   else { el.href = c.url; el.target = '_blank'; el.rel = 'noopener'; }
@@ -955,7 +969,7 @@ function cardCorso(c, i){
   el.innerHTML = `
     <span class="subj-glyph" aria-hidden="true"><svg viewBox="0 0 40 40">${glyph}</svg></span>
     <span class="subj-body">
-      <span class="subj-name">${nomePulito(c.name)}</span>
+      ${vecchia ? `<span class="subj-annata">A.A. ${nomeAnnualita(ANNUALITA_BASE)}</span>` : ''}<span class="subj-name">${nomePulito(c.name)}</span>
       <span class="subj-meta">${hasLezioni ? c.lezioni.count + ' lezioni' : 'Sito esterno \u2197'}</span>
     </span>
     <span class="subj-chevron" aria-hidden="true">${chevronSVG}</span>`;
@@ -972,6 +986,21 @@ function renderCourses(){
     if(annualitaDi(c) !== annualitaCorrente) return;
     perAnno[annoDi(cartellaDi(c))].push(i); quante++;
   });
+  // Nelle annualità nuove compaiono ANCHE le materie del 2025/26, in fondo
+  // al loro anno di corso e segnate bene (la linguetta 2025/26 resta com'è).
+  // Solo quelle che nell'annualità nuova non ci sono ancora (stesso nome, o un
+  // nome che contiene l'altro: «Biologia Generale» copre «Biologia Generale M-Z»).
+  if(annualitaCorrente !== ANNUALITA_BASE){
+    const k = n => chiave(normalizza(nomePulito(n)));
+    const nuove = courses.filter(c => annualitaDi(c) === annualitaCorrente).map(c => k(c.name));
+    courses.forEach((c,i) => {
+      if(annualitaDi(c) !== ANNUALITA_BASE) return;
+      if(cartellaDi(c) === 'prova') return;
+      const kv = k(c.name);
+      if(nuove.some(kn => kn === kv || kn.indexOf(kv) === 0 || kv.indexOf(kn) === 0)) return;
+      perAnno[annoDi(cartellaDi(c))].push(i); quante++;
+    });
+  }
   [1,2,3,4,5,0].forEach(anno => {
     const indici = perAnno[anno];
     if(!indici.length) return;
