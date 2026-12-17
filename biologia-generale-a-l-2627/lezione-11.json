@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "I sistemi di trasporto",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla diffusione cellulare negli invertebrati alla doppia circolazione chiusa, al sangue e al sistema linfatico nell'uomo",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere perché gli organismi multicellulari hanno evoluto sistemi di trasporto rispetto agli unicellulari.",
+      "Distinguere le strategie di scambio di poriferi, cnidari, platelminti e nematodi dai sistemi circolatori aperti e chiusi.",
+      "Confrontare i tre modelli di sistema circolatorio chiuso nei vertebrati: pesci, anfibi e rettili, uccelli, coccodrilli e mammiferi.",
+      "Descrivere l'anatomia del cuore umano, il ciclo cardiaco, i vasi sanguigni e la regolazione elettrica del battito.",
+      "Analizzare la composizione del sangue, il trasporto di ossigeno e anidride carbonica e il ruolo del sistema linfatico."
+    ],
+    "concetto_fondamentale": "Con l'aumento delle dimensioni e della complessità corporea, la semplice diffusione attraverso la superficie cellulare diventa insufficiente: l'evoluzione ha quindi selezionato sistemi di trasporto interni sempre più efficienti, fino alla doppia circolazione chiusa a camere separate che garantisce un apporto continuo di ossigeno e nutrienti ai tessuti.",
+    "nota_extra": "Fai molta attenzione alla distinzione tra sangue arterioso/venoso e tipo di vaso nella circolazione polmonare: mentre nella grande circolazione le arterie portano sangue ossigenato e le vene sangue povero di ossigeno, nei polmoni avviene l'opposto (l'arteria polmonare trasporta sangue povero di ossigeno e le vene polmonari riportano sangue ossigenato all'atrio sinistro).",
+    "domande_autovalutazione": [
+      "In che modo spugne, cnidari, platelminti e nematodi riescono a distribuire nutrienti e gas pur essendo privi di un sistema circolatorio?",
+      "Qual è la differenza strutturale e funzionale tra un sistema circolatorio aperto e un sistema circolatorio chiuso?",
+      "Come cambia l'organizzazione del cuore e dei circuiti sanguigni passando dai pesci agli anfibi, ai rettili e infine ai mammiferi?",
+      "Quali sono le fasi del ciclo cardiaco e quale funzione svolgono il nodo seno-atriale e le valvole cardiache?",
+      "Come vengono trasportati nel sangue l'ossigeno e l'anidride carbonica?",
+      "Quali funzioni svolge il sistema linfatico e come fa la linfa a tornare nel circolo sanguigno senza un organo pompa?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "scambi-senza-circolazione",
+      "titolo_breve": "1. Scambi senza sistema circolatorio",
+      "sottotitolo": "Strategie di diffusione e trasporto negli unicellulari e nei primi invertebrati",
+      "titolo_esteso": "1. Scambi senza sistema circolatorio",
+      "testo_modale": "<p>Negli <strong>organismi unicellulari</strong> l'intera superficie cellulare funge da interfaccia dinamica per scambiare gas, nutrienti e rifiuti con l'ambiente esterno. Negli organismi multicellulari più semplici, invece, compaiono soluzioni anatomiche che mantengono le cellule a diretto contatto con l'acqua o con i liquidi interni senza un vero apparato circolatorio.</p><ul><li><strong>Poriferi (spugne)</strong>: privi di veri tessuti e asimmetrici, presentano un corpo sacciforme con <strong>porociti</strong> da cui entra l'acqua nello <strong>spongocele</strong> e un <strong>osculo</strong> da cui fuoriesce; i <strong>coanociti</strong> catturano il cibo mentre le cellule respirano direttamente dall'acqua.</li><li><strong>Cnidari</strong>: polipi, meduse, attinie e idre possiedono pareti sottili e una <strong>cavità gastrovascolare</strong> piena di liquido, permettendo scambi attraverso le superfici cellulari interne ed esterne.</li><li><strong>Platelminti</strong>: possiedono tessuti e organi ma non sistemi organici; i gas diffondono attraverso l'epidermide (coadiuvata da muco nelle forme libere) e i nutrienti sono distribuiti da un intestino molto ramificato.</li><li><strong>Nematodi</strong>: vermi cilindrici pseudocelomati che sfruttano il liquido ad alta pressione dello <strong>pseudocele</strong> per distribuire ossigeno, nutrienti e scorie.</li></ul>"
+    },
+    {
+      "id": "sistemi-aperti-e-chiusi",
+      "titolo_breve": "2. Circolazione aperta, chiusa e vertebrati",
+      "sottotitolo": "Dall'emocele degli artropodi alla doppia circolazione completa dei mammiferi",
+      "titolo_esteso": "2. Circolazione aperta, chiusa e vertebrati",
+      "testo_modale": "<p>Negli organismi celomati compaiono veri sistemi circolatori dotati di un organo propulsore. Nel <strong>sistema circolatorio aperto</strong> (tipico di artropodi e molluschi), un cuore tubulare pompa l'<strong>emolinfa</strong> in vasi aperti verso l'<strong>emocele</strong>, dove si mescola ai liquidi tissutali e ritorna lentamente al cuore grazie ai movimenti corporei. Nel <strong>sistema circolatorio chiuso</strong> (anellidi e vertebrati), il sangue resta sempre confinato in <strong>arterie</strong>, <strong>capillari</strong> (spessi una sola cellula per gli scambi) e <strong>vene</strong>.</p><ul><li><strong>Pesci</strong>: circolazione chiusa e <strong>semplice</strong> con cuore a due camere (un atrio e un ventricolo) e un unico circuito attraverso le branchie e il corpo.</li><li><strong>Anfibi e maggior parte dei rettili</strong>: circolazione chiusa e <strong>doppia</strong> (polmonare e sistemica) con cuore a due atri e un ventricolo, dove avviene un mescolamento parziale del sangue (ridotto nei rettili da un setto parziale).</li><li><strong>Uccelli, coccodrilli e mammiferi</strong>: circolazione chiusa e <strong>doppia completa</strong> con cuore a due atri e due ventricoli totalmente separati da un setto, che evita qualsiasi mescolamento tra sangue ossigenato e deossigenato.</li></ul>"
+    },
+    {
+      "id": "cuore-umano-e-ciclo",
+      "titolo_breve": "3. Cuore umano e ciclo cardiaco",
+      "sottotitolo": "Anatomia delle camere, valvole, sistole, diastole e regolazione elettrica",
+      "titolo_esteso": "3. Cuore umano e ciclo cardiaco",
+      "testo_modale": "<p>Il cuore umano è un organo cavo formato da <strong>tessuto muscolare cardiaco</strong> ed è diviso in due metà indipendenti: il lato destro pompa sangue povero di ossigeno ai polmoni (piccola circolazione), mentre il lato sinistro pompa sangue ricco di ossigeno nell'<strong>aorta</strong> verso tutti i tessuti (grande circolazione). Ciascun lato comprende un <strong>atrio</strong> superiore ricevente e un <strong>ventricolo</strong> inferiore propulsore, separati dalle <strong>valvole atrio-ventricolari</strong>; all'uscita verso i grandi vasi si trovano invece le <strong>valvole semilunari</strong>.</p><ul><li><strong>Ciclo cardiaco</strong>: alternanza non simultanea di contrazione (<strong>sistole</strong>) e dilatazione (<strong>diastole</strong>), che genera il caratteristico doppio battito.</li><li><strong>Regolazione elettrica</strong>: il <strong>nodo seno-atriale (SA)</strong> genera un impulso ogni 0,85 secondi coordinandosi con il <strong>nodo atrio-ventricolare (AV)</strong>; in caso di disfunzione interviene il <strong>pacemaker</strong>.</li><li><strong>Gittata</strong>: con una frequenza normale di 60-80 battiti al minuto (circa 70 a riposo), il cuore muove 4-6 litri di sangue ogni minuto.</li></ul>"
+    },
+    {
+      "id": "sangue-e-sistema-linfatico",
+      "titolo_breve": "4. Sangue e sistema linfatico",
+      "sottotitolo": "Plasma, elementi figurati, trasporto dei gas e drenaggio dei liquidi",
+      "titolo_esteso": "4. Sangue e sistema linfatico",
+      "testo_modale": "<p>Il sangue umano è costituito per il 55% da <strong>plasma</strong> (90-92% acqua, 7-8% proteine, oltre a sali, nutrienti e rifiuti) e per il 45% da <strong>elementi figurati</strong> prodotti nel midollo osseo mediante <strong>ematopoiesi</strong>.</p><ul><li><strong>Globuli rossi</strong>: privi di nucleo, vivono 2-4 mesi e contengono <strong>emoglobina</strong>, che lega in modo debole e reversibile l'ossigeno formando <strong>ossiemoglobina</strong>. L'anidride carbonica viaggia invece soprattutto nel plasma come <strong>ione bicarbonato</strong> (HCO<sub>3</sub><sup>-</sup>).</li><li><strong>Globuli bianchi e piastrine</strong>: i leucociti (granulociti, monociti, linfociti) difendono l'organismo anche tramite fagocitosi e rilascio di citochine; le piastrine (frammenti cellulari di 3 micron) cooperano con proteine plasmatiche per coagulazione e cicatrizzazione.</li><li><strong>Sistema linfatico</strong>: formato da vasi linfatici, linfa, linfonodi, timo e milza, drena i fluidi tissutali in eccesso garantendo l'<strong>omeostasi</strong>, assorbe i grassi dall'intestino tenue come lipoproteine e produce linfociti. Senza una pompa cardiaca, la linfa scorre a senso unico grazie a valvole antireflusso fino alle <strong>vene succlavie</strong>.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Dagli organismi unicellulari agli invertebrati: diffusione e prime cavità di scambio",
+      "testo": "Ogni essere vivente deve assicurare alle proprie cellule un rifornimento costante di nutrienti e ossigeno, provvedendo al contempo alla rimozione dell'anidride carbonica e delle scorie metaboliche. Negli organismi unicellulari questo compito è svolto direttamente dall'unica cellula che costituisce l'intero individuo: l'intera superficie cellulare agisce come interfaccia dinamica tra l'ambiente intracellulare e quello esterno, fungendo da scambiatore diretto di molecole. Negli organismi multicellulari, invece, la maggior parte delle cellule non è a contatto con l'ambiente esterno e la sola diffusione superficiale non basta più, rendendo necessario lo sviluppo di strutture specializzate o di veri sistemi circolatori. I poriferi, o spugne, rappresentano gli organismi multicellulari più semplici privi di sistema circolatorio e di veri tessuti: hanno un corpo sacciforme e asimmetrico, caratterizzato da un livello di organizzazione cellulare in cui cellule diverse svolgono funzioni specifiche, tanto che una spugna passata al setaccio può riassociarsi e ricostituire l'organismo originario. L'acqua penetra attraverso innumerevoli cellule perforate chiamate porociti, riempie la cavità interna detta spongocele e fuoriesce da un grande foro centrale chiamato osculo. Questa corrente d'acqua permette sia la respirazione cellulare sia la filtrazione di batteri, protisti e residui organici catturati dai coanociti, cellule dotate di strutture coniche per l'alimentazione. Salendo nella complessità, anche gli cnidari — come polipi, meduse, attinie e le idre d'acqua dolce — mancano di un sistema circolatorio: il loro corpo ha pareti molto sottili e racchiude un'ampia cavità gastrovascolare ripiena di liquido, sicché tutte le cellule restano bagnate o dall'acqua esterna o dal liquido interno. Un ulteriore passo evolutivo compare nei platelminti, vermi piatti che possiedono veri tessuti e organi come piccoli reni e un cervello primitivo, ma non ancora sistemi organici completi. In essi gli scambi gassosi avvengono per diffusione attraverso la superficie esterna, spesso favorita da un rivestimento mucoso nelle specie a vita libera, mentre la distribuzione dei nutrienti è garantita dalle fitte ramificazioni dell'intestino che raggiungono ogni distretto del corpo. Infine, i nematodi, vermi cilindrici pseudocelomati, sostituiscono la mancanza di un sistema circolatorio utilizzando il liquido contenuto nello pseudocele, una cavità corporea ad alta pressione non rivestita dal peritoneo che provvede simultaneamente agli scambi gassosi, al trasporto dei nutrienti e all'allontanamento dei prodotti di rifiuto.",
+      "check_points": [
+        {
+          "domanda": "Come avviene lo scambio di sostanze nelle spugne e perché dimostra l'assenza di veri tessuti?",
+          "risposta": "Nelle spugne l'acqua entra attraverso i porociti, attraversa la cavità interna chiamata spongocele ed esce dall'osculo, consentendo sia la respirazione sia la cattura del cibo tramite i coanociti. Le diverse cellule svolgono funzioni specializzate in un'organizzazione puramente cellulare, priva di veri tessuti. La prova di questa organizzazione è che le cellule ottenute disgregando una spugna attraverso un setaccio riescono a riassociarsi spontaneamente ricostituendo l'organismo originario."
+        },
+        {
+          "domanda": "In che modo i platelminti compensano l'assenza di un sistema circolatorio?",
+          "risposta": "Pur possedendo tessuti e organi come un piccolo cervello e piccoli reni, i platelminti non hanno un apparato circolatorio. Gli scambi gassosi avvengono per diffusione diretta attraverso le cellule più esterne del corpo, processo aiutato da una sostanza mucosa nelle forme a vita libera. Per quanto riguarda invece la distribuzione dei nutrienti, vi supplisce l'apparato digerente grazie a un intestino estremamente ramificato che si estende in tutto l'organismo."
+        },
+        {
+          "domanda": "Qual è il ruolo dello pseudocele nei nematodi?",
+          "risposta": "I nematodi sono vermi cilindrici pseudocelomati, cioè dotati di una cavità corporea detta pseudocele che non è rivestita dal peritoneo come nei veri celomati. Questa pseudo-cavità è riempita da un liquido mantenuto ad alta pressione che funge da mezzo di trasporto interno. Attraverso questo liquido avvengono infatti gli scambi gassosi, la distribuzione dei nutrienti alle cellule e la rimozione delle sostanze di rifiuto."
+        }
+      ]
+    },
+    {
+      "titolo": "Sistemi circolatori aperti e chiusi e l'evoluzione nei vertebrati",
+      "testo": "Con la comparsa del celoma vero e proprio, come negli anellidi (vermi d'acqua, lombrichi e sanguisughe), si afferma un sistema circolatorio efficiente di tipo chiuso, formato da cuori anteriori e da una rete di vasi dorsali, ventrali e periferici. La distinzione fondamentale tra sistema circolatorio aperto e chiuso riguarda il confinamento del fluido circolante. Nel sistema circolatorio aperto, diffuso negli artropodi — inclusi chelicerati, uniramia e crostacei — e nei molluschi, un cuore tubulare pompa l'emolinfa attraverso vasi aperti direttamente in una cavità corporea detta emocele. Qui il fluido si mescola liberamente ai liquidi tissutali per bagnare le cellule e ritorna poi lentamente al cuore per assorbimento e grazie ai movimenti dell'animale; proprio per la lentezza del flusso, questo modello è adatto solo a organismi piccoli e con fabbisogni metabolici contenuti. Nel sistema circolatorio chiuso, invece, il sangue resta sempre racchiuso all'interno di condotti distinti in tre categorie: le arterie, che trasportano il sangue dal cuore verso la periferia resistendo a pressioni elevate grazie a pareti spesse; i capillari, vasi sottilissimi con pareti spesse una sola cellula dove avvengono gli scambi di gas e nutrienti con i tessuti; e le vene, con le più piccole venule, che riportano il sangue a pressione più bassa verso il cuore grazie all'azione dei muscoli scheletrici e alle valvole antireflusso. Convenzionalmente il sangue ricco di ossigeno è rappresentato in rosso e quello povero di ossigeno in blu; tuttavia è fondamentale ricordare che, mentre nella grande circolazione le arterie portano sangue ossigenato e le vene sangue deossigenato, nella circolazione polmonare i ruoli si invertono. Nei vertebrati il sistema circolatorio chiuso si è evoluto in tre gradi di complessità. Nei pesci la circolazione è chiusa e semplice: il cuore ha un solo atrio e un solo ventricolo e spinge il sangue in un unico circuito dalle branchie, dove si ossigena, all'aorta e ai tessuti, per poi tornare al cuore. Negli anfibi e nella maggior parte dei rettili la circolazione diventa doppia, suddivisa in circolazione polmonare (o piccola circolazione, tra cuore e polmoni) e circolazione sistemica (o grande circolazione, tra cuore e resto del corpo). Il cuore possiede due atri ma un unico ventricolo, causando un mescolamento tra sangue venoso e arterioso, parzialmente attenuato nei rettili dalla presenza di un setto incompleto. Infine, nei mammiferi, negli uccelli e nei coccodrilli — i rettili più evoluti sotto questo profilo — il setto ventricolare è completo: il cuore presenta due atri e due ventricoli totalmente separati, impedendo ogni mescolamento e massimizzando l'efficienza dell'ossigenazione tissutale.",
+      "check_points": [
+        {
+          "domanda": "Perché il sistema circolatorio aperto limita le dimensioni e lo stile di vita degli organismi?",
+          "risposta": "Nel sistema circolatorio aperto l'emolinfa viene pompata in un emocele tramite vasi aperti e si mescola ai liquidi dei tessuti invece di scorrere in condotti chiusi. La velocità del flusso sanguigno risulta quindi molto lenta e il ritorno al cuore dipende in larga misura dal movimento dell'organismo e da un lento riassorbimento. Di conseguenza questo sistema non riesce a sostenere organismi di grandi dimensioni o con elevate richieste energetiche."
+        },
+        {
+          "domanda": "Quali differenze strutturali distinguono arterie, capillari e vene?",
+          "risposta": "Le arterie trasportano il sangue dal cuore alla periferia e hanno pareti muscolari molto spesse per sopportare l'elevata pressione generata dalla pompa cardiaca. I capillari sono vasi sottilissimi con una parete formata da un singolo strato di cellule, caratteristica indispensabile per consentire rapidi scambi di materiali con i tessuti. Le vene hanno pareti più sottili delle arterie poiché il sangue di ritorno scorre a pressione inferiore, e si avvalgono di valvole antireflusso e della contrazione dei muscoli scheletrici per risalire al cuore."
+        },
+        {
+          "domanda": "Qual è la principale differenza tra la circolazione di anfibi e rettili rispetto a quella di coccodrilli, uccelli e mammiferi?",
+          "risposta": "Sebbene entrambi i gruppi abbiano una circolazione chiusa e doppia, negli anfibi e nella maggior parte dei rettili il cuore possiede due atri e un solo ventricolo. Questo comporta un mescolamento tra sangue povero di ossigeno e sangue ossigenato, ridotto solo parzialmente nei rettili da un setto incompleto. Nei coccodrilli, negli uccelli e nei mammiferi il setto è invece totale, formando due ventricoli distinti che separano completamente il sangue venoso da quello arterioso."
+        }
+      ]
+    },
+    {
+      "titolo": "Il cuore umano: anatomia, ciclo cardiaco e regolazione elettrica",
+      "testo": "L'essere umano, come tutti i mammiferi, possiede una circolazione chiusa e doppia sostenuta da un organo propulsore straordinariamente potente: il cuore. Il cuore umano è un organo cavo formato da tessuto muscolare cardiaco, un tessuto esclusivo di questo organo che si distingue dal muscolo striato scheletrico e da quello liscio. Funzionalmente opera come una pompa doppia divisa in due metà: la parte destra riceve il sangue povero di ossigeno proveniente dai tessuti e lo spinge verso i polmoni attraverso la piccola circolazione, mentre la parte sinistra riceve il sangue ossigenato dai polmoni e lo immette nell'arteria aorta per irrorare l'intero organismo tramite la grande circolazione. Ciascuna metà è articolata in due camere sovrapposte: gli atri superiori, deputati a ricevere il sangue, e i ventricoli inferiori, incaricati di pomparlo all'esterno. Per assicurare un flusso unidirezionale ed evitare qualsiasi reflusso, il cuore è dotato di valvole: le valvole atrio-ventricolari separano ogni atrio dal rispettivo ventricolo, mentre le valvole semilunari, così chiamate per la loro forma a mezzaluna, regolano il passaggio tra le camere cardiache e i grandi vasi. La circolazione continua del sangue è garantita dal ciclo cardiaco, cioè l'alternanza ritmica e non simultanea di contrazione, chiamata sistole, e dilatazione, chiamata diastole: mentre i ventricoli sono in sistole, gli atri sono in diastole e viceversa, producendo il caratteristico doppio battito percepibile all'ascolto. Seguendo il percorso del sangue, con la sistole dell'atrio sinistro il sangue ossigenato scende nel ventricolo sinistro, che contraendosi lo spinge nell'aorta. Giunto ai capillari sistemici, il sangue cede ossigeno e nutrienti alle cellule e raccoglie anidride carbonica e cataboliti della digestione, trasformandosi da sangue arterioso in venoso. Ritorna quindi al cuore attraverso le due vene cave, entra nell'atrio destro, passa nel ventricolo destro e viene spinto nell'arteria polmonare verso i polmoni, da cui rientrerà ossigenato nell'atrio sinistro tramite le vene polmonari. L'attività ritmica del cuore è controllata autonomamente da due aree specializzate di muscolo cardiaco a stretto contatto con il sistema nervoso: il nodo seno-atriale (SA), che genera spontaneamente un impulso elettrico ogni 0,85 secondi, e il nodo atrio-ventricolare (AV). La frequenza cardiaca normale oscilla tra 60 e 80 battiti al minuto, attestandosi in media intorno ai 70 battiti al minuto, e rappresenta il principale fattore che regola la gittata cardiaca, ovvero il volume di sangue pompato in un minuto, pari a circa 4-6 litri. Quando il nodo seno-atriale presenta disfunzioni, è possibile impiantare un pacemaker per ripristinare meccanicamente gli impulsi elettrici corretti.",
+      "check_points": [
+        {
+          "domanda": "Come sono organizzate le camere e le valvole del cuore umano?",
+          "risposta": "Il cuore umano è diviso in un lato destro, che gestisce il sangue povero di ossigeno diretto ai polmoni, e un lato sinistro, che spinge il sangue ossigenato verso i tessuti. Ogni lato possiede un atrio superiore che riceve il sangue e un ventricolo inferiore che lo pompa fuori dall'organo. Il flusso unidirezionale è assicurato dalle valvole atrio-ventricolari tra atri e ventricoli e dalle valvole semilunari all'uscita verso i vasi."
+        },
+        {
+          "domanda": "Cosa si intende per ciclo cardiaco e perché si sente un doppio battito?",
+          "risposta": "Il ciclo cardiaco è la successione ritmica di sistole, la fase di contrazione, e diastole, la fase di dilatazione del muscolo cardiaco. Poiché la contrazione di atri e ventricoli non è simultanea, mentre gli atri si rilassano i ventricoli si contraggono e viceversa. Questa rapida sequenza in due tempi distinti — prima la contrazione atriale e subito dopo quella ventricolare — è esattamente ciò che genera il doppio battito cardiaco."
+        },
+        {
+          "domanda": "Come viene generato e regolato l'impulso del battito cardiaco?",
+          "risposta": "Il battito cardiaco è regolato da due regioni specializzate del tessuto cardiaco in comunicazione con il sistema nervoso: il nodo seno-atriale (SA) e il nodo atrio-ventricolare (AV). Il nodo seno-atriale invia automaticamente uno stimolo elettrico ogni 0,85 secondi, innescando la contrazione coordinata di atri e ventricoli per una frequenza media di 60-80 battiti al minuto. Se il nodo seno-atriale non funziona correttamente, un pacemaker artificiale può sostituirne l'attività elettrica."
+        }
+      ]
+    },
+    {
+      "titolo": "Composizione del sangue, ematopoiesi e trasporto dei gas respiratori",
+      "testo": "Il sangue rappresenta il tessuto fluido che percorre l'intero sistema circolatorio chiuso ed è composto per il 55% da una componente liquida chiamata plasma e per il 45% da elementi figurati, ossia cellule e frammenti cellulari. Il plasma è un liquido di colore giallo chiaro costituito per il 90-92% da acqua e per il 7-8% da proteine, oltre a contenere piccole quantità di sali minerali, nutrienti e sostanze di rifiuto. Le proteine plasmatiche svolgono molteplici ruoli vitali, tra cui un contributo determinante nei processi di coagulazione e cicatrizzazione delle ferite. Gli elementi figurati comprendono i globuli rossi, i globuli bianchi e le piastrine, tutti generati e portati a maturazione nel midollo osseo attraverso un processo chiamato ematopoiesi. I globuli rossi sono cellule altamente specializzate, prive di nucleo e con una durata vitale compresa tra due e quattro mesi, al termine dei quali vengono costantemente rimpiazzati; il loro citoplasma è ricco di emoglobina, un pigmento proteico indispensabile per il trasporto dell'ossigeno, oltre a contribuire al trasporto dei nutrienti. I globuli bianchi, o leucociti, costituiscono la componente cellulare della difesa immunitaria e includono diverse tipologie, tra cui granulociti, monociti e linfociti, distinti storicamente per la loro diversa affinità ai coloranti, per le dimensioni e per la funzione svolta. Alcuni globuli bianchi riconoscono in modo specifico determinati patogeni, mentre altri, detti fagociti, attaccano e inglobano qualsiasi corpo estraneo presente nel sangue; inoltre, in presenza di un tessuto danneggiato, vengono rilasciate citochine che coordinano la risposta cellulare. Le piastrine non sono vere e proprie cellule, bensì piccoli frammenti di circa tre micron di diametro derivati dalle stesse cellule progenitrici da cui originano globuli rossi e bianchi; il loro ruolo è essenziale nella coagulazione del sangue, poiché collaborano con due specifiche proteine del plasma per sigillare le lesioni vascolari e formare il tessuto cicatriziale. Per quanto riguarda lo scambio dei gas respiratori, l'ossigeno diffonde dalle membrane dei polmoni nel sangue e si lega all'emoglobina dei globuli rossi formando l'ossiemoglobina. Questo legame chimico è volutamente debole e reversibile, così da permettere all'ossigeno di staccarsi facilmente quando raggiunge i tessuti che ne hanno bisogno. Al contrario, l'anidride carbonica ceduta dalle cellule al sangue si lega all'emoglobina solo in minima parte: la frazione preponderante si combina con l'acqua formando lo ione bicarbonato (HCO3-), che viene trasportato in soluzione direttamente dal plasma fino ai polmoni.",
+      "check_points": [
+        {
+          "domanda": "Da cosa è composto il sangue e dove vengono prodotte le sue cellule?",
+          "risposta": "Il sangue è formato per il 55% da plasma — un liquido giallo chiaro composto soprattutto da acqua (90-92%) e proteine (7-8%) con sali, nutrienti e scorie — e per il 45% da elementi figurati, ovvero globuli rossi, globuli bianchi e piastrine. Tutte le cellule del sangue hanno origine e maturano all'interno del midollo osseo mediante il processo noto come ematopoiesi. I globuli rossi vengono inoltre continuamente rimpiazzati ogni due o quattro mesi."
+        },
+        {
+          "domanda": "Che differenza c'è tra il trasporto dell'ossigeno e quello dell'anidride carbonica nel sangue?",
+          "risposta": "L'ossigeno diffonde dai polmoni nel sangue e viene trasportato principalmente dai globuli rossi, legandosi in modo debole e reversibile all'emoglobina sotto forma di ossiemoglobina per poter essere facilmente ceduto ai tessuti. L'anidride carbonica, invece, si lega solo in piccola parte all'emoglobina. La maggior parte della CO2 reagisce con l'acqua trasformandosi in ione bicarbonato (HCO3-), che viaggia disciolto nel plasma verso i polmoni."
+        },
+        {
+          "domanda": "Qual è la natura delle piastrine e come intervengono nella riparazione delle ferite?",
+          "risposta": "Le piastrine non sono cellule complete ma piccoli frammenti cellulari di circa tre micron di diametro, originati dalle stesse linee cellulari da cui derivano globuli rossi e bianchi. Esse svolgono un ruolo indispensabile nella coagulazione del sangue quando si verifica una lesione. Collaborando strettamente con due proteine presenti nel plasma, le piastrine permettono di arrestare l'emorragia e di avviare la formazione della cicatrice."
+        }
+      ]
+    },
+    {
+      "titolo": "Il sistema linfatico: drenaggio dei fluidi, assorbimento dei grassi e difesa",
+      "testo": "In stretta interconnessione funzionale e anatomica con il sistema circolatorio sanguigno opera il sistema linfatico, una rete composta da vasi linfatici, da un liquido chiamato linfa, dai linfonodi e da organi linfatici specializzati quali il timo e la milza. La sua origine è legata al fatto che, a livello dei capillari sanguigni, oltre ai gas e ai nutrienti fuoriesce continuamente una quota di acqua che bagna gli spazi tra le cellule. Se questo fluido non venisse recuperato, i tessuti si gonfierebbero in modo patologico; il sistema linfatico interviene quindi drenando l'eccesso di fluido tissutale per restituirlo al torrente circolatorio e garantire l'omeostasi, ossia il corretto equilibrio idrico dei tessuti. Oltre al mantenimento dell'omeostasi dei liquidi, il sistema linfatico svolge altre due funzioni fondamentali per l'organismo. In primo luogo, provvede all'assorbimento selettivo dei grassi provenienti dall'intestino tenue, che vengono captati e trasportati sotto forma di lipoproteine prima di raggiungere il circolo sanguigno. In secondo luogo, coadiuva potentemente il sangue nella difesa contro le malattie e gli agenti infettivi. A livello delle ghiandole linfatiche, ovvero i linfonodi distribuiti lungo il percorso dei vasi, vengono infatti prodotti e attivati moltissimi globuli bianchi, in particolare leucociti e linfociti. È proprio questa intensa attività proliferativa a spiegare perché, durante stati infettivi come febbre o raffreddore, i linfonodi — ad esempio quelli presenti nella regione del collo — tendano a gonfiarsi in modo evidente, rappresentando un classico segno clinico valutato durante la visita medica. Dal punto di vista meccanico, il sistema linfatico presenta una differenza cruciale rispetto all'apparato circolatorio sanguigno: non possiede alcun organo equivalente al cuore capace di pompare la linfa, né forma un circuito chiuso ad anello. La linfa scorre invece a senso unico dai tessuti periferici verso il centro del corpo, convogliata infine nelle vene succlavie, le quali a loro volta confluiscono nella vena giugulare interna reimmettendo il liquido nel sangue venoso. Per impedire che la linfa torni indietro sotto l'effetto della gravità o delle variazioni di pressione, i vasi linfatici sono dotati al loro interno di valvole antireflusso del tutto simili a quelle presenti nelle vene.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le tre principali funzioni svolte dal sistema linfatico?",
+          "risposta": "In primo luogo, il sistema linfatico drena l'eccesso di liquido dai tessuti per mantenerne l'omeostasi idrica e restituirlo al circolo sanguigno. In secondo luogo, effettua l'assorbimento selettivo dei grassi dall'intestino tenue sotto forma di lipoproteine. Infine, partecipa attivamente alla difesa immunitaria dell'organismo ospitando e producendo numerosi globuli bianchi, tra cui leucociti e linfociti, nei linfonodi."
+        },
+        {
+          "domanda": "Perché i linfonodi si gonfiano quando siamo colpiti da febbre o raffreddore?",
+          "risposta": "I linfonodi, o ghiandole linfatiche, sono sedi fondamentali per la produzione e l'attivazione dei globuli bianchi, in particolare dei linfociti. Quando l'organismo è attaccato da un'infezione come un raffreddore o sviluppa febbre, i linfonodi vengono fortemente stimolati a produrre nuove cellule immunitarie per contrastare i patogeni. Questo rapido aumento di attività e di cellule al loro interno ne provoca il caratteristico rigonfiamento percepibile al tatto."
+        },
+        {
+          "domanda": "Come fa la linfa a fluire verso il sangue pur non essendoci un cuore linfatico?",
+          "risposta": "A differenza del sangue, la linfa non circola in un anello chiuso e non viene spinta da un organo pompa dedicato. Essa scorre invece a senso unico dai tessuti verso le vene succlavie, che confluiscono nella vena giugulare interna per reintegrarla nel circolo sanguigno. Il mantenimento della direzione corretta del flusso è garantito dalla presenza di valvole antireflusso lungo i vasi linfatici, analoghe a quelle delle vene."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come funzionano gli scambi nei poriferi (spugne)?",
+      "back": "I poriferi, o spugne, sono gli organismi multicellulari più semplici e sono privi sia di un sistema circolatorio sia di veri tessuti, mostrando un corpo sacciforme e asimmetrico basato su un'organizzazione puramente cellulare. L'acqua dell'ambiente esterno entra attraverso numerosi forellini costituiti da cellule perforate dette porociti e raggiunge la cavità interna chiamata spongocele, per poi essere espulsa all'esterno attraverso un grande foro centrale detto osculo. Questa corrente continua d'acqua permette alle cellule della spugna di trovarsi costantemente a contatto con l'ambiente acquatico per effettuare la respirazione, assorbendo ossigeno ed eliminando scorie. Contemporaneamente, speciali cellule dotate di strutture coniche chiamate coanociti filtrano e catturano batteri, protisti e piccoli residui organici per nutrirsi."
+    },
+    {
+      "front": "Quali strategie adottano cnidari, platelminti e nematodi in assenza di un sistema circolatorio?",
+      "back": "Pur essendo privi di un vero apparato circolatorio, questi tre gruppi di invertebrati risolvono il trasporto interno con soluzioni anatomiche diverse. Gli cnidari, come meduse, polipi, attinie e idre, possiedono pareti corporee sottili e un'ampia cavità gastrovascolare ripiena di liquido, così tutte le cellule scambiano sostanze direttamente con l'acqua esterna o interna. I platelminti possiedono tessuti e organi ma non sistemi organici: effettuano gli scambi gassosi per diffusione attraverso l'epidermide, aiutati da un rivestimento mucoso nelle specie a vita libera, mentre un intestino molto ramificato distribuisce i nutrienti in tutto il corpo. I nematodi, infine, sono vermi cilindrici pseudocelomati che sfruttano il liquido ad alta pressione contenuto nello pseudocele, una cavità non rivestita da peritoneo, per scambiare gas, nutrienti e rifiuti."
+    },
+    {
+      "front": "Qual è la differenza tra sistema circolatorio aperto e sistema circolatorio chiuso?",
+      "back": "La differenza principale riguarda il percorso e il confinamento del fluido circolante. Nel sistema circolatorio aperto, tipico di molti artropodi (chelicerati, uniramia, crostacei) e molluschi, un cuore tubulare pompa l'emolinfa attraverso vasi aperti direttamente in una cavità corporea detta emocele, dove il liquido si mescola ai fluidi tissutali bagnando le cellule e ritorna lentamente al cuore grazie ai movimenti dell'animale; questo flusso lento è adatto solo a organismi piccoli. Nel sistema circolatorio chiuso, presente negli anellidi e nei vertebrati, il sangue rimane invece sempre racchiuso all'interno di condotti continui (arterie, capillari e vene) che lo distribuiscono ai tessuti e lo riportano al cuore con maggiore pressione, velocità ed efficienza."
+    },
+    {
+      "front": "Quali sono i tre tipi di vasi sanguigni nei sistemi chiusi e le loro caratteristiche?",
+      "back": "Nei sistemi circolatori chiusi il sangue scorre attraverso arterie, capillari e vene. Le arterie trasportano il sangue dal cuore verso la periferia del corpo e possiedono pareti muscolari molto spesse per resistere all'elevata pressione generata dalla contrazione cardiaca; l'aorta è l'arteria principale dell'organismo umano. I capillari sono vasi sottilissimi, più fini di un capello, la cui parete è formata da un singolo strato di cellule: questa sottigliezza estrema è indispensabile per consentire lo scambio rapido di ossigeno, nutrienti, anidride carbonica e scorie con i tessuti. Le vene, insieme alle più piccole venule, riportano il sangue dai tessuti al cuore a pressione molto più bassa; hanno pareti più sottili delle arterie e sfruttano valvole antireflusso e la contrazione dei muscoli scheletrici."
+    },
+    {
+      "front": "Come si evolve il sistema circolatorio chiuso nei vertebrati?",
+      "back": "L'evoluzione dei vertebrati mostra tre modelli principali di circolazione chiusa. Nei pesci il sistema è chiuso e semplice: il cuore ha un solo atrio e un solo ventricolo e il sangue percorre un unico circuito passando dalle branchie per ossigenarsi all'aorta e al corpo. Negli anfibi e nella maggior parte dei rettili la circolazione diventa doppia, divisa in piccola circolazione polmonare e grande circolazione sistemica, ma il cuore ha due atri e un unico ventricolo, causando un mescolamento parziale tra sangue venoso e arterioso (attenuato nei rettili da un setto incompleto). Infine, in mammiferi, uccelli e coccodrilli il setto ventricolare è completo: il cuore ha due atri e due ventricoli totalmente separati, garantendo che il sangue ossigenato non si mescoli mai con quello povero di ossigeno."
+    },
+    {
+      "front": "Qual è l'eccezione terminologica tra sangue arterioso e venoso nella circolazione polmonare?",
+      "back": "Nella grande circolazione sistemica e nella maggior parte dei testi di biologia vale la regola generale secondo cui le arterie trasportano sangue arterioso ricco di ossigeno (convenzionalmente colorato in rosso) dal cuore ai tessuti, mentre le vene riportano sangue venoso povero di ossigeno (colorato in blu) dai tessuti al cuore. Tuttavia, nella circolazione polmonare, o piccola circolazione, questa corrispondenza si inverte rispetto al contenuto di ossigeno. L'arteria polmonare parte infatti dal ventricolo destro del cuore per portare sangue povero di ossigeno ai polmoni affinché si riossigeni. Al contrario, le vene polmonari raccolgono dai polmoni il sangue appena arricchito di ossigeno e lo riportano all'atrio sinistro del cuore, dimostrando che arterie e vene si definiscono in base alla direzione del flusso rispetto al cuore."
+    },
+    {
+      "front": "Come funziona il ciclo cardiaco nell'uomo e quale ruolo hanno le valvole?",
+      "back": "Il ciclo cardiaco consiste nella successione ritmica e non simultanea di due fasi: la sistole, cioè la contrazione del muscolo cardiaco, e la diastole, cioè la sua dilatazione. Mentre gli atri sono in sistole i ventricoli sono in diastole e viceversa, generando il tipico doppio battito. Con la sistole dell'atrio sinistro il sangue ossigenato passa nel ventricolo sinistro e viene spinto nell'aorta verso i capillari sistemici, dove cede ossigeno e nutrienti e raccoglie anidride carbonica e cataboliti; attraverso le due vene cave torna poi all'atrio destro, scende nel ventricolo destro e raggiunge i polmoni tramite l'arteria polmonare. Le valvole atrio-ventricolari tra atri e ventricoli e le valvole semilunari all'uscita verso i vasi impediscono qualsiasi flusso inverso."
+    },
+    {
+      "front": "Come viene regolato elettricamente il battito cardiaco umano?",
+      "back": "La contrazione ritmica del cuore umano è regolata autonomamente da due aree specializzate di tessuto muscolare cardiaco in stretto contatto con il sistema nervoso: il nodo seno-atriale (SA) e il nodo atrio-ventricolare (AV). Il nodo seno-atriale funge da stimolatore naturale generando automaticamente un impulso elettrico ogni 0,85 secondi, che innesca e coordina in sequenza la contrazione degli atri e dei ventricoli. In condizioni normali la frequenza cardiaca si attesta tra 60 e 80 battiti al minuto, circa 70 a riposo, ed è il principale fattore che determina la gittata cardiaca, ovvero i 4-6 litri di sangue pompati ogni minuto. Quando il nodo seno-atriale presenta una disfunzione, viene impiantato un pacemaker per ripristinare meccanicamente gli impulsi."
+    },
+    {
+      "front": "Quali sono i componenti principali del sangue e le rispettive funzioni?",
+      "back": "Il sangue umano è costituito per il 55% da plasma e per il 45% da elementi figurati prodotti nel midollo osseo mediante ematopoiesi. Il plasma è un liquido giallo chiaro composto per il 90-92% da acqua e per il 7-8% da proteine, oltre a sali minerali, nutrienti e rifiuti; le proteine plasmatiche sono fondamentali anche nella cicatrizzazione. Gli elementi figurati comprendono i globuli rossi, cellule prive di nucleo che vivono 2-4 mesi e trasportano ossigeno tramite l'emoglobina; i globuli bianchi (granulociti, monociti e linfociti), responsabili della difesa immunitaria tramite riconoscimento dei patogeni, fagocitosi e rilascio di citochine nei tessuti danneggiati; e le piastrine, frammenti cellulari di tre micron essenziali per coagulazione e riparazione delle ferite."
+    },
+    {
+      "front": "Come vengono trasportati ossigeno e anidride carbonica nel sangue e qual è il ruolo del sistema linfatico?",
+      "back": "L'ossigeno diffonde dai polmoni nel sangue legandosi all'emoglobina dei globuli rossi per formare l'ossiemoglobina, un complesso caratterizzato da un legame debole e reversibile che consente il facile rilascio del gas ai tessuti. L'anidride carbonica si lega invece solo in minima parte all'emoglobina: per la maggior parte si combina con l'acqua formando lo ione bicarbonato (HCO3-), trasportato in soluzione dal plasma fino ai polmoni. Parallelamente, l'acqua che fuoriesce dai capillari viene recuperata dal sistema linfatico (vasi linfatici, linfa, linfonodi, timo e milza), che garantisce l'omeostasi dei liquidi tissutali, assorbe i grassi dall'intestino tenue come lipoproteine e produce linfociti nei linfonodi. Priva di una pompa cardiaca, la linfa scorre a senso unico verso le vene succlavie grazie a valvole antireflusso."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un ricercatore disgrega un organismo marino passandolo attraverso un setaccio e osserva che le singole cellule si riaggregano spontaneamente ricostituendo l'organismo originario. Cosa spiega questo fenomeno e come avvengono gli scambi gassosi in questo animale?",
+      "opzioni": [
+        {
+          "testo": "L'organismo possiede una cavità gastrovascolare le cui pareti sottili si rigenerano rapidamente, permettendo lo scambio di gas attraverso il liquido interno.",
+          "corretta": false
+        },
+        {
+          "testo": "L'organismo ha un'organizzazione puramente cellulare priva di veri tessuti, e respira grazie a una corrente d'acqua che entra dai porociti ed esce dall'osculo.",
+          "corretta": true
+        },
+        {
+          "testo": "L'organismo è dotato di un intestino molto ramificato che si ricompone velocemente, distribuendo nutrienti e ossigeno alle cellule per diffusione mucosa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La capacità delle cellule disgregate di ricostituire l'organismo è la dimostrazione tipica dei poriferi (spugne), che presentano un livello di organizzazione cellulare privo di veri tessuti e scambiano gas e cibo grazie alla corrente d'acqua tra porociti e osculo. L'opzione sulla cavità gastrovascolare è il distrattore più insidioso perché descrive un altro gruppo di invertebrati acquatici semplici privi di circolazione, gli cnidari, i quali però possiedono già un'organizzazione tissutale e non si ricompongono dopo la disgregazione. Anche il riferimento all'intestino ramificato e al muco appartiene a un gruppo distinto, quello dei platelminti."
+    },
+    {
+      "domanda": "Qual è la differenza strutturale che permette ai nematodi di distribuire gas e nutrienti in modo diverso rispetto ai platelminti?",
+      "opzioni": [
+        {
+          "testo": "I nematodi sfruttano il liquido ad alta pressione di una cavità interna detta pseudocele, mentre i platelminti si affidano alla diffusione superficiale e a un intestino ramificato.",
+          "corretta": true
+        },
+        {
+          "testo": "I nematodi utilizzano un sistema circolatorio chiuso con vasi dorsali e ventrali, mentre i platelminti impiegano vasi aperti che riversano il liquido nei tessuti.",
+          "corretta": false
+        },
+        {
+          "testo": "I nematodi possiedono un vero celoma rivestito dal peritoneo per far circolare la linfa, mentre i platelminti usano esclusivamente una cavità gastrovascolare.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Pur essendo entrambi privi di sistema circolatorio, i nematodi sono vermi cilindrici pseudocelomati che utilizzano il liquido ad alta pressione dello pseudocele per trasportare gas, nutrienti e rifiuti, laddove i platelminti (acelomati) combinano diffusione esterna e ramificazioni intestinali. L'opzione che cita un vero celoma rivestito da peritoneo è il distrattore più ingannevole perché riprende esattamente il concetto di cavità corporea, ma lo pseudocele dei nematodi si distingue dal vero celoma proprio per l'assenza del rivestimento peritoneale. La seconda opzione confonde invece questi gruppi con gli anellidi e gli artropodi."
+    },
+    {
+      "domanda": "In un caso in cui un animale di grandi dimensioni e con metabolismo molto attivo avesse un sistema circolatorio simile a quello degli artropodi, quale problema fisiologico incontrerebbe?",
+      "opzioni": [
+        {
+          "testo": "Il sangue ossigenato si mescolerebbe parzialmente con quello povero di ossigeno all'interno di un unico ventricolo privo di setto divisorio.",
+          "corretta": false
+        },
+        {
+          "testo": "La pressione nei capillari aumenterebbe eccessivamente, impedendo lo scambio di sostanze nutritive attraverso le pareti spesse dei vasi periferici.",
+          "corretta": false
+        },
+        {
+          "testo": "Il flusso dell'emolinfa nell'emocele risulterebbe troppo lento per sostenere il fabbisogno dei tessuti, poiché privo di un ritorno rapido in condotti chiusi.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Gli artropodi possiedono un sistema circolatorio aperto in cui un cuore tubulare pompa l'emolinfa in un emocele dove si mescola ai liquidi tissutali e ritorna lentamente grazie ai movimenti corporei, un meccanismo adatto solo a organismi piccoli e poco esigenti. Il primo distrattore è insidioso perché descrive un limite reale dell'efficienza circolatoria, ma tipico degli anfibi e di molti rettili dotati di sistema chiuso e doppio con un solo ventricolo. L'opzione sui capillari è errata perché i sistemi aperti non presentano reti chiuse di capillari e, nei sistemi chiusi, i capillari hanno pareti sottilissime."
+    },
+    {
+      "domanda": "Uno studente osserva al microscopio il cuore di un vertebrato dotato di due atri e di un unico ventricolo provvisto di un setto parziale. Quale conseguenza comporta questa anatomia sulla circolazione dell'animale?",
+      "opzioni": [
+        {
+          "testo": "Il sangue scorre in un unico circuito chiuso passando direttamente dalle branchie ai tessuti periferici prima di tornare all'atrio.",
+          "corretta": false
+        },
+        {
+          "testo": "Il sangue ossigenato proveniente dai polmoni e quello povero di ossigeno proveniente dal corpo subiscono un mescolamento parziale prima di essere pompati.",
+          "corretta": true
+        },
+        {
+          "testo": "La circolazione risulta divisa in due circuiti indipendenti e totalmente separati, garantendo che ai tessuti arrivi sangue completamente ossigenato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Un cuore con due atri e un solo ventricolo dotato di setto parziale è tipico della maggior parte dei rettili, nei quali la circolazione è doppia ma il setto incompleto riduce soltanto in parte il mescolamento tra sangue venoso e arterioso. La terza opzione è il distrattore più insidioso perché riconosce correttamente l'esistenza di due circuiti (polmonare e sistemico), ma attribuisce a un setto parziale la separazione totale che si realizza solo in coccodrilli, uccelli e mammiferi. La prima opzione descrive invece la circolazione semplice dei pesci, che hanno un solo atrio e un solo ventricolo."
+    },
+    {
+      "domanda": "Considerando la differenza tra vasi sanguigni e circuiti circolatori nell'uomo, quale affermazione descrive correttamente il comportamento di un vaso nella piccola circolazione?",
+      "opzioni": [
+        {
+          "testo": "Le vene polmonari trasportano sangue ricco di ossigeno dai polmoni all'atrio sinistro, facendo eccezione alla regola tipica della grande circolazione.",
+          "corretta": true
+        },
+        {
+          "testo": "Le arterie polmonari presentano pareti molto sottili con valvole antireflusso per riportare il sangue povero di ossigeno dai polmoni al ventricolo destro.",
+          "corretta": false
+        },
+        {
+          "testo": "Le vene polmonari trasportano sangue carico di anidride carbonica dai tessuti periferici all'atrio destro sfruttando la contrazione dei muscoli scheletrici.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nella circolazione polmonare i ruoli rispetto al contenuto di ossigeno si invertono rispetto alla grande circolazione: le vene polmonari riportano al cuore (nell'atrio sinistro) il sangue appena ossigenato nei polmoni, mentre l'arteria polmonare porta ai polmoni sangue povero di ossigeno. Il terzo distrattore è particolarmente insidioso perché riproduce un errore frequente, ossia associare automaticamente il termine vena al sangue povero di ossigeno diretto all'atrio destro (funzione svolta invece dalle vene cave). La seconda opzione mescola la struttura delle vene con la funzione delle arterie e inverte la direzione del flusso."
+    },
+    {
+      "domanda": "In un paziente in cui le valvole atrio-ventricolari non si chiudono ermeticamente durante la sistole ventricolare, quale alterazione immediata si verifica nel ciclo cardiaco?",
+      "opzioni": [
+        {
+          "testo": "Il nodo seno-atriale smette di generare l'impulso elettrico ogni 0,85 secondi, bloccando la dilatazione simultanea di atri e ventricoli.",
+          "corretta": false
+        },
+        {
+          "testo": "Il sangue spinto nell'aorta e nell'arteria polmonare refluisce indietro nei rispettivi ventricoli durante la fase di contrazione muscolare.",
+          "corretta": false
+        },
+        {
+          "testo": "Una parte del sangue pompato dai ventricoli torna indietro negli atri anziché essere spinta interamente verso l'aorta e l'arteria polmonare.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Le valvole atrio-ventricolari separano gli atri dai ventricoli e hanno il compito di garantire che il sangue scorra in un'unica direzione; se non tengono durante la contrazione ventricolare (sistole), parte del sangue refluisce negli atri. Il secondo distrattore è il più insidioso perché chiama in causa un reale meccanismo di reflusso valvolare, ma il ritorno di sangue dai grandi vasi (aorta e arteria polmonare) nei ventricoli è impedito dalle valvole semilunari, non da quelle atrio-ventricolari. La prima opzione confonde invece un problema meccanico delle valvole con la regolazione elettrica del nodo seno-atriale."
+    },
+    {
+      "domanda": "Uno studente nota che un paziente ha una frequenza cardiaca gravemente irregolare a causa di un difetto nella generazione spontanea dello stimolo elettrico cardiaco, rendendo necessario un pacemaker. Quale struttura è danneggiata e quale parametro viene direttamente compromesso?",
+      "opzioni": [
+        {
+          "testo": "È danneggiato il nodo seno-atriale, compromettendo la regolare cadenza del ciclo cardiaco e il volume di sangue pompato al minuto.",
+          "corretta": true
+        },
+        {
+          "testo": "È danneggiato il tessuto muscolare striato delle valvole semilunari, riducendo la pressione con cui le vene riportano il sangue al cuore.",
+          "corretta": false
+        },
+        {
+          "testo": "È danneggiato il midollo osseo, impedendo la maturazione delle cellule responsabili dell'innesco della contrazione atriale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il nodo seno-atriale è l'area specializzata del muscolo cardiaco che invia spontaneamente un impulso elettrico ogni 0,85 secondi per innescare il ciclo cardiaco, determinando la frequenza cardiaca (60-80 battiti al minuto) che è la principale responsabile della variazione della gittata cardiaca (4-6 litri al minuto). Quando questo nodo presenta disfunzioni si ricorre al pacemaker per ripristinare gli impulsi corretti. Le altre due opzioni risultano errate perché attribuiscono l'innesco elettrico al muscolo striato scheletrico o alle cellule prodotte per ematopoiesi nel midollo osseo."
+    },
+    {
+      "domanda": "Perché è fondamentale dal punto di vista fisiologico che il legame tra l'ossigeno e l'emoglobina nell'ossiemoglobina sia debole anziché molto forte?",
+      "opzioni": [
+        {
+          "testo": "Perché l'emoglobina deve poter sciogliere l'ossigeno direttamente nel plasma sotto forma di ione bicarbonato per facilitare la respirazione cellulare.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché un legame reversibile e debole consente all'ossigeno di staccarsi facilmente dall'emoglobina quando il sangue raggiunge i tessuti.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché un legame debole impedisce all'anidride carbonica di sostituirsi all'ossigeno nei globuli rossi durante il passaggio nei capillari polmonari.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'emoglobina presente nei globuli rossi lega l'ossigeno nei polmoni formando ossiemoglobina, ma questo legame deve essere debole e reversibile affinché l'ossigeno possa dissociarsi facilmente e diffondere verso le cellule dei tessuti. Il primo distrattore è insidioso perché mescola i meccanismi di trasporto dei due gas respiratori: lo ione bicarbonato disciolto nel plasma è infatti la forma principale con cui viaggia l'anidride carbonica, non l'ossigeno. La terza opzione inverte la logica fisiologica, poiché l'emoglobina lega comunque solo una minima parte dell'anidride carbonica."
+    },
+    {
+      "domanda": "Durante una ferita cutanea, un soggetto presenta difficoltà nella coagulazione e nella formazione della cicatrice pur avendo una normale quantità di globuli rossi. Quali componenti del sangue risultano probabilmente carenti?",
+      "opzioni": [
+        {
+          "testo": "I granulociti e i monociti del plasma, che intervengono direttamente nel midollo osseo per sostituire i vasi capillari danneggiati.",
+          "corretta": false
+        },
+        {
+          "testo": "Le lipoproteine plasmatiche e lo ione bicarbonato, incaricati di sigillare le lesioni vascolari prima dell'arrivo dei fagociti.",
+          "corretta": false
+        },
+        {
+          "testo": "Le piastrine e due specifiche proteine presenti nel plasma, che collaborano per arrestare il sanguinamento e formare il tessuto cicatriziale.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La coagulazione del sangue e la successiva cicatrizzazione delle ferite dipendono dall'azione combinata delle piastrine, piccoli frammenti cellulari di circa tre micron, e di due proteine essenziali disciolte nel plasma sanguigno. Il primo distrattore è insidioso perché richiama correttamente la risposta dei globuli bianchi come granulociti e monociti (che però fanno parte degli elementi figurati, non del plasma, e intervengono nella difesa immunitaria), confondendo il loro ruolo con la riparazione meccanica del coagulo. La seconda opzione combina erroneamente il trasporto lipidico linfatico e il trasporto della CO2."
+    },
+    {
+      "domanda": "Un medico palpa il collo di un paziente con febbre e rileva un evidente gonfiore dei linfonodi, mentre il paziente non presenta alcun problema di circolazione sanguigna. Quale meccanismo spiega sia il gonfiore sia il normale ritorno della linfa verso il sangue?",
+      "opzioni": [
+        {
+          "testo": "I linfonodi si gonfiano per l'accumulo di grassi provenienti dall'intestino tenue, spinti verso le vene succlavie da un secondo cuore accessorio.",
+          "corretta": false
+        },
+        {
+          "testo": "I linfonodi si gonfiano per l'intensa produzione di linfociti contro l'infezione, mentre la linfa risale a senso unico grazie a valvole antireflusso.",
+          "corretta": true
+        },
+        {
+          "testo": "I linfonodi trattengono i globuli rossi danneggiati durante la febbre, mentre la linfa circola in un anello chiuso grazie alla pressione delle arterie.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In caso di infezioni come febbre o raffreddore, le ghiandole linfatiche vengono stimolate a produrre grandi quantità di globuli bianchi (leucociti e linfociti) per difendere l'organismo, causando un rigonfiamento palpabile. Inoltre, pur non esistendo un cuore linfatico, la linfa fluisce a senso unico fino alle vene succlavie grazie a valvole antireflusso simili a quelle venose. Il primo distrattore è particolarmente insidioso perché cita due elementi veri della lezione — l'assorbimento dei grassi dall'intestino tenue e lo sbocco nelle vene succlavie — ma li collega a cause errate e inventa un cuore accessorio inesistente."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
