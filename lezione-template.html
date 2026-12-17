@@ -3879,20 +3879,26 @@ body.night-mode .ums-menu-pop .vista-on{ background:rgba(143,180,232,.16); }
      Le cartelle senza suffisso d'anno (es. "storiacontemporanea") sono del 2025/26:
      in ogni lezione compare un avviso ben visibile sotto il titolo. -->
 <style id="ums-annata-style">
-#ums-avviso-annata{max-width:760px; width:100%; margin:0 auto 1.6rem; padding:1rem 1.25rem 1.05rem; border-radius:16px; text-align:left;
-  display:flex; gap:14px; align-items:flex-start; background:#FBF4E4; border:1px solid #D9C08C; border-left:5px solid #9A7A3F;
+#ums-avviso-annata{max-width:680px; width:100%; margin:-.6rem auto 1.1rem; padding:.6rem .95rem .65rem; border-radius:12px; text-align:left;
+  display:flex; gap:10px; align-items:flex-start; background:#FBF4E4; border:1px solid #D9C08C; border-left:5px solid #9A7A3F;
   box-shadow:0 8px 24px rgba(15,17,23,.08); color:#4A3D24; font-family:var(--font-body,'DM Sans',sans-serif); position:relative; z-index:2;}
-#ums-avviso-annata .ua-ico{flex:none; width:34px; height:34px; border-radius:50%; background:#9A7A3F; color:#fff;
-  display:flex; align-items:center; justify-content:center; font-family:var(--font-display,Georgia,serif); font-weight:700; font-size:1.15rem;}
-#ums-avviso-annata .ua-k{display:block; font-size:.66rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:#9A7A3F; margin-bottom:3px;}
-#ums-avviso-annata .ua-t{display:block; font-family:var(--font-display,Georgia,serif); font-weight:700; font-size:1.08rem; color:#2C2414; margin-bottom:4px;}
-#ums-avviso-annata p{font-size:.86rem; line-height:1.55; margin:0;}
+#ums-avviso-annata .ua-ico{flex:none; width:22px; height:22px; margin-top:1px; border-radius:50%; background:#9A7A3F; color:#fff;
+  display:flex; align-items:center; justify-content:center; font-family:var(--font-display,Georgia,serif); font-weight:700; font-size:.8rem;}
+#ums-avviso-annata .ua-k{display:none; font-size:.66rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:#9A7A3F; margin-bottom:3px;}
+#ums-avviso-annata .ua-t{display:block; font-family:var(--font-display,Georgia,serif); font-weight:700; font-size:.86rem; color:#2C2414; margin-bottom:2px;}
+#ums-avviso-annata p{font-size:.7rem; line-height:1.45; margin:0;}
 body.night-mode #ums-avviso-annata{background:#2A2418; border-color:#6E5A33; border-left-color:#C8A96E; color:#E3D6B8;}
 body.night-mode #ums-avviso-annata .ua-t{color:#F1E2BE;}
 html.natale:not(.xn-semplice) #ums-avviso-annata{background:rgba(40,30,16,.72); border-color:rgba(216,188,133,.55); border-left-color:#D8BC85; color:#EADDBF; backdrop-filter:blur(4px);}
 html.natale:not(.xn-semplice) #ums-avviso-annata .ua-t{color:#F6E7C2;}
 html.natale:not(.xn-semplice) #ums-avviso-annata .ua-ico{background:#D8BC85; color:#0B1426;}
-@media (max-width:600px){#ums-avviso-annata{margin:0 auto 1.2rem; padding:.85rem 1rem;} #ums-avviso-annata p{font-size:.82rem;}}
+@media (max-width:600px){
+  #ums-avviso-annata{margin:-.8rem auto .8rem; padding:.5rem .75rem; cursor:pointer;}
+  #ums-avviso-annata p{display:none; font-size:.68rem;}
+  #ums-avviso-annata.aperto p{display:block;}
+  #ums-avviso-annata .ua-t::after{content:' \25BE'; font-size:.8em; opacity:.7;}
+  #ums-avviso-annata.aperto .ua-t::after{content:' \25B4';}
+}
 @media print{#ums-avviso-annata{display:none !important;}}
 </style>
 <script>
@@ -3913,6 +3919,7 @@ html.natale:not(.xn-semplice) #ums-avviso-annata .ua-ico{background:#D8BC85; col
       'ufficiale pubblicato dall\u2019Ateneo. Una Mano Spensierata non garantisce la corrispondenza tra il presente materiale '+
       'e i contenuti richiesti in sede d\u2019esame.</p></span>';
     // tra la testata e il foglio della lezione, a tutta riga
+    box.addEventListener('click', function(){ box.classList.toggle('aperto'); });
     var card=document.querySelector('.content-card');
     if(card){ card.insertBefore(box, card.firstChild); }
     else { var h=document.querySelector('header'); if(h) h.parentNode.insertBefore(box, h.nextSibling); }
