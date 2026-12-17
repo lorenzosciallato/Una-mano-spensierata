@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "La nutrizione e la digestione",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalle strategie di alimentazione negli animali alla fisiologia dell'apparato digerente umano e dei ruminanti.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere tra nutrizione, digestione (eliminazione delle feci) ed escrezione (eliminazione dei cataboliti con l'urina).",
+      "Confrontare le tre principali modalità di presa degli alimenti: filtrazione, alimentazione solida e alimentazione liquida.",
+      "Comprendere la differenza tra digestione intracellulare (fagocitosi) ed extracellulare lungo la scala evolutiva.",
+      "Conoscere il ruolo nutrizionale e strutturale di carboidrati, lipidi e proteine.",
+      "Analizzare le funzioni dei singoli organi del canale alimentare umano, di fegato, pancreas e degli stomaci dei ruminanti."
+    ],
+    "concetto_fondamentale": "La digestione trasforma meccanicamente e chimicamente le macromolecole alimentari in unità semplici assorbibili dalle cellule, attraverso adattamenti evolutivi legati alla dieta e alla complessità dell'organismo.",
+    "nota_extra": "Concentrati sulle funzioni generali dei diversi organi e meccanismi piuttosto che sulla memorizzazione isolata dei dettagli, prestando particolare attenzione a non confondere l'eliminazione degli scarti alimentari non digeriti con l'escrezione metabolica.",
+    "domande_autovalutazione": [
+      "Qual è la differenza fondamentale tra l'eliminazione dei residui della digestione e l'escrezione?",
+      "Perché per organismi microscopici come la Daphnia l'acqua si comporta come un fluido molto denso durante la filtrazione?",
+      "Come avviene la digestione intracellulare tramite fagocitosi e in quali cellule umane si verifica ancora?",
+      "Perché il succo gastrico non digerisce le pareti dello stomaco sano, ma può danneggiare l'esofago in caso di reflusso?",
+      "In che modo la struttura di villi e microvilli ottimizza l'assorbimento intestinale e cosa accade nella celiachia?",
+      "Quali sono le differenze tra la funzione endocrina e quella esocrina del pancreas?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "modalita-alimentazione",
+      "titolo_breve": "1. Strategie di presa degli alimenti",
+      "sottotitolo": "Filtrazione, alimentazione solida e alimentazione liquida nei diversi ambienti.",
+      "titolo_esteso": "1. Strategie di presa degli alimenti",
+      "testo_modale": "<p>Gli animali adottano tre principali modalità per procurarsi il cibo, ciascuna legata a specifici adattamenti anatomici ed ecologici.</p><ul><li><strong>Filtrazione</strong>: diffusa soprattutto in ambiente acquatico, permette di trattenere particelle nutritive dall'acqua mediante tentacoli, lamelle branchiali (molluschi bivalvi), ciglia (ciliati come <em>Stentor</em>), antenne (<em>Daphnia</em>, sensibile agli inquinanti e usata come bioindicatore) o fanoni (balene e megattere, che filtrano tonnellate di krill).</li><li><strong>Alimentazione solida</strong>: prevede la prensione e la triturazione di cibi solidi con adattamenti della bocca e dei denti, come i canini sviluppati dei predatori (volpe), gli incisivi a pala a crescita continua dei roditori (marmotta), i denti piatti degli erbivori (cervo) e la dentatura mista onnivora dell'uomo.</li><li><strong>Alimentazione liquida</strong>: tipica di zanzare (le femmine pungono per nutrire la prole) e parassiti (endoparassiti ed ectoparassiti come acari, zecche e sanguisughe), che individuano l'ospite tramite chemiorecettori o calore.</li></ul>"
+    },
+    {
+      "id": "digestione-intra-extra",
+      "titolo_breve": "2. Digestione intracellulare ed extracellulare",
+      "sottotitolo": "Dalla fagocitosi nei protisti e nei macrofagi ai canali digerenti specializzati.",
+      "titolo_esteso": "2. Digestione intracellulare ed extracellulare",
+      "testo_modale": "<p>La <strong>digestione</strong> (dal greco, trasporto a pezzi) scompone le macromolecole in unità abbastanza piccole da attraversare le membrane cellulari.</p><p>Negli organismi unicellulari, nelle spugne e nei <strong>macrofagi</strong> del sistema immunitario umano avviene una <strong>digestione intracellulare</strong> per fagocitosi: la cellula ingloba la particella in un vacuolo alimentare, che si fonde con i lisosomi prodotti dall'apparato di Golgi per digerirne il contenuto ed espellere gli scarti tramite esocitosi.</p><ul><li><strong>Cavità gastrovascolare</strong>: presente in polipi, meduse e platelminti, ha un'unica apertura per l'ingresso del cibo e il rigurgito dei rifiuti.</li><li><strong>Canale digerente completo</strong>: nei nematodi e negli anellidi compare una specializzazione sequenziale per triturazione meccanica (anche con concrezioni minerali dette gastroliti), digestione chimica e assorbimento.</li></ul>"
+    },
+    {
+      "id": "classi-nutrienti",
+      "titolo_breve": "3. Carboidrati, lipidi e proteine",
+      "sottotitolo": "Ruolo energetico, plastico e rischi legati agli squilibri alimentari.",
+      "titolo_esteso": "3. Carboidrati, lipidi e proteine",
+      "testo_modale": "<p>Gli alimenti forniscono tre classi principali di macronutrienti indispensabili al metabolismo cellulare.</p><ul><li><strong>Carboidrati</strong>: assunti come zuccheri, amido e fibra, forniscono energia immediata sotto forma di glucosio, immagazzinato nel fegato e nei muscoli come glicogeno (assente nella carne consumata come alimento, a differenza di miele e latte).</li><li><strong>Lipidi</strong>: svolgono funzione di riserva energetica a lungo termine e strutturale (fosfolipidi di membrana, precursori di ormoni steroidei e vitamina D). Un eccesso di grassi saturi, colesterolo e acidi grassi trans aumenta il rischio cardiovascolare.</li><li><strong>Proteine</strong>: scomposte in 20 amminoacidi, di cui 9 essenziali indispensabili soprattutto per la crescita infantile. Presentano quattro livelli di organizzazione strutturale (primaria, secondaria, terziaria e quaternaria); un loro eccesso viene convertito in urea.</li></ul>"
+    },
+    {
+      "id": "apparato-digerente-umano",
+      "titolo_breve": "4. Canale digerente umano e ghiandole annesse",
+      "sottotitolo": "Dalla masticazione all'assorbimento intestinale, con il supporto di fegato e pancreas.",
+      "titolo_esteso": "4. Canale digerente umano e ghiandole annesse",
+      "testo_modale": "<p>Nell'uomo la digestione inizia nella <strong>bocca</strong> con la masticazione e gli enzimi salivari (amilasi salivare e lisozima). Superata l'epiglottide, il bolo scende lungo l'esofago grazie a segmentazione e peristalsi.</p><p>Nello <strong>stomaco</strong>, delimitato dagli sfinteri cardiale e pilorico, il succo gastrico (acido cloridrico a pH 1-3, pepsinogeno attivato in pepsina e mucina protettiva) digerisce le proteine e svolge azione antibatterica. L'infezione da <em>Helicobacter pylori</em> può compromettere lo strato di muco causando gastrite e ulcera.</p><ul><li><strong>Intestino tenue</strong>: completa la digestione (soprattutto dei grassi) e assorbe i nutrienti grazie a villi e microvilli, ricevendo la bile dal <strong>fegato</strong> e il succo pancreatico dal <strong>pancreas</strong> (organo sia esocrino sia endocrino).</li><li><strong>Intestino crasso</strong>: diviso in cieco, colon e retto, riassorbe acqua, ioni e vitamine ed elimina le feci.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Strategie di alimentazione negli animali: filtrazione, cibi solidi e liquidi",
+      "testo": "Il sistema digerente permette l'ingestione del cibo, la sua frammentazione in piccole molecole capaci di attraversare la membrana cellulare, l'assorbimento dei nutrienti e l'eliminazione dei resti non digeribili. È fondamentale distinguere questa eliminazione, che avviene attraverso le feci, dall'escrezione, mediante la quale i cataboliti liquidi di scarto del metabolismo cellulare vengono espulsi con l'urina. Dal punto di vista evolutivo, gli animali hanno sviluppato tre principali modalità di presa degli alimenti. La prima è la filtrazione, molto diffusa in ambiente acquatico e talvolta nel suolo, che consente di trattenere particelle nutritive separandole dal mezzo liquido. Nei policheti marini provvisti di guscio di carbonato di calcio, i tentacoli svolgono una doppia funzione, catturando il cibo e permettendo la respirazione. Nei molluschi bivalvi come cozze, vongole e telline la filtrazione è interna: un sifone inalante aspira acqua e particelle verso le lamelle branchiali, anch'esse attive sia nella nutrizione sia nella respirazione, mentre l'acqua esce dal sifone esalante e gli scarti non alimentari come la sabbia vengono espulsi vicino al piede. Anche organismi unicellulari come il ciliato Stentor filtrano creando correnti con le ciglia verso la bocca cellulare, il citostoma; pur ospitando alghe simbionti del genere Chlorella che forniscono micronutrienti tramite fotosintesi, Stentor resta eterotrofo e deve nutrirsi di batteri. Tra i pluricellulari, le colonie di briozoi possiedono individui specializzati per la filtrazione, mentre piccoli artropodi come Daphnia (la pulce d'acqua) nuotano sul dorso usando le antenne come remi per filtrare. A scala microscopica interviene il numero di Reynolds: i legami chimici deboli attraggono le particelle alimentari verso le strutture filtranti rendendo l'acqua densa come miele per questi organismi, a differenza di quanto accade ai pesci. Daphnia è inoltre un prezioso bioindicatore usato dall'Arpa per la sua elevata sensibilità agli inquinanti. La filtrazione si ritrova anche in grandi vertebrati come l'aringa, che trattiene particelle mentre l'acqua passa dalla bocca alle branchie, e nei più grandi mammiferi viventi, le balene e le megattere, che filtrano tonnellate di zooplancton e krill al giorno attraverso strutture cartilaginee chiamate fanoni, contrariamente all'errore narrativo che attribuisce alla balena di Pinocchio l'ingestione di intere prede come farebbe invece uno squalo carnivoro. La seconda modalità è l'alimentazione solida, caratterizzata da adattamenti dell'apparato boccale e dei denti simili a quelli osservati nei becchi dei fringuelli di Darwin: la volpe presenta incisivi e canini sviluppati per afferrare e tagliare la carne; la marmotta e i roditori hanno incisivi a pala a crescita continua che devono essere limati rodendo di continuo (distinguendoli dai conigli, che appartengono ai lagomorfi); il cervo possiede denti piatti per triturare l'erba; l'uomo ha una dentatura onnivora con incisivi e canini anteriori e premolari e molari piatti posteriori. Il dente umano comprende smalto esterno semitrasparente (sano quando ha una tonalità bianco avorio o panna), dentina sottostante e polpa interna innervata e vascolarizzata. La terza modalità è l'alimentazione liquida, tipica delle femmine di zanzara (che pungono per nutrire la prole, mentre i maschi partecipano alla riproduzione e l'insetto funge anche da impollinatore) e di numerosi parassiti, distinti in endoparassiti interni ed ectoparassiti esterni come acari, zecche e sanguisughe. Le sanguisughe individuano le prede tramite chemiorecettori sensibili a sostanze oleose e sudore o, nel caso delle specie che parassitano mammiferi, tramite il calore corporeo; anticamente usate nei salassi per ridurre la pressione sanguigna, forniscono oggi l'irudina, un anticoagulante impiegato in microchirurgia.",
+      "check_points": [
+        {
+          "domanda": "Perché per un piccolo artropode come la Daphnia l'acqua si comporta diversamente rispetto a un pesce?",
+          "risposta": "A dimensioni microscopiche diventano determinanti i legami deboli tra le particelle alimentari e le microstrutture delle antenne o dei tentacoli, un fenomeno descritto dal numero di Reynolds. Per questo motivo, protisti e piccoli artropodi percepiscono l'ambiente acquatico come molto più denso, simile al miele o alla melassa, e le particelle tendono ad addensarsi sulle strutture filtranti. Nei pesci o negli animali molto più grandi queste forze deboli risultano invece irrilevanti."
+        },
+        {
+          "domanda": "Quali sono gli strati che compongono il dente umano e perché un dente sano non è bianchissimo?",
+          "risposta": "Il dente umano è formato da tre componenti principali: lo smalto esterno semitrasparente, la dentina sottostante e la polpa interna, una parte tenera dotata di vasi sanguigni e terminazioni nervose sensibili al dolore. Poiché lo smalto è semitrasparente e lascia intravedere la dentina, un dente fisiologicamente sano presenta una tonalità bianco avorio tendente al panna. Un bianco eccessivo può indicare un'alterazione dello smalto, mentre un aspetto molto opaco o giallo segnala un'altra patologia."
+        },
+        {
+          "domanda": "Qual è la differenza tra endoparassiti ed ectoparassiti e quale applicazione medica moderna hanno le sanguisughe?",
+          "risposta": "Gli endoparassiti sono organismi che vivono all'interno del corpo dell'ospite, mentre gli ectoparassiti, come acari, zecche e sanguisughe, si attaccano esternamente alla pelle o al pelo per succhiare sangue o liquidi tissutali. Mentre in passato le sanguisughe venivano impiegate nei salassi per abbassare la pressione sanguigna, oggi la medicina ne sfrutta una sostanza specifica chiamata irudina. L'irudina agisce come anticoagulante ed è utilizzata durante piccoli interventi e incisioni microchirurgiche per impedire la coagulazione del sangue."
+        }
+      ]
+    },
+    {
+      "titolo": "Digestione intracellulare ed evoluzione della digestione extracellulare",
+      "testo": "Una volta ingerito, l'alimento non può essere utilizzato così com'è dalle cellule, poiché le sue macromolecole, come le proteine, sono troppo grandi per attraversare le membrane biologiche e devono essere scomposte in unità elementari come gli amminoacidi. Il termine digestione deriva dal greco e significa proprio trasporto a pezzi, indicando la duplice demolizione meccanica, ad esempio tramite masticazione, e chimica, mediata da enzimi. Negli organismi unicellulari e in quelli ad organizzazione semplice come le spugne, la digestione è interamente intracellulare e avviene dentro la singola cellula. Tuttavia, questo meccanismo persiste anche nell'essere umano a scopo difensivo, poiché i macrofagi del sistema immunitario inglobano e digeriscono i batteri e gli altri patogeni per eliminarli dal sangue. La digestione intracellulare si attua mediante fagocitosi: la cellula circonda la particella alimentare o il microbo con la propria membrana fosfolipidica formando una vescicola chiamata vacuolo alimentare. Successivamente, dall'apparato di Golgi si staccano piccole vescicole ripiene di enzimi digestivi, i lisosomi, che si fondono con il vacuolo alimentare rilasciando gli enzimi all'interno e degradando il materiale catturato; ciò che risulta indigeribile viene infine espulso all'esterno tramite esocitosi. Mentre alcune cellule possono emettere pseudopodi da qualsiasi punto della superficie per inglobare il cibo, i ciliati filtratori possiedono una bocca cellulare fissa, il citostoma, verso cui convogliano le particelle alimentari con il battito delle ciglia. Negli animali più complessi si è invece evoluta la digestione extracellulare, che avviene in cavità interne rivestite da cellule specializzate nella secrezione di enzimi digestivi. La forma più semplice di apparato digerente extracellulare si osserva nei polipi, nelle meduse e nei platelminti (vermi piatti), dotati di una cavità gastrovascolare o di un intestino ramificato con un'unica apertura: il cibo entra dalla bocca, viene digerito e i residui non digeriti vengono rigurgitati dalla stessa apertura. Questo sistema impone di attendere il completamento della digestione e l'espulsione degli scarti prima di ingerire nuovo cibo, risultando adatto solo a organismi con basse richieste energetiche. Nei nematodi compare invece un canale digerente più organizzato, dotato di una bocca muscolosa capace di iniziare la triturazione meccanica e seguito da tratti intestinali dedicati alla demolizione chimica e all'assorbimento. Negli anellidi celomati la specializzazione aumenta ulteriormente: dopo la faringe si trovano una zona di accumulo e una struttura contenente concrezioni minerali che triturano meccanicamente il cibo, una strategia funzionalmente analoga ai gastroliti ingeriti da lombrichi, galline e persino dinosauri fossili per compensare l'assenza di denti masticatori.",
+      "check_points": [
+        {
+          "domanda": "Quali organuli cellulari collaborano durante la fagocitosi e qual è la sorte finale dei materiali non digeribili?",
+          "risposta": "Durante la fagocitosi la membrana cellulare racchiude la particella in un vacuolo alimentare, che riceve poi la fusione dei lisosomi provenienti dall'apparato di Golgi. I lisosomi rilasciano enzimi digestivi che scompongono il materiale ingerito in molecole utilizzabili dalla cellula. I residui che non possono essere digeriti vengono infine espulsi all'esterno mediante il processo di esocitosi."
+        },
+        {
+          "domanda": "Qual è il limite funzionale della cavità gastrovascolare presente in polipi, meduse e platelminti?",
+          "risposta": "La cavità gastrovascolare dispone di una sola apertura attraverso la quale il cibo viene introdotto e i rifiuti non digeriti devono essere rigurgitati. Questa organizzazione obbliga l'animale a completare la digestione e a espellere gli scarti prima di poter assumere altro alimento. Di conseguenza, tale sistema non permette un'alimentazione continua ed è incompatibile con animali dalle elevate richieste energetiche."
+        },
+        {
+          "domanda": "Che cosa sono i gastroliti e in quali animali svolgono un ruolo nella digestione?",
+          "risposta": "I gastroliti sono piccole pietre o concrezioni minerali che alcuni animali ingeriscono o trattengono in un tratto muscoloso del canale digerente per facilitare la triturazione meccanica del cibo. Questa strategia è presente negli anellidi e nei lombrichi, nelle galline che possiedono il becco al posto dei denti masticatori, ed è stata documentata anche nei resti fossili di molti dinosauri."
+        }
+      ]
+    },
+    {
+      "titolo": "Le classi principali dei nutrienti: carboidrati, lipidi e proteine",
+      "testo": "Una dieta equilibrata apporta tre classi fondamentali di macronutrienti: carboidrati, lipidi e proteine. I carboidrati sono presenti negli alimenti sotto forma di zuccheri, amido (tipico delle piante) e fibra. Dopo l'assorbimento, gli zuccheri vengono convertiti in glucosio per il trasporto nel sangue e immagazzinati nel fegato e nei muscoli sotto forma di glicogeno. Poiché il glicogeno animale si degrada dopo la morte dell'animale, la carne non fornisce carboidrati utilizzabili, facendo eccezione soltanto alimenti di origine animale come il latte e il miele. I carboidrati rappresentano la fonte energetica di pronto impiego per affrontare sforzi e stress metabolici; tuttavia, è preferibile assumerli da fonti complesse come pane e pasta anziché da zuccheri raffinati e merendine, che sono spesso povere di vitamine e sali minerali e contengono quantità di grassi da cinque a sei volte superiori agli altri nutrienti. Inoltre, la credenza diffusa che gli zuccheri rendano i bambini iperattivi è priva di fondamento scientifico. I lipidi svolgono invece una funzione di riserva energetica a lungo termine (lipidi di deposito) e una fondamentale funzione strutturale, costituendo il doppio strato fosfolipidico delle membrane cellulari e fungendo da base per la sintesi di ormoni steroidei come testosterone ed estrogeni, della bile e della vitamina D o tocoferolo. Il colesterolo, presente nei cibi di origine animale e quasi assente nei vegetali, può essere anche sintetizzato dall'organismo; tuttavia, livelli ematici elevati di colesterolo e grassi saturi aumentano il rischio di occlusione arteriosa, infarto e ictus. Particolarmente dannosi risultano gli acidi grassi trans presenti in patatine fritte, snack confezionati, popcorn e alcune margarine, poiché riducono l'attività dei recettori di membrana incaricati di catturare e rimuovere il colesterolo dal sangue. Le proteine alimentari vengono infine demolite in 20 diversi amminoacidi, indispensabili alle cellule per sintetizzare nuove proteine nei ribosomi. Nove di questi sono amminoacidi essenziali che devono essere introdotti con la dieta, soprattutto nei bambini impegnati in un'intensa mitosi cellulare per la crescita. Uova, latticini e carni rosse o bianche contengono tutti e nove gli amminoacidi essenziali e sono detti ad alta qualità, mentre molti alimenti vegetali ne sono carenti in parte; per questo, un adulto può seguire una dieta vegetariana o vegana senza problemi, ma nei bambini tali regimi richiedono un'adeguata integrazione. La funzionalità di una proteina dipende dalla sua conformazione a quattro livelli: la struttura primaria è la sequenza lineare di amminoacidi; la struttura secondaria comprende ripiegamenti stabili ad alfa elica o a foglietto ripiegato beta mantenuti da legami idrogeno; la struttura terziaria è il ripiegamento tridimensionale stabilizzato anche da ponti disolfuro (la cui perdita porta alla degradazione e all'inattività della proteina, motivo per cui i vaccini classici basati sulla sola proteina Spike isolata non erano efficaci rispetto ai vaccini a RNA); la struttura quaternaria deriva infine dall'associazione di più catene peptidiche distinte. In diete iperproteiche estreme, tipiche di alcuni sportivi o bodybuilder, gli amminoacidi in eccesso non si trasformano automaticamente in massa muscolare, ma vengono convertiti in urea dal fegato, rendendo necessario bere molta acqua per facilitarne l'eliminazione.",
+      "check_points": [
+        {
+          "domanda": "Perché i cibi di origine animale, a differenza di latte e miele, non forniscono carboidrati nella dieta?",
+          "risposta": "Negli animali i carboidrati vengono immagazzinati nel fegato e nei muscoli sotto forma di glicogeno, che rappresenta l'unica riserva glucidica animale. Tuttavia, quando la carne viene macellata e consumata come alimento, questo glicogeno viene perso e non può essere assorbito direttamente. Di conseguenza, una dieta basata quasi esclusivamente sulla carne risulta priva di carboidrati."
+        },
+        {
+          "domanda": "In che modo gli acidi grassi trans contribuiscono all'aumento del colesterolo nel sangue?",
+          "risposta": "Alcune cellule possiedono nella membrana plasmatica specifici recettori proteici intrinseci incaricati di catturare il colesterolo circolante, internalizzarlo e rimuoverlo dal sangue. Gli acidi grassi trans, contenuti in alimenti come patatine fritte, snack confezionati e alcune margarine, compromettono la funzionalità di questi recettori. Riducendone l'efficacia, il colesterolo non viene smaltito adeguatamente e tende ad accumularsi nel circolo sanguigno."
+        },
+        {
+          "domanda": "Che differenza c'è tra proteine ad alta e bassa qualità e quali conseguenze ha una dieta sbilanciata per i bambini o gli sportivi?",
+          "risposta": "Le proteine ad alta qualità, presenti in uova, latticini e carni, forniscono tutti e nove gli amminoacidi essenziali, mentre quelle vegetali possono mancare di uno o più di essi. Nei bambini in crescita, impegnati in un'intensa divisione cellulare, una dieta priva di questi amminoacidi richiede integratori specifici per non ostacolare lo sviluppo. Al contrario, un eccesso proteico negli sportivi non genera automaticamente più muscolo, ma viene convertito in urea dal fegato richiedendo un'abbondante idratazione."
+        }
+      ]
+    },
+    {
+      "titolo": "Il canale alimentare umano: dalla bocca all'intestino crasso",
+      "testo": "Nell'essere umano la digestione extracellulare si svolge lungo un tubo digerente specializzato che inizia nella bocca. Qui i denti effettuano la triturazione meccanica del cibo mentre le ghiandole salivari avviano la digestione chimica secernendo la saliva, che contiene l'amilasi salivare, attiva sugli amidi, e il lisozima, dotato di funzione antibatterica contro eventuali patogeni ingeriti. Il cibo impastato con la saliva forma il bolo alimentare, che durante la deglutizione attraversa la faringe mentre l'epiglottide si ripiega per chiudere l'accesso alla trachea ed evitare il soffocamento. Lungo l'esofago, l'avanzamento verso lo stomaco è garantito dalla muscolatura liscia mediante due movimenti: la segmentazione, in cui contrazioni contrapposte frammentano ulteriormente il bolo, e la peristalsi, una sequenza coordinata di contrazioni e rilassamenti che spinge il cibo verso il basso anche in assenza di gravità, come accade agli astronauti. Lo stomaco è un organo a sacco dotato di due valvole: lo sfintere cardiale in ingresso, che impedisce il reflusso gastroesofageo (la cui insufficienza nell'ernia iatale provoca risalita di contenuto acido), e lo sfintere pilorico in uscita, che regola il passaggio verso l'intestino solo a digestione avviata. Le ghiandole della parete gastrica comprendono tre tipi di cellule: le cellule mucose producono mucina, uno strato protettivo che impedisce l'autodigestione dello stomaco (protezione assente nell'esofago, che infatti si infiamma in caso di rigurgito); le cellule parietali secernono acido cloridrico (HCl), portando il pH tra 1 e 3 per esercitare un'azione antibatterica e attivare gli enzimi; le cellule principali, le più numerose, secernono pepsinogeno, la forma inattiva che l'acidità trasforma in pepsina per scindere le proteine. Lo stomaco quindi immagazzina il cibo, lo rimescola meccanicamente, crea un ambiente acido e avvia la digestione proteica. Quando il batterio Helicobacter pylori, resistente al pH acido, infetta la mucosa rilasciando tossine, le cellule mucose smettono di produrre mucina e il succo gastrico corrode la parete causando gastrite e ulcera gastrica, una scoperta anticipata da Giulio Bizzozero e dimostrata su se stesso dal premio Nobel Barry Marshall. Dal piloro il contenuto passa all'intestino tenue, dove si completa la digestione soprattutto dei grassi e si verifica il massimo assorbimento dei nutrienti. La superficie assorbente dell'intestino tenue è enormemente amplificata dalla lunghezza ripiegata in anse, dalla presenza di estroflessioni riccamente vascolarizzate chiamate villi intestinali e dalle microscopiche pieghe sulla superficie delle loro cellule, i microvilli. Nella celiachia, l'intolleranza al glutine provoca un'infiammazione cronica che contrae i villi intestinali, compromettendo l'assorbimento di tutti gli altri nutrienti finché il glutine non viene escluso dalla dieta. L'ultimo tratto è l'intestino crasso, suddiviso in cieco, colon e retto, che riassorbe acqua, ioni e vitamine convogliandoli nei dotti linfatici e nel sangue, e compatta gli scarti formando le feci; una diarrea persistente impedisce questo recupero idrico e può condurre a grave disidratazione.",
+      "check_points": [
+        {
+          "domanda": "Che differenza c'è tra i movimenti di segmentazione e peristalsi nel canale alimentare?",
+          "risposta": "La segmentazione consiste nella contrazione di segmenti muscolari contrapposti che spingono il bolo alimentare in direzioni opposte, favorendone il rimescolamento e un'ulteriore triturazione meccanica. La peristalsi è invece un'onda coordinata e leggermente asincrona di contrazioni e rilassamenti che spinge il bolo in un'unica direzione verso lo stomaco. Grazie alla peristalsi, la deglutizione e il transito esofageo funzionano efficacemente anche contro la gravità o in assenza di peso."
+        },
+        {
+          "domanda": "Quali sono i tre tipi di cellule delle ghiandole gastriche e quali sostanze secernono?",
+          "risposta": "La mucosa interna dello stomaco ospita le cellule mucose, le cellule parietali e le cellule principali. Le cellule mucose secernono la mucina, un muco protettivo che evita l'autodigestione della parete gastrica da parte degli acidi. Le cellule parietali producono acido cloridrico per abbassare il pH tra 1 e 3, mentre le cellule principali rilasciano il pepsinogeno, che in ambiente acido si attiva in pepsina per digerire le proteine."
+        },
+        {
+          "domanda": "Perché la celiachia compromette l'assorbimento anche di nutrienti diversi dal glutine e perché la diarrea può essere pericolosa?",
+          "risposta": "Nei soggetti celiaci, il glutine non digerito scatena un'infiammazione intestinale che porta alla contrazione dei villi intestinali, riducendo drasticamente la superficie disponibile per il passaggio dei nutrienti nel sangue e impedendo l'assorbimento generale degli alimenti. Nell'intestino crasso avviene invece il riassorbimento dell'acqua residua verso i vasi linfatici e il circolo sanguigno. Quando la diarrea impedisce questo recupero idrico, l'organismo perde rapidamente liquidi rischiando una grave disidratazione."
+        }
+      ]
+    },
+    {
+      "titolo": "Ghiandole annesse (fegato e pancreas) e la digestione nei ruminanti",
+      "testo": "L'attività digestiva dell'intestino tenue dipende strettamente da due grandi ghiandole annesse: il fegato e il pancreas. Il fegato è la ghiandola più voluminosa del corpo umano, collocata nella parte superiore destra dell'addome e formata da due lobi principali e due più piccoli. Nella digestione interviene producendo la bile, una miscela verdastra composta da acqua, colesterolo e sali biliari la cui colorazione deriva dalla degradazione dei globuli rossi fratturati, analoga a quella che si osserva nei lividi cutanei; riversata nell'intestino tenue, la bile emulsiona i grassi facilitandone la digestione e l'assorbimento. Oltre al ruolo digestivo, il fegato svolge funzioni metaboliche vitali: immagazzina il glicogeno, converte gli amminoacidi in eccesso in zuccheri e grassi liberando ammoniaca tossica poi trasformata in urea da eliminare con l'urina, trasforma i grassi di riserva in zuccheri utilizzabili per produrre ATP durante il digiuno o l'attività fisica, sintetizza le proteine del plasma sanguigno e demolisce sostanze tossiche, farmaci e alcol (motivo per cui è sconsigliato bere alcolici durante terapie antibiotiche, per non sovraccaricare l'organo). Tra le patologie epatiche rientrano l'ittero, caratterizzato da un colorito giallastro visibile precocemente nei capillari dell'occhio e dovuto a un eccesso di bile nel sangue: può essere emolitico per eccessiva distruzione di globuli rossi, ostruttivo per la formazione di calcoli di colesterolo nei dotti biliari, oppure causato da infezioni virali come l'epatite A (trasmessa da cibi contaminati) e le epatiti B e C (trasmesse per via ematica, aghi non sterilizzati o rapporti sessuali). Nonostante il fegato possieda la più elevata capacità rigenerativa dell'organismo, l'abuso cronico di alcol o farmaci può provocare la cirrosi epatica, nella quale l'organo inizialmente grasso viene sostituito da tessuto fibroso cicatriziale non funzionale e incapace di rigenerarsi. Il pancreas, situato trasversalmente dietro lo stomaco, è invece una ghiandola mista con doppia funzione. Come ghiandola endocrina è privo di dotti e riversa direttamente nel sangue gli ormoni insulina e glucagone, che regolano il metabolismo del glucosio. Come ghiandola esocrina produce il succo pancreatico, convogliato nell'intestino tenue tramite il dotto pancreatico e ricco di enzimi digestivi quali amilasi (per gli zuccheri), lipasi (per i grassi) e proteasi (per completare la digestione delle proteine). Infine, il confronto con i ruminanti mostra un raffinato adattamento evolutivo per sfruttare le fibre vegetali. Mentre l'uomo non digerisce la cellulosa delle piante, usandola solo come fibra per compattare le feci, erbivori come la mucca possono digerirla grazie a uno stomaco suddiviso in più compartimenti. L'erba ingerita passa attraverso l'omaso e giunge nel rumine, dove batteri, protisti e funghi simbionti degradano la cellulosa e le altre fibre indigeribili; successivamente il materiale viene rigurgitato in bocca per essere nuovamente masticato, processo noto come ruminazione, e infine scende nell'abomaso, il vero stomaco dotato di pepsinogeno ed enzimi digestivi dove si completa la digestione di proteine e nutrienti vegetali.",
+      "check_points": [
+        {
+          "domanda": "Qual è la composizione della bile e perché il fegato non deve essere sovraccaricato da alcol durante una cura farmacologica?",
+          "risposta": "La bile è una miscela di colore verdastro composta da acqua, colesterolo e sali biliari, il cui pigmento deriva dalla frammentazione dei globuli rossi, e serve a emulsionare i grassi nell'intestino tenue. Oltre a ciò, il fegato è l'organo deputato a demolire e rendere innocue le sostanze tossiche, inclusi sia i farmaci come gli antibiotici sia l'alcol. Assumere alcol durante una terapia costringe quindi il fegato a smaltire contemporaneamente entrambe le sostanze, appesantendone il lavoro."
+        },
+        {
+          "domanda": "Che differenza esiste tra le diverse forme di ittero e perché l'ittero si nota prima negli occhi?",
+          "risposta": "L'ittero è una colorazione giallastra causata da un eccesso di bile nel sangue e può derivare da un'eccessiva distruzione di globuli rossi (ittero emolitico), dall'ostruzione dei dotti biliari da parte di calcoli di colesterolo (ittero ostruttivo) o da infezioni virali come le epatiti. Questa alterazione cromatica risulta evidente soprattutto a livello dei capillari sanguigni. Poiché i capillari dell'occhio sono tra i più superficiali e visibili, il segnale compare lì prima che sul resto del corpo."
+        },
+        {
+          "domanda": "Come riescono i ruminanti a digerire la cellulosa delle piante che invece risulta indigeribile per l'uomo?",
+          "risposta": "I ruminanti come la mucca possiedono uno stomaco specializzato che ospita microrganismi simbionti, tra cui batteri, protisti e funghi, all'interno del rumine. Questi simbionti sono in grado di scomporre chimicamente la cellulosa e le altre fibre vegetali. Dopo questa prima fase, il cibo viene rigurgitato in bocca per la ruminazione, cioè una seconda masticazione, prima di passare nell'abomaso, il vero stomaco dove gli enzimi completano la digestione."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Qual è la differenza tra l'eliminazione fecale dei resti alimentari e l'escrezione?",
+      "back": "La distinzione tra questi due processi fisiologici è fondamentale per comprendere il funzionamento dell'organismo. Il sistema digerente si occupa dell'ingestione del cibo, della sua scomposizione meccanica e chimica in molecole abbastanza piccole da attraversare le membrane cellulari, dell'assorbimento dei nutrienti e infine dell'espulsione dei residui solidi che non possono essere digeriti, i quali vengono eliminati sotto forma di feci. Al contrario, l'escrezione riguarda l'eliminazione dei prodotti di scarto liquidi generati dal metabolismo cellulare, chiamati cataboliti, come l'urea derivata dalla trasformazione dell'ammoniaca tossica nel fegato. Questi scarti metabolici non provengono direttamente da cibo non digerito nel tubo digerente, ma dal circolo sanguigno e dalle attività chimiche delle cellule, venendo infine espulsi dall'apparato escretore attraverso l'urina."
+    },
+    {
+      "front": "Come avviene la filtrazione nei molluschi bivalvi e perché le loro branchie hanno una doppia funzione?",
+      "back": "I molluschi bivalvi, come cozze, vongole e telline, adottano una strategia di filtrazione interna per procurarsi il nutrimento nell'ambiente acquatico in cui vivono. Attraverso una struttura chiamata sifone inalante, il mollusco genera piccole correnti che aspirano l'acqua carica di particelle alimentari all'interno delle due valve. L'acqua attraversa quindi le lamelle branchiali, che svolgono contemporaneamente due compiti vitali: trattengono le particelle nutritive necessarie alla nutrizione e prelevano l'ossigeno disciolto nell'acqua per la respirazione dell'animale. Una volta filtrata, l'acqua viene spinta all'esterno attraverso il sifone esalante, mentre eventuali particelle non commestibili o materiali di scarto, come i granelli di sabbia aspirati accidentalmente, vengono espulsi all'esterno attraverso la fessura situata in corrispondenza del piede del mollusco."
+    },
+    {
+      "front": "Perché le balene filtrano il cibo e in cosa differisce la dentatura umana da quella di carnivori, roditori ed erbivori?",
+      "back": "Nonostante siano i mammiferi più grandi attualmente viventi sulla Terra, balene e megattere si nutrono per filtrazione e non ingoiando grandi prede come farebbe un predatore quale lo squalo. Esse possiedono strutture cartilaginee chiamate fanoni con cui trattengono dall'acqua tonnellate di zooplancton e krill ogni giorno. Nell'alimentazione solida, invece, la dentatura dei mammiferi riflette strettamente la dieta: i predatori come la volpe hanno incisivi e canini molto sviluppati per afferrare e tagliare la carne; i roditori come la marmotta possiedono incisivi a pala a crescita continua che devono limare rodendo (caratteristica condivisa con i lagomorfi, come i conigli, che non sono roditori); gli erbivori come il cervo hanno denti piatti per triturare l'erba. L'essere umano possiede una dentatura onnivora mista, con incisivi e canini adatti alla carne e premolari e molari piatti posteriori adatti ai vegetali."
+    },
+    {
+      "front": "Come si svolge la digestione intracellulare per fagocitosi e dove avviene nell'organismo umano?",
+      "back": "La digestione intracellulare è tipica degli organismi unicellulari e di animali semplici come le spugne, ma si conserva anche nell'essere umano a livello delle cellule immunitarie chiamate macrofagi, deputate a eliminare batteri e patogeni dal sangue. Il processo inizia con la fagocitosi: la membrana cellulare fosfolipidica avvolge la particella alimentare o il microbo intrappolandolo all'interno di una vescicola detta vacuolo alimentare. Contemporaneamente, dall'apparato di Golgi si distaccano i lisosomi, vescicole ricche di enzimi digestivi. Quando un lisosoma si fonde con il vacuolo alimentare, rilascia i propri enzimi che scompongono il contenuto in unità semplici utilizzabili, mentre eventuali residui indigeribili vengono espulsi dalla cellula mediante esocitosi. Alcuni ciliati, anziché inglobare da qualsiasi punto tramite pseudopodi, convogliano il cibo con le ciglia verso una bocca cellulare fissa detta citostoma."
+    },
+    {
+      "front": "Cosa sono la segmentazione e la peristalsi e quale ruolo svolge l'epiglottide?",
+      "back": "Dopo che nella bocca i denti hanno triturato meccanicamente il cibo e la saliva (con amilasi salivare e lisozima) ha avviato la digestione chimica degli amidi e la difesa antibatterica, si forma il bolo alimentare. Durante la deglutizione, poiché il primo tratto della faringe è condiviso tra apparato digerente e respiratorio, interviene l'epiglottide, una struttura che si ripiega per chiudere l'accesso alla trachea e indirizzare il bolo verso l'esofago, prevenendo il soffocamento. Lungo l'esofago il trasporto prosegue grazie a due movimenti muscolari involontari: la segmentazione, caratterizzata da contrazioni contrapposte che frammentano ulteriormente il bolo, e la peristalsi, un'onda asincrona di contrazioni e rilassamenti che spinge il cibo verso lo stomaco anche contro la gravità, permettendo persino agli astronauti di alimentarsi nello spazio."
+    },
+    {
+      "front": "Come è composto il succo gastrico e come si sviluppano gastrite e ulcera da Helicobacter pylori?",
+      "back": "Nello stomaco, delimitato dagli sfinteri cardiale e pilorico, le ghiandole della parete secernono il succo gastrico grazie a tre tipi cellulari: le cellule mucose producono mucina, un muco protettivo che impedisce l'autodigestione delle pareti; le cellule parietali secernono acido cloridrico (HCl), abbassando il pH tra 1 e 3 per esercitare un'azione antibatterica e attivare gli enzimi; le cellule principali rilasciano il pepsinogeno, forma inattiva che l'acidità converte in pepsina per scindere le proteine in amminoacidi. Il batterio Helicobacter pylori è capace di sopravvivere a questo pH estremo e di colonizzare lo stomaco, rilasciando tossine che infiammano la parete gastrica. L'infiammazione blocca la produzione di mucina da parte delle cellule mucose, lasciando la parete esposta all'azione corrosiva del succo gastrico e provocando così la gastrite e, in caso di perforazione tissutale, l'ulcera gastrica."
+    },
+    {
+      "front": "Quali sono i quattro livelli di struttura delle proteine e perché gli amminoacidi essenziali sono cruciali?",
+      "back": "Le proteine alimentari vengono demolite nei 20 amminoacidi costitutivi, nove dei quali sono essenziali perché l'organismo non può sintetizzarli autonomamente e deve assumerli con la dieta, risultando indispensabili soprattutto nei bambini per sostenere l'intensa mitosi cellulare della crescita. Dal punto di vista molecolare, una proteina presenta quattro livelli organizzativi: la struttura primaria corrisponde alla sequenza lineare di amminoacidi assemblata nei ribosomi; la struttura secondaria riguarda la conformazione spaziale locale ad alfa elica o a foglietto ripiegato beta, stabilizzata da legami idrogeno; la struttura terziaria è il ripiegamento tridimensionale complessivo mantenuto da ponti disolfuro e altri legami, la cui perdita degrada e inattiva la proteina; infine, la struttura quaternaria nasce dall'unione di più catene peptidiche distinte a formare un complesso globulare."
+    },
+    {
+      "front": "In che modo l'intestino tenue massimizza l'assorbimento e cosa succede nella celiachia?",
+      "back": "L'intestino tenue è la sede in cui si completano i processi digestivi, in particolare la demolizione dei grassi grazie alla bile e agli enzimi pancreatici, e dove avviene la maggior parte dell'assorbimento dei nutrienti. Per rendere questo passaggio estremamente efficiente, la superficie interna dell'organo è amplificata su più scale: innanzitutto l'intestino è lungo diversi metri e ripiegato in numerose anse all'interno del corpo; in secondo luogo, la parete non è piatta ma sollevata in estroflessioni digitiformi riccamente vascolarizzate chiamate villi intestinali, che trasferiscono i nutrienti al sangue; infine, le cellule più esterne dei villi presentano ulteriori pieghe chiamate microvilli. Nei soggetti affetti da celiachia, l'assunzione di glutine scatena un'infiammazione intestinale che provoca la contrazione dei villi, impedendo così il corretto assorbimento di tutte le sostanze nutritive."
+    },
+    {
+      "front": "Quali funzioni svolge il fegato oltre alla produzione della bile e cos'è la cirrosi epatica?",
+      "back": "Il fegato è la ghiandola più voluminosa del corpo umano ed è situato nella parte superiore destra dell'addome. Oltre a secernere la bile verdastra (contenente acqua, colesterolo e sali biliari derivati dalla rottura dei globuli rossi) per emulsionare i grassi nell'intestino tenue, il fegato immagazzina glicogeno, trasforma i grassi in zuccheri utilizzabili per generare ATP, sintetizza le proteine del plasma sanguigno, converte gli amminoacidi in eccesso in zuccheri e grassi trasformando l'ammoniaca tossica in urea, e demolisce sostanze nocive come farmaci e alcol. Sebbene il fegato sia l'organo dotato della maggiore capacità rigenerativa del corpo umano, l'abuso cronico di alcol o farmaci può indurre la cirrosi epatica: l'organo inizialmente accumula grasso e si gonfia, poi il tessuto epatico sano viene sostituito da tessuto fibroso cicatriziale inattivo che non può più rigenerarsi."
+    },
+    {
+      "front": "Qual è la duplice funzione del pancreas e come digeriscono la cellulosa i ruminanti?",
+      "back": "Il pancreas è una ghiandola allungata posta dietro lo stomaco che svolge sia un'attività endocrina sia un'attività esocrina. Come ghiandola endocrina è priva di dotti e immette direttamente nel sangue gli ormoni insulina e glucagone per regolare il metabolismo del glucosio. Come ghiandola esocrina produce il succo pancreatico, convogliato nell'intestino tenue tramite il dotto pancreatico e contenente enzimi quali amilasi per gli zuccheri, lipasi per i grassi e proteasi per le proteine. I ruminanti come la mucca possiedono invece uno stomaco compartimentato che consente di digerire la cellulosa vegetale, indigeribile per l'uomo: dopo il passaggio nell'omaso, l'erba raggiunge il rumine dove batteri, protisti e funghi simbionti degradano le fibre; il cibo viene poi rigurgitato per la ruminazione e infine digerito completamente nell'abomaso, il vero stomaco."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente sostiene che la produzione di urina rappresenti la fase finale della digestione per eliminare gli scarti del cibo ingerito. Qual è l'errore concettuale di questa affermazione?",
+      "opzioni": [
+        {
+          "testo": "Sottovaluta il ruolo del fegato, che trasforma gli amminoacidi in urea prima che vengano espulsi insieme alle feci dall'intestino crasso.",
+          "corretta": false
+        },
+        {
+          "testo": "Confonde l'escrezione dei cataboliti liquidi del metabolismo cellulare con l'eliminazione fecale dei residui alimentari non digeribili.",
+          "corretta": true
+        },
+        {
+          "testo": "Ignora che l'acqua e i sali minerali vengono riassorbiti nell'intestino tenue anziché essere convogliati verso i reni come scarti solidi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La digestione si occupa di scomporre gli alimenti, assorbire i nutrienti ed eliminare attraverso le feci i soli resti non digeribili del cibo. L'escrezione, invece, riguarda l'espulsione tramite l'urina dei cataboliti liquidi prodotti dal metabolismo cellulare, come l'urea derivata dalla trasformazione dell'ammoniaca. Il primo distrattore è insidioso perché cita correttamente la sintesi epatica dell'urea, ma ne sbaglia la via di eliminazione associandola alle feci anziché all'urina."
+    },
+    {
+      "domanda": "Un ricercatore osserva al microscopio una Daphnia che nuota sul dorso filtrando particelle con le antenne, in un mezzo che per l'animale risulta denso come il miele. Quale meccanismo fisico-chimico spiega questa condizione?",
+      "opzioni": [
+        {
+          "testo": "A scala microscopica il numero di Reynolds rende determinanti i legami deboli tra particelle e microstrutture, addensando il mezzo intorno all'animale.",
+          "corretta": true
+        },
+        {
+          "testo": "Le alghe simbionti presenti nelle antenne dell'animale rilasciano mucina viscosa che trattiene i batteri e rallenta lo scorrimento del liquido.",
+          "corretta": false
+        },
+        {
+          "testo": "Il movimento asincrono del sifone inalante genera una pressione negativa che addensa i granelli di sabbia attorno alle lamelle branchiali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Per organismi di dimensioni microscopiche come protisti e piccoli artropodi quali la Daphnia, il numero di Reynolds indica che i legami deboli (come il legame idrogeno) tra particelle alimentari e strutture filtranti diventano predominanti. Di conseguenza, l'acqua si comporta come un fluido molto denso simile al miele o alla melassa, facilitando la cattura del cibo anche senza un filtro rigido a maglie strette. Il secondo distrattore confonde la Daphnia con il ciliato Stentor (che ospita alghe simbionti Chlorella) e con la mucina gastrica, mentre il terzo descrive erroneamente i molluschi bivalvi."
+    },
+    {
+      "domanda": "Confrontando l'apparato boccale di marmotta e coniglio rispetto alla dentatura umana, quale distinzione riflette correttamente gli adattamenti evolutivi e tassonomici?",
+      "opzioni": [
+        {
+          "testo": "Entrambi i piccoli mammiferi sono roditori con molari piatti simili a quelli del cervo, laddove la specie umana possiede soltanto denti adatti a lacerare la carne.",
+          "corretta": false
+        },
+        {
+          "testo": "I conigli appartengono ai roditori e devono limare i canini di continuo, mentre gli esseri umani hanno smalto trasparente che si rigenera dopo ogni masticazione.",
+          "corretta": false
+        },
+        {
+          "testo": "Marmotta e coniglio condividono incisivi a pala a crescita continua pur appartenendo a ordini diversi, mentre l'uomo ha una dentatura mista onnivora.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La marmotta è un roditore e il coniglio appartiene ai lagomorfi, un ordine affine che condivide con i roditori un antenato comune e gli incisivi a pala a crescita continua da limare rodendo. L'essere umano possiede invece una dentatura onnivora con incisivi e canini anteriori adatti alla carne e premolari e molari posteriori piatti per triturare i vegetali. Il secondo distrattore sfrutta una falsa credenza comune classificando erroneamente il coniglio tra i roditori e attribuendo la crescita continua ai canini anziché agli incisivi."
+    },
+    {
+      "domanda": "Mettendo a confronto la digestione di un macrofago umano con quella di una medusa, qual è la differenza strutturale e funzionale più rilevante tra i due processi?",
+      "opzioni": [
+        {
+          "testo": "La medusa utilizza un canale completo dotato di gastroliti per triturare le prede, laddove il macrofago si serve di un citostoma fisso per catturare i patogeni.",
+          "corretta": false
+        },
+        {
+          "testo": "Il macrofago espelle i rifiuti digeriti attraverso l'apparato di Golgi, mentre la medusa assorbe i nutrienti direttamente per endocitosi senza secernere enzimi.",
+          "corretta": false
+        },
+        {
+          "testo": "Il macrofago degrada il materiale all'interno di un vacuolo fuso con i lisosomi, mentre la medusa digerisce in una cavità extracellulare con un'unica apertura.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il macrofago attua una digestione intracellulare tramite fagocitosi: ingloba il patogeno in un vacuolo alimentare e lo digerisce grazie agli enzimi rilasciati dalla fusione con i lisosomi provenienti dall'apparato di Golgi. La medusa possiede invece una digestione extracellulare primitiva all'interno di una cavità gastrovascolare provvista di una sola apertura, dalla quale entra il cibo ed escono per rigurgito gli scarti. Il primo distrattore è ingannevole perché combina elementi reali della lezione ma appartenenti ad altri organismi, cioè i gastroliti di anellidi e uccelli e il citostoma dei ciliati."
+    },
+    {
+      "domanda": "Durante lo sviluppo di un vaccino basato esclusivamente su una proteina virale isolata come la proteina Spike, si osserva che la molecola perde efficacia una volta estratta. Qual è la causa biochimica di questo fenomeno?",
+      "opzioni": [
+        {
+          "testo": "La catena di amminoacidi si spezza nei ribosomi impedendo la formazione della struttura primaria lineare necessaria a stimolare i macrofagi.",
+          "corretta": false
+        },
+        {
+          "testo": "Isolata dal contesto biologico, la proteina non mantiene la propria struttura terziaria tridimensionale, degradandosi e divenendo inattiva.",
+          "corretta": true
+        },
+        {
+          "testo": "Gli enzimi salivari e l'acido cloridrico gastrico scindono immediatamente i legami idrogeno dell'alfa elica trasformando il vaccino in urea.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La funzione biologica di una proteina dipende dal corretto ripiegamento tridimensionale della sua struttura terziaria, stabilizzata da ponti disolfuro e legami idrogeno. Quando la proteina Spike viene isolata, perde questa conformazione, si degrada e non può più essere riconosciuta efficacemente dal sistema immunitario, motivo per cui si è ricorsi ai vaccini a RNA. Il primo distrattore confonde la perdita del ripiegamento tridimensionale con l'assemblaggio della sequenza lineare primaria che avviene durante la sintesi proteica nei ribosomi."
+    },
+    {
+      "domanda": "Un individuo segue per settimane un'alimentazione composta esclusivamente da carne magra e snack industriali ricchi di acidi grassi trans. Quali due conseguenze metaboliche si verificheranno?",
+      "opzioni": [
+        {
+          "testo": "L'apporto di carboidrati sarà pressoché nullo perché il glicogeno della carne viene perso, mentre i grassi trans ridurranno i recettori che rimuovono il colesterolo.",
+          "corretta": true
+        },
+        {
+          "testo": "La carne fornirà abbondante glicogeno di pronto impiego per produrre ATP, ma gli acidi grassi trans impediranno al pancreas di secernere insulina nel dotto pancreatico.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli amminoacidi essenziali verranno convertiti in cellulosa dal fegato, mentre gli snack confezionati forniranno le vitamine necessarie a evitare l'occlusione arteriosa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Sebbene gli animali immagazzinino carboidrati sotto forma di glicogeno nel fegato e nei muscoli, questo viene perso quando la carne è consumata come alimento, rendendo una dieta carnea priva di carboidrati (a differenza di latte e miele). Contemporaneamente, gli acidi grassi trans presenti negli snack danneggiano i recettori di membrana incaricati di catturare e rimuovere il colesterolo dal sangue, favorendone l'accumulo. Il secondo distrattore è insidioso perché attribuisce erroneamente alla carne la capacità di fornire glicogeno assimilabile e colloca la secrezione dell'insulina nel dotto pancreatico anziché nel sangue."
+    },
+    {
+      "domanda": "Un paziente con ernia iatale avverte un forte bruciore lungo l'esofago dopo i pasti per la risalita di contenuto gastrico, pur avendo una parete dello stomaco integra. Perché l'acido danneggia l'esofago ma non lo stomaco?",
+      "opzioni": [
+        {
+          "testo": "Lo stomaco mantiene un pH neutro grazie alle cellule parietali e attiva l'acidità soltanto quando il cibo attraversa lo sfintere pilorico verso l'intestino.",
+          "corretta": false
+        },
+        {
+          "testo": "Le cellule mucose dello stomaco secernono uno strato protettivo di mucina che impedisce l'autodigestione, una difesa assente nella parete dell'esofago.",
+          "corretta": true
+        },
+        {
+          "testo": "Nell'esofago è presente il pepsinogeno inattivo che, a contatto con la saliva alcalina, si trasforma in pepsina e corrode la mucosa esofagea.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il succo gastrico ha un pH compreso tra 1 e 3 grazie all'acido cloridrico secreto dalle cellule parietali, ma la parete dello stomaco non viene corrosa perché le cellule mucose producono mucina, un rivestimento protettivo contro l'autodigestione. L'esofago è privo di questa barriera mucosa, perciò in caso di reflusso gastroesofageo dovuto a un malfunzionamento dello sfintere cardiale si infiamma facilmente. Il terzo distrattore è sbagliato perché colloca il pepsinogeno nell'esofago e ne attribuisce l'attivazione alla saliva anziché all'acidità gastrica."
+    },
+    {
+      "domanda": "Un paziente celiaco che non esclude il glutine dalla dieta sviluppa gravi carenze di molti nutrienti diversi dal glutine, nonostante la digestione gastrica avvenga regolarmente. Quale meccanismo spiega questo quadro?",
+      "opzioni": [
+        {
+          "testo": "L'infiammazione scatenata dal glutine fa contrarre i villi dell'intestino tenue, riducendo la superficie assorbente e bloccando il passaggio dei nutrienti nel sangue.",
+          "corretta": true
+        },
+        {
+          "testo": "Il glutine ostruisce il dotto pancreatico impedendo alle amilasi salivari di raggiungere il colon e di compattare le fibre vegetali in feci solide.",
+          "corretta": false
+        },
+        {
+          "testo": "I microvilli dello stomaco perdono la capacità di secernere acido cloridrico, impedendo la scissione delle proteine in amminoacidi essenziali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nell'intestino tenue l'assorbimento delle sostanze nutritive è massimizzato da ripiegamenti digitiformi altamente vascolarizzati chiamati villi intestinali, a loro volta dotati di microvilli. Nei soggetti celiaci, il glutine non digerito provoca un'infiammazione cronica che porta i villi a contrarsi, compromettendo l'assorbimento di tutte le altre sostanze digerite dallo stomaco. Il secondo distrattore mescola funzioni di organi diversi attribuendo all'amilasi salivare un percorso attraverso il dotto pancreatico verso il colon."
+    },
+    {
+      "domanda": "In seguito a un abuso prolungato di alcol, un paziente sviluppa cirrosi epatica e manifesta un colorito giallastro visibile inizialmente negli occhi. Quale sequenza di eventi collega correttamente questi segni alla fisiologia del fegato?",
+      "opzioni": [
+        {
+          "testo": "L'alcol impedisce al fegato di secernere insulina e glucagone nel sangue, provocando l'accumulo di globuli rossi intatti nei dotti linfatici dell'intestino crasso.",
+          "corretta": false
+        },
+        {
+          "testo": "Il tessuto epatico cicatriziale rigenera più velocemente del normale, ma l'eccesso di urea prodotta dai reni colora di giallo lo smalto e la sclera oculare.",
+          "corretta": false
+        },
+        {
+          "testo": "La sostituzione del fegato con tessuto fibroso cicatriziale ne blocca la rigenerazione, mentre l'eccesso di bile nel sangue si nota nei capillari superficiali dell'occhio.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il fegato è l'organo con la maggiore capacità rigenerativa del corpo umano, ma l'abuso cronico di alcol o farmaci può trasformarlo in tessuto fibroso cicatriziale non attivo, arrestandone la rigenerazione e la funzionalità (cirrosi epatica). L'ittero associato alle patologie epatiche deriva da un eccesso di bile nel circolo sanguigno e appare precocemente negli occhi perché i capillari oculari sono tra i più visibili. Il secondo distrattore inverte il principio della cirrosi affermando che il tessuto cicatriziale rigenera velocemente e attribuisce il colore giallo all'urea anziché alla bile."
+    },
+    {
+      "domanda": "Confrontando l'azione del pancreas nell'uomo con l'apparato digerente di un ruminante come la mucca, quale affermazione descrive correttamente il loro contributo alla digestione?",
+      "opzioni": [
+        {
+          "testo": "Il pancreas rilascia amilasi e lipasi direttamente nel sangue come ghiandola endocrina, mentre i ruminanti digeriscono la cellulosa grazie alla saliva acida prodotta nell'omaso.",
+          "corretta": false
+        },
+        {
+          "testo": "Il pancreas riversa enzimi digestivi nell'intestino tenue tramite un dotto, mentre nei ruminanti i microrganismi del rumine degradano la cellulosa prima dell'abomaso.",
+          "corretta": true
+        },
+        {
+          "testo": "Il pancreas converte la cellulosa in glicogeno tramite la bile, mentre nella mucca l'abomaso rigurgita il cibo in bocca per consentire ai batteri di completare la ruminazione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il pancreas svolge una funzione esocrina convogliando nell'intestino tenue, attraverso il dotto pancreatico, enzimi come amilasi, lipasi e proteasi (mentre la parte endocrina immette nel sangue insulina e glucagone). Nei ruminanti, che devono ricavare energia dalle fibre vegetali indigeribili per l'uomo, batteri, protisti e funghi simbionti degradano la cellulosa nel rumine prima del rigurgito (ruminazione) e della digestione enzimatica finale nel vero stomaco, l'abomaso. Il primo distrattore è insidioso perché confonde la funzione endocrina ed esocrina del pancreas e scambia il ruolo del rumine con quello dell'omaso."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
