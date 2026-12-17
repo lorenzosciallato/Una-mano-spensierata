@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "La genetica e ereditarieta",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalle leggi di Mendel e dall'interazione tra geni e ambiente fino ai cromosomi sessuali e ai geni concatenati.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere i principi della genetica classica e il metodo sperimentale di Mendel.",
+      "Distinguere tra fenotipo, genotipo, alleli dominanti, recessivi, omozigoti ed eterozigoti.",
+      "Analizzare le eccezioni alle leggi di Mendel: dominanza incompleta, codominanza e allelia multipla.",
+      "Spiegare l'eredità poligenica, l'influenza dell'ambiente sul fenotipo e il ruolo dell'epigenetica.",
+      "Collegare la trasmissione dei caratteri ai cromosomi sessuali e al concetto di geni concatenati."
+    ],
+    "concetto_fondamentale": "L'ereditarietà si basa sulla trasmissione di unità discrete chiamate geni (presenti in coppie di alleli sui cromosomi omologhi), la cui espressione nel fenotipo dipende sia dai rapporti di dominanza tra alleli sia dall'interazione complessa tra più geni e ambiente.",
+    "nota_extra": "Per fissare bene la terminologia genetica (omozigote, eterozigote, fenotipo, genotipo), esercitati a disegnare il quadrato di Punnett per gli incroci descritti e verifica sempre come la meiosi spieghi la separazione degli alleli nei gameti.",
+    "domande_autovalutazione": [
+      "Perché l'ipotesi dei caratteri discreti (come carte in un mazzo) spiegava i risultati di Mendel meglio della teoria dei caratteri fluidi?",
+      "In che modo il reincrocio (test cross) permette di distinguere un individuo omozigote dominante da un eterozigote?",
+      "Qual è la differenza molecolare e fenotipica tra dominanza completa e dominanza incompleta?",
+      "Come funziona la codominanza nei gruppi sanguigni umani e perché determina chi è donatore o accettore universale?",
+      "Cosa dimostra il modello del secchio riguardo al contributo di genotipo e ambiente nella formazione del fenotipo?",
+      "Perché la terza legge di Mendel non è sempre valida quando due geni si trovano sullo stesso cromosoma?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "metodo-leggi-mendel",
+      "titolo_breve": "1. Il metodo e le tre leggi di Mendel",
+      "sottotitolo": "Dalla pianta di pisello alla formulazione delle leggi dell'ereditarietà.",
+      "titolo_esteso": "1. Il metodo e le tre leggi di Mendel",
+      "testo_modale": "<p>La genetica classica nasce nella seconda metà dell'Ottocento grazie a <strong>Gregor Mendel</strong>, un matematico appassionato di botanica che studiò la trasmissione dei caratteri nelle piante di pisello. Il successo del suo approccio si fondava su tre elementi: l'uso di un numero elevatissimo di individui, l'analisi di un solo carattere per volta tramite <strong>linee pure</strong> e l'interpretazione statistica dei dati.</p><p>Incrociando piante a fiore viola con piante a fiore bianco, Mendel ottenne una prima generazione (<strong>F1</strong>) tutta a fiori viola e una seconda generazione (<strong>F2</strong>) con rapporto 3/4 viola e 1/4 bianco. Da queste osservazioni e dagli incroci su più caratteri nacquero le tre leggi:</p><ul><li><strong>Legge della dominanza</strong>: incrociando due omozigoti diversi per un carattere, la F1 manifesta solo il fenotipo dell'allele dominante.</li><li><strong>Legge della segregazione</strong>: ogni individuo possiede due fattori (alleli) per ogni carattere, che si separano durante la formazione dei gameti (meiosi).</li><li><strong>Legge dell'assortimento indipendente</strong>: coppie di fattori diverse segregano in modo indipendente l'una dall'altra durante la formazione dei gameti.</li></ul>"
+    },
+    {
+      "id": "genotipo-fenotipo-test-cross",
+      "titolo_breve": "2. Genotipo, fenotipo e test cross",
+      "sottotitolo": "Come l'assetto allelico si traduce nell'aspetto visibile e come identificarlo.",
+      "titolo_esteso": "2. Genotipo, fenotipo e test cross",
+      "testo_modale": "<p>Nella genetica moderna si distingue nettamente tra <strong>fenotipo</strong> e <strong>genotipo</strong>. Il fenotipo rappresenta ciò che è visibile e misurabile in un organismo (ad esempio il fiore viola o bianco, oppure il colore degli occhi), mentre il genotipo indica la specifica costituzione degli <strong>alleli</strong> presenti sui cromosomi omologhi.</p><p>Per un singolo gene con due alleli (uno dominante indicato con lettera maiuscola e uno recessivo con lettera minuscola), esistono tre possibili genotipi ma solo due fenotipi in caso di dominanza completa:</p><ul><li><strong>Omozigote dominante</strong> (es. PP): manifesta il fenotipo dominante.</li><li><strong>Eterozigote</strong> (es. Pp): manifesta comunque il fenotipo dominante, poiché l'allele dominante produce una quantità di proteina sufficiente a esprimere il carattere.</li><li><strong>Omozigote recessivo</strong> (es. pp): manifesta il fenotipo recessivo.</li></ul><p>Poiché omozigote dominante ed eterozigote hanno lo stesso aspetto, per riconoscerli si usa il <strong>reincrocio o test cross</strong>: si incrocia l'individuo dal genotipo ignoto con un omozigote recessivo. Se tutta la prole mostra il carattere dominante, l'individuo di partenza è omozigote dominante; se metà della prole mostra il carattere dominante e metà quello recessivo, è eterozigote.</p>"
+    },
+    {
+      "id": "oltre-mendel-ambiente-epigenetica",
+      "titolo_breve": "3. Oltre Mendel: codominanza e ambiente",
+      "sottotitolo": "Dominanza incompleta, gruppi sanguigni, caratteri poligenici ed epigenetica.",
+      "titolo_esteso": "3. Oltre Mendel: codominanza e ambiente",
+      "testo_modale": "<p>Non tutti i caratteri seguono la dominanza completa. Nella <strong>dominanza incompleta</strong> (come nella bocca di leone), l'eterozigote mostra un fenotipo intermedio (rosa) tra i due omozigoti (rosso e bianco), perché la singola copia dell'allele dominante non produce abbastanza proteina per colorare interamente il fiore. Nella <strong>codominanza</strong>, invece, entrambi gli alleli si esprimono pienamente, come avviene nei gruppi sanguigni umani (dove gli alleli A e B sono codominanti tra loro e dominanti sullo 0).</p><p>Molti tratti umani, come l'altezza, il colore della pelle o il livello di colesterolo, sono <strong>caratteri quantitativi e poligenici</strong>, determinati dall'azione combinata di più geni. A questa complessità si somma l'ambiente, secondo la relazione <strong>Fenotipo = Genotipo + Ambiente</strong>, dimostrata dai gemelli omozigoti o dal coniglio himalayano che scurisce il pelo alle basse temperature.</p><p>Infine, l'<strong>epigenetica</strong> mostra come l'ambiente possa attivare o disattivare specifici geni già presenti nel genoma senza alterare il DNA, generando adattamenti trasmissibili come lo strato di grasso cardiaco nei cercatori di perle o la predisposizione al sovrappeso.</p>"
+    },
+    {
+      "id": "morgan-sesso-linkage",
+      "titolo_breve": "4. Cromosomi sessuali e geni concatenati",
+      "sottotitolo": "Le scoperte di Morgan su Drosophila e i limiti della terza legge di Mendel.",
+      "titolo_esteso": "4. Cromosomi sessuali e geni concatenati",
+      "testo_modale": "<p>Nel 1910 <strong>Thomas Morgan</strong> dimostrò che i fattori ipotizzati da Mendel risiedono fisicamente sui cromosomi e scoprì l'eredità legata al sesso studiando il moscerino della frutta (<strong>Drosophila melanogaster</strong>). Negli eucarioti come Drosophila e gli esseri umani, il sesso è determinato dai cromosomi X e Y (XX femmina, XY maschio).</p><p>Incrociando femmine a occhi rossi con maschi a occhi bianchi, Morgan ottenne una F1 tutta a occhi rossi e una F2 in cui il 1/4 di individui a occhi bianchi era composto esclusivamente da maschi. Attraverso il test cross confermò che il gene per il colore degli occhi si trova sul <strong>cromosoma X</strong>, mentre il cromosoma Y non contiene quell'informazione: per questo i maschi manifestano subito l'allele recessivo presente sul loro unico cromosoma X.</p><p>Morgan chiarì anche perché la terza legge di Mendel ha delle eccezioni: poiché abbiamo migliaia di geni su soli 46 cromosomi, molti geni stanno sullo stesso cromosoma. Durante la meiosi il <strong>crossing over</strong> può separarli, ma i geni molto vicini tendono a essere ereditati insieme come <strong>geni concatenati (in linkage)</strong>, la cui distanza si misura in centiMorgan.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "La genetica classica e il metodo sperimentale di Mendel",
+      "testo": "La genetica è la scienza che studia l'ereditarietà, ovvero i meccanismi attraverso cui i caratteri vengono trasmessi da una generazione all'altra. In particolare, essa analizza il genoma, cioè l'intero corredo genetico che racchiude le informazioni sui caratteri di un organismo. Oggi sappiamo che queste informazioni sono organizzate in geni, porzioni di DNA situate sui cromosomi da cui dipende la sintesi di proteine specifiche responsabili della manifestazione di tratti come il colore degli occhi, dei capelli o l'altezza. Prima della nascita della genetica moderna, tuttavia, la natura fisica dei geni era sconosciuta e dominavano due visioni opposte. Da un lato c'era la teoria dei caratteri fluidi, paragonabile a vernici che si mescolano generando un colore intermedio irreversibile; dall'altro l'idea che i fattori ereditari fossero come carte in un mazzo, capaci di mescolarsi mantenendo però intatta la propria identità individuale. Nella seconda metà dell'Ottocento, il monaco e matematico Gregor Mendel dimostrò la validità del modello discreto attraverso rigorosi esperimenti sulle piante di pisello, anche se l'importanza del suo lavoro fu riconosciuta solo molto tempo dopo. Il metodo di Mendel si distingueva per tre punti di forza fondamentali: l'impiego di un numero elevatissimo di individui (centinaia o migliaia di piante), lo studio di un solo carattere per volta con criteri facilmente riproducibili e l'analisi statistica dei risultati resa possibile dalle sue competenze matematiche. La scelta della pianta di pisello fu altrettanto strategica, poiché questa specie è ermafrodita e possiede sullo stesso fiore sia gli stami (organi maschili) sia l'organo riproduttivo femminile. Ciò permetteva sia l'autoimpollinazione sia l'incrocio controllato: Mendel trasferiva manualmente il polline con un pennellino, tagliava gli stami per impedire l'autofecondazione e incappucciava il fiore per evitare interferenze da parte degli insetti. Partendo da linee pure che differivano per un solo carattere, ad esempio il colore del fiore viola o bianco, Mendel incrociò i genitori e osservò che nella prima generazione filiale (F1) tutte le piante avevano fiori viola. Il carattere bianco sembrava scomparso, ma re-incrociando tra loro le piante della F1 ottenne nella seconda generazione (F2) tre quarti di piante a fiori viola e un quarto a fiori bianchi. Dimostrò così che il fattore bianco non era andato perduto, ma era rimasto nascosto nella F1 come carattere recessivo, sopraffatto nell'espressione dal carattere dominante viola.",
+      "check_points": [
+        {
+          "domanda": "Quali furono i tre elementi innovativi del metodo di Mendel?",
+          "risposta": "Mendel utilizzò un numero elevatissimo di piante, arrivando a studiare centinaia o migliaia di individui per ogni esperimento. In secondo luogo, isolò e analizzò un solo carattere per volta utilizzando linee pure, evitando la confusione derivante dallo studio simultaneo dell'intero organismo. Infine, applicò un'analisi statistica ai dati raccolti grazie alla sua formazione matematica, riuscendo a individuare rapporti numerici precisi e riproducibili."
+        },
+        {
+          "domanda": "Perché la pianta di pisello era ideale per gli incroci controllati?",
+          "risposta": "La pianta di pisello è ermafrodita, poiché presenta sia gli stami maschili sia l'organo femminile sullo stesso fiore, consentendo sia l'autoimpollinazione sia l'incrocio diretto. Mendel poteva quindi controllare esattamente le unioni trasferendo il polline con un pennellino, tagliando gli stami per evitare l'autoincrocio indesiderato e incappucciando i fiori per proteggerli dagli insetti."
+        },
+        {
+          "domanda": "Cosa dimostrò la ricomparsa del fiore bianco nella generazione F2?",
+          "risposta": "La ricomparsa del fiore bianco in un quarto delle piante della F2 dimostrò che il carattere non era stato distrutto né mescolato in modo fluido nella F1. Il fattore per il fiore bianco era invece rimasto conservato intatto all'interno delle piante della prima generazione, pur non essendo espresso visivamente perché recessivo rispetto al carattere dominante viola."
+        }
+      ]
+    },
+    {
+      "titolo": "Genotipo, fenotipo, test cross e le tre leggi di Mendel",
+      "testo": "Per formalizzare i propri risultati, Mendel indicò il fattore dominante con una lettera maiuscola (ad esempio P per il fiore viola) e il fattore recessivo con una lettera minuscola (p per il fiore bianco). Ipotizzò inoltre che ogni pianta conservasse i caratteri in coppia e li separasse durante la formazione dei gameti, un processo che chiamò segregazione. Pur non conoscendo i cromosomi né la divisione cellulare riduzionale, Mendel aveva intuito l'esistenza della meiosi: oggi sappiamo infatti che i suoi fattori corrispondono agli alleli, ovvero varianti dello stesso gene situate sui cromosomi omologhi che codificano per la stessa proteina con lievi differenze nella sequenza nucleotidica. Durante la meiosi i cromosomi omologhi si separano, riducendo il corredo da diploide ad aploide in ciascun gamete. Nella genetica moderna distinguiamo il fenotipo, ciò che appare esternamente (come i due possibili colori del fiore, viola o bianco), dal genotipo, che rappresenta l'assetto interno degli alleli. Nell'incrocio mendeliano si formano tre genotipi: omozigote dominante (PP), eterozigote (Pp) e omozigote recessivo (pp), visualizzabili facilmente tramite il quadrato di Punnett. Poiché sia PP sia Pp producono il fenotipo viola, a occhio nudo non è possibile distinguere un omozigote dominante da un eterozigote. Per risolvere il problema si utilizza il reincrocio o test cross, che consiste nell'incrociare l'individuo dal fenotipo dominante con un omozigote recessivo (pp, certamente a fiore bianco). Se tutta la prole presenta fiori viola, l'individuo di partenza era omozigote dominante; se invece metà dei figli ha fiori viola e metà fiori bianchi, il genitore era eterozigote. Successivamente, Mendel studiò la trasmissione simultanea di due caratteri, incrociando piante a seme giallo e liscio (dominanti) con piante a seme verde e rugoso (recessivi). Nella F1 ottenne solo semi gialli e lisci, mentre nella F2 comparvero tutte le combinazioni possibili nel rapporto 9/16 gialli e lisci, 3/16 verdi e lisci, 3/16 gialli e rugosi e 1/16 verdi e rugosi, dimostrando che i caratteri venivano ereditati separatamente grazie alla distribuzione casuale dei cromosomi durante la meiosi. L'intero lavoro si riassume nelle tre leggi di Mendel: la legge della dominanza, secondo cui l'incrocio tra due omozigoti diversi produce una F1 con il solo fenotipo dominante; la legge della segregazione, secondo cui i due alleli di ogni individuo si separano nei gameti; e la legge dell'assortimento indipendente, secondo cui coppie di fattori diverse segregano in modo indipendente l'una dall'altra.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra fenotipo e genotipo e quanti tipi se ne osservano nell'esempio del fiore di pisello?",
+          "risposta": "Il fenotipo è la manifestazione esterna e osservabile di un carattere, mentre il genotipo è la combinazione specifica degli alleli posseduti dall'organismo per quel gene. Nel caso del colore del fiore di pisello si osservano solo due fenotipi (viola e bianco), ma tre diversi genotipi: omozigote dominante (PP), eterozigote (Pp) e omozigote recessivo (pp). Sia l'omozigote dominante sia l'eterozigote mostrano infatti il medesimo fenotipo viola."
+        },
+        {
+          "domanda": "Come funziona il test cross e quali risultati fornisce?",
+          "risposta": "Il test cross, o reincrocio, serve a determinare il genotipo di un individuo che mostra il fenotipo dominante incrociandolo con un individuo dal fenotipo recessivo, il quale è necessariamente omozigote recessivo. Se tutta la discendenza manifesta il carattere dominante, l'individuo testato è omozigote dominante. Se invece la prole risulta per metà con fenotipo dominante e per metà con fenotipo recessivo, significa che l'individuo di partenza era eterozigote."
+        },
+        {
+          "domanda": "Cosa dimostra l'incrocio diibrido sul colore e sulla forma del seme?",
+          "risposta": "Incrociando piante che differiscono per due caratteri (giallo/verde e liscio/rugoso), Mendel osservò nella F2 un rapporto fenotipico di 9:3:3:1 anziché la semplice ricomparsa delle sole combinazioni parentali. Questo risultato dimostrò che gli alleli per il colore del seme e quelli per la sua forma vengono ereditati in modo indipendente. A livello cellulare, ciò avviene perché cromosomi diversi si distribuiscono casualmente nei gameti durante la meiosi."
+        }
+      ]
+    },
+    {
+      "titolo": "Oltre la dominanza completa: dominanza incompleta e codominanza",
+      "testo": "Sebbene i modelli mendeliani descrivano efficacemente molti tratti, esistono diverse situazioni in cui l'espressione dei geni non segue la dominanza completa. È fondamentale chiarire un equivoco frequente: un allele dominante non è più forte né sottomette fisicamente l'allele recessivo. I due alleli, situati su cromosomi omologhi distinti, non interferiscono mai tra loro; semplicemente, l'allele dominante produce una proteina funzionale che determina il carattere, mentre l'allele recessivo non la produce. Nel pisello, l'eterozigote produce metà della proteina rispetto all'omozigote dominante, ma questa quantità è comunque sufficiente a colorare interamente il fiore di viola. Nella dominanza incompleta, invece, questa metà dose non basta. L'esempio classico è la bocca di leone: incrociando una pianta a fiori rossi con una a fiori bianchi, la prima generazione F1 presenta interamente fiori rosa, un fenotipo intermedio tra i due genitori. Incrociando tra loro le piante rosa della F1, la generazione F2 mostra un rapporto di 1/4 di fiori rossi, 2/4 di fiori rosa e 1/4 di fiori bianchi. In questo caso i genotipi restano tre, ma corrispondono a tre fenotipi distinti perché il 50% di pigmento prodotto dall'unico allele dominante nell'eterozigote produce una colorazione più sbiadita. Un meccanismo ancora diverso è la codominanza, in cui due alleli diversi si esprimono entrambi pienamente nell'eterozigote, come accade nei gruppi sanguigni umani del sistema AB0. Questo sistema rappresenta anche un caso di allelia multipla, poiché nella popolazione esistono tre alleli possibili per lo stesso gene: A, B e 0. Gli alleli A e B sono codominanti tra loro ed entrambi dominano sull'allele 0, che è recessivo. Di conseguenza, il gruppo sanguigno A deriva dal genotipo omozigote AA o eterozigote A0; il gruppo B deriva da BB o B0; il gruppo AB si verifica nell'eterozigote AB dove entrambi gli antigeni sono espressi; infine il gruppo 0 richiede l'omozigosi recessiva 00. Questa base genetica ha conseguenze dirette sulle trasfusioni sanguigne. I globuli rossi di gruppo A espongono antigeni A sulla membrana e il plasma contiene anticorpi anti-B, mentre il gruppo B ha antigeni B e anticorpi anti-A. Chi possiede gruppo AB espone sia antigeni A sia B e non produce anticorpi contro di essi nel plasma, risultando un accettore universale che può ricevere sangue da qualsiasi donatore. Al contrario, gli eritrociti di gruppo 0 non presentano antigeni A o B sulla superficie e possono essere donati a chiunque (donatore universale), ma il plasma del gruppo 0 contiene sia anticorpi anti-A sia anti-B, per cui può ricevere trasfusioni esclusivamente da donatori di gruppo 0.",
+      "check_points": [
+        {
+          "domanda": "Perché si parla di dominanza completa o incompleta se gli alleli non interferiscono tra loro?",
+          "risposta": "Gli alleli non si combattono né si sottomettono a vicenda, ma agiscono in modo indipendente producendo o meno una proteina specifica. Nella dominanza completa, la metà di proteina prodotta dall'unico allele dominante presente nell'eterozigote è sufficiente a esprimere pienamente il carattere (come il viola nel pisello). Nella dominanza incompleta, quella quantità dimezzata di proteina non basta a saturare il carattere e genera quindi un fenotipo intermedio, come il colore rosa nella bocca di leone."
+        },
+        {
+          "domanda": "Come si combinano gli alleli nei gruppi sanguigni umani?",
+          "risposta": "I gruppi sanguigni umani sono determinati da tre alleli (A, B e 0), di cui A e B sono codominanti tra loro e dominanti rispetto allo 0 recessivo. Un individuo di gruppo A ha genotipo AA o A0, uno di gruppo B ha BB o B0, mentre il gruppo 0 si manifesta solo nell'omozigote recessivo 00. Quando sono presenti insieme A e B, entrambi si esprimono pienamente dando origine al gruppo AB."
+        },
+        {
+          "domanda": "Perché il gruppo AB è accettore universale e il gruppo 0 è donatore universale?",
+          "risposta": "Chi ha gruppo sanguigno AB possiede sia gli antigeni A sia gli antigeni B sui globuli rossi e quindi il suo plasma è privo di anticorpi anti-A e anti-B, potendo accettare sangue di qualunque tipo senza scatenare reazioni immunitarie. Al contrario, chi ha gruppo 0 non possiede antigeni A o B sui propri eritrociti, rendendoli compatibili con tutti i riceventi, ma avendo nel plasma entrambi gli anticorpi anti-A e anti-B può ricevere sangue soltanto da altri individui di gruppo 0."
+        }
+      ]
+    },
+    {
+      "titolo": "Eredità poligenica, interazione con l'ambiente ed epigenetica",
+      "testo": "Molti caratteri biologici non si presentano in forme nette e discrete come il seme liscio o rugoso, ma mostrano una variazione continua all'interno della popolazione. Esempi tipici nella nostra specie sono l'altezza, il colore della pelle, il livello di colesterolo nel sangue o la quantità di latte prodotta negli animali. Questi tratti sono definiti caratteri quantitativi e dipendono spesso da un'eredità poligenica, nella quale più geni diversi concorrono insieme alla determinazione di un singolo fenotipo. Poiché ogni combinazione genotipica produce una variazione lieve rispetto alle altre, il risultato complessivo è uno spettro continuo di fenotipi molto più complesso da analizzare rispetto ai caratteri mendeliani semplici. A rendere ancora più articolato questo quadro interviene l'ambiente, secondo il principio fondamentale per cui il fenotipo è il risultato dell'interazione tra genotipo e ambiente. Un esempio immediato è l'abbronzatura: pur essendo il colore della pelle controllato da diversi geni, la pigmentazione effettiva varia tra l'inverno e l'estate in base all'esposizione ai raggi ultravioletti. Lo stesso principio si osserva nei gemelli omozigoti, che derivano dalla divisione di un singolo zigote e possiedono quindi un genoma identico come due cloni, ma possono apparire visibilmente diversi con il passare del tempo a causa dei differenti stili di vita e fattori ambientali. Un caso spettacolare nel mondo animale è il coniglio himalayano: a temperature miti intorno ai venti o venticinque gradi il suo manto è bianco con estremità grigie su orecchie, zampe e coda, ma quando la temperatura si abbassa drasticamente la pigmentazione scura si estende su gran parte del corpo per assorbire meglio il calore solare. Per chiarire che non è possibile separare in percentuali fisse il peso dei geni da quello dell'ambiente, si ricorre al modello del secchio: genotipo e ambiente non riempiono il secchio da 100 litri versando quote fisse separate (come il 40% e il 60%), ma collaborano simultaneamente come chi regola il rubinetto dell'acqua e chi aziona la pompa. Su questa relazione si innesta l'epigenetica, una disciplina recente che studia come specifici geni già presenti nel nostro corredo possano essere attivati o disattivati dall'ambiente senza modificare la sequenza del DNA. Questa scoperta consente persino di rivalutare in parte l'intuizione di Lamarck accanto alla selezione naturale di Darwin: geni normalmente sopiti possono attivarsi sotto stimoli ambientali e trasmettere l'adattamento alla prole. Ne sono prova i cercatori di perle che lavorano in apnea in acque fredde, i quali sviluppano uno strato di grasso protettivo attorno al cuore tre o quattro volte più spesso del normale, tratto che poi si ritrova già alla nascita nei loro figli. Allo stesso modo, la predisposizione all'obesità può essere trasmessa epigeneticamente da un padre in sovrappeso al momento del concepimento, mentre non viene trasmessa se il padre dimagrisce prima di concepire.",
+      "check_points": [
+        {
+          "domanda": "Cosa sono i caratteri quantitativi o poligenici?",
+          "risposta": "I caratteri quantitativi sono tratti biologici che non si dividono in categorie nette, ma variano in modo continuo nella popolazione, come l'altezza, il colore della pelle o il livello di colesterolo nel sangue. Essi sono spesso controllati da un'eredità poligenica, ovvero dall'azione combinata di più geni che contribuiscono ciascuno in piccola parte al risultato finale. Per questo motivo, la loro analisi genetica è molto più complessa rispetto a quella dei caratteri mendeliani."
+        },
+        {
+          "domanda": "Cosa dimostra il coniglio himalayano riguardo al rapporto tra genotipo e ambiente?",
+          "risposta": "Il coniglio himalayano dimostra che uno stesso genotipo può produrre fenotipi diversi a seconda delle condizioni ambientali. A temperature intorno ai 20-25 gradi l'animale ha un pelo bianco con estremità grigie, mentre al freddo intenso sviluppa una pigmentazione scura molto più estesa sul mantello per trattenere meglio il calore del sole. Ciò conferma che il fenotipo deriva sempre dall'interazione tra il patrimonio genetico e l'ambiente."
+        },
+        {
+          "domanda": "Come agisce l'epigenetica secondo gli esempi illustrati nella lezione?",
+          "risposta": "L'epigenetica mostra che l'ambiente può accendere o spegnere geni già presenti nel genoma, rendendo trasmissibili determinati adattamenti senza cambiare la sequenza del DNA. Ad esempio, i figli dei cercatori di perle che lavorano in apnea al freddo nascono con uno strato di grasso intorno al cuore molto più spesso della norma per proteggerlo. Analogamente, la predisposizione all'obesità può essere trasmessa dal padre se è in sovrappeso al momento del concepimento, ma scompare se dimagrisce prima."
+        }
+      ]
+    },
+    {
+      "titolo": "La genetica moderna: Morgan, cromosomi sessuali e geni concatenati",
+      "testo": "Il passaggio dalla genetica formale di Mendel alla genetica cromosomica moderna si deve a Thomas Morgan e ai suoi collaboratori della Columbia University, che nel 1910 dimostrarono la localizzazione fisica degli alleli sui cromosomi e scoprirono l'eredità legata al sesso. Per i suoi studi, premiati con il Nobel, Morgan scelse un organismo modello animale estremamente pratico: il moscerino della frutta, Drosophila melanogaster. Negli eucarioti come Drosophila e negli esseri umani, il sesso è determinato da una coppia di cromosomi non omologhi chiamati X e Y: le femmine hanno cariotipo omogametico XX, mentre i maschi hanno cariotipo eterogametico XY (a differenza di quanto avviene ad esempio negli uccelli, dove la situazione è invertita). Inizialmente scettico sui risultati di Mendel, Morgan decise di ripeterne gli esperimenti incrociando femmine di Drosophila a occhi rossi con maschi a occhi bianchi. Nella prima generazione F1 tutti i moscerini presentavano occhi rossi, confermando la dominanza di questo carattere sull'occhio bianco. Nella seconda generazione F2 ottenne il classico rapporto mendeliano di tre quarti a occhi rossi e un quarto a occhi bianchi, ma notò un dettaglio decisivo che Mendel non aveva mai potuto osservare nelle piante ermafrodite: tutti gli individui a occhi bianchi erano esclusivamente maschi. Per chiarire il meccanismo, Morgan eseguì un test cross incrociando una femmina della F1 (necessariamente eterozigote a occhi rossi) con un maschio a occhi bianchi, ottenendo metà prole a occhi rossi e metà a occhi bianchi, compresa la comparsa di femmine a occhi bianchi (un quarto del totale). L'unica spiegazione possibile era che il gene per il colore degli occhi si trovasse sul cromosoma X, mentre il cromosoma Y non portava quel gene: di conseguenza, i maschi XY manifestavano sempre l'unico allele ereditato dalla madre sul cromosoma X. Queste ricerche chiarirono anche i limiti della terza legge di Mendel sull'assortimento indipendente. Gli esseri umani possiedono migliaia di geni distribuiti su appena 46 cromosomi, il che significa che moltissimi geni risiedono sullo stesso cromosoma. Durante la meiosi, i cromosomi omologhi si scambiano porzioni di DNA tramite il crossing over, rimescolando i geni e permettendo comunque una certa segregazione indipendente. Tuttavia, se due geni sono posizionati molto vicini tra loro sullo stesso cromosoma, il crossing over non riesce quasi mai a separarli ed essi vengono ereditati insieme come geni concatenati, o in linkage. La distanza relativa tra i geni su un cromosoma si misura in centiMorgan (o milliMorgan). Questo fenomeno ha anche importanti applicazioni mediche: quando una patologia genetica, come una malformazione renale non rilevabile direttamente con uno screening embrionale precoce, si trova in linkage con un gene facilmente identificabile come quello del gruppo sanguigno, i medici possono valutare il rischio di trasmissione della malattia controllando l'ereditarietà del gene associato.",
+      "check_points": [
+        {
+          "domanda": "Cosa osservò Morgan nell'incrocio su Drosophila e come lo spiegò?",
+          "risposta": "Incrociando femmine a occhi rossi con maschi a occhi bianchi, Morgan ottenne una F1 tutta a occhi rossi e una F2 con tre quarti a occhi rossi e un quarto a occhi bianchi, ma notò che tutti i moscerini a occhi bianchi della F2 erano maschi. Attraverso un test cross dimostrò che il gene per il colore degli occhi è localizzato sul cromosoma X, mentre il cromosoma Y ne è privo. Nei maschi XY basta quindi un solo allele recessivo sul cromosoma X per manifestare gli occhi bianchi."
+        },
+        {
+          "domanda": "Perché la terza legge di Mendel non sempre si applica a tutti i geni?",
+          "risposta": "La terza legge afferma che coppie di geni diverse segregano in modo indipendente, ma gli organismi hanno migliaia di geni contenuti in un numero limitato di cromosomi (46 nell'essere umano). Quando due geni si trovano sullo stesso cromosoma molto vicini tra loro, il crossing over durante la meiosi non riesce a separarli facilmente. Di conseguenza, questi geni concatenati (in linkage) tendono a essere ereditati insieme, violando l'assortimento indipendente."
+        },
+        {
+          "domanda": "Qual è l'utilità pratica del linkage genetico in medicina?",
+          "risposta": "Il linkage viene sfruttato per individuare indirettamente la presenza di malattie genetiche che non possono essere rilevate con uno screening diretto nelle prime fasi dell'embrione, come una particolare malformazione renale. Se il gene della malattia è concatenato a un gene facilmente testabile, come un fattore del gruppo sanguigno, i medici possono analizzare la trasmissione del marcatore noto. Se il fattore associato è stato ereditato dal genitore portatore sano, è altamente probabile che sia stato trasmesso anche il gene della patologia."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Quali sono i tre punti di forza del metodo sperimentale di Mendel?",
+      "back": "Il metodo introdotto da Gregor Mendel nella seconda metà dell'Ottocento per studiare le piante di pisello si basava su tre pilastri fondamentali che mancavano agli studiosi precedenti. In primo luogo, Mendel lavorava con un numero elevatissimo di individui, arrivando a utilizzare centinaia o migliaia di piante per ciascun esperimento. In secondo luogo, analizzava un solo carattere per volta partendo da linee pure, adottando criteri semplici e facilmente riproducibili che evitavano la confusione derivante dall'osservazione simultanea dell'intero organismo. Infine, applicava un'interpretazione statistica rigorosa ai dati raccolti: grazie alla sua formazione di matematico, riuscì a trasformare le osservazioni botaniche in rapporti numerici precisi e costanti tra le generazioni, dimostrando che i caratteri si comportano come unità discrete e non come fluidi che si mescolano."
+    },
+    {
+      "front": "Che differenza c'è tra fenotipo e genotipo?",
+      "back": "Nella genetica moderna si distingue nettamente tra fenotipo e genotipo per spiegare come l'informazione ereditaria si manifesti negli organismi. Il fenotipo indica l'aspetto esterno e osservabile di un individuo, cioè ciò che appare visivamente o può essere misurato, come il colore viola o bianco dei fiori di pisello oppure il colore degli occhi umani. Il genotipo rappresenta invece la costituzione genetica interna, ovvero la coppia specifica di alleli che l'organismo possiede per quel determinato carattere sui suoi cromosomi omologhi. In presenza di dominanza completa, a tre diversi genotipi (omozigote dominante, eterozigote e omozigote recessivo) corrispondono soltanto due fenotipi visibili, perché l'eterozigote manifesta lo stesso aspetto esterno dell'omozigote dominante."
+    },
+    {
+      "front": "Come funziona il test cross (reincrocio) e a cosa serve?",
+      "back": "Il test cross, chiamato anche reincrocio, è una procedura sperimentale utilizzata per scoprire il genotipo nascosto di un individuo che manifesta il fenotipo dominante, poiché a occhio nudo non è possibile distinguere un omozigote dominante da un eterozigote. La tecnica consiste nell'incrociare l'individuo dal genotipo sconosciuto con un individuo che manifesta il fenotipo recessivo (ad esempio una pianta di pisello a fiori bianchi), il quale è necessariamente un omozigote recessivo. Osservando la prole si ottiene la risposta: se tutti i figli presentano il carattere dominante, il genitore testato era omozigote dominante; se invece metà della discendenza mostra il fenotipo dominante e l'altra metà quello recessivo, il genitore di partenza era eterozigote."
+    },
+    {
+      "front": "Cosa enunciano le tre leggi di Mendel?",
+      "back": "Le tre leggi di Mendel sintetizzano i meccanismi fondamentali della trasmissione ereditaria dei caratteri discreti. La prima legge, detta legge della dominanza, stabilisce che incrociando due individui omozigoti che differiscono per una coppia allelica, tutti gli individui della prima generazione filiale (F1) mostrano il fenotipo determinato dall'allele dominante. La seconda legge, o legge della segregazione, afferma che ogni individuo possiede due fattori (alleli) per ogni carattere, uno di origine materna e uno paterna, i quali si separano durante la formazione dei gameti nella meiosi in modo che ogni gamete ne riceva uno solo. La terza legge, nota come legge dell'assortimento indipendente, stabilisce che coppie di fattori diverse segregano nei gameti in maniera indipendente l'una dall'altra."
+    },
+    {
+      "front": "Qual è la differenza tra dominanza completa e dominanza incompleta?",
+      "back": "La differenza tra dominanza completa e dominanza incompleta risiede nella quantità di proteina funzionale prodotta dall'allele dominante nell'eterozigote e nel suo effetto sul fenotipo, poiché i due alleli non interferiscono mai direttamente tra loro. Nella dominanza completa, come nel fiore di pisello viola, la singola copia dell'allele dominante presente nell'eterozigote produce metà della proteina rispetto all'omozigote, ma tale quantità è sufficiente a generare interamente il fenotipo dominante. Nella dominanza incompleta, osservabile nella bocca di leone, la metà di proteina prodotta dall'unico allele dominante dell'eterozigote non basta a colorare tutto il fiore di rosso: il risultato è un fenotipo intermedio di colore rosa, portando nella generazione F2 a tre fenotipi distinti in rapporto 1:2:1."
+    },
+    {
+      "front": "Come funziona la codominanza nei gruppi sanguigni umani AB0?",
+      "back": "Il sistema dei gruppi sanguigni umani AB0 è un esempio di allelia multipla e codominanza, poiché il carattere è controllato da tre possibili alleli: A, B e 0. Gli alleli A e B sono entrambi dominanti rispetto all'allele 0 (recessivo), ma sono codominanti tra loro, il che significa che quando sono presenti insieme nell'eterozigote AB si esprimono entrambi pienamente senza prevalere l'uno sull'altro. Di conseguenza, i quattro gruppi sanguigni derivano da sei possibili genotipi: il gruppo A corrisponde ad AA o A0, il gruppo B a BB o B0, il gruppo AB all'eterozigote AB e il gruppo 0 esclusivamente all'omozigote recessivo 00. Questa espressione determina la presenza degli antigeni A e B sui globuli rossi e degli anticorpi corrispondenti nel plasma."
+    },
+    {
+      "front": "Perché il gruppo AB è accettore universale e il gruppo 0 è donatore universale?",
+      "back": "La compatibilità nelle trasfusioni sanguigne dipende dagli antigeni presenti sulla membrana dei globuli rossi e dagli anticorpi disciolti nel plasma. Gli individui di gruppo AB possiedono sugli eritrociti sia gli antigeni A sia gli antigeni B e, per evitare di attaccare le proprie cellule, il loro plasma non contiene né anticorpi anti-A né anticorpi anti-B; possono quindi ricevere sangue da qualsiasi gruppo (A, B, AB o 0), risultando accettori universali. Al contrario, gli eritrociti di gruppo 0 non espongono alcun antigene A o B sulla superficie e non vengono quindi riconosciuti come estranei da nessun ricevente, rendendo lo 0 donatore universale; tuttavia, il suo plasma contiene sia anticorpi anti-A sia anti-B e può accettare solo sangue di gruppo 0."
+    },
+    {
+      "front": "Cosa si intende per eredità poligenica e come interagisce con l'ambiente?",
+      "back": "L'eredità poligenica riguarda quei caratteri quantitativi che non si manifestano in categorie nette, ma variano in modo continuo nella popolazione, come l'altezza, il colore della pelle o il livello di colesterolo nel sangue. In questi casi, più geni diversi concorrono simultaneamente alla formazione di un singolo fenotipo, rendendo l'analisi molto più complessa rispetto ai tratti mendeliani. A ciò si aggiunge l'azione costante dell'ambiente, sintetizzata nella formula Fenotipo = Genotipo + Ambiente: esempi evidenti sono l'abbronzatura estiva della pelle, le differenze tra gemelli omozigoti cresciuti con stili di vita diversi o il coniglio himalayano che estende la pigmentazione scura sul mantello alle basse temperature. Come illustra il modello del secchio, genotipo e ambiente cooperano continuamente senza potersi separare in percentuali fisse."
+    },
+    {
+      "front": "Che cos'è l'epigenetica e quali esempi lo dimostrano nella lezione?",
+      "back": "L'epigenetica è una disciplina biologica recente che studia come determinati geni presenti nel nostro corredo genetico possano essere attivati o disattivati dagli stimoli ambientali senza modificare la sequenza del DNA. Questo meccanismo permette di rivalutare in parte l'idea di Lamarck accanto alla selezione darwiniana, poiché caratteristiche indotte dall'ambiente possono risultare trasmissibili alla prole. Un esempio reale riguarda i cercatori di perle che si immergono a lungo in apnea in acque fredde: per proteggere il cuore sviluppano uno strato di grasso cardiaco tre o quattro volte più spesso del normale, e i loro figli nascono già con questa caratteristica. Un altro esempio è la predisposizione all'obesità, che un padre in sovrappeso trasmette al figlio al momento del concepimento, ma non trasmette se dimagrisce prima."
+    },
+    {
+      "front": "Cosa dimostrò Thomas Morgan sui cromosomi sessuali e sui geni concatenati?",
+      "back": "Nel 1910 Thomas Morgan dimostrò sperimentalmente sul moscerino della frutta (Drosophila melanogaster) che gli alleli mendeliani sono localizzati fisicamente sui cromosomi e scoprì l'eredità legata al sesso. Incrociando femmine a occhi rossi con maschi a occhi bianchi, osservò nella F2 che tutti i moscerini a occhi bianchi erano maschi, provando con il test cross che il gene per il colore degli occhi risiede sul cromosoma X ed è assente sul cromosoma Y. Morgan spiegò inoltre l'eccezione alla terza legge di Mendel: poiché migliaia di geni condividono pochi cromosomi (46 nell'uomo), i geni molto vicini sullo stesso cromosoma non vengono separati dal crossing over meiotico e sono ereditati insieme come geni concatenati (in linkage), la cui distanza si misura in centiMorgan."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In un esperimento sulle piante di pisello, incrociando una linea pura a fiore viola con una a fiore bianco si ottiene una F1 interamente a fiori viola e una F2 con tre quarti di fiori viola e un quarto di fiori bianchi. Perché questo risultato smentisce l'ipotesi dei caratteri fluidi?",
+      "opzioni": [
+        {
+          "testo": "Perché nella generazione F1 il fattore per il fiore bianco scompare fisicamente, venendo poi rigenerato da zero nella generazione successiva.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché nella generazione F2 il carattere bianco ricompare intatto senza mescolarsi al viola, dimostrando che i fattori restano distinti come carte in un mazzo.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché i caratteri si fondono nella F1 formando una sfumatura intermedia, che si separa poi in modo casuale durante l'autoimpollinazione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La ricomparsa del fiore bianco nella F2 dimostra che il fattore recessivo non era stato diluito né mescolato in modo irreversibile come una vernice, ma era rimasto intatto nella F1 pronto a manifestarsi nuovamente. L'opzione che parla di scomparsa fisica e rigenerazione da zero è errata perché, secondo Mendel, i fattori si conservano in coppia in ogni individuo anche quando uno dei due non si esprime. Anche l'idea di una sfumatura intermedia è sbagliata in questo caso, poiché nella F1 i fiori sono interamente viola e non mostrano una colorazione intermedia."
+    },
+    {
+      "domanda": "Un coltivatore possiede una pianta di pisello a fiori viola di cui ignora il genotipo. La incrocia con una pianta a fiori bianchi e ottiene metà della prole a fiori viola e metà a fiori bianchi. Cosa può dedurre con certezza?",
+      "opzioni": [
+        {
+          "testo": "La pianta di partenza era eterozigote, poiché l'incrocio con l'omozigote recessivo ha permesso all'allele recessivo di manifestarsi in metà dei figli.",
+          "corretta": true
+        },
+        {
+          "testo": "La pianta di partenza era omozigote dominante, ma l'allele bianco dell'altro genitore ha dimezzato la produzione della proteina viola nella discendenza.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambe le piante incrociate erano eterozigoti, perché solo dall'unione di due individui portatori può emergere il fenotipo recessivo nei figli.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Questa procedura è il reincrocio (test cross), in cui un individuo dal fenotipo dominante viene incrociato con un omozigote recessivo (la pianta a fiori bianchi). Poiché metà della prole è bianca, la pianta viola di partenza doveva possedere anche l'allele recessivo ed essere quindi eterozigote; se fosse stata omozigote dominante, la prole sarebbe risultata interamente viola. L'opzione che ipotizza due genitori eterozigoti è scorretta perché una pianta a fiore bianco può essere soltanto omozigote recessiva."
+    },
+    {
+      "domanda": "Qual è la differenza decisiva durante la meiosi tra due geni situati su cromosomi diversi e due geni situati molto vicini sullo stesso cromosoma?",
+      "opzioni": [
+        {
+          "testo": "I primi si separano soltanto al momento della fecondazione, mentre i secondi vengono divisi equamente grazie alla duplicazione dei cromatidi fratelli.",
+          "corretta": false
+        },
+        {
+          "testo": "I primi generano variabilità già nella F1 tramite la meiosi, mentre i secondi impediscono la riduzione del corredo cromosomico ad aploide.",
+          "corretta": false
+        },
+        {
+          "testo": "I primi segregano in modo indipendente secondo la terza legge di Mendel, mentre i secondi tendono a essere ereditati insieme perché il crossing over fatica a separarli.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Quando due geni risiedono su cromosomi distinti si distribuiscono casualmente nei gameti, rispettando la legge dell'assortimento indipendente. Al contrario, se due geni si trovano molto vicini sullo stesso cromosoma (geni concatenati o in linkage), il crossing over meiotico difficilmente riesce a scambiarli e vengono trasmessi insieme alla generazione successiva. L'opzione sui cromatidi fratelli è ingannevole perché la duplicazione crea copie identiche dello stesso cromosoma, ma non separa geni associati tra loro."
+    },
+    {
+      "domanda": "Perché nella bocca di leone l'incrocio tra fiore rosso e fiore bianco genera una F1 rosa, mentre nel pisello l'incrocio tra fiore viola e fiore bianco genera una F1 interamente viola?",
+      "opzioni": [
+        {
+          "testo": "Nella bocca di leone la metà di proteina prodotta dall'unico allele dominante dell'eterozigote non basta a colorare l'intero fiore, a differenza di quanto accade nel pisello.",
+          "corretta": true
+        },
+        {
+          "testo": "Nella bocca di leone l'allele rosso sottomette parzialmente quello bianco interferendo con la sua espressione, mentre nel pisello lo blocca del tutto.",
+          "corretta": false
+        },
+        {
+          "testo": "Nella bocca di leone il colore è un carattere poligenico controllato da più geni, mentre nel pisello dipende da un singolo allele legato al sesso.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La differenza dipende dalla quantità di proteina colorata prodotta dall'allele dominante: nel pisello, il 50% di proteina prodotto dall'eterozigote è sufficiente a colorare tutto il fiore di viola (dominanza completa), mentre nella bocca di leone quella stessa metà dose produce una tinta più sbiadita e rosa (dominanza incompleta). Il distrattore più insidioso è quello che parla di sottomissione tra alleli, ma la lezione chiarisce che gli alleli situati sui cromosomi omologhi non interferiscono fisicamente tra loro. Anche il richiamo alla poligenia è fuori luogo, poiché entrambi i casi riguardano un solo gene."
+    },
+    {
+      "domanda": "Una persona con gruppo sanguigno AB e una con gruppo sanguigno 0 si chiedono quali gruppi possano avere i figli e quali trasfusioni possano ricevere. Quale ricostruzione è corretta?",
+      "opzioni": [
+        {
+          "testo": "I figli potranno nascere di gruppo AB oppure 0 in parti uguali, mentre il genitore AB funge da donatore universale perché privo di anticorpi plasmatici.",
+          "corretta": false
+        },
+        {
+          "testo": "I figli avranno gruppo A oppure B poiché ereditano A o B da un genitore e l'allele recessivo 0 dall'altro, e il genitore AB è un accettore universale.",
+          "corretta": true
+        },
+        {
+          "testo": "I figli mostreranno un fenotipo intermedio tra A e 0 per dominanza incompleta, mentre il genitore 0 può ricevere sangue da donatori A o B grazie all'assenza di antigeni.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il genitore AB trasmette o l'allele A o l'allele B, mentre il genitore 0 (omozigote recessivo 00) trasmette l'allele 0: i figli saranno quindi eterozigoti A0 (gruppo A) oppure B0 (gruppo B). Inoltre, chi ha gruppo AB espone entrambi gli antigeni sui globuli rossi e non ha anticorpi anti-A o anti-B nel plasma, potendo ricevere sangue da qualsiasi donatore (accettore universale). Il primo distrattore inverte proprio questo ruolo cruciale, confondendo l'accettore universale (AB) con il donatore universale (0) e ipotizzando erroneamente una trasmissione diretta dei fenotipi parentali."
+    },
+    {
+      "domanda": "Due conigli himalayani geneticamente identici vengono allevati uno a 24 gradi e l'altro al freddo intenso; il secondo sviluppa un mantello scuro molto più esteso. Cosa insegna questo caso rispetto al modello del secchio?",
+      "opzioni": [
+        {
+          "testo": "Insegna che alle basse temperature l'ambiente sostituisce l'azione dei geni, determinando da solo l'intero aspetto esterno dell'animale.",
+          "corretta": false
+        },
+        {
+          "testo": "Insegna che il genotipo contribuisce al fenotipo per una quota percentuale fissa, mentre la parte restante viene aggiunta separatamente dal clima esterno.",
+          "corretta": false
+        },
+        {
+          "testo": "Insegna che genotipo e ambiente cooperano insieme per produrre il fenotipo, senza che sia possibile separare in percentuali fisse il peso dell'uno e dell'altro.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il coniglio himalayano mostra che uno stesso genotipo può produrre fenotipi diversi in risposta alle condizioni ambientali, come la temperatura. Secondo il modello del secchio, genotipo e ambiente non versano quote fisse e misurabili (come il 40% e il 60%), ma collaborano simultaneamente come chi regola il rubinetto dell'acqua e chi aziona la pompa per riempire il secchio. Il secondo distrattore ripropone proprio l'errore che il modello del secchio serve a confutare, cioè l'idea che i contributi di geni e ambiente siano separabili in percentuali nette."
+    },
+    {
+      "domanda": "In che modo l'epigenetica, illustrata dagli esempi dei cercatori di perle e della predisposizione all'obesità, si differenzia dalla genetica classica mendeliana?",
+      "opzioni": [
+        {
+          "testo": "L'epigenetica sostiene che l'ambiente trasformi direttamente gli alleli recessivi in dominanti durante la meiosi, confermando integralmente la selezione naturale.",
+          "corretta": false
+        },
+        {
+          "testo": "L'epigenetica riguarda esclusivamente i caratteri continui controllati da molti geni, i quali risultano impermeabili agli stimoli dello stile di vita.",
+          "corretta": false
+        },
+        {
+          "testo": "L'epigenetica spiega come l'ambiente possa attivare o disattivare geni già presenti nel genoma rendendone trasmissibili gli effetti, senza cambiare la sequenza del DNA.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Mentre la genetica classica studia la trasmissione fissa degli alleli ereditati, l'epigenetica mostra che l'ambiente può accendere o spegnere geni già esistenti nel nostro corredo, come accade per lo strato di grasso cardiaco nei figli dei cercatori di perle o per il rischio di sovrappeso trasmesso dal padre al concepimento. Questo meccanismo permette persino di rivalutare in parte le idee di Lamarck senza intaccare la sequenza del DNA. Il primo distrattore è sbagliato perché confonde l'attivazione genica con una mutazione della dominanza allelica."
+    },
+    {
+      "domanda": "Ripetendo l'esperimento di Morgan, uno studente incrocia una femmina di Drosophila omozigote a occhi rossi con un maschio a occhi bianchi e poi incrocia tra loro gli individui della F1. Perché nella F2 gli individui a occhi bianchi risultano esclusivamente maschi?",
+      "opzioni": [
+        {
+          "testo": "Perché nei moscerini della frutta il sesso femminile ha cariotipo XY e riceve un cromosoma Y che maschera l'espressione del gene per gli occhi bianchi.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché il gene si trova sul cromosoma X e i maschi XY, non avendo un secondo allele sul cromosoma Y, manifestano l'unico allele recessivo ricevuto dalla madre.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché l'allele per gli occhi bianchi risulta letale negli embrioni di sesso femminile, impedendo alle femmine omozigoti recessive di svilupparsi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Morgan dimostrò che il gene per il colore degli occhi è localizzato sul cromosoma X, mentre il cromosoma Y non porta quel gene. Nella F1 le femmine sono eterozigoti (con un X rosso e un X bianco) e i maschi hanno un X rosso: incrociandoli, le figlie ricevono almeno un X rosso dal padre, mentre metà dei maschi eredita dalla madre l'X con l'allele recessivo bianco che si esprime subito in assenza di un corrispettivo su Y. Il primo distrattore è particolarmente insidioso perché inverte i cromosomi sessuali di Drosophila (che sono XX per la femmina e XY per il maschio, come nell'uomo)."
+    },
+    {
+      "domanda": "Una coppia sa che un genitore è portatore sano di una malformazione renale non rilevabile con uno screening embrionale diretto, ma il gene responsabile è in linkage con un fattore del gruppo sanguigno. Come possono usare questa informazione i medici?",
+      "opzioni": [
+        {
+          "testo": "Possono analizzare quale fattore del gruppo sanguigno viene ereditato dall'embrione, poiché la vicinanza sul cromosoma rende molto probabile la trasmissione congiunta dei due geni.",
+          "corretta": true
+        },
+        {
+          "testo": "Possono stimolare il crossing over nell'embrione per separare il gene della malformazione renale da quello del gruppo sanguigno ed evitare la patologia.",
+          "corretta": false
+        },
+        {
+          "testo": "Possono verificare se l'embrione possiede il gruppo sanguigno 0 recessivo, condizione che esclude la malformazione renale in base alla terza legge di Mendel.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Due geni in linkage si trovano molto vicini sullo stesso cromosoma e tendono a essere ereditati insieme. Controllando se l'embrione ha ricevuto dal genitore portatore il marcatore noto del gruppo sanguigno, i medici possono stimare con alta probabilità se sia stato trasmesso anche il gene della malattia renale ad esso concatenato. Il secondo distrattore fraintende completamente il crossing over, presentandolo come una tecnica terapeutica artificiale anziché come un normale evento meiotico."
+    },
+    {
+      "domanda": "Perché l'analisi genetica dell'altezza umana o del livello di colesterolo nel sangue è molto più complessa rispetto a quella della forma del seme studiata da Mendel?",
+      "opzioni": [
+        {
+          "testo": "Perché nei caratteri continui gli alleli dominanti interferiscono fisicamente con quelli recessivi in modo variabile, rendendo inutilizzabile il quadrato di Punnett.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'altezza e il colesterolo risiedono esclusivamente sui cromosomi sessuali X e Y, impedendo di applicare le regole della segregazione meiotica.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché questi tratti derivano dall'azione combinata di più geni e dell'ambiente, generando una gamma continua di fenotipi leggermente diversi anziché poche categorie nette.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "L'altezza e il colesterolo sono caratteri quantitativi e poligenici, cioè controllati da molti geni che interagiscono anche con i fattori ambientali, producendo uno spettro continuo di variazioni invece di due alternative nette come seme liscio o rugoso. Il primo distrattore è particolarmente insidioso perché attribuisce la complessità a una presunta interferenza fisica tra alleli, un concetto che nella lezione viene smentito esplicitamente. Il secondo distrattore confonde invece l'eredità poligenica con l'eredità legata ai cromosomi sessuali."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
