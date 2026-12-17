@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Le piante",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dall'evoluzione delle strutture vascolari e del seme fino all'eredità citoplasmatica, alla fotosintesi clorofilliana e al ruolo ecologico nella biodiversità",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere l'evoluzione delle piante dalle forme semplici a quelle vascolari e con seme.",
+      "Distinguere l'alternanza di generazioni tra sporofito diploide e gametofito aploide.",
+      "Identificare le peculiarità della cellula vegetale e il meccanismo dell'eredità citoplasmatica.",
+      "Spiegare la fotosintesi clorofilliana distinguendo tra fase luminosa e fase oscura.",
+      "Valutare il ruolo ecologico, farmacologico e alimentare delle piante e i rischi legati alle monocolture."
+    ],
+    "concetto_fondamentale": "Le piante sono organismi pluricellulari autotrofi che producono il proprio nutrimento attraverso la fotosintesi clorofilliana nei cloroplasti e presentano un ciclo vitale caratterizzato dall'alternanza tra una generazione diploide (sporofito) e una aploide (gametofito), svolgendo un ruolo essenziale per l'equilibrio ecologico e la biodiversità del pianeta.",
+    "nota_extra": "Fai particolare attenzione alle misconcezioni più diffuse nello studio della biologia vegetale: la cellula vegetale non è interamente verde (lo sono solo i cloroplasti) e la fase oscura della fotosintesi non avviene esclusivamente di notte, ma semplicemente non richiede luce per svolgersi.",
+    "domande_autovalutazione": [
+      "Quali innovazioni evolutive segnano il passaggio dai muschi alle felci, fino alle gimnosperme e alle angiosperme?",
+      "In che modo cambia il rapporto di grandezza tra sporofito e gametofito lungo l'albero evolutivo delle piante?",
+      "Perché il granulo pollinico non coincide con il singolo gamete maschile e come raggiunge la cellula uovo?",
+      "Come dimostra l'esempio della bella di notte il funzionamento dell'eredità citoplasmatica rispetto a quella mendeliana?",
+      "Quali sono i reagenti, i prodotti e i compartimenti cellulari coinvolti nella fase luminosa e nella fase oscura della fotosintesi?",
+      "Perché le monocolture estensive e l'irrigazione artificiale possono impoverire la biodiversità e rendere sterili i terreni?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "evoluzione-e-seme",
+      "titolo_breve": "1. Evoluzione, vascolarizzazione e seme",
+      "sottotitolo": "Dalle strutture semplici alle piante vascolari con seme nudo o rivestito",
+      "titolo_esteso": "1. Evoluzione, vascolarizzazione e seme",
+      "testo_modale": "<p>Le piante costituiscono un regno di organismi interamente <strong>pluricellulari</strong> e <strong>autotrofi</strong>. Nel corso dell'evoluzione, a partire da forme semplici paragonabili alle alghe unicellulari e ai licheni (in simbiosi mutualistica con i funghi), si è sviluppata dapprima la <strong>vascolarizzazione</strong>, cioè un sistema di tubicini interni per il trasporto dei nutrienti, e successivamente il <strong>seme</strong> come organo riproduttivo.</p><ul><li><strong>Briofite (muschi)</strong>: organismi semplici privi di vera vascolarizzazione che si riproducono mediante spore.</li><li><strong>Pteridofite (felci)</strong>: prime piante vascolari, ancora prive di semi, dotate di grandi foglie dette <strong>megafilli</strong> per la fotosintesi.</li><li><strong>Gimnosperme</strong>: piante a <strong>seme nudo</strong> (come conifere e abeti), in cui i semi restano esposti all'ambiente su strutture come le pigne.</li><li><strong>Angiosperme</strong>: piante con fiore dotate di radici, fusto, foglie protette da cera e <strong>stomi</strong> per gli scambi gassosi, con <strong>seme rivestito</strong> contenente l'embrione in quiescenza e riserve nutritive.</li></ul>"
+    },
+    {
+      "id": "alternanza-di-generazioni",
+      "titolo_breve": "2. Sporofito, gametofito e impollinazione",
+      "sottotitolo": "L'alternanza tra generazione diploide e aploide nel ciclo vitale vegetale",
+      "titolo_esteso": "2. Sporofito, gametofito e impollinazione",
+      "testo_modale": "<p>A differenza di animali e funghi, tutte le piante presentano nel proprio ciclo vitale un'<strong>alternanza di generazioni</strong> tra una fase diploide e una aploide: lo <strong>sporofito</strong> (diploide) e il <strong>gametofito</strong> (aploide, <em>n</em>).</p><ul><li><strong>Sporofito</strong>: produce le <strong>spore</strong>, cellule capaci di generare un nuovo organismo senza unirsi a un'altra cellula. Nelle piante complesse (gimnosperme e angiosperme) rappresenta la generazione predominante.</li><li><strong>Gametofito</strong>: produce i <strong>gameti</strong>, cellule riproduttive che devono fondersi per originare un nuovo individuo. Prevale invece nelle piante più semplici come muschi e felci.</li><li><strong>Impollinazione</strong>: la microspora produce il <strong>granulo pollinico</strong>, una struttura che racchiude i gameti maschili privi di flagello. Trasportato da vento o animali impollinatori fino al gametofito femminile (derivato dalla megaspora nell'ovulo), il granulo sviluppa un <strong>tubicino pollinico</strong> attraverso cui il gamete raggiunge la cellula femminile formando l'embrione diploide.</li></ul>"
+    },
+    {
+      "id": "cellula-vegetale-eredita",
+      "titolo_breve": "3. Cellula vegetale ed eredità citoplasmatica",
+      "sottotitolo": "Parete di cellulosa, cloroplasti e trasmissione materna del DNA organulare",
+      "titolo_esteso": "3. Cellula vegetale ed eredità citoplasmatica",
+      "testo_modale": "<p>La <strong>cellula vegetale</strong> si distingue da quella animale per la presenza della <strong>parete cellulare</strong>, una struttura rigida composta soprattutto da <strong>cellulosa</strong>, e dei <strong>cloroplasti</strong>, organuli deputati alla fotosintesi. Contrariamente a quanto riportato in molti testi scolastici, la cellula vegetale non è interamente verde: solo i cloroplasti appaiono verdi perché la clorofilla riflette tale lunghezza d'onda.</p><p>Cloroplasti e <strong>mitocondri</strong> sono gli unici organuli dotati di un proprio <strong>DNA</strong> distinto da quello del nucleo. Questo determina l'<strong>eredità citoplasmatica</strong>, ben visibile nella bella di notte (pianta a sessi separati con foglie verdi, bianche o variegate).</p><ul><li>Negli incroci, la progenie manifesta sempre il <strong>fenotipo del genitore femminile</strong>, senza seguire le leggi di Mendel, la dominanza incompleta o la codominanza.</li><li>Ciò accade perché lo zigote riceve l'intero citoplasma, e quindi mitocondri e cloroplasti, esclusivamente dal <strong>gamete femminile</strong>.</li></ul>"
+    },
+    {
+      "id": "fotosintesi-e-biodiversita",
+      "titolo_breve": "4. Fotosintesi, ossigeno e biodiversità",
+      "sottotitolo": "Fase luminosa, ciclo di Calvin, ruolo del fitoplancton e impatto delle monocolture",
+      "titolo_esteso": "4. Fotosintesi, ossigeno e biodiversità",
+      "testo_modale": "<p>Con la <strong>fotosintesi</strong>, gli organismi autotrofi trasformano sei molecole di anidride carbonica (CO₂) e sei di acqua (H₂O) in una molecola di <strong>glucosio</strong> (C₆H₁₂O₆) e sei di ossigeno molecolare (O₂), sfruttando l'energia solare assorbita dalla <strong>clorofilla</strong>.</p><ul><li><strong>Fase luminosa</strong>: avviene sulle membrane dei <strong>tilacoidi</strong> (fotosistemi I e II). La luce scinde l'acqua liberando ossigeno nell'ambiente, produce <strong>ATP</strong> da ADP e carica l'enzima NADP in <strong>NADPH₂</strong>.</li><li><strong>Fase oscura (ciclo di Calvin)</strong>: avviene nello <strong>stroma</strong>, indipendentemente dalla luce (quindi sia di giorno sia di notte), utilizzando ATP e NADPH₂ per ridurre la CO₂ a glucosio con rilascio di acqua.</li><li><strong>Ecologia e rischi</strong>: oltre il 70% dell'ossigeno terrestre proviene dai protisti marini del <strong>fitoplancton</strong>. Le piante forniscono inoltre circa il 25% dei farmaci prescrivibili (come morfina, chinino, taxolo e artemisinina), ma le <strong>monocolture</strong> e l'accumulo di sali dovuto all'irrigazione minacciano la biodiversità e provocano la desertificazione dei suoli.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Caratteristiche generali ed evoluzione delle piante",
+      "testo": "Le piante rappresentano un regno biologico composto esclusivamente da organismi pluricellulari e autotrofi, capaci cioè di sintetizzare autonomamente le proprie sostanze nutritive senza dover ingerire altri organismi, sfruttando l'energia solare oppure, in particolari ambiti, l'energia chimica o termica mediante la fotosintesi. La loro organizzazione si fonda sulla cellula vegetale e mostra una progressiva complessità lungo l'albero evolutivo. A partire da forme ancestrali affini alle alghe unicellulari, classificate tra i protisti, si incontrano organismi dalla struttura estremamente semplice, come i licheni, che vivono in simbiosi mutualistica con i funghi, e le briofite, ossia i muschi, ancora privi di veri tessuti conduttori. Un passaggio evolutivo decisivo è l'affermazione della vascolarizzazione, vale a dire la comparsa di una rete di tubicini interni che collega le diverse parti della pianta consentendo il trasporto efficiente dell'acqua e delle sostanze nutritive. Le prime piante vascolari comparse nella storia evolutiva sono le pteridofite, cioè le felci, che sviluppano ampie lamine fogliari chiamate megafilli per ottimizzare la fotosintesi, pur continuando a riprodursi tramite spore e non attraverso semi. Solo in una fase successiva dell'evoluzione emerge il seme, il nuovo organo riproduttivo che caratterizza le piante più complesse, suddivise in gimnosperme e angiosperme. Nelle piante vascolari superiori, come quasi tutte le angiosperme comuni dotate di fiori, il corpo vegetale si articola chiaramente in radici, fusto e foglie. Queste ultime svolgono principalmente la fotosintesi per produrre zuccheri a partire da composti inorganici e sono spesso rivestite da uno strato ceroso che le protegge da parassiti e insetti, interrotto solo da minuscole aperture regolabili chiamate stomi, attraverso le quali la pianta scambia ossigeno e anidride carbonica con l'atmosfera. La differenza fondamentale tra gimnosperme e angiosperme risiede nella protezione del seme: il termine gimnosperme significa letteralmente seme nudo, poiché in piante come le conifere e gli abeti i semi si trovano esposti all'ambiente su strutture come le pigne, mentre nelle angiosperme il seme è rivestito e protetto. All'interno del seme si trova l'embrione, già abbozzato in fogliolina, fusticino e radichetta, mantenuto in uno stato di quiescenza e circondato da abbondanti riserve nutritive. Al momento della germinazione, l'embrione utilizza dapprima le sostanze contenute nel seme stesso per sviluppare la radichetta e il fusticino, per poi assorbire i nutrienti dal terreno; tale processo è facilmente osservabile anche in ambito didattico ponendo semi di fagiolo su cotone imbevuto d'acqua in una semplice coltura idroponica.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le due grandi innovazioni che segnano l'evoluzione delle piante terrestri?",
+          "risposta": "Le due principali innovazioni evolutive sono la comparsa della vascolarizzazione e lo sviluppo del seme. Prima si affermano i tessuti vascolari, ovvero tubicini interni che connettono la struttura della pianta permettendo il trasporto dei nutrienti, come avviene già nelle felci. Successivamente compare il seme, che sostituisce la riproduzione basata esclusivamente sulle spore tipica di licheni, muschi e felci."
+        },
+        {
+          "domanda": "Che funzione hanno la cera superficiale e gli stomi sulle foglie?",
+          "risposta": "Le foglie sono gli organi principalmente dedicati alla fotosintesi per la produzione di zuccheri a partire da sostanze inorganiche. La loro superficie è spesso ricoperta da una cera protettiva che difende la pianta da parassiti e insetti. Questo rivestimento è interrotto da piccole strutture chiamate stomi, che possono aprirsi per consentire l'emissione e lo scambio di ossigeno e anidride carbonica."
+        },
+        {
+          "domanda": "In cosa differiscono i semi delle gimnosperme da quelli delle angiosperme?",
+          "risposta": "Nelle gimnosperme, come le conifere e gli abeti, il seme è definito nudo perché si trova su strutture esposte direttamente all'ambiente esterno, come si osserva chiaramente nelle pigne. Nelle angiosperme, che comprendono le piante con fiore, il seme è invece rivestito e protetto. In entrambi i casi il seme racchiude l'embrione quiescente insieme a riserve nutritive essenziali per le prime fasi della germinazione."
+        }
+      ]
+    },
+    {
+      "titolo": "Alternanza di generazioni, sporofito, gametofito e impollinazione",
+      "testo": "Il ciclo vitale delle piante si distingue nettamente sia da quello degli animali sia da quello dei funghi per la presenza costante di un'alternanza di generazioni. In ogni specie vegetale, dalle forme più semplici a quelle più evolute, coesistono infatti due diverse organizzazioni cellulari: una generazione diploide, chiamata sporofito, e una generazione aploide, indicata con n e chiamata gametofito. Lo sporofito trae il proprio nome dalla capacità di produrre le spore, particolari cellule in grado di dare origine a un nuovo organismo senza dover fondersi con un'altra cellula; attraverso la meiosi lo sporofito genera spore aploidi che, dividendosi per mitosi, sviluppano il gametofito. Il gametofito è invece l'organismo aploide deputato alla produzione dei gameti, cellule riproduttive che necessitano obbligatoriamente di unirsi a un altro gamete per formare un nuovo individuo diploide. Sebbene tutte le piante possiedano entrambe le fasi, il loro peso relativo varia profondamente lungo la scala evolutiva: nei muschi e nelle felci il gametofito costituisce la parte più grande e preponderante mentre lo sporofito rimane ridotto, laddove con l'aumento della complessità strutturale nelle gimnosperme e nelle angiosperme lo sporofito diventa l'organismo dominante e molto più sviluppato, relegando il gametofito a dimensioni microscopiche. Osservando lo sviluppo dei gametofiti nelle piante complesse, quello maschile origina da una microspora parentale che va incontro a meiosi producendo microspore aploidi, ciascuna delle quali si trasforma in un granulo pollinico. È importante precisare che il polline non coincide con il singolo gamete maschile: il granulo pollinico è piuttosto una struttura complessa, paragonabile a una spermateca contenente al proprio interno i veri gameti, progettata per essere trasportata dal vento, dagli insetti o da altri animali impollinatori fino all'organo sessuale femminile. Parallelamente, il gametofito femminile si sviluppa all'interno di un ovulo a partire da una megaspora parentale che, tramite meiosi, genera megaspore; come accade nella gametogenesi femminile animale, una sola di queste sopravvive e si divide per mitosi per formare il gametofito femminile. Quando il granulo pollinico raggiunge il gametofito femminile si verifica l'impollinazione: dal granulo si estende un tubicino attraverso il quale il gamete maschile vero e proprio viene portato a contatto con la cellula aploide femminile per formare l'embrione diploide. A differenza delle spore dei funghi e degli spermatozoi animali, i gameti maschili delle piante complesse non possiedono flagelli e non possono nuotare autonomamente, motivo per cui dipendono interamente dal trasporto del granulo pollinico e dal tubicino del gametofito maschile per compiere la fecondazione.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza funzionale tra sporofito e gametofito?",
+          "risposta": "Lo sporofito rappresenta la generazione diploide della pianta e produce le spore, cellule che possono generare un nuovo organismo autonomamente senza unirsi ad altre cellule. Il gametofito è invece la generazione aploide e produce i gameti, cellule riproduttive che devono necessariamente fondersi tra loro per dare origine a un nuovo individuo diploide. Tutte le piante alternano entrambe le generazioni nel loro ciclo vitale."
+        },
+        {
+          "domanda": "Come cambia la proporzione tra sporofito e gametofito dai muschi alle angiosperme?",
+          "risposta": "Nelle piante più semplici, come i muschi e in parte nelle felci, il gametofito costituisce la struttura più grande e visibile, mentre lo sporofito ha dimensioni ridotte. Man mano che si sale lungo la scala evolutiva verso gimnosperme e angiosperme, la situazione si ribalta completamente. In queste piante complesse lo sporofito diventa molto grande e dominante, mentre il gametofito si riduce drasticamente."
+        },
+        {
+          "domanda": "Perché il granulo pollinico non va confuso con il singolo gamete maschile?",
+          "risposta": "Il granulo pollinico deriva da una microspora aploide e costituisce una struttura complessa che contiene i gameti maschili al proprio interno, funzionando come un involucro di trasporto. Poiché i gameti maschili delle piante non sono flagellati e non si muovono da soli, il polline viene trasportato da vento o impollinatori fino al gametofito femminile. Solo allora un tubicino guida il gamete verso la cellula uovo per formare l'embrione diploide."
+        }
+      ]
+    },
+    {
+      "titolo": "La cellula vegetale e l'eredità citoplasmatica",
+      "testo": "La cellula vegetale presenta differenze strutturali nette rispetto alla cellula animale. Mentre la cellula animale è delimitata dalla membrana plasmatica e contiene il citoplasma sostenuto internamente dal citoscheletro, risultando priva di un involucro rigido esterno, la cellula vegetale possiede una parete cellulare resistente composta principalmente da cellulosa, che conferisce forma e rigidità all'intero tessuto. Un'altra componente esclusiva della cellula vegetale, del tutto assente negli animali, è il cloroplasto, l'organulo responsabile della fotosintesi clorofilliana grazie al quale la pianta è in grado di nutrirsi. A proposito dell'aspetto della cellula vegetale, esiste una misconcezione molto diffusa nel 90% dei testi scolastici, sia della scuola primaria sia della secondaria, che rappresentano l'intera cellula vegetale colorata di verde in contrapposizione a una cellula animale grigia. In realtà la cellula vegetale non è verde: gli unici elementi verdi al suo interno sono proprio i cloroplasti, poiché contengono la clorofilla che riflette la lunghezza d'onda verde dello spettro luminoso. Dal punto di vista genetico, oltre al corredo cromosomico custodito nel nucleo cellulare tanto nelle piante quanto negli animali, i cloroplasti e i mitocondri rivestono un ruolo del tutto particolare perché sono gli unici organuli cellulari dotati di un proprio DNA indipendente da quello nucleare. L'importanza biologica di questo DNA organulare emerge con chiarezza attraverso il fenomeno dell'eredità citoplasmatica, illustrato dal caso della bella di notte. Questa pianta, a differenza dei piselli studiati da Mendel, possiede sessi separati e presenta spesso foglie e fusti con chiazze verdi, bianche o variegate. Incrociando rami appartenenti al genitore femminile con fenotipo bianco, verde o variegato con rami del genitore maschile di diverso fenotipo, si osserva che la progenie manifesta sempre e unicamente il fenotipo del ramo femminile, mentre il contributo maschile non esercita alcuna influenza. Tale risultato non segue né la dominanza mendeliana né la dominanza incompleta della bocca di leone né la codominanza dei gruppi sanguigni umani, proprio perché il carattere non è codificato dal DNA nucleare bensì dal DNA contenuto nei cloroplasti e nei mitocondri. La trasmissione esclusivamente materna si spiega osservando la meccanica della fecondazione: negli animali la cellula uovo è una cellula completa dotata di tutto il citoplasma, mitocondri e apparato del Golgi, laddove lo spermatozoo è ridotto quasi solo al nucleo e a due grossi mitocondri utili al movimento del flagello, che vanno però perduti al momento della fusione. Analogamente, nelle piante lo zigote riceve i due nuclei ma eredita l'intero citoplasma, compresi mitocondri e cloroplasti, esclusivamente dal gamete femminile.",
+      "check_points": [
+        {
+          "domanda": "Quali strutture distinguono la cellula vegetale da quella animale e qual è l'errore comune nei disegni scolastici?",
+          "risposta": "La cellula vegetale si distingue per la presenza della parete cellulare rigida, formata soprattutto da cellulosa, e dei cloroplasti, entrambi assenti nella cellula animale. Molti testi scolastici commettono l'errore di disegnare l'intera cellula vegetale di colore verde. In realtà, le uniche strutture verdi al suo interno sono i cloroplasti, che riflettono la luce verde tramite la clorofilla."
+        },
+        {
+          "domanda": "Cosa rende speciali cloroplasti e mitocondri rispetto agli altri organuli cellulari?",
+          "risposta": "Cloroplasti e mitocondri sono gli unici organuli cellulari che possiedono un proprio DNA autonomo, distinto dal corredo genetico racchiuso nel nucleo della cellula. Questo DNA extranucleare partecipa attivamente alla vita dell'organismo e può determinare caratteri osservabili, come la pigmentazione delle foglie. La sua trasmissione avviene attraverso il citoplasma anziché tramite i cromosomi nucleari."
+        },
+        {
+          "domanda": "Perché nella bella di notte la progenie eredita sempre il fenotipo della madre?",
+          "risposta": "Nella bella di notte la colorazione verde, bianca o variegata delle foglie dipende dal DNA dei cloroplasti, configurando un'eredità di tipo citoplasmatico e non nucleare. Durante la fecondazione, il gamete maschile apporta sostanzialmente il solo nucleo, mentre l'intero citoplasma con i mitocondri e i cloroplasti proviene dal gamete femminile. Di conseguenza, lo zigote riflette esattamente il fenotipo del genitore femminile."
+        }
+      ]
+    },
+    {
+      "titolo": "La fotosintesi clorofilliana e il ruolo degli autotrofi",
+      "testo": "La fotosintesi è il processo biochimico fondamentale con cui gli organismi autotrofi producono glucosio, lo zucchero principale da cui possono poi derivare altri carboidrati, partendo da molecole inorganiche semplici come anidride carbonica e acqua. La reazione complessiva richiede sei molecole di anidride carbonica e sei molecole di acqua per generare una molecola di glucosio e sei molecole di ossigeno molecolare, liberato nell'ambiente. L'energia necessaria per alimentare questa trasformazione proviene dalla luce solare, catturata dal pigmento clorofilla, il quale assorbe tutte le lunghezze d'onda dello spettro visibile ad eccezione del verde, che viene riflesso conferendo alle parti fotosintetiche il tipico colore. Non sono però soltanto le piante a compiere la fotosintesi: anche numerosi protisti unicellulari, come il flagellato Chlamydomonas, sono organismi autotrofi fotosintetici. Anzi, dal punto di vista quantitativo, oltre il 70% dell'ossigeno che respiriamo è prodotto proprio dai protisti fotosintetici marini costituenti il fitoplancton. Secondo stime citate dai botanici, se tutte le foreste terrestri scomparissero, uomini e animali riuscirebbero comunque a sopravvivere, pur con difficoltà, grazie all'ossigeno marino; al contrario, se si eliminasse il fitoplancton lasciando intatte tutte le foreste, compresa quella amazzonica, l'ossigeno si esaurirebbe e gli animali morirebbero nel giro di una settimana. Dal punto di vista biochimico, la fotosintesi si articola in due fasi continue, collegate tra loro ma localizzate in distretti diversi del cloroplasto: la fase luminosa e la fase oscura. Anche in questo caso occorre correggere una diffusa misconcezione didattica secondo cui la fase luminosa avviene di giorno e quella oscura di notte: in realtà la fase oscura è così chiamata semplicemente perché non necessita di luce per avvenire, ma si svolge continuamente sia di giorno sia di notte. Il cloroplasto possiede una doppia membrana; quella più interna si invagina formando pile di membrane chiamate tilacoidi, immerse nella sostanza centrale detta stroma. Nella fase luminosa, che si realizza sulle membrane dei tilacoidi dove clorofilla, altri pigmenti e trasportatori di elettroni formano il fotosistema I e il fotosistema II, l'energia luminosa scinde le molecole d'acqua in idrogeno e ossigeno. L'ossigeno viene rilasciato nell'atmosfera come sottoprodotto, mentre l'idrogeno viene catturato dal coenzima NADP che si riduce a NADPH2; contemporaneamente l'energia viene usata per legare un gruppo fosfato all'ADP sintetizzando ATP, la valuta energetica universale delle cellule. Nella fase oscura, corrispondente al ciclo di Calvin descritto nel 1911, gli enzimi disciolti nello stroma utilizzano l'ATP e il NADPH2 prodotti nella fase luminosa per ridurre l'anidride carbonica prelevata dall'esterno, combinandola inizialmente con lo zucchero ribosio difosfato fino a ottenere glucosio per la crescita vegetale e acqua come sottoprodotto. Si realizza così una perfetta complementarità ecologica con gli animali: l'ossigeno scartato dalle piante alimenta la respirazione animale, mentre l'anidride carbonica emessa dagli animali viene riutilizzata dalle piante per costruire zuccheri.",
+      "check_points": [
+        {
+          "domanda": "Qual è il contributo reale del fitoplancton marino rispetto alle foreste nella produzione di ossigeno?",
+          "risposta": "Sebbene le piante terrestri siano fondamentali produttori di ossigeno, la quota maggiore proviene dai protisti fotosintetici marini, cioè dal fitoplancton, che genera oltre il 70% dell'ossigeno atmosferico. In assenza di foreste gli animali potrebbero sopravvivere faticosamente grazie al fitoplancton, mentre senza gli organismi fotosintetici marini tutte le forme animali morirebbero in circa una settimana pur mantenendo intatte le foreste."
+        },
+        {
+          "domanda": "Dove avvengono e che cosa producono la fase luminosa e la fase oscura?",
+          "risposta": "La fase luminosa si svolge sulle membrane dei tilacoidi e sfrutta l'energia solare per scindere l'acqua, liberando ossigeno come sottoprodotto e generando ATP e NADPH2. La fase oscura, nota come ciclo di Calvin, avviene nello stroma del cloroplasto e impiega proprio l'ATP e il NADPH2 per ridurre l'anidride carbonica a glucosio, producendo anche acqua. Le due fasi sono strettamente collegate e operano in continuità."
+        },
+        {
+          "domanda": "Perché è sbagliato affermare che la fase oscura della fotosintesi avviene solo di notte?",
+          "risposta": "L'aggettivo oscura indica esclusivamente che questa serie di reazioni enzimatiche non ha bisogno della luce solare diretta per funzionare, a differenza della fase luminosa che invece richiede fotoni e può avvenire solo di giorno. Tuttavia, la fase oscura non è confinata alle ore notturne, ma procede continuamente anche durante il giorno finché dispone di ATP e NADPH2. Entrambe le fasi lavorano infatti in stretta continuità."
+        }
+      ]
+    },
+    {
+      "titolo": "Biodiversità vegetale, farmaci, agricoltura e minacce ambientali",
+      "testo": "Oltre a garantire la produzione di ossigeno e a sostenere le catene trofiche, le piante rivestono un'importanza cruciale per il mantenimento della biodiversità e per i servizi ambientali che assicurano la stabilità dei cicli ecologici naturali. Esse rappresentano una riserva fondamentale di materiali, sostanze naturali, geni utili, potenziali nuove specie commestibili, biopesticidi e agenti impiegabili nella lotta biologica. Un ambito di straordinario rilievo è quello farmacologico: attualmente il 25% dei farmaci prescrivibili deriva originariamente da estratti vegetali, sebbene oggi l'industria farmaceutica ricorra spesso alla sintesi chimica quando risulta più conveniente dal punto di vista economico rispetto all'estrazione diretta. Tra i medicinali di origine vegetale figurano analgesici come codeina, morfina e cocaina, lo stimolante cardiaco digitale, l'antimalarico chinino, la reserpina impiegata come regolatore della pressione, il potente farmaco antitumorale taxolo estratto dal tasso e utilizzato in chemioterapia, nonché l'artemisinina ricavata da piante del genere Artemisia, potente antimalarico la cui riscoperta è stata premiata con il Nobel. Accanto ai farmaci di origine vegetale si affiancano quelli ricavati da batteri, funghi e animali, come gli antibiotici penicilline e cefalosporine o la cantaridina estratta da un coleottero. Sul piano ecologico, la sopravvivenza di molte specie vegetali dipende strettamente dagli impollinatori, tra cui rientrano non solo insetti, uccelli e pipistrelli, ma anche le zanzare, le quali, pur essendo vettori di malattie, svolgono un ruolo prezioso sia nell'impollinazione sia come fonte alimentare per i pipistrelli; parallelamente, funghi, insetti e altri decompositori degradano i resti di piante e animali morti restituendo al terreno sostanze nutritive, soprattutto residui azotati. Un grave problema attuale riguarda però l'impoverimento della biodiversità legato alle pratiche agricole e alimentari umane. Si stima che esistano circa 30.000 specie vegetali con parti commestibili, eppure l'umanità ricava il 90% del proprio cibo da appena 15 specie vegetali e 8 specie animali, con grano, riso, mais e patata che da soli forniscono più alimento di tutte le altre colture messe insieme, trascurando anche fonti proteiche alternative come gli insetti. La diffusione delle monocolture estensive, in cui interi campi sono coltivati esclusivamente a grano, riso o girasoli, sostituisce ambienti ricchissimi come foreste, praterie e paludi, mettendo a rischio di estinzione numerose specie selvatiche e rendendo sterili i suoli a causa dell'assorbimento ripetuto degli stessi nutrienti. A ciò si aggiunge il fenomeno della salinizzazione e desertificazione: l'acqua dolce impiegata per l'irrigazione non è distillata come l'acqua piovana naturale ma contiene sali che, evaporando, si accumulano progressivamente nel terreno fino a renderlo inadatto alla coltivazione, mentre oggi la stessa pioggia raccoglie inquinanti ambientali diventando acida.",
+      "check_points": [
+        {
+          "domanda": "Quale ruolo svolgono le piante nella farmacologia moderna?",
+          "risposta": "Circa il 25% dei farmaci attualmente prescrivibili ha origine da sostanze estratte dalle piante, anche se in molti casi le aziende li riproducono oggi tramite sintesi chimica. Esempi rilevanti includono analgesici come morfina e codeina, il chinino e l'artemisinina contro la malaria, la digitale per il cuore, la reserpina per la pressione e il taxolo dal tasso per la chemioterapia. Questi principi attivi mostrano il valore diretto della biodiversità vegetale per la medicina."
+        },
+        {
+          "domanda": "Perché le monocolture estensive rappresentano una minaccia per gli ecosistemi e per i terreni?",
+          "risposta": "Le monocolture sostituiscono ecosistemi complessi come foreste, praterie e paludi con coltivazioni uniformi di una sola specie, come grano, riso o girasoli. Questo appiattimento riduce drasticamente la biodiversità, spingendo molte specie selvatiche verso il pericolo di estinzione. Inoltre, la coltivazione ripetuta della stessa pianta assorbe sempre i medesimi nutrienti, impoverendo il terreno fino a renderlo sterile."
+        },
+        {
+          "domanda": "In che modo l'irrigazione artificiale contribuisce alla desertificazione rispetto alla pioggia naturale?",
+          "risposta": "L'acqua dolce usata in agricoltura per irrigare i campi contiene sali disciolti, a differenza dell'acqua piovana generata dall'evaporazione naturale che in origine è acqua distillata. Quando l'acqua di irrigazione evapora dai campi, i sali restano nel suolo e si accumulano anno dopo anno. Superata una certa soglia di salinità, il terreno perde la propria fertilità e va incontro a desertificazione, aggravata oggi anche dagli inquinanti acidi raccolti dalle piogge."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come si distinguono briofite, pteridofite, gimnosperme e angiosperme?",
+      "back": "Questi quattro gruppi rappresentano tappe crescenti di complessità lungo l'albero evolutivo delle piante, tutte accomunate dall'essere organismi pluricellulari e autotrofi. Le briofite, cioè i muschi, sono piante molto semplici prive di una vera vascolarizzazione, in cui il gametofito aploide è preponderante e la riproduzione avviene tramite spore. Le pteridofite, ossia le felci, segnano la comparsa della vascolarizzazione interna e sviluppano foglie molto estese chiamate megafilli per la fotosintesi, ma continuano a riprodursi per spore senza formare semi. Le gimnosperme, come conifere e abeti, introducono il seme come organo riproduttivo, mantenendolo però nudo ed esposto all'ambiente su strutture come le pigne. Infine, le angiosperme sono le piante con fiore dotate di radici, fusto, foglie con stomi e cera protettiva, nelle quali il seme è rivestito e lo sporofito diploide costituisce la generazione nettamente dominante."
+    },
+    {
+      "front": "Cos'è l'alternanza di generazioni tra sporofito e gametofito?",
+      "back": "L'alternanza di generazioni è una caratteristica fondamentale del ciclo vitale di tutte le piante che le differenzia sia dagli animali sia dai funghi. Ogni specie vegetale possiede al proprio interno due distinte fasi cellulari: lo sporofito e il gametofito. Lo sporofito costituisce la generazione diploide e produce le spore, cioè cellule capaci di generare un nuovo organismo senza dover fondersi con un'altra cellula; tramite meiosi lo sporofito forma spore aploidi che danno origine al gametofito. Il gametofito rappresenta invece la generazione aploide (n) e produce i gameti, cellule riproduttive che devono necessariamente unirsi a un altro gamete per originare un nuovo individuo diploide. Mentre nei muschi e nelle felci il gametofito è più grande e visibile dello sporofito, nelle piante complesse come gimnosperme e angiosperme lo sporofito diventa nettamente predominante e il gametofito si riduce."
+    },
+    {
+      "front": "Come avviene la formazione del polline e la fecondazione nelle piante con seme?",
+      "back": "Lo sviluppo del gametofito maschile inizia quando una microspora parentale va incontro a meiosi generando microspore aploidi, ciascuna delle quali si trasforma in un granulo pollinico. È improprio considerare il polline un semplice gamete: esso è una struttura complessa simile a una spermateca che trasporta i gameti maschili al proprio interno, viaggiando grazie al vento, agli insetti o ad altri animali impollinatori. Sul versante femminile, all'interno dell'ovulo una megaspora parentale produce megaspore per meiosi, una sola delle quali si divide per mitosi formando il gametofito femminile. Quando il granulo pollinico tocca il gametofito femminile si verifica l'impollinazione: dal granulo si forma un tubicino attraverso cui il gamete maschile, privo di flagello a differenza degli spermatozoi animali, viene condotto fino alla cellula aploide femminile per formare l'embrione diploide."
+    },
+    {
+      "front": "Quali sono le differenze principali tra cellula vegetale e cellula animale?",
+      "back": "La cellula vegetale si distingue dalla cellula animale per due strutture fondamentali. La prima è la parete cellulare, un involucro rigido situato all'esterno della membrana e composto principalmente da cellulosa, che dona consistenza e supporto meccanico alla cellula vegetale; al contrario, la cellula animale possiede soltanto il citoplasma sostenuto internamente dal citoscheletro ed è priva di parete rigida. La seconda differenza è la presenza dei cloroplasti, organuli assenti nelle cellule animali che permettono alla pianta di svolgere la fotosintesi clorofilliana e di nutrirsi in modo autotrofo. Inoltre, bisogna evitare la diffusa misconcezione scolastica secondo cui l'intera cellula vegetale sarebbe verde: in realtà il citoplasma e gli altri compartimenti non sono verdi, mentre appaiono verdi esclusivamente i cloroplasti a causa della clorofilla che riflette la lunghezza d'onda verde."
+    },
+    {
+      "front": "Cos'è l'eredità citoplasmatica e come si osserva nella bella di notte?",
+      "back": "L'eredità citoplasmatica è una modalità di trasmissione dei caratteri genetici che non dipende dal DNA contenuto nel nucleo cellulare, ma dal DNA autonomo presente esclusivamente in due organuli: i mitocondri e i cloroplasti. Questo fenomeno si osserva chiaramente nella bella di notte, una pianta a sessi separati le cui foglie e fusti possono mostrare chiazze verdi, bianche o variegate. Incrociando rami femminili e maschili con fenotipi differenti, la progenie manifesta sempre e soltanto il fenotipo del ramo materno, escludendo la dominanza mendeliana, la dominanza incompleta e la codominanza. Ciò accade perché durante la fecondazione il gamete maschile contribuisce essenzialmente con il nucleo, mentre l'intero citoplasma contenente cloroplasti e mitocondri viene ereditato dallo zigote unicamente attraverso il gamete femminile, esattamente come negli animali i mitocondri derivano solo dalla cellula uovo."
+    },
+    {
+      "front": "Qual è l'equazione della fotosintesi e quale ruolo svolge la clorofilla?",
+      "back": "La fotosintesi è il processo mediante il quale gli organismi autotrofi sintetizzano zuccheri a partire da sostanze inorganiche semplici, producendo in primo luogo il glucosio, da cui possono poi derivare altri carboidrati. La reazione chimica complessiva impiega sei molecole di anidride carbonica (CO₂) e sei molecole di acqua (H₂O) per formare una molecola di glucosio (C₆H₁₂O₆) e sei molecole di ossigeno molecolare (O₂), rilasciato nell'ambiente. Per trasformare acqua e anidride carbonica in zucchero è indispensabile l'energia solare, che viene catturata da uno speciale pigmento chiamato clorofilla, localizzato nei cloroplasti. La clorofilla è capace di assorbire quasi tutto lo spettro luminoso visibile, tranne la lunghezza d'onda corrispondente al verde: proprio perché il verde viene riflesso anziché assorbito, l'occhio umano percepisce i cloroplasti e le parti fotosintetiche delle piante di colore verde."
+    },
+    {
+      "front": "Come funziona la fase luminosa della fotosintesi e dove avviene?",
+      "back": "La fase luminosa rappresenta la prima parte del processo fotosintetico e si svolge sulle membrane interne del cloroplasto chiamate tilacoidi, formate dall'invaginazione della membrana interna in pile immerse nello stroma. Su queste membrane la clorofilla, insieme ad altri pigmenti e a molecole per il trasporto di elettroni, è organizzata nei due raggruppamenti chiamati fotosistema I e fotosistema II. Quando l'energia solare viene assorbita dalla clorofilla, essa viene utilizzata per scindere le molecole d'acqua in idrogeno e ossigeno: l'ossigeno viene liberato nell'ambiente come sottoprodotto, mentre l'idrogeno viene legato dall'enzima NADP che si trasforma in NADPH₂. Parallelamente, l'energia luminosa permette di aggiungere un gruppo fosfato (acido fosforico) all'ADP per sintetizzare ATP, accumulando l'energia chimica necessaria alla cellula e alla fase successiva."
+    },
+    {
+      "front": "Come funziona la fase oscura (ciclo di Calvin) e quando avviene?",
+      "back": "La fase oscura, nota come ciclo di Calvin dal botanico che la descrisse nel 1911, costituisce la seconda parte della fotosintesi e si svolge nello stroma, la regione centrale del cloroplasto in cui sono immersi i tilacoidi. Gli enzimi presenti nello stroma utilizzano l'energia chimica dell'ATP e il potere riducente del NADPH₂ generati durante la fase luminosa per ridurre l'anidride carbonica prelevata dall'esterno. La CO₂ si combina con uno zucchero chiamato ribosio difosfato (RDP) dando origine a composti intermedi fino alla sintesi finale del glucosio, utilizzato dalla pianta per crescere e nutrirsi, con liberazione di acqua come sottoprodotto. Contrariamente a una diffusa misconcezione scolastica, la fase oscura non avviene solo di notte: il suo nome indica soltanto che non necessita di luce, per cui procede continuamente sia di giorno sia di notte."
+    },
+    {
+      "front": "Perché il fitoplancton marino è così cruciale per l'ossigeno terrestre?",
+      "back": "La fotosintesi non è prerogativa esclusiva delle piante terrestri, ma viene svolta attivamente anche da numerosi protisti unicellulari autotrofi, come il flagellato Chlamydomonas. Nel bilancio globale del pianeta, questi microrganismi fotosintetici marini riuniti nel fitoplancton producono oltre il 70% dell'ossigeno che respiriamo, superando ampiamente il contributo delle foreste terrestri. Sebbene la difesa delle piante e delle foreste sia essenziale per la biodiversità e per gli equilibri ecologici, i botanici evidenziano una differenza netta in caso di perdita estrema: se scomparissero tutte le foreste della Terra, gli esseri umani e gli altri animali riuscirebbero comunque a sopravvivere, pur a fatica, grazie all'ossigeno generato dal fitoplancton marino; al contrario, se venisse eliminato il fitoplancton lasciando intatte tutte le foreste, compresa quella amazzonica, gli animali esaurirebbero l'ossigeno e morirebbero in una settimana."
+    },
+    {
+      "front": "Quali minacce gravano sulla biodiversità vegetale e sui suoli agricoli?",
+      "back": "Nonostante esistano circa 30.000 specie vegetali con parti commestibili, l'alimentazione umana si concentra su appena 15 specie vegetali e 8 animali, con grano, riso, mais e patata che da soli forniscono più cibo di tutte le altre colture insieme. Questa concentrazione favorisce l'espansione delle monocolture estensive, che sostituiscono ecosistemi ricchissimi come foreste, praterie e paludi con distese uniformi di una sola pianta. Le monocolture appiattiscono la biodiversità, mettono a rischio di estinzione molte specie selvatiche e rendono sterili i campi esaurendo sempre gli stessi nutrienti del suolo. A ciò si somma la salinizzazione dovuta all'irrigazione artificiale: a differenza della pioggia naturale, che in origine è acqua distillata, l'acqua dolce di irrigazione contiene sali che, evaporando, si accumulano nel terreno provocando la desertificazione, mentre oggi le piogge stesse raccolgono inquinanti diventando acide."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente osserva un organismo vegetale dotato di vasi conduttori per il trasporto dei nutrienti e di ampie foglie chiamate megafilli, ma nota che si riproduce ancora tramite spore anziché tramite semi. A quale gruppo appartiene questo organismo?",
+      "opzioni": [
+        {
+          "testo": "Alle briofite, perché nei muschi la presenza di foglie verdi permette la fotosintesi pur mantenendo una riproduzione basata sulle spore.",
+          "corretta": false
+        },
+        {
+          "testo": "Alle pteridofite, cioè le felci, che rappresentano le prime piante vascolari comparse prima dell'evoluzione del seme.",
+          "corretta": true
+        },
+        {
+          "testo": "Alle gimnosperme, perché in questo gruppo le strutture riproduttive restano esposte all'ambiente esterno senza un rivestimento protettivo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le felci (pteridofite) segnano il passaggio evolutivo in cui compaiono la vascolarizzazione e ampie foglie fotosintetiche dette megafilli, ma la riproduzione avviene ancora per spore perché il seme si afferma solo in seguito. Il distrattore sulle gimnosperme è insidioso perché il seme nudo esposto all'ambiente potrebbe essere confuso con l'assenza di seme, ma le gimnosperme possiedono già veri e propri semi, come si vede nelle pigne. Anche le briofite (muschi) si riproducono per spore, ma sono prive di una vera vascolarizzazione."
+    },
+    {
+      "domanda": "Confrontando il ciclo vitale dei muschi con quello delle angiosperme, qual è la differenza strutturale più rilevante tra le due generazioni che si alternano?",
+      "opzioni": [
+        {
+          "testo": "Nei muschi è più sviluppato il gametofito aploide rispetto allo sporofito, mentre nelle angiosperme diventa nettamente dominante lo sporofito diploide.",
+          "corretta": true
+        },
+        {
+          "testo": "Nei muschi l'alternanza coinvolge sia la fase aploide sia quella diploide, mentre nelle angiosperme rimane attiva soltanto la generazione dello sporofito.",
+          "corretta": false
+        },
+        {
+          "testo": "Nei muschi lo sporofito produce gameti destinati a unirsi tra loro, mentre nelle angiosperme lo sporofito produce spore capaci di germinare da sole.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Tutte le piante, dalle più semplici alle più complesse, mantengono nel loro ciclo vitale sia lo sporofito diploide sia il gametofito aploide, ma con proporzioni opposte lungo l'evoluzione: nei muschi e nelle felci prevale il gametofito, mentre in gimnosperme e angiosperme lo sporofito è molto più grande e il gametofito si riduce. Il secondo distrattore è fuorviante perché suggerisce che le piante complesse perdano il gametofito, quando in realtà esso continua a esistere sebbene in forma ridotta. La terza opzione inverte invece le funzioni biologiche di spore e gameti."
+    },
+    {
+      "domanda": "In un laboratorio di botanica, uno studente definisce il granulo pollinico come 'lo spermatozoo delle piante'. Perché questa affermazione è imprecisa rispetto al meccanismo di fecondazione vegetale?",
+      "opzioni": [
+        {
+          "testo": "Perché il granulo pollinico è una cellula diploide prodotta dallo sporofito che genera un nuovo individuo senza fondersi con l'ovulo.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché il granulo pollinico è dotato di un proprio flagello che gli consente di nuotare autonomamente fino al gametofito femminile.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché il granulo pollinico è una struttura complessa derivata dalla microspora che trasporta i gameti maschili privi di flagello fino al tubicino pollinico.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il granulo pollinico deriva da una microspora aploide e funge da involucro protettivo e di trasporto per i veri gameti maschili racchiusi al suo interno. A differenza degli spermatozoi animali e delle spore dei funghi, i gameti maschili delle piante complesse non sono flagellati e non possono muoversi da soli, quindi dipendono dal trasporto di vento o impollinatori e da un tubicino che li mette in contatto con la cellula femminile. Il distrattore sul flagello è insidioso perché applica alle piante una caratteristica tipica dei gameti maschili animali."
+    },
+    {
+      "domanda": "Sfogliando un libro scolastico, un'insegnante nota che la cellula vegetale è disegnata interamente di colore verde, contrapposta a una cellula animale grigia. Quale correzione scientifica dovrebbe apportare spiegando questo schema?",
+      "opzioni": [
+        {
+          "testo": "La cellula vegetale appare verde soprattutto per via della parete cellulare rigida di cellulosa, che riflette la luce solare esterna.",
+          "corretta": false
+        },
+        {
+          "testo": "La cellula vegetale contiene effettivamente pigmenti verdi diffusi nel citoplasma, ma questi si attivano soltanto durante la fase luminosa.",
+          "corretta": false
+        },
+        {
+          "testo": "La cellula vegetale non è interamente verde: solo i cloroplasti presentano questo colore perché la clorofilla riflette la lunghezza d'onda del verde.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Disegnare l'intera cellula vegetale di colore verde è una misconcezione presente nella maggior parte dei testi scolastici, poiché gli unici organuli verdi al suo interno sono i cloroplasti, dove la clorofilla assorbe quasi tutto lo spettro luminoso tranne il verde che viene riflesso. Il distrattore sulla parete cellulare è plausibile per chi ricorda che la parete è esclusiva delle piante, ma confonde la funzione di sostegno meccanico della cellulosa con la pigmentazione fotosintetica. Anche l'idea di una colorazione diffusa nel citoplasma è errata perché il pigmento è confinato nei cloroplasti."
+    },
+    {
+      "domanda": "Incrociando un ramo femminile a foglie completamente verdi di una pianta di bella di notte con il polline di un ramo maschile a foglie variegate, quale risultato ci si aspetta nella progenie?",
+      "opzioni": [
+        {
+          "testo": "La progenie presenterà foglie verdi come il genitore femminile, perché cloroplasti e mitocondri vengono trasmessi solo attraverso il citoplasma del gamete materno.",
+          "corretta": true
+        },
+        {
+          "testo": "La progenie mostrerà foglie variegate per un effetto di dominanza incompleta tra gli alleli nucleari verdi e bianchi dei due genitori.",
+          "corretta": false
+        },
+        {
+          "testo": "La progenie manifesterà in parte foglie verdi e in parte foglie bianche secondo i rapporti mendeliani classici della dominanza semplice.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nella bella di notte il colore delle foglie dipende dal DNA proprio dei cloroplasti e dei mitocondri, dando luogo a un'eredità di tipo citoplasmatico anziché nucleare. Poiché durante la fecondazione lo zigote eredita l'intero citoplasma e gli organuli esclusivamente dal gamete femminile mentre il contributo maschile riguarda il nucleo, il fenotipo della progenie riflette esattamente quello materno. Il distrattore sulla dominanza incompleta è particolarmente insidioso perché il fenotipo variegato ricorda visivamente un carattere intermedio come nella bocca di leone, ma qui le leggi mendeliane nucleari non si applicano."
+    },
+    {
+      "domanda": "Uno studente legge che la fotosintesi si divide in fase luminosa e fase oscura, e ne deduce che la pianta svolge la prima di giorno e la seconda esclusivamente di notte. Perché questa conclusione è sbagliata?",
+      "opzioni": [
+        {
+          "testo": "Perché durante le ore notturne la pianta interrompe completamente l'attività enzimatica nello stroma per conservare l'ATP accumulato.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché la fase oscura è così chiamata in quanto non richiede luce per avvenire, quindi procede sia di giorno sia di notte in continuità con la fase luminosa.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché entrambe le fasi necessitano direttamente della luce solare assorbita dalla clorofilla per poter ridurre l'anidride carbonica in glucosio.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'aggettivo 'oscura' indica soltanto che le reazioni del ciclo di Calvin non dipendono dalla luce diretta, ma non significa affatto che avvengano solo al buio: al contrario, la fase oscura opera anche di giorno sfruttando continuamente l'ATP e il NADPH₂ prodotti dalla fase luminosa. Il primo distrattore è insidioso perché rovescia il fraintendimento comune, ma nella realtà la fase oscura non si blocca né di giorno né di notte finché dispone di energia chimica. La terza opzione confonde invece il fabbisogno energetico indiretto della fase oscura con la cattura diretta dei fotoni propria della fase luminosa."
+    },
+    {
+      "domanda": "Mettendo a confronto la fase luminosa e la fase oscura della fotosintesi all'interno del cloroplasto, qual è la distinzione corretta tra le due fasi per sede e trasformazioni chimiche?",
+      "opzioni": [
+        {
+          "testo": "La fase luminosa avviene sulle membrane dei tilacoidi scindendo l'acqua per produrre ATP, NADPH₂ e ossigeno, mentre la fase oscura avviene nello stroma riducendo la CO₂ a glucosio.",
+          "corretta": true
+        },
+        {
+          "testo": "La fase luminosa si svolge nello stroma fissando l'anidride carbonica sul ribosio difosfato, mentre la fase oscura avviene nei tilacoidi liberando ossigeno dall'acqua.",
+          "corretta": false
+        },
+        {
+          "testo": "La fase luminosa utilizza il glucosio cellulare per ricaricare l'ADP in ATP, mentre la fase oscura trasforma l'ossigeno atmosferico in anidride carbonica.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel cloroplasto le due fasi sono fisicamente separate ma biochimicamente collegate: i fotosistemi I e II sulle membrane dei tilacoidi sfruttano la luce per rompere l'acqua, liberare O₂ e produrre ATP e NADPH₂, che vengono poi usati dagli enzimi dello stroma nel ciclo di Calvin per trasformare la CO₂ in glucosio. Il secondo distrattore è molto insidioso perché contiene termini autentici della lezione (stroma, tilacoidi, ribosio difosfato), ma scambia esattamente le sedi e i ruoli delle due fasi. La terza opzione confonde invece la fotosintesi con la respirazione cellulare."
+    },
+    {
+      "domanda": "In uno scenario ipotetico, un fenomeno ambientale elimina completamente gli organismi fotosintetici marini del fitoplancton, lasciando però intatte le foreste terrestri, compresa quella amazzonica. Quale conseguenza si verificherebbe per gli animali?",
+      "opzioni": [
+        {
+          "testo": "Gli animali sopravvivrebbero senza particolari difficoltà, perché le piante vascolari terrestri compenserebbero la perdita producendo la quota principale di ossigeno.",
+          "corretta": false
+        },
+        {
+          "testo": "La concentrazione di ossigeno calerebbe solo nelle aree oceaniche, lasciando pressoché invariata la respirazione degli organismi che vivono sulla terraferma.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli animali sopravvivrebbero soltanto per circa una settimana prima che l'ossigeno si esaurisca, poiché oltre il 70% dell'ossigeno deriva dai protisti marini.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Sebbene le foreste svolgano un ruolo ecologico fondamentale, la maggior parte dell'ossigeno che respiriamo (oltre il 70%) è un sottoprodotto della fotosintesi dei protisti unicellulari marini che formano il fitoplancton. I botanici stimano che senza foreste gli animali potrebbero sopravvivere faticosamente grazie al fitoplancton, mentre senza fitoplancton l'ossigeno finirebbe nel giro di una settimana. Il primo distrattore riflette proprio l'idea diffusa ma inesatta che le foreste terrestri siano la fonte quantitativamente predominante dell'ossigeno planetario."
+    },
+    {
+      "domanda": "Perché, dal punto di vista chimico del suolo, l'irrigazione artificiale continua dei campi può provocare la desertificazione a differenza della pioggia naturale in un ambiente non inquinato?",
+      "opzioni": [
+        {
+          "testo": "Perché l'acqua usata per irrigare dilava velocemente i residui azotati lasciati dai decompositori, impedendo alle radici di assorbirli.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'acqua dolce di irrigazione contiene sali che si accumulano nel terreno quando evapora, mentre la pioggia naturale nasce dall'evaporazione come acqua distillata.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché l'acqua di irrigazione apporta un eccesso di anidride carbonica disciolta che blocca l'apertura degli stomi fogliari delle colture.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'acqua dolce prelevata per l'irrigazione agricola non è pura ma contiene sali minerali disciolti: evaporando stagione dopo stagione, essa lascia i sali nel suolo fino a superare la soglia di tolleranza e rendere sterile l'ambiente. Al contrario, la pioggia naturale si forma per evaporazione ed è originariamente acqua distillata priva di tali sali, pur raccogliendo oggi inquinanti che la rendono acida. Il primo distrattore è plausibile perché richiama il ruolo ecologico dei decompositori sui composti azotati, ma non spiega il meccanismo specifico della salinizzazione."
+    },
+    {
+      "domanda": "Un'intera regione agricola sostituisce praterie e boschi con estese monocolture di grano coltivate anno dopo anno sullo stesso terreno. Quale effetto ecologico e agronomico è atteso nel medio-lungo periodo?",
+      "opzioni": [
+        {
+          "testo": "L'appiattimento della biodiversità con rischio di estinzione per le specie selvatiche e il progressivo impoverimento del suolo, privato sempre degli stessi nutrienti.",
+          "corretta": true
+        },
+        {
+          "testo": "L'aumento della varietà di piante commestibili disponibili per l'alimentazione umana e una maggiore stabilità dei cicli ecologici locali.",
+          "corretta": false
+        },
+        {
+          "testo": "La crescita spontanea del numero di insetti impollinatori e decompositori grazie all'abbondanza uniforme di una singola specie vegetale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Coltivare un'unica specie su vaste superfici sostituisce ecosistemi complessi con un ambiente uniforme che riduce la biodiversità, minaccia la sopravvivenza delle specie selvatiche e rende sterili i campi sottraendo continuamente gli stessi nutrienti minerali. Un terreno in salute richiede invece la presenza di organismi vegetali e animali diversificati. Il terzo distrattore è ingannevole perché potrebbe far pensare che una grande quantità di piante favorisca comunque gli impollinatori, mentre in realtà l'uniformità della monocoltura appiattisce l'ecosistema riducendo le nicchie ecologiche."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
