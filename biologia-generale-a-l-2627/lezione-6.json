@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "I funghi",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Caratteristiche generali, organizzazione cellulare, cicli vitali, simbiosi e parassitismo nel regno dei funghi",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere i funghi da piante e animali per organizzazione, nutrizione, parete cellulare e ploidia.",
+      "Descrivere la struttura del tallo, delle ife, del micelio e dei corpi fruttiferi.",
+      "Comprendere i meccanismi di riproduzione asessuata, sessuata e lo stadio dicariotico.",
+      "Analizzare il ruolo ecologico dei funghi come decompositori, predatori e simbionti mutualistici.",
+      "Riconoscere i principali funghi parassiti delle piante e le più comuni micosi umane."
+    ],
+    "concetto_fondamentale": "I funghi costituiscono un regno autonomo ed eterogeneo di organismi eterotrofi, più vicini agli animali che alle piante, caratterizzati da una parete di chitina, da un corpo indifferenziato detto tallo e da un ciclo vitale prevalentemente aploide.",
+    "nota_extra": "Per fissare i concetti chiave, confronta sempre i funghi con piante e animali su quattro assi: tipo di nutrizione, composizione della parete cellulare, mobilità e fase dominante del ciclo vitale.",
+    "domande_autovalutazione": [
+      "Perché i funghi non possono essere classificati né tra le piante né tra gli animali, e quali caratteristiche li avvicinano maggiormente a questi ultimi?",
+      "Qual è la differenza strutturale e funzionale tra il micelio sotterraneo e il corpo fruttifero visibile in superficie?",
+      "In che modo le ife settate si differenziano da quelle non settate e come avviene l'accrescimento del tallo?",
+      "Come funziona il ciclo riproduttivo di Neurospora crassa e qual è il significato biologico dei mating type e dello stadio dicariotico?",
+      "Quali differenze intercorrono tra saprofitismo, predazione, parassitismo e simbiosi mutualistica nei funghi, con particolare riferimento a licheni e micorrize?",
+      "Quali effetti provoca Claviceps purpurea sull'uomo e quali sono le caratteristiche delle principali micosi cutanee e mucose?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "identita-e-caratteristiche-generali",
+      "titolo_breve": "1. Identità e caratteristiche generali",
+      "sottotitolo": "Un regno eterogeneo di eterotrofi con parete di chitina, più vicini agli animali che alle piante",
+      "titolo_esteso": "1. Identità e caratteristiche generali",
+      "testo_modale": "<p>I funghi rappresentano l'unico regno dei viventi a comprendere sia organismi <strong>unicellulari</strong> (come i lieviti, ad esempio <em>Saccharomyces cerevisiae</em>, e alcune muffe) sia organismi <strong>pluricellulari</strong> capaci di estendersi per diversi ettari di terreno. Sebbene vengano spesso confusi con i vegetali, le evidenze genetiche e biologiche li collocano più vicino agli <strong>animali</strong>.</p><ul><li><strong>Nutrizione eterotrofa:</strong> privi di fotosintesi e di clorofilla, sono chemioeterotrofi che assorbono nutrienti dall'ambiente circostante o agiscono da saprofiti, parassiti o predatori.</li><li><strong>Parete cellulare:</strong> è costituita da <strong>chitina</strong>, una proteina rigida analoga a quella dell'esoscheletro degli insetti, anziché da cellulosa.</li><li><strong>Organizzazione e ploidia:</strong> mancano di tessuti differenziati in modo permanente, sono per lo più immobili e aerobi, e presentano un ciclo vitale a dominanza <strong>aploide</strong>.</li><li><strong>Applicazioni biotecnologiche:</strong> sono impiegati nella produzione di cibi e bevande (fermentazione alcolica), enzimi, proteine ricombinanti, acidi organici e farmaci antibiotici come la <strong>penicillina</strong>.</li></ul>"
+    },
+    {
+      "id": "struttura-tallo-ife-micelio",
+      "titolo_breve": "2. Struttura: tallo, ife e micelio",
+      "sottotitolo": "L'organizzazione filamentosa sotterranea e il ruolo del corpo fruttifero",
+      "titolo_esteso": "2. Struttura: tallo, ife e micelio",
+      "testo_modale": "<p>A differenza delle piante, dotate di radici, fusto e foglie, il corpo del fungo pluricellulare è indifferenziato e prende il nome di <strong>tallo</strong>. Esso è formato da un intreccio di filamenti cellulari chiamati <strong>ife</strong>, il cui insieme costituisce il <strong>micelio</strong>.</p><ul><li><strong>Ife settate e non settate:</strong> le ife possono essere suddivise da setti (interi, perforati o a barile) in cellule provviste di un proprio nucleo, oppure presentarsi prive di setti come un'unica struttura polinucleata.</li><li><strong>Crescita e spore:</strong> le ife nascono dalla germinazione delle <strong>spore</strong> (cellule tondeggianti di 3-10 micron poste all'apice del tallo) e si accrescono in modo progressivo e ramificato.</li><li><strong>Vero fungo e corpo fruttifero:</strong> ciò che emerge dal suolo non è l'intero organismo, ma solo il <strong>corpo fruttifero</strong> deputato alla riproduzione; il micelio vero e proprio rimane nel sottosuolo, rigenerando ogni anno nuovi corpi fruttiferi nello stesso punto.</li></ul>"
+    },
+    {
+      "id": "riproduzione-e-cicli-vitali",
+      "titolo_breve": "3. Riproduzione e cicli vitali",
+      "sottotitolo": "Riproduzione asessuata, sessuata tramite mating type e stadio dicariotico",
+      "titolo_esteso": "3. Riproduzione e cicli vitali",
+      "testo_modale": "<p>I funghi presentano cicli vitali complessi in cui la fase prevalente è quella <strong>aploide</strong>, esattamente all'opposto di quanto avviene negli animali, dove l'adulto è diploide e solo i gameti sono aploidi.</p><ul><li><strong>Riproduzione asessuata:</strong> può avvenire per scissione, gemmazione, frammentazione o sporulazione tramite <strong>mitosi</strong>, generando spore aploidi da un organismo aploide.</li><li><strong>Processi sessuali e mating type:</strong> non esistono sessi maschile e femminile, ma <strong>mating type (+ e -)</strong> che producono gameti identici. Quando due ife di mating type opposto si fondono, formano lo <strong>zigote</strong> (l'unica struttura diploide), che tramite zigospora e <strong>meiosi</strong> rigenera spore aploidi di entrambi i mating type per garantire la ricombinazione genetica.</li><li><strong>Corpi fruttiferi dicariotici:</strong> in molti funghi i corpi fruttiferi emergono dal suolo per facilitare la dispersione aerea delle spore tramite vento o animali e presentano una condizione <strong>dicariotica (n + n)</strong>, in cui i due nuclei coesistono senza fondersi immediatamente.</li></ul>"
+    },
+    {
+      "id": "ecologia-simbiosi-e-patologie",
+      "titolo_breve": "4. Ecologia, simbiosi e patologie",
+      "sottotitolo": "Decompositori essenziali, predatori, simbionti mutualistici e agenti di micosi",
+      "titolo_esteso": "4. Ecologia, simbiosi e patologie",
+      "testo_modale": "<p>Nel sottobosco umido, insieme a batteri e protisti, i funghi svolgono un ruolo insostituibile come <strong>decompositori</strong> (spazzini naturali), degradando la materia organica morta come le foglie cadute e restituendo sostanze azotate fertilizzanti al terreno.</p><ul><li><strong>Predazione:</strong> alcuni funghi digeriscono cellulosa e lignina o catturano vermi nematodi, come il fungo ostrica o <em>Arthrobotrys</em>, che usa cappi di ife ed enzimi digestivi.</li><li><strong>Simbiosi mutualistiche:</strong> i <strong>licheni</strong> uniscono un fungo a un'alga o a un cianobatterio permettendo la vita su rocce spoglie; le <strong>micorrize</strong> associano il fungo alle radici delle piante; gli <strong>endofiti</strong> vivono su foglie o fusti aumentando la resistenza a stress e patogeni.</li><li><strong>Parassitismo e micosi:</strong> parassiti vegetali come <em>Claviceps purpurea</em> producono l'ergot sulla segale (con alcaloidi affini all'LSD), mentre circa 150 specie causano nell'uomo <strong>micosi</strong> come mughetto o candida, tigna e piede dell'atleta.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Collocazione biologica, caratteristiche generali e utilità dei funghi",
+      "testo": "I funghi costituiscono un regno biologico autonomo ed estremamente eterogeneo, poiché rappresentano l'unico grande gruppo di organismi viventi a comprendere sia forme unicellulari sia forme pluricellulari. Mentre batteri e protisti sono unicellulari e piante e animali sono esclusivamente pluricellulari, tra i funghi convivono organismi microscopici e sferici, come il lievito di birra Saccharomyces cerevisiae o la muffa del pane Neurospora crassa, e organismi pluricellulari che figurano tra i più grandi della Terra, capaci di estendersi con un singolo individuo su diversi ettari di terreno. Sebbene nell'immaginario comune i funghi vengano spesso accostati alle piante, essi non sono né piante né animali; tuttavia, sia le caratteristiche biologiche sia le più recenti scoperte genetiche dimostrano una maggiore vicinanza evolutiva agli animali rispetto ai vegetali. A differenza delle piante terrestri, che sono autotrofe fotosintetiche e verdi, i funghi non svolgono la fotosintesi e sono chemioeterotrofi: devono procurarsi il cibo dall'esterno assorbendo nutrienti già precostituiti presenti nell'ambiente, spesso vivendo letteralmente immersi nel proprio substrato alimentare, oppure conducendo vita libera da saprofiti, da parassiti o persino da predatori. Per quanto riguarda la mobilità, i funghi sono per lo più immobili, fatta eccezione per alcune forme riproduttive dotate di flagelli, e quasi tutti sono aerobi, necessitando di ossigeno per vivere. Un tratto distintivo fondamentale risiede nella parete cellulare: mentre quella delle piante è fatta di cellulosa, la parete dei funghi è composta quasi sempre da chitina, una proteina molto rigida che conferisce protezione e che corrisponde alla stessa sostanza che forma l'esoscheletro degli insetti. Inoltre, il corpo dei funghi è privo di tessuti differenziati in maniera permanente, risultando uniforme a differenza di quello delle piante, strutturato in radici, fusto e foglie. Sul piano genetico, la parte preponderante del ciclo vitale di un fungo adulto è aploide, in netto contrasto con gli animali, che sono diploidi con gameti aploidi, e con le piante, che alternano fasi aploidi e diploidi. La maggior parte dei funghi vive nel suolo e riveste un enorme interesse biotecnologico per l'uomo: i lieviti sono usati fin dall'antichità nella fermentazione alcolica per produrre cibi e bevande come la birra, mentre le industrie farmaceutiche sfruttano i funghi per ricavare enzimi, proteine ricombinanti, acidi organici e farmaci antibiotici, a partire dal primo storico antibiotico, la penicillina, estratto dal fungo Penicillium.",
+      "check_points": [
+        {
+          "domanda": "Perché i funghi sono considerati più vicini agli animali che alle piante?",
+          "risposta": "Le recenti scoperte genetiche indicano che i funghi condividono una maggiore affinità evolutiva con gli animali rispetto ai vegetali. Inoltre, non sono fotosintetici, risultano eterotrofi dovendo assumere nutrimento dall'esterno e possiedono una parete cellulare di chitina, la stessa proteina rigida che costituisce l'esoscheletro degli insetti. Alcune specie adottano persino strategie predatorie attive."
+        },
+        {
+          "domanda": "Quali differenze esistono tra i regni riguardo a unicellularità, nutrizione e ploidia?",
+          "risposta": "I funghi sono l'unico regno che include sia organismi unicellulari sia pluricellulari, mentre piante e animali sono solo pluricellulari e batteri e protisti sono unicellulari. Sul piano nutrizionale i funghi sono chemioeterotrofi che assorbono nutrienti dall'ambiente, le piante sono autotrofe fotosintetiche e gli animali sono eterotrofi per ingestione. Quanto al corredo cromosomico, i funghi sono prevalentemente aploidi, le piante si dividono circa a metà tra fase aploide e diploide, e gli animali adulti sono diploidi."
+        },
+        {
+          "domanda": "Quali sono le principali applicazioni biotecnologiche dei funghi?",
+          "risposta": "I funghi sono largamente impiegati nella produzione di alimenti e bevande, come dimostra l'uso millenario del lievito di birra Saccharomyces cerevisiae per la fermentazione alcolica. In ambito medico e industriale vengono utilizzati dalle aziende farmaceutiche per produrre enzimi, acidi organici e proteine ricombinanti. Da essi sono stati inoltre estratti i primi antibiotici, tra cui la penicillina isolata dal genere Penicillium."
+        }
+      ]
+    },
+    {
+      "titolo": "Morfologia del fungo: tallo, ife, micelio, spore e corpo fruttifero",
+      "testo": "L'organizzazione strutturale dei funghi pluricellulari riflette la totale assenza di tessuti differenziati in modo permanente, poiché ogni cellula è sostanzialmente uguale alle altre. L'intero corpo del fungo prende il nome di tallo ed è costituito da una massa intrecciata di cellule filamentose e allungate chiamate ife, che si distinguono nettamente dalla forma tondeggiante tipica dei lieviti unicellulari. L'insieme complessivo delle ife forma il micelio, la vera struttura vegetativa del fungo che si sviluppa e si accresce nel terreno o in terreni di coltura ricchi di nutrienti come l'agar trasparente utilizzato in laboratorio. Quando si osserva un fungo in un bosco, ciò che sporge dal suolo non corrisponde all'intero organismo, ma rappresenta esclusivamente il suo corpo fruttifero, ovvero una struttura temporanea dedicata alla riproduzione. Il vero fungo risiede nel sottosuolo sotto forma di esteso micelio; proprio per questa ragione, se un corpo fruttifero viene raccolto o strappato, l'anno successivo ne ricrescerà un altro esattamente nello stesso punto a partire dalla rete sotterranea rimasta intatta. L'origine delle ife è legata alla germinazione delle spore, cellule riproduttive generalmente tondeggianti e molto piccole, con un diametro compreso tra 3 e 10 micron, situate di norma all'apice del tallo. Quando una spora germina, genera le prime ife, le quali si allungano progressivamente poiché ogni cellula ne produce un'altra in una direzione di crescita ben definita, dando vita a un accrescimento di tipo ramificato. Grazie a questa modalità di sviluppo continua, un singolo individuo fungino può espandersi con le proprie ramificazioni per chilometri o ettari di terreno, formando un unico organismo maestoso. Dal punto di vista microscopico e tassonomico, le ife vengono classificate in base alla loro forma e alla presenza o meno di divisioni interne chiamate setti. Le ife settate sono suddivise in singole cellule da setti trasversali, ciascuna provvista di un proprio nucleo; tali setti possono essere interi, perforati oppure a barile, caratteristiche utili per classificare le diverse specie fungine. Al contrario, le ife non settate sono prive di pareti divisorie trasversali e si presentano come un'unica struttura continua e polinucleata, all'interno della quale i numerosi nuclei risultano sparsi lungo l'intero filamento citoplasmatico.",
+      "check_points": [
+        {
+          "domanda": "Che differenza c'è tra tallo, ifa, micelio e corpo fruttifero?",
+          "risposta": "Il tallo è il corpo indifferenziato complessivo del fungo. Esso è formato dalle ife, cioè filamenti cellulari allungati, il cui insieme costituisce il micelio che cresce nel terreno. Il corpo fruttifero è invece soltanto la porzione riproduttiva che emerge periodicamente dal suolo e che viene comunemente vista a occhio nudo."
+        },
+        {
+          "domanda": "Come si originano e come si accrescono le ife fungine?",
+          "risposta": "Le ife si originano dalla germinazione delle spore, piccole cellule tondeggianti dal diametro compreso tra 3 e 10 micron poste all'apice del tallo. Successivamente ogni cellula ne genera un'altra in modo progressivo lungo una direzione precisa, producendo un accrescimento ramificato che permette a un singolo organismo di estendersi per ettari."
+        },
+        {
+          "domanda": "Come vengono classificate le ife in base all'organizzazione cellulare?",
+          "risposta": "Le ife si dividono in settate e non settate. Nelle ife settate le cellule sono separate da setti, che possono essere interi, perforati o a barile, e ciascuna cellula contiene il proprio nucleo. Nelle ife non settate mancano le divisioni interne, formando un'unica struttura polinucleata con i nuclei dispersi."
+        }
+      ]
+    },
+    {
+      "titolo": "Riproduzione asessuata, processi sessuali e ciclo vitale dicariotico",
+      "testo": "I cicli vitali dei funghi sono spesso articolati e complessi, ma mantengono come tratto costante la netta prevalenza della fase aploide rispetto a quella diploide. Un fungo può riprodursi sia per via asessuata sia attraverso processi sessuali, e spesso entrambe le modalità si alternano all'interno del ciclo vitale di uno stesso organismo. La riproduzione asessuata avviene senza ricombinazione genetica mediante meccanismi quali la scissione, la gemmazione, la frammentazione oppure la sporulazione per mitosi: in quest'ultimo caso, un organismo adulto aploide produce un piccolo corpo fruttifero dal quale vengono liberate spore anch'esse aploidi, identiche al genitore. Quando invece intervengono processi sessuali, la formazione delle spore avviene tramite meiosi a partire da una struttura diploide. Un esempio emblematico è offerto dalla muffa del pane Neurospora crassa. Nei funghi non esistono individui di sesso maschile e femminile distinti, bensì differenti mating type, convenzionalmente indicati con i segni più e meno, poiché entrambi generano gameti morfologicamente identici. Quando le ife aploidi di due organismi con mating type opposto si incontrano, avviene la fecondazione e si forma lo zigote, che rappresenta l'unica struttura diploide dell'intero ciclo biologico fungino. Lo zigote può dar luogo a una zigospora e andare incontro a meiosi, generando spore aploidi appartenenti a entrambi i mating type, pronte a sviluppare nuovi funghi aploidi. Questo schema è speculare e opposto a quello degli animali vertebrati e dell'uomo, dove l'organismo adulto è diploide e le uniche cellule aploidi sono i gameti prodotti per meiosi; nei funghi, invece, la fusione cellulare e la fase diploide servono esclusivamente a realizzare la ricombinazione genetica del corredo molecolare. Nei funghi più comuni, le ife si aggregano periodicamente per formare i corpi fruttiferi, che emergono dal terreno proprio perché i funghi sono immobili e la dispersione delle spore nell'aria, affidata al vento o agli animali, risulta molto più efficace rispetto alla diffusione nel suolo. In molti casi, tuttavia, quando le ife aploidi di mating type più e meno si incontrano nel terreno per formare il corpo fruttifero, i loro nuclei non si fondono subito tra loro, ma coesistono all'interno delle stesse cellule. Questa particolare condizione viene definita dicariotica e non è classificabile né come aploide né come diploide, bensì come n più n, a indicare la presenza di due nuclei distinti e non fusi che solo successivamente daranno origine a spore dei due mating type.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le differenze tra la sporulazione asessuata e quella sessuata nei funghi?",
+          "risposta": "Nella riproduzione asessuata un fungo aploide genera spore aploidi attraverso la mitosi, affiancando altre modalità come scissione, gemmazione e frammentazione. Nei processi sessuali, invece, la sporulazione avviene tramite meiosi a partire dallo zigote diploide formato dall'incontro di due ife di mating type opposto. Questo processo ha lo scopo principale di promuovere la ricombinazione genetica."
+        },
+        {
+          "domanda": "Cosa sono i mating type e perché non si parla di sesso maschile e femminile?",
+          "risposta": "I mating type, indicati generalmente come più e meno, identificano ceppi sessualmente compatibili all'interno dei funghi. Non si utilizzano i termini maschile e femminile perché entrambi gli individui producono gameti identici e indistinguibili. Solo l'incontro tra ife di mating type diversi consente la fusione e la formazione dello zigote."
+        },
+        {
+          "domanda": "Cosa significa che un corpo fruttifero è dicariotico e perché emerge dal terreno?",
+          "risposta": "Un corpo fruttifero dicariotico, indicato come n più n, deriva dall'unione di ife di mating type diversi i cui nuclei coesistono nella stessa struttura senza fondersi immediatamente, non risultando quindi né propriamente aploide né diploide. Il corpo fruttifero si sviluppa fuori dal suolo perché i funghi sono organismi immobili. In questo modo le spore possono essere facilmente diffuse nell'aria dal vento o trasportate dagli animali."
+        }
+      ]
+    },
+    {
+      "titolo": "Ruolo ecologico: decompositori, predatori e simbiosi mutualistiche",
+      "testo": "Dal punto di vista ecologico, i funghi rivestono un ruolo di primaria importanza soprattutto negli ambienti umidi del sottobosco, dove operano fianco a fianco con molti batteri e alcuni protisti come fondamentali organismi decompositori. Quando in autunno le foglie cadono dagli alberi formando un manto così spesso da superare le caviglie o arrivare quasi alle ginocchia, nel giro di appena due settimane tale strato tende a scomparire quasi completamente. Questo fenomeno si verifica perché la maggior parte dei funghi è saprofita, cioè si nutre di materia organica morta in decomposizione: degradando le foglie cadute, questi autentici spazzini dell'ambiente naturale recuperano tutte le sostanze azotate e le reimmettono nel terreno, rendendole nuovamente disponibili come fertilizzanti essenziali per la crescita delle piante. Nelle città, al contrario, la presenza dell'asfalto impedisce lo sviluppo di questi organismi e costringe gli operatori ecologici a rimuovere artificialmente le foglie secche. Oltre al saprofitismo, i funghi mostrano strategie trofiche sorprendenti che includono il parassitismo e persino la predazione attiva. Un esempio significativo è il fungo ostrica, che cresce sui tronchi degli alberi: per attecchire deve produrre enzimi capaci di digerire la cellulosa e la lignina, una componente molto dura del legno, ma può anche integrare la propria dieta paralizzando e uccidendo piccoli vermi nematodi. Ancora più specializzato è il fungo predatore Arthrobotrys, che utilizza le proprie ife filamentose per costruire veri e propri cappi nei quali intrappola i vermi nematodi; una volta catturata la preda, il fungo inietta enzimi digestivi per ucciderla e cresce all'interno dei tessuti del verme nutrendosene. Accanto alla predazione e allo sfruttamento parassitario, i funghi sono protagonisti di straordinarie forme di simbiosi, termine che deriva dal greco syn (insieme) e bios (vita) e indica la convivenza stretta tra organismi diversi. Nella simbiosi opportunistica un partner trae vantaggio senza danneggiare l'altro, mentre nel parassitismo un simbionte sfrutta l'ospite causandogli patologie. Nella simbiosi mutualistica, invece, entrambi i partner ricavano un beneficio reciproco senza uccidersi. I licheni nascono dall'associazione tra un fungo e un'alga o un cianobatterio: la componente fotosintetica produce sostanze organiche ricevendo acqua, sali minerali, micronutrienti e protezione dal fungo, consentendo ai licheni di colonizzare rocce prive di suolo o persino di sopravvivere staccati dal terreno assorbendo umidità dall'aria. Le micorrize rappresentano la simbiosi tra funghi e radici delle piante, in cui il fungo facilita l'assorbimento di acqua e minerali ottenendo in cambio zuccheri e micronutrienti. Infine, gli endofiti, più rari, associano il fungo ad altri tessuti vegetali come foglie o fusti, conferendo maggiore resistenza a stress e patogeni e scambiando nutrienti con la pianta.",
+      "check_points": [
+        {
+          "domanda": "Come dimostrano le foglie cadute nel bosco il ruolo ecologico dei funghi saprofiti?",
+          "risposta": "Nel sottobosco umido, gli spessi strati di foglie cadute scompaiono nel giro di circa due settimane grazie all'azione dei funghi saprofiti insieme a batteri e protisti. Questi decompositori distruggono la materia organica morta e restituiscono al suolo le sostanze azotate sotto forma di nutrienti utili alle piante. In città, dove l'asfalto impedisce la vita di questi organismi, le foglie non si decompongono e devono essere rimosse manualmente."
+        },
+        {
+          "domanda": "In che modo alcuni funghi riescono a comportarsi come veri predatori?",
+          "risposta": "Alcuni funghi integrano o basano la propria nutrizione sulla cattura di piccoli animali come i vermi nematodi. Il fungo ostrica, oltre a produrre enzimi per digerire cellulosa e lignina dei tronchi, può paralizzare e uccidere nematodi per nutrirsene. Il fungo Arthrobotrys intreccia invece le proprie ife a formare cappi che intrappolano i nematodi, per poi inserire enzimi digestivi e svilupparsi all'interno della preda."
+        },
+        {
+          "domanda": "Quali sono le tre principali forme di simbiosi mutualistica dei funghi con organismi fotosintetici?",
+          "risposta": "I licheni associano un fungo a un'alga o a un cianobatterio, permettendo la sopravvivenza su rocce nude o ambienti poveri grazie allo scambio di acqua, sali minerali, protezione e prodotti della fotosintesi. Le micorrize uniscono il fungo alle radici delle piante, favorendo l'assorbimento di acqua e minerali in cambio di zuccheri. Gli endofiti colonizzano foglie o fusti vegetali aumentando la resistenza della pianta a stress e patogeni."
+        }
+      ]
+    },
+    {
+      "titolo": "Funghi parassiti delle piante e principali micosi nell'uomo",
+      "testo": "Sebbene la maggior parte delle specie fungine svolga funzioni ecologiche benefiche o innocue, diverse specie adottano uno stile di vita parassitario a danno sia dei vegetali sia degli animali, incluso l'essere umano. Su circa 100.000 specie di funghi note, almeno 150 sono responsabili di infezioni nell'uomo, patologie che prendono il nome complessivo di micosi. Prima ancora di considerare le infezioni dirette sui tessuti umani, un caso emblematico di grande rilevanza sanitaria riguarda un fungo parassita dei cereali, Claviceps purpurea, che attacca le spighe di grano e di segale. Questo parassita sviluppa sulle spighe infette caratteristiche escrescenze scure simili a piccoli corni chiamate ergot, da cui deriva il nome popolare di segale cornuta. In passato, durante la macinazione dei cereali per ottenere farina e pane, capitava spesso che chi lavorava il grano non si accorgesse della presenza di tali strutture e le macinasse insieme ai chicchi; la farina contaminata era riconoscibile per la presenza di piccoli puntini neri al suo interno. Il consumo di pane preparato con questa farina risultava gravemente tossico, perché l'ergot produce potenti alcaloidi dotati di una struttura chimica affine a quella dell'LSD, capaci di provocare nell'uomo manie psicotiche e persino la morte, colpendo analogamente anche gli animali nutriti con segale infetta. Nonostante la sua tossicità, la segale cornuta veniva impiegata nella medicina popolare per trattare le emicranie e per accelerare i parti, e ancora oggi trova parziale impiego nelle biotecnologie farmacologiche. Per quanto riguarda le micosi umane vere e proprie, i miceti colpiscono frequentemente la pelle, soprattutto nei soggetti che presentano continue screpolature cutanee, come le persone diabetiche, poiché le alterazioni del mantello cutaneo facilitano la penetrazione del fungo e sfruttano le debolezze del sistema immunitario. Tra le micosi più diffuse rientra il mughetto, o candida della bocca, provocato da funghi del genere Candida, i quali possono infettare anche le mucose delle parti intime sia nella donna sia nell'uomo. Un'altra infezione molto nota è la tigna, causata da un fungo del genere Tinea, che si manifesta sulla pelle con un arrossamento circolare caratterizzato da anelli più chiari al centro. La tigna è chiamata comunemente anche fungo del gatto perché si annida spesso nel pelo dei felini, trasferendosi all'uomo quando si accarezza un animale contaminato; la sua persistenza nella cute ha originato il modo di dire popolare testardo come la tigna, poiché per eliminarla occorrono trattamenti con antimicotici prolungati per diversi mesi. Infine, allo stesso genere Tinea è dovuto il piede dell'atleta, contratto di frequente camminando a piedi nudi su mattonelle umide di docce e palestre condivise; pur non essendo una patologia grave, richiede anch'essa diversi mesi di terapia per essere debellata completamente.",
+      "check_points": [
+        {
+          "domanda": "Che cos'è Claviceps purpurea e quali rischi comporta per la salute umana?",
+          "risposta": "Claviceps purpurea è un fungo parassita che infetta le spighe di grano e segale formando strutture chiamate ergot, o segale cornuta. Se macinato con il grano, rende tossici farina e pane poiché produce alcaloidi chimicamente affini all'LSD, capaci di indurre manie psicotiche e morte nell'uomo e negli animali. Nonostante ciò, è stato utilizzato nella medicina popolare per emicranie e parti e interessa oggi le biotecnologie farmacologiche."
+        },
+        {
+          "domanda": "Quali fattori favoriscono le micosi cutanee nell'uomo e cos'è la candida?",
+          "risposta": "Su circa 100.000 specie fungine, almeno 150 causano micosi nell'uomo, attaccando soprattutto la cute quando il mantello cutaneo è danneggiato da screpolature continue, come accade nei soggetti diabetici, o in presenza di debolezze del sistema immunitario. Il mughetto, o candida della bocca, è una micosi molto comune provocata da funghi del genere Candida. Questi stessi funghi possono inoltre infettare le parti intime sia femminili sia maschili."
+        },
+        {
+          "domanda": "Quali sono le caratteristiche della tigna e del piede dell'atleta?",
+          "risposta": "Entrambe le patologie sono causate da funghi del genere Tinea. La tigna provoca sulla pelle un arrossamento con cerchi più chiari al centro e viene detta fungo del gatto perché si trasmette spesso attraverso il pelo del felino; richiede mesi di antimicotici per guarire. Il piede dell'atleta si contrae facilmente negli ambienti umidi come le docce delle palestre e, pur non essendo grave, necessita anch'esso di diversi mesi per essere eliminato."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Perché i funghi formano un regno distinto da piante e animali?",
+      "back": "I funghi non appartengono né al regno vegetale né a quello animale, sebbene le moderne analisi genetiche e diverse caratteristiche biologiche li avvicinino maggiormente agli animali rispetto alle piante. Sono innanzitutto l'unico regno a comprendere sia organismi unicellulari sia organismi pluricellulari, mentre piante e animali sono esclusivamente pluricellulari e batteri e protisti sono unicellulari. A differenza delle piante, i funghi sono privi di clorofilla, non svolgono la fotosintesi e sono chemioeterotrofi, dovendo procurarsi il cibo dall'ambiente. Inoltre la loro parete cellulare non è formata da cellulosa bensì da chitina, la stessa proteina rigida che costituisce l'esoscheletro degli insetti. Infine, mancano di tessuti differenziati in modo permanente, sono per lo più immobili e presentano un ciclo vitale a dominanza aploide."
+    },
+    {
+      "front": "Cosa sono il tallo, le ife, il micelio e il corpo fruttifero?",
+      "back": "Il corpo di un fungo pluricellulare è privo di organi differenziati come radici, fusto e foglie e viene definito tallo. Questo tallo è composto da una rete di cellule filamentose e allungate chiamate ife, ben diverse dalla forma sferica tipica dei lieviti unicellulari. L'insieme delle ife forma il micelio, la struttura vegetativa vera e propria del fungo che si sviluppa nel terreno o su substrati nutritivi come l'agar, dove tutte le cellule sono uguali tra loro. Ciò che invece si osserva spuntare dal terreno nei boschi non è l'intero fungo, ma soltanto il corpo fruttifero, cioè l'organo deputato alla produzione e alla dispersione delle spore. Anche se il corpo fruttifero viene raccolto, il micelio sotterraneo resta vitale e l'anno successivo ne rigenera un altro nello stesso punto."
+    },
+    {
+      "front": "Come si distinguono le ife settate dalle ife non settate e come crescono?",
+      "back": "Le ife si originano dalla germinazione delle spore, piccole cellule tondeggianti di diametro compreso tra 3 e 10 micron collocate di norma all'apice del tallo. Una volta germinate, le ife crescono in maniera progressiva e ramificata, poiché ogni cellula ne produce un'altra seguendo una direzione precisa, fino a permettere a un unico organismo di estendersi per chilometri o diversi ettari di terreno. Dal punto di vista strutturale, i micologi classificano le ife in settate e non settate. Le ife settate presentano divisioni trasversali dette setti, che possono essere interi, perforati oppure a barile, e separano singole cellule ciascuna dotata di un proprio nucleo. Le ife non settate sono invece prive di setti interni e formano un'unica struttura continua e polinucleata, in cui numerosi nuclei si trovano sparsi lungo il filamento."
+    },
+    {
+      "front": "Come avviene la riproduzione asessuata nei funghi?",
+      "back": "Nei funghi la riproduzione asessuata rappresenta una modalità rapida ed efficace per moltiplicarsi senza intervento di processi sessuali né fusione di gameti, mantenendo invariato il corredo genetico dell'organismo di partenza. Essa può realizzarsi attraverso diversi meccanismi: la scissione, la gemmazione, la frammentazione del micelio oppure la sporulazione. In quest'ultimo caso, un organismo adulto aploide, come avviene frequentemente nella muffa del pane Neurospora crassa, può generare un piccolo corpo fruttifero dal quale vengono prodotte spore mediante divisioni per mitosi. Poiché la mitosi conserva esattamente il numero di cromosomi della cellula madre, le spore risultanti sono anch'esse aploidi e, una volta liberate nell'ambiente, possono germinare dando origine a nuovi individui aploidi identici al fungo genitore."
+    },
+    {
+      "front": "Come funziona la riproduzione sessuata in Neurospora crassa e cosa sono i mating type?",
+      "back": "Nei funghi i processi sessuali presentano un'organizzazione molto particolare rispetto agli animali. Non si distinguono infatti individui di sesso maschile e femminile, ma si parla di mating type differenti, indicati convenzionalmente come più e meno, poiché entrambi i partner generano gameti identici. Nella muffa del pane Neurospora crassa, quando le ife aploidi di due individui appartenenti a mating type opposti si incontrano, avviene la fecondazione con fusione cellulare e formazione dello zigote. Questo zigote rappresenta l'unica struttura diploide dell'intero ciclo vitale del fungo. Successivamente lo zigote può formare una zigospora e andare incontro a meiosi, producendo nuove spore aploidi di entrambi i mating type più e meno. In tal modo il processo sessuale garantisce soprattutto la ricombinazione genetica dell'organismo."
+    },
+    {
+      "front": "Cos'è lo stadio dicariotico e perché il corpo fruttifero emerge dal terreno?",
+      "back": "In molti funghi comuni, quando due ife aploidi con mating type compatibili si incontrano nel sottosuolo, danno origine al corpo fruttifero, ma i loro nuclei non si fondono immediatamente in un unico nucleo diploide. I due nuclei distinti restano invece a coesistere all'interno della stessa struttura cellulare, creando una condizione particolare chiamata dicariotica, che non viene classificata né come aploide (n) né come diploide (2n), bensì come n più n. Solo in un secondo momento si genereranno le spore dei due mating type. Il corpo fruttifero si sviluppa all'esterno del terreno per una precisa esigenza biologica: poiché i funghi sono organismi immobili, la diffusione aerea delle spore nell'ambiente esterno tramite il vento o gli animali risulta molto più semplice ed efficace rispetto alla dispersione nel suolo."
+    },
+    {
+      "front": "Qual è il ruolo ecologico dei funghi saprofiti nel sottobosco?",
+      "back": "Nel sottobosco umido la maggior parte dei funghi conduce una vita da saprofita, nutrendosi cioè di materia organica morta in decomposizione, e svolge insieme a molti batteri e ad alcuni protisti una funzione ecologica indispensabile come decompositore. Un esempio evidente si osserva in autunno nei boschi: i fitti strati di foglie cadute dagli alberi, che possono superare le caviglie o arrivare quasi alle ginocchia, scompaiono quasi completamente nel giro di appena due settimane. Questo accade perché i funghi degradano la sostanza organica morta, agendo da spazzini dell'ambiente naturale, e rimettono in circolo nel terreno tutte le sostanze azotate sotto forma di nutrienti e fertilizzanti indispensabili per la crescita delle piante. Nelle città, dove l'asfalto impedisce l'azione dei decompositori, le foglie restano intatte e vanno rimosse manualmente."
+    },
+    {
+      "front": "Come agiscono i funghi predatori come il fungo ostrica e Arthrobotrys?",
+      "back": "Oltre a essere saprofiti o parassiti, alcuni funghi hanno sviluppato sorprendenti strategie predatorie che li avvicinano funzionalmente al comportamento animale. Il fungo ostrica, che cresce sui tronchi degli alberi, deve anzitutto produrre enzimi capaci di digerire la cellulosa e la lignina, una componente legnosa molto dura, per poter attecchire e assorbire nutrienti dai tessuti vegetali; tuttavia, può anche paralizzare e uccidere piccoli vermi nematodi per utilizzarli come fonte alimentare. Ancora più specializzato è il fungo Arthrobotrys, un predatore attivo che sfrutta i filamenti delle proprie ife per formare veri e propri cappi. Quando un nematode entra nel cappio, viene intrappolato e il fungo inietta enzimi digestivi per ucciderlo, crescendo poi all'interno dei tessuti del verme e nutrendosene."
+    },
+    {
+      "front": "Che differenza c'è tra licheni, micorrize ed endofiti?",
+      "back": "Licheni, micorrize ed endofiti sono tutte forme di simbiosi mutualistica, cioè associazioni in cui sia il fungo sia il partner vegetale o microbico traggono un vantaggio reciproco senza danneggiarsi. I licheni derivano dall'unione di un fungo con un'alga o un cianobatterio: l'organismo fotosintetico produce sostanze organiche grazie alla luce, ricevendo dal fungo acqua, sali minerali, micronutrienti e protezione, il che consente ai licheni di vivere su rocce nude o persino staccati dal suolo assorbendo umidità dall'aria. Le micorrize rappresentano l'associazione tra funghi e radici delle piante, in cui il fungo migliora l'assorbimento di acqua e minerali ottenendo zuccheri e micronutrienti. Gli endofiti, più rari, vedono il fungo associato ad altri tessuti vegetali come foglie o fusti, conferendo maggiore resistenza contro stress e patogeni."
+    },
+    {
+      "front": "Cos'è Claviceps purpurea e quali sono le principali micosi umane citate?",
+      "back": "Claviceps purpurea è un fungo parassita che colpisce le spighe di grano e segale formando piccoli corni scuri chiamati ergot o segale cornuta. Quando veniva macinato inavvertitamente insieme ai chicchi, rendeva la farina riconoscibile da puntini neri e altamente tossica, poiché l'ergot produce alcaloidi simili all'LSD che causano manie psicotiche e persino la morte nell'uomo e negli animali; nonostante ciò è stato usato nella medicina popolare per emicranie e parti e interessa oggi le biotecnologie farmacologiche. Nell'uomo circa 150 specie su 100.000 causano micosi, soprattutto su pelli screpolate come nei diabetici o in caso di debolezze immunitarie. Tra le principali figurano il mughetto o candida (da Candida, in bocca e parti intime), la tigna (da Tinea, detta fungo del gatto, molto persistente) e il piede dell'atleta (da Tinea, contratto nelle docce umide)."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente di biologia confronta al microscopio un tessuto di un animale vertebrato adulto e il micelio sotterraneo di un fungo pluricellulare, notando che le cellule dei due organismi hanno un assetto cromosomico opposto. Quale spiegazione rende conto di questa differenza?",
+      "opzioni": [
+        {
+          "testo": "Le cellule somatiche dell'animale adulto sono prevalentemente aploidi, mentre quelle del micelio fungino mantengono un assetto diploide fino alla sporulazione.",
+          "corretta": false
+        },
+        {
+          "testo": "Il ciclo vitale del fungo è dominato dalla fase aploide e confina la diploidia al solo zigote, mentre l'animale adulto è diploide con i soli gameti aploidi.",
+          "corretta": true
+        },
+        {
+          "testo": "Entrambi gli organismi alternano metà della vita in fase aploide e metà in fase diploide, ma nel fungo prevale la fase vegetativa delle spore.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nei funghi la parte più preponderante del ciclo vitale e l'organismo adulto sono aploidi, mentre l'unica struttura diploide è lo zigote formato durante la fecondazione. Negli animali vertebrati avviene esattamente l'opposto: l'individuo adulto è diploide e le uniche cellule aploidi sono i gameti prodotti per meiosi. La terza opzione è errata perché l'alternanza equilibrata tra fase aploide e fase diploide caratterizza le piante, non i funghi né gli animali."
+    },
+    {
+      "domanda": "Durante un'escursione autunnale, un raccoglitore preleva dal sottobosco l'intero fungo visibile sopra il terreno, convinto di aver eliminato completamente l'organismo da quel punto. Perché l'anno seguente nello stesso luogo ricompare un fungo?",
+      "opzioni": [
+        {
+          "testo": "Le spore liberate nell'aria durante la raccolta cadono esattamente sullo stesso punto e germinano in pochi mesi formando un nuovo tallo.",
+          "corretta": false
+        },
+        {
+          "testo": "La parte prelevata contiene solo le ife sterili del tallo, mentre gli organi produttori di spore restano ancorati alle radici degli alberi.",
+          "corretta": false
+        },
+        {
+          "testo": "La struttura visibile in superficie è soltanto il corpo fruttifero riproduttivo, mentre il vero organismo rimane vitale nel sottosuolo sotto forma di micelio.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Quello che spunta dal terreno in un bosco non è l'intero organismo, bensì il solo corpo fruttifero deputato alla riproduzione. Il vero fungo risiede nel sottosuolo sotto forma di micelio, che sopravvive alla raccolta e l'anno successivo rigenera un nuovo corpo fruttifero nello stesso punto. La prima opzione è un distrattore insidioso perché confonde la rigenerazione del micelio sotterraneo con la dispersione aerea delle spore, che invece serve a colonizzare nuovi luoghi tramite vento o animali."
+    },
+    {
+      "domanda": "Sebbene nell'immaginario comune i funghi vengano spesso associati alle piante, quale combinazione di caratteristiche strutturali e nutrizionali li distingue dai vegetali e li avvicina invece agli animali?",
+      "opzioni": [
+        {
+          "testo": "L'assenza di fotosintesi unita alla nutrizione chemioeterotrofa e alla presenza di una parete cellulare rigida composta da chitina anziché da cellulosa.",
+          "corretta": true
+        },
+        {
+          "testo": "La presenza di tessuti differenziati in radici e fusto abbinata alla capacità delle ife di spostarsi liberamente nel suolo mediante flagelli.",
+          "corretta": false
+        },
+        {
+          "testo": "La produzione di cellulosa nella parete cellulare unita alla necessità di assorbire ossigeno e nutrienti direttamente dalle foglie cadute.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I funghi non possiedono clorofilla, non svolgono la fotosintesi e sono chemioeterotrofi come gli animali, dovendo procurarsi cibo precostituito dall'ambiente; inoltre la loro parete è fatta di chitina, la stessa proteina rigida dell'esoscheletro degli insetti. La terza opzione è ingannevole perché cita correttamente la necessità di ossigeno per la maggior parte dei funghi, ma attribuisce loro erroneamente una parete di cellulosa, che è invece tipica delle piante. Anche la seconda opzione è falsa, poiché i funghi mancano di tessuti differenziati permanenti e sono per lo più immobili."
+    },
+    {
+      "domanda": "Osservando due campioni di micelio al microscopio, un ricercatore nota che il primo mostra filamenti suddivisi in compartimenti ciascuno con un solo nucleo, mentre il secondo appare come un tubo continuo con molti nuclei sparsi. Che cosa sta osservando?",
+      "opzioni": [
+        {
+          "testo": "Il primo campione appartiene a un lievito unicellulare in gemmazione, mentre il secondo rappresenta un corpo fruttifero nella fase dicariotica.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo campione è formato da ife non settate in crescita ramificata, mentre il secondo mostra ife settate con setti perforati o a barile.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo campione è costituito da ife settate con cellule mononucleate, mentre il secondo è formato da ife non settate a struttura polinucleata.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Le ife fungine vengono classificate proprio in base alla presenza o assenza di divisioni interne chiamate setti: nelle ife settate ogni cellula è separata dalle altre da un setto e possiede il proprio nucleo, mentre nelle ife non settate manca la suddivisione interna e i nuclei sono sparsi in un'unica struttura polinucleata. La seconda opzione inverte esattamente i due concetti, sfruttando la terminologia corretta dei setti perforati e a barile per trarre in inganno chi ricorda i nomi ma non l'organizzazione cellulare. La prima opzione confonde invece le ife filamentose con i lieviti unicellulari, che hanno forma tondeggiante."
+    },
+    {
+      "domanda": "In un esperimento sulla muffa del pane Neurospora crassa, due ceppi compatibili vengono fatti incontrare per favorire la ricombinazione genetica. Quale funzione svolgono in questo processo i cosiddetti mating type?",
+      "opzioni": [
+        {
+          "testo": "Consentono a due ife aploidi compatibili, indicate come più e meno, di fondersi in uno zigote diploide che per meiosi genererà spore ricombinate.",
+          "corretta": true
+        },
+        {
+          "testo": "Permettono di distinguere l'individuo maschile da quello femminile in base alla diversa morfologia dei gameti prodotti dal corpo fruttifero.",
+          "corretta": false
+        },
+        {
+          "testo": "Indicano i due passaggi attraverso cui un singolo fungo aploide si divide per mitosi mediante gemmazione o frammentazione del tallo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nei funghi non esistono individui di sesso maschile e femminile distinti, poiché entrambi producono gameti identici; si parla perciò di mating type più e meno, il cui incontro tra ife aploidi porta alla fecondazione, alla formazione dello zigote diploide e infine alla meiosi per produrre spore aploidi geneticamente ricombinate. La seconda opzione è il distrattore più insidioso perché proietta sui funghi la distinzione morfologica tra gameti maschili e femminili tipica degli animali. La terza opzione confonde invece i processi sessuali con la riproduzione asessuata per mitosi."
+    },
+    {
+      "domanda": "In molti funghi comuni, l'incontro sotterraneo tra due ife aploidi compatibili porta alla formazione di un corpo fruttifero dicariotico (n + n) che emerge dal terreno. Qual è il significato biologico di questa doppia caratteristica?",
+      "opzioni": [
+        {
+          "testo": "I nuclei si fondono subito in un tessuto diploide stabile per proteggere le spore dalla luce solare diretta durante la dispersione nel terreno.",
+          "corretta": false
+        },
+        {
+          "testo": "I due nuclei coesistono senza fondersi subito in un nucleo diploide, e lo sviluppo fuori dal terreno facilita la dispersione aerea delle spore.",
+          "corretta": true
+        },
+        {
+          "testo": "La mancanza di mobilità del fungo impedisce la fusione dei nuclei nel sottosuolo, costringendo il micelio a cercare ossigeno in superficie.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La condizione dicariotica (n + n) indica che i nuclei provenienti dalle due ife di mating type opposto coesistono nella stessa struttura senza fondersi immediatamente, rendendo il corpo fruttifero né propriamente aploide né diploide. Inoltre, poiché i funghi sono organismi immobili, far emergere il corpo fruttifero dal suolo rende molto più efficace la diffusione delle spore nell'aria tramite il vento o gli animali. La prima opzione è sbagliata proprio perché nega la mancata fusione immediata dei nuclei, mentre la terza inverte la causa della crescita esterna attribuendola alla ricerca di ossigeno anziché alla dispersione delle spore."
+    },
+    {
+      "domanda": "In autunno, uno spesso manto di foglie cadute scompare quasi del tutto dal suolo di un bosco umido nel giro di due settimane, mentre sulle strade asfaltate di una città le foglie restano intatte fino all'intervento umano. Da cosa dipende questa differenza?",
+      "opzioni": [
+        {
+          "testo": "In città l'aria più secca impedisce alle foglie di assorbire l'umidità necessaria per attivare la fotosintesi residua dei tessuti vegetali.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel bosco le foglie vengono consumate da funghi predatori che le intrappolano con cappi di ife, organismi assenti negli ambienti urbani.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel sottobosco operano funghi saprofiti, batteri e protisti che decompongono la materia organica restituendo azoto al suolo, impossibilitati a crescere sull'asfalto.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nel sottobosco umido la maggior parte dei funghi è saprofita e, insieme a batteri e protisti, agisce come decompositore degradando le foglie morte e reimmettendo le sostanze azotate nel terreno come fertilizzanti per le piante. Sull'asfalto cittadino non possono svilupparsi questi organismi e quindi le foglie non si decompongono naturalmente. La seconda opzione è un distrattore che confonde due stili di vita fungini trattati nella lezione: i funghi predatori catturano vermi nematodi con cappi di ife, non decompongono foglie morte."
+    },
+    {
+      "domanda": "Tanto il fungo Arthrobotrys quanto i funghi che formano i licheni instaurano uno stretto contatto con altri organismi viventi. Qual è la differenza decisiva tra queste due relazioni biologiche?",
+      "opzioni": [
+        {
+          "testo": "Arthrobotrys è un predatore che intrappola e uccide vermi nematodi per nutrirsene, mentre nei licheni fungo e organismo fotosintetico traggono beneficio reciproco.",
+          "corretta": true
+        },
+        {
+          "testo": "Arthrobotrys vive in simbiosi opportunistica senza danneggiare l'ospite, mentre i licheni parassitano alghe e cianobatteri digerendone la parete cellulare.",
+          "corretta": false
+        },
+        {
+          "testo": "Arthrobotrys si associa alle radici delle piante per assorbire acqua, mentre i licheni crescono sui tronchi degli alberi digerendo cellulosa e lignina.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Arthrobotrys è un fungo predatore attivo che intreccia le proprie ife a formare cappi per catturare vermi nematodi, uccidendoli con enzimi digestivi e crescendo al loro interno. Nei licheni si realizza invece una simbiosi mutualistica tra un fungo e un'alga o un cianobatterio, nella quale nessuno dei due uccide l'altro ed entrambi ottengono vantaggi che consentono di vivere persino su rocce spoglie. La seconda opzione è particolarmente insidiosa perché usa i termini corretti della classificazione delle simbiosi (opportunistica e parassitismo), ma li attribuisce in modo errato a entrambi gli esempi."
+    },
+    {
+      "domanda": "In un mulino del passato viene macinato del grano contaminato da piccole escrescenze scure a forma di corno, producendo una farina punteggiata di nero. Quale conseguenza sanitaria può derivare dal consumo del pane ottenuto da quella farina?",
+      "opzioni": [
+        {
+          "testo": "La comparsa di infezioni cutanee circolari con anelli più chiari al centro, analoghe a quelle trasmesse dal contatto con il pelo dei gatti.",
+          "corretta": false
+        },
+        {
+          "testo": "L'insorgenza di manie psicotiche e perfino la morte, dovute agli alcaloidi affini all'LSD prodotti dal fungo parassita Claviceps purpurea.",
+          "corretta": true
+        },
+        {
+          "testo": "Un'intossicazione alimentare lieve causata dalla fermentazione alcolica incontrollata degli zuccheri del grano da parte di spore asessuate.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le escrescenze a forma di corno sulle spighe di grano o segale sono gli ergot (segale cornuta), strutture prodotte dal fungo parassita Claviceps purpurea. Se macinati insieme ai chicchi, gli ergot lasciano puntini neri nella farina e rendono il pane altamente tossico, poiché producono alcaloidi chimicamente affini all'LSD capaci di provocare manie psicotiche e morte nell'uomo e negli animali. La prima opzione confonde questo parassita dei cereali con la tigna, una micosi cutanea causata dal genere Tinea."
+    },
+    {
+      "domanda": "Una persona affetta da diabete con frequenti screpolature cutanee e un frequentatore abituale di docce in palestra sviluppano entrambi un'infezione fungina persistente. Quale spiegazione collega correttamente i due casi alle caratteristiche delle micosi umane?",
+      "opzioni": [
+        {
+          "testo": "Le micosi cutanee si trasmettono per contatto con animali domestici e guariscono rapidamente dopo poche applicazioni di antimicotici locali.",
+          "corretta": false
+        },
+        {
+          "testo": "La pelle danneggiata e gli ambienti umidi facilitano l'attecchimento di funghi come quelli del genere Tinea, la cui eliminazione richiede mesi di antimicotici.",
+          "corretta": true
+        },
+        {
+          "testo": "Entrambe le patologie dipendono da alcaloidi tossici rilasciati da funghi unicellulari che penetrano nelle mucose causando infezioni esclusivamente orali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I funghi patogeni per l'uomo attaccano più facilmente la pelle quando il mantello cutaneo è alterato da continue screpolature, come nei diabetici, sfruttando anche le debolezze del sistema immunitario; allo stesso tempo, ambienti umidi come le mattonelle delle docce favoriscono la trasmissione di micosi come il piede dell'atleta, causato dal genere Tinea. Pur non trattandosi di patologie gravi, sia la tigna sia il piede dell'atleta risultano molto tenaci e richiedono diversi mesi di terapia antimicotica per essere eliminati. La prima opzione è un distrattore efficace perché mescola un dato reale sulla trasmissione della tigna tramite i gatti con una falsità sulla rapidità della guarigione."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
