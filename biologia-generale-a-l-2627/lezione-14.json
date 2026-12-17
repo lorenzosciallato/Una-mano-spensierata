@@ -1,25 +1,391 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Sistemi nervosi",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Evoluzione, funzionamento elettrochimico, organizzazione anatomica e percezione degli stimoli negli organismi viventi",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere l'evoluzione dei sistemi nervosi dagli organismi semplici ai vertebrati.",
+      "Spiegare la genesi e la propagazione del potenziale d'azione e la trasmissione sinaptica.",
+      "Distinguere le strutture e le funzioni del sistema nervoso centrale e periferico.",
+      "Classificare i principali recettori sensoriali e descrivere i meccanismi di gusto, olfatto, udito, equilibrio e vista.",
+      "Analizzare l'azione di neurotrasmettitori, veleni e sostanze psicoattive sulle sinapsi."
+    ],
+    "concetto_fondamentale": "I sistemi nervosi e sensoriali permettono agli organismi di acquisire stimoli dall'ambiente esterno e interno, integrarli ed elaborare risposte rapide tramite segnali di natura elettrochimica.",
+    "nota_extra": "Collega sempre le strutture anatomiche alla loro funzione evolutiva: osservare come un meccanismo semplice (come le ciglia dei protisti o la linea laterale dei pesci) venga riutilizzato in organi complessi facilita la memorizzazione.",
+    "domande_autovalutazione": [
+      "Quali sono le differenze principali tra la segnalazione nervosa e quella endocrina?",
+      "Come si genera il potenziale d'azione lungo l'assone e perché la guaina mielinica ne aumenta la velocità?",
+      "In che modo il curaro e la cocaina interferiscono con la trasmissione sinaptica?",
+      "Quali strutture compongono l'encefalo umano e quali compiti svolgono il sistema limbico e la neocorteccia?",
+      "Come collaborano le componenti dell'orecchio esterno, medio e interno nella percezione dei suoni e dell'equilibrio?",
+      "Qual è la differenza funzionale tra coni e bastoncelli e perché il daltonismo rosso-verde colpisce soprattutto i maschi?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "evoluzione-sistemi-nervosi",
+      "titolo_breve": "1. Evoluzione dei sistemi nervosi",
+      "sottotitolo": "Dalle reti nervose diffuse dei polipi alla neocorteccia dei mammiferi",
+      "titolo_esteso": "1. Evoluzione dei sistemi nervosi",
+      "testo_modale": "<p>La complessità del sistema nervoso riflette lo stile di vita dell'organismo. Mentre i <strong>sistemi nervosi</strong> garantiscono risposte rapide ed elettrochimiche, i sistemi endocrini agiscono più lentamente tramite ormoni rilasciati nel sangue.</p><ul><li><strong>Polipi sessili:</strong> possiedono una rete nervosa diffusa senza un vero cervello, adatta a ricevere stimoli da ogni direzione.</li><li><strong>Vermi piatti (Platelminti):</strong> presentano gangli cerebrali anteriori (proto-cervelli) e due cordoni nervosi laterali collegati da commessure nel modello a <strong>scala a corda</strong>; sono inoltre capaci di apprendimento associativo.</li><li><strong>Anellidi e artropodi:</strong> sviluppano un cervello differenziato e una <strong>catena gangliare ventrale</strong>.</li><li><strong>Vertebrati:</strong> possiedono un cordone nervoso dorsale e un progressivo sviluppo del prosencefalo, culminante nei mammiferi con la <strong>neocorteccia</strong> organizzata in colonne neuronali.</li></ul>"
+    },
+    {
+      "id": "neuroni-potenziale-sinapsi",
+      "titolo_breve": "2. Neuroni, potenziale d'azione e sinapsi",
+      "sottotitolo": "Trasmissione elettrochimica dell'impulso lungo l'assone e tra le cellule",
+      "titolo_esteso": "2. Neuroni, potenziale d'azione e sinapsi",
+      "testo_modale": "<p>Il <strong>neurone</strong> è l'unità funzionale del sistema nervoso: riceve stimoli tramite i dendriti, integra il segnale e lo trasmette lungo l'<strong>assone</strong> verso muscoli, ghiandole o interneuroni.</p><ul><li><strong>Potenziale d'azione:</strong> a riposo l'interno del neurone è carico negativamente (-70 mV) grazie a pompe ioniche (Na+ fuori, K+ dentro) e proteine negative. Lo stimolo apre i canali del sodio (gated) e permette l'uscita del potassio, generando un impulso unidirezionale regolato dal principio del <strong>tutto o nulla</strong>.</li><li><strong>Conduzione saltatoria:</strong> le <strong>cellule di Schwann</strong> formano la guaina mielinica lasciando scoperti i <strong>nodi di Ranvier</strong>, portando la velocità dell'impulso da 1 m/s fino a 100 m/s.</li><li><strong>Sinapsi e neurotrasmettitori:</strong> nello spazio sinaptico il segnale diventa chimico tramite vescicole che rilasciano mediatori come acetilcolina, noradrenalina o dopamina.</li></ul>"
+    },
+    {
+      "id": "organizzazione-snc-snp",
+      "titolo_breve": "3. Organizzazione di SNC e SNP",
+      "sottotitolo": "Strutture dell'encefalo, lateralizzazione e risposte involontarie",
+      "titolo_esteso": "3. Organizzazione di SNC e SNP",
+      "testo_modale": "<p>Nei vertebrati il sistema nervoso si suddivide in <strong>Sistema Nervoso Centrale (SNC)</strong>, formato da encefalo e midollo spinale, e <strong>Sistema Nervoso Periferico (SNP)</strong>, costituito dai nervi (fasci di assoni mielinizzati) e dai gangli esterni.</p><ul><li><strong>Encefalo:</strong> comprende telencefalo (emisferi e corteccia grigia), <strong>diencefalo</strong> (talamo e ipotalamo, centro dell'omeostasi), mesencefalo e rombencefalo (ponte, midollo allungato e cervelletto per postura ed equilibrio).</li><li><strong>Sistema limbico:</strong> unisce funzioni istintive e superiori; include l'<strong>amigdala</strong> (toni emotivi) e l'<strong>ippocampo</strong> (memoria a lungo termine associativa o semantica).</li><li><strong>SNP somatico e autonomo:</strong> il somatico media l'<strong>arco riflesso</strong> immediato senza passare dal cervello; l'autonomo si divide in <strong>simpatico</strong> (lotta o fuga, adrenalina) e <strong>parasimpatico</strong> (rilassamento, acetilcolina).</li></ul>"
+    },
+    {
+      "id": "sistemi-sensoriali-percezione",
+      "titolo_breve": "4. Sistemi sensoriali e percezione",
+      "sottotitolo": "Chemiorecettori, meccanorecettori, udito, equilibrio e visione",
+      "titolo_esteso": "4. Sistemi sensoriali e percezione",
+      "testo_modale": "<p>I sistemi sensoriali acquisiscono gli stimoli tramite recettori spesso dotati di ciglia: i <strong>chemiorecettori</strong> rappresentano la forma più antica, da cui si sono evoluti meccanorecettori e fotorecettori.</p><ul><li><strong>Gusto e olfatto:</strong> basati su chemiorecettori (cinque gusti nell'uomo: dolce, salato, acido, amaro e umami), innescano anche riflessi protettivi come il rigurgito e il vomito.</li><li><strong>Udito ed equilibrio:</strong> l'onda sonora attraversa orecchio esterno e medio (timpano e ossicini) fino alla coclea e all'<strong>organo del Corti</strong>. I canali semicircolari gestiscono l'equilibrio rotazionale, mentre utricolo, sacculo e <strong>otoliti</strong> rilevano la gravità.</li><li><strong>Vista:</strong> dagli ocelli e dagli occhi composti a ommatidi si giunge all'occhio umano a tre tonache, dove <strong>bastoncelli</strong> (rodopsina, visione notturna) e <strong>coni</strong> (colori rosso, verde, blu) trasducono la luce.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Evoluzione e organizzazione comparata dei sistemi nervosi",
+      "testo": "I sistemi nervosi si sono evoluti per consentire agli organismi di percepire gli stimoli provenienti dall'ambiente esterno e interno, rielaborarli e produrre risposte adeguate. Essi operano in stretta collaborazione con i sistemi endocrini, ma se ne differenziano nettamente per velocità e durata d'azione: il sistema nervoso utilizza una trasmissione elettrochimica rapidissima che produce risposte immediate su muscoli o ghiandole, mentre il sistema endocrino rilascia ormoni nel circolo sanguigno, risultando molto più lento nel raggiungere le cellule bersaglio ma capace di indurre modificazioni metaboliche durature. Dal punto di vista evolutivo, l'architettura nervosa riflette la complessità dello stile di vita dell'animale. Negli organismi sessili come i polipi, che vivono ancorati a un substrato e possono ricevere stimoli da qualsiasi direzione, non è presente un cervello ma una semplice rete nervosa diffusa. Un primo passo verso la centralizzazione compare nei vermi piatti o platelminti, che possiedono due gangli cerebrali anteriori detti proto-cervelli collegati a due cordoni nervosi laterali uniti da commessure trasversali, formando un modello a scala a corda. Contrariamente all'idea riduttiva che tale sistema serva solo al movimento, studi sperimentali dimostrano che i platelminti apprendono comportamenti complessi: dopo aver ingerito e rigurgitato un protista ciliato tossico, essi memorizzano la preda velenosa e smettono di attaccarla, pur continuando a nutrirsi di ciliati innocui come il paramecio. Tale memoria associativa si azzera solo in seguito alla divisione clonale asessuale, che comporta un totale rinnovamento del sistema nervoso, rendendo questi vermi modelli utili anche per comprendere lo sviluppo embrionale dei vertebrati. Negli organismi celomati come gli anellidi e negli artropodi compare un vero e proprio cervello differenziato associato a una catena gangliare ventrale, posizionata cioè sul lato addominale; negli insetti l'encefalo si articola in protocerebro, deuterocerebro e tritocerebro, affiancato da un sistema nervoso periferico. Nei vertebrati, invece, il cordone nervoso è dorsale e l'evoluzione mostra una progressiva espansione del prosencefalo, particolarmente evidente nei mammiferi rispetto a rettili e uccelli, i quali sviluppano maggiormente lobi ottici e cervelletto. L'intelligenza superiore della specie umana non dipende né dalla massa cerebrale assoluta (la balena azzurra ha un cervello cinque volte più grande ma pari allo 0,01% del peso corporeo) né dal solo rapporto tra peso del cervello e massa corporea (2% nell'uomo contro il 10% nel topo del deserto), bensì dallo sviluppo e dall'organizzazione interna a colonne di neuroni della neocorteccia, la regione evolutivamente più recente.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza funzionale tra sistema nervoso e sistema endocrino?",
+          "risposta": "Il sistema nervoso trasmette segnali di natura elettrochimica attraverso i neuroni, garantendo comunicazioni rapidissime e risposte immediate dirette a muscoli o ghiandole. Il sistema endocrino, invece, utilizza molecole chimiche chiamate ormoni che devono viaggiare nel circolo sanguigno fino alle cellule bersaglio. Per questo motivo la risposta endocrina è molto più lenta, ma genera cambiamenti metabolici che perdurano molto più a lungo nel tempo."
+        },
+        {
+          "domanda": "Cosa dimostrano gli esperimenti sui vermi piatti e i ciliati tossici?",
+          "risposta": "Gli esperimenti dimostrano che il sistema nervoso a scala a corda dei platelminti non regola soltanto la locomozione, ma consente una forma di apprendimento e memoria associativa. Dopo aver ingerito e rigurgitato una preda tossica, il verme impara a riconoscerla probabilmente tramite recettori chimici ed evita di attaccarla nuovamente, pur continuando a cibarsi di prede non tossiche. Questa informazione memorizzata viene cancellata soltanto quando l'organismo si divide asessualmente per rigenerazione clonale."
+        },
+        {
+          "domanda": "Da cosa dipende l'intelligenza umana rispetto agli altri vertebrati?",
+          "risposta": "L'intelligenza umana non è determinata né dalla dimensione assoluta dell'encefalo, inferiore a quella della balena azzurra, né dal rapporto percentuale tra massa cerebrale e peso corporeo, che risulta più elevato nel topo del deserto. Il fattore decisivo è lo sviluppo della neocorteccia, la regione cerebrale evolutivamente più recente. Ciò che fa la differenza non è tanto il suo volume, quanto la complessità della sua architettura interna organizzata in colonne di neuroni interconnessi."
+        }
+      ]
+    },
+    {
+      "titolo": "Il neurone, il potenziale d'azione e la conduzione saltatoria",
+      "testo": "L'unità funzionale alla base di tutti i sistemi nervosi animali è il neurone, una cellula altamente specializzata nel trasporto rapido dei segnali. Morfologicamente presenta un corpo cellulare contenente il nucleo, prolungamenti ramificati chiamati dendriti che ricevono connessioni da altri neuroni, e un lungo prolungamento denominato assone, che nel corpo umano può superare i due metri di lunghezza. I neuroni svolgono tre compiti sequenziali: ricevono informazioni dall'ambiente interno (come il dolore viscerale) o dall'ambiente esterno tramite recettori semplici o complessi; integrano tali segnali per elaborare una risposta; infine conducono l'impulso fino alle proprie terminazioni per attivare organi effettori, cioè muscoli o ghiandole, oppure per trasmetterlo ad altri neuroni attraverso gli interneuroni. Il trasporto dell'impulso lungo l'assone avviene mediante un fenomeno elettrico noto come potenziale d'azione. In condizioni di riposo, tra l'interno e l'esterno della membrana neuronale esiste una differenza di potenziale di circa -70 millivolt, con l'interno carico negativamente. Questo stato è mantenuto dall'azione di pompe ioniche che confinano gli ioni sodio positivi (Na+) all'esterno della cellula e gli ioni potassio positivi (K+) all'interno, coadiuvati dalla presenza di proteine intracellulari cariche negativamente. Quando il neurone viene eccitato da uno stimolo, i canali regolati del sodio (canali gated) si aprono e gli ioni Na+ entrano rapidamente nella cellula; poiché cariche dello stesso segno si respingono, gli ioni K+ fuoriescono attraverso canali sempre aperti seguendo il gradiente di concentrazione. Questo flusso ionico inverte localmente la polarità elettrica della membrana e si propaga progressivamente in un'unica direzione, dall'inizio alla fine dell'assone, senza mai poter tornare indietro. Il potenziale d'azione obbedisce alla legge del tutto o nulla: uno stimolo non può generare un impulso più o meno intenso nel singolo neurone, che può trovarsi solo nello stato attivo o inattivo; l'intensità della risposta su un muscolo viene quindi modulata dalla frequenza degli impulsi nell'unità di tempo, non dal loro voltaggio. Oltre ai neuroni, il tessuto nervoso comprende le cellule della glia, che non svolgono un ruolo puramente passivo di sostegno: studi recenti mostrano che alcune cellule gliali, gli astrociti, possono trasmettere segnali attivando il ciclo del glutammato. Lungo gli assoni più lunghi dei vertebrati si avvolgono a spirale particolari cellule gliali chiamate cellule di Schwann, che formano la guaina mielinica, un rivestimento isolante interrotto a intervalli regolari da spazi scoperti detti nodi di Ranvier. Poiché lo scambio ionico è impedito sotto la mielina, il potenziale d'azione salta direttamente da un nodo di Ranvier al successivo mediante conduzione saltatoria, aumentando la velocità di propagazione da circa 1 metro al secondo negli assoni amielinici fino a 100 metri al secondo.",
+      "check_points": [
+        {
+          "domanda": "Come si mantiene e come si inverte la differenza di potenziale di riposo nel neurone?",
+          "risposta": "A riposo il neurone presenta un potenziale di -70 millivolt grazie a proteine interne negative e a pompe ioniche che mantengono gli ioni sodio all'esterno e gli ioni potassio all'interno. Quando arriva uno stimolo, si aprono i canali gated del sodio permettendo l'ingresso di Na+ all'interno della cellula. L'accumulo di cariche positive respinge il potassio, che esce spontaneamente attraverso canali sempre aperti secondo il gradiente di concentrazione, invertendo localmente il potenziale e propagando l'impulso in una sola direzione."
+        },
+        {
+          "domanda": "Cosa significa che il neurone segue il meccanismo del tutto o nulla?",
+          "risposta": "Significa che il potenziale d'azione generato da un neurone ha sempre la stessa ampiezza elettrica: il neurone o si attiva completamente oppure resta inattivo, senza impulsi di intensità intermedia. Per modulare la forza di una risposta fisiologica, come una contrazione muscolare più intensa, il sistema nervoso non aumenta il voltaggio del singolo impulso. Esso regola invece la frequenza di scarica, inviando un numero maggiore di impulsi ravvicinati nel tempo."
+        },
+        {
+          "domanda": "Qual è la funzione delle cellule di Schwann e dei nodi di Ranvier?",
+          "risposta": "Le cellule di Schwann si avvolgono a spirale attorno agli assoni formando la guaina mielinica, che funge da isolante elettrico e impedisce il passaggio di ioni attraverso la membrana rivestita. Tra una cellula di Schwann e la successiva rimangono piccoli spazi scoperti chiamati nodi di Ranvier, unici punti in cui può avvenire lo scambio ionico. Questo costringe il potenziale d'azione a una conduzione saltatoria da un nodo all'altro, portando la velocità del segnale da 1 metro al secondo fino a 100 metri al secondo."
+        }
+      ]
+    },
+    {
+      "titolo": "Sinapsi, neurotrasmettitori, veleni e sostanze psicoattive",
+      "testo": "Sebbene gli assoni possano raggiungere lunghezze considerevoli, i neuroni non formano un circuito continuo e saldato fisicamente, ma comunicano attraverso giunzioni chiamate sinapsi. Tra la terminazione dell'assone di un neurone presinaptico e il dendrite o il corpo cellulare del neurone postsinaptico permane infatti uno spazio microscopico di pochi nanometri che la corrente elettrica del potenziale d'azione non può attraversare direttamente. Per superare questa interruzione, la trasmissione nervosa diventa elettrochimica: quando l'impulso elettrico raggiunge l'estremità presinaptica, induce l'apertura di piccole vescicole che rilasciano nello spazio sinaptico specifiche molecole mediatrici chiamate neurotrasmettitori. Queste sostanze diffondono rapidamente attraverso la fessura sinaptica e si legano a recettori specifici situati sulla membrana del neurone postsinaptico, innescando o inibendo la generazione di un nuovo potenziale d'azione nella cellula successiva. Subito dopo aver trasmesso il segnale, il neurotrasmettitore viene degradato da enzimi dedicati o riassorbito, in modo da liberare i recettori e rendere la sinapsi immediatamente pronta a ricevere nuovi impulsi ad alta frequenza. I neurotrasmettitori possono avere effetto eccitatorio oppure inibitorio; tra i più diffusi figurano l'acetilcolina e la noradrenalina, che operano anche come ormoni, insieme ad adrenalina, dopamina e glutammato. Proprio la natura chimica della sinapsi la rende il bersaglio elettivo di numerosi veleni, farmaci e droghe che imitano, bloccano o prolungano l'azione dei neurotrasmettitori naturali. Un esempio classico è il curaro, un potente veleno paralizzante impiegato tradizionalmente sulle frecce dai nativi americani per la caccia. Il curaro agisce come antagonista dell'acetilcolina: si lega ai recettori postsinaptici stimolando inizialmente la risposta, ma non può essere eliminato dagli enzimi deputati alla rimozione dell'acetilcolina. I recettori restano così bloccati in modo permanente, impedendo la trasmissione di nuovi impulsi e provocando la paralisi dei muscoli respiratori e la morte per asfissia; in ambito medico moderno, tuttavia, il curaro è utilizzato in microchirurgia, specialmente sui neonati collegati a un polmone artificiale, per garantire l'assoluta immobilità ed evitare spasmi durante interventi delicatissimi, per poi essere eliminato farmacologicamente al termine dell'operazione. Anche le droghe alterano profondamente l'equilibrio sinaptico. La cocaina impedisce il normale riassorbimento della dopamina, un mediatore cruciale per il tono vitale e il ritmo sonno-veglia, mantenendola a lungo nella sinapsi e sovrastimolando il neurone postsinaptico. L'eroina, derivata dalla morfina, induce euforia e analgesia, ma spinge l'organismo a produrre molecole inibitorie compensatorie che generano assuefazione fisica: il soggetto necessita di dosi crescenti per ottenere lo stesso effetto, avvicinandosi progressivamente alla dose letale che resta invariata. Infine, il THC contenuto nella marijuana si lega ai recettori dell'anandamide, provocando lieve euforia ma compromettendo la coordinazione delle idee e del linguaggio, generando ansia e un marcato effetto rebound di agitazione nervosa tra un'assunzione e l'altra.",
+      "check_points": [
+        {
+          "domanda": "Perché la trasmissione dell'impulso nervoso viene definita elettrochimica?",
+          "risposta": "Lungo l'assone di un singolo neurone il segnale viaggia sotto forma di impulso elettrico grazie al potenziale d'azione determinato dai flussi di ioni sodio e potassio. Tuttavia, quando l'impulso giunge alla sinapsi, incontra uno spazio fisico di pochi nanometri che la corrente non può superare. Il segnale viene allora convertito in messaggio chimico tramite il rilascio di neurotrasmettitori dalle vescicole presinaptiche, i quali legano i recettori postsinaptici facendo ripartire il potenziale d'azione elettrico nel neurone successivo."
+        },
+        {
+          "domanda": "Come agisce il curaro sulle sinapsi e perché trova impiego in chirurgia?",
+          "risposta": "Il curaro è un antagonista dell'acetilcolina che occupa i recettori postsinaptici ma non può essere degradato dagli enzimi cellulari che normalmente rimuovono l'acetilcolina. Di conseguenza i recettori restano bloccati, interrompendo la stimolazione muscolare e causando paralisi e arresto respiratorio. In microchirurgia, in particolare sui neonati soggetti a spasmi involontari, viene somministrato sotto ventilazione artificiale per mantenere il paziente perfettamente immobile e poi rimosso con altre sostanze a fine intervento."
+        },
+        {
+          "domanda": "Quali meccanismi sinaptici caratterizzano cocaina, eroina e THC?",
+          "risposta": "La cocaina blocca la rimozione della dopamina dalla fessura sinaptica, prolungandone l'effetto stimolante sui neuroni postsinaptici. L'eroina induce una risposta compensatoria dell'organismo che inibisce il segnale, creando dipendenza e costringendo ad aumentare le dosi fino a rischiare la dose letale. Il THC della marijuana si lega ai recettori del neurotrasmettitore anandamide, compromettendo la coordinazione verbale e ideativa e causando ansia ed effetto rebound tra le assunzioni."
+        }
+      ]
+    },
+    {
+      "titolo": "Sistema nervoso centrale e periferico nei vertebrati",
+      "testo": "Nei vertebrati e nell'essere umano il sistema nervoso, pur costituendo un'entità anatomica e funzionale continua, viene suddiviso per comodità di studio in Sistema Nervoso Centrale (SNC) e Sistema Nervoso Periferico (SNP). Il SNC comprende l'encefalo e il midollo spinale e ha il compito di ricevere, integrare ed elaborare le informazioni per produrre risposte adeguate. L'encefalo si articola in prosencefalo, mesencefalo e rombencefalo. Il prosencefalo include il telencefalo, formato dai due emisferi cerebrali destro e sinistro che rappresentano quasi il 90% del volume cranico, e il diencefalo. La parte più esterna del cervello è la corteccia cerebrale o materia grigia, spessa circa mezzo centimetro e costituita da corpi neuronali interconnessi che gestiscono circa il 75% dei circuiti cerebrali, mentre la sottostante materia bianca è ricca di cellule della glia e assoni. I due emisferi mostrano una specializzazione funzionale: l'emisfero sinistro presiede prevalentemente all'intelligenza razionale, al linguaggio, al pensiero analitico e alla formulazione di ipotesi; l'emisfero destro eccelle nella percezione visiva d'insieme, nella comprensione globale dei messaggi e nelle valenze emotive, tanto che lesioni destre rendono il parlato piatto e privo di intonazione ed espressione. Sotto gli emisferi si trova il diencefalo, contenente il talamo, che riceve tutti gli input sensoriali eccetto l'olfatto per smistarli al resto del cervello, e l'ipotalamo, centro regolatore dell'omeostasi corporea (fame, sete, sonno, bilancio idrico) e controllore della ghiandola pituitaria o pineale. Segue il mesencefalo, lungo circa due centimetri, e infine il rombencefalo, che comprende il ponte, il midollo allungato (che insieme formano il tronco encefalico di collegamento con la colonna vertebrale) e il cervelletto. Quest'ultimo, formato da due lobi ricchi di materia bianca, riceve segnali da occhi, orecchie e articolazioni per coordinare postura, equilibrio, ritmo respiratorio e apprendimento motorio. Un circuito fondamentale è il sistema limbico, che connette le funzioni mentali superiori a quelle istintive, associando il piacere a bisogni primari: al suo interno l'amigdala conferisce toni emotivi alle esperienze legando odori o visioni a ricordi passati, mentre l'ippocampo e l'ipotalamo sono sedi della memoria a lungo termine, sempre di tipo associativo o semantico. Le risposte elaborate vengono convogliate alla periferia dal SNP attraverso i nervi, ossia fasci ordinati di assoni mielinizzati che mantengono sedi anatomiche fisse e non possono mai accavallarsi. Il SNP si distingue in somatico e autonomo. Il sistema somatico controlla i movimenti volontari ma media anche l'arco riflesso, una risposta immediata e involontaria (come ritrarre la mano da uno spillo o il riflesso rotuleo) elaborata direttamente a livello spinale senza attendere il cervello. Il sistema nervoso autonomo regola invece gli organi interni involontari mediante due rami antagonisti: il sistema simpatico, che utilizza l'adrenalina come neurotrasmettitore eccitatorio per preparare il corpo alle risposte di lotta o fuga (aumentando battito cardiaco e dilatando la pupilla), e il sistema parasimpatico, che impiega l'acetilcolina come mediatore inibitorio per favorire il rilassamento e il recupero.",
+      "check_points": [
+        {
+          "domanda": "Quali sono i ruoli specifici di talamo, ipotalamo, cervelletto e sistema limbico?",
+          "risposta": "Il talamo riceve quasi tutti gli input sensoriali, ad eccezione dell'olfatto, e li indirizza verso le aree cerebrali competenti, mentre l'ipotalamo mantiene l'omeostasi regolando fame, sete, sonno e bilancio idrico. Il cervelletto integra le informazioni provenienti da occhi, orecchie e articolazioni per controllare postura, equilibrio e attività motoria. Il sistema limbico, infine, collega gli istinti alle funzioni superiori tramite l'amigdala (emotività) e l'ippocampo (memoria associativa a lungo termine)."
+        },
+        {
+          "domanda": "In cosa si differenziano le funzioni dell'emisfero sinistro e dell'emisfero destro?",
+          "risposta": "L'emisfero sinistro è la sede principale dell'intelligenza razionale, del linguaggio, della capacità di analisi e della formulazione di ipotesi. L'emisfero destro è invece specializzato nella percezione visiva d'insieme, nella comprensione globale dei testi o dei discorsi e nella componente emotiva della comunicazione. Infatti, danni all'emisfero destro compromettono l'intonazione e l'enfasi della voce, rendendola piatta e priva di espressività."
+        },
+        {
+          "domanda": "Come funziona l'arco riflesso e come si divide il sistema nervoso autonomo?",
+          "risposta": "L'arco riflesso è una risposta difensiva immediata mediata dal sistema nervoso periferico somatico: lo stimolo raggiunge il nervo spinale e torna direttamente al muscolo effettore senza essere prima elaborato dal cervello. Il sistema nervoso autonomo controlla invece le funzioni viscerali involontarie tramite due componenti opposte. Il sistema simpatico attiva le risposte di lotta o fuga mediante l'adrenalina, mentre il sistema parasimpatico induce il rilassamento degli organi utilizzando l'acetilcolina."
+        }
+      ]
+    },
+    {
+      "titolo": "Sistemi sensoriali: chemiorecettori, meccanorecettori, udito ed equilibrio",
+      "testo": "I sistemi sensoriali consentono agli organismi di captare gli stimoli ambientali interni ed esterni da trasmettere poi al sistema nervoso per l'elaborazione. Anche gli organismi unicellulari, privi di neuroni, percepiscono l'ambiente mediante recettori di membrana o citoplasmatici; nei protozoi ciliati, ad esempio, proteine di membrana legano feromoni solubili o di membrana per riconoscere individui dello stesso mating type (con effetto autocrino che stimola la divisione cellulare) o di tipo diverso (con effetto paracrino che induce la coniugazione). Negli organismi multicellulari i recettori si specializzano in chemiorecettori, meccanorecettori e fotorecettori, spesso caratterizzati dalla presenza di ciglia per captare e trasmettere il segnale. I chemiorecettori sono i più antichi dal punto di vista evolutivo e hanno dato origine agli altri tipi recettoriali. Essi mediano il gusto e l'olfatto: negli insetti, la mosca domestica percepisce i sapori tramite chemiorecettori sulle zampe, mentre le falene maschio captano con le antenne anche una sola molecola di feromone femminile trasportata dal vento a chilometri di distanza. A differenza degli ormoni, che agiscono internamente all'organismo produttore, i feromoni vengono infatti liberati nell'ambiente per influenzare altri individui della stessa specie. Nell'uomo i chemiorecettori di lingua e palato distinguono almeno cinque gusti fondamentali: dolce, salato, acido, amaro e umami, termine giapponese che descrive il sapore sapido tipico del glutammato. Nella cavità nasale, protetti dai peli che filtrano polveri e pollini, i recettori olfattivi possiedono una sensibilità straordinaria per specifici composti, come l'odore di terra bagnata dopo la pioggia, superiore persino alla percezione del sangue negli squali. Gusto e olfatto innescano inoltre riflessi istintivi protettivi, come il vomito o il rigurgito di fronte a sostanze acide o amare, evitando l'avvelenamento. I meccanorecettori rispondono a stimoli fisici di pressione e vibrazione; nel derma umano i corpuscoli del Pacini rilevano l'intensità della pressione, mentre nei muscoli i propriocettori informano sulla postura delle articolazioni. Non esistono invece recettori specifici per il bagnato, sensazione dedotta integrando stimoli termici e pressori diversi. L'udito e l'equilibrio rappresentano meccanorecettori altamente specializzati. Nell'uomo l'orecchio si divide in tre parti: l'orecchio esterno (padiglione cartilagineo e condotto uditivo fino alla membrana timpanica), l'orecchio medio (catena ossea di martello, incudine e staffa, collegata alla faringe dalla tromba di Eustachio) e l'orecchio interno (labirinto osseo contenente la coclea a forma di chiocciola e il nervo acustico). Le onde sonore fanno vibrare il timpano e gli ossicini, trasmettendo l'energia meccanica a una massa gelatinosa nella coclea che stimola le cellule ciliate dell'organo del Corti; le loro stereociglia condividono la stessa struttura interna dell'assonema delle ciglia dei protisti e degli alveoli polmonari. Nello stesso labirinto osseo risiede l'apparato vestibolare per l'equilibrio: i tre canali semicircolari pieni di fluido rilevano l'equilibrio rotazionale nello spazio, mentre il vestibolo, con utricolo e sacculo contenenti piccoli cristalli chiamati otoliti, percepisce l'equilibrio gravitazionale; il distacco di un otolite provoca vertigini persistenti. Evolutivamente, l'orecchio interno deriva probabilmente dalla linea laterale dei pesci, un organo a cellule ciliate sensibile alle vibrazioni dell'acqua, mentre negli cnidari, nei platelminti e negli artropodi la gravità è rilevata da statocisti contenenti statoliti, fino alla vescicola di Müller presente nei ciliati unicellulari.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra feromoni e ormoni e come funzionano nei protisti e negli insetti?",
+          "risposta": "Gli ormoni sono molecole chimiche prodotte e utilizzate internamente dallo stesso organismo per regolare funzioni metaboliche, mentre i feromoni vengono secreti nell'ambiente esterno per comunicare con altri individui della stessa specie. Nei protozoi ciliati i feromoni possono avere azione autocrina per stimolare la divisione o paracrina per indurre la coniugazione sessuale. Negli insetti come le falene, i maschi captano tramite i chemiorecettori delle antenne anche singole molecole di feromoni femminili a chilometri di distanza."
+        },
+        {
+          "domanda": "Come avviene la trasduzione del suono dall'orecchio esterno al nervo acustico?",
+          "risposta": "Le onde sonore convogliate dal padiglione auricolare percorrono il condotto uditivo esterno e mettono in vibrazione la membrana timpanica. Questa energia meccanica viene trasmessa attraverso la catena degli ossicini dell'orecchio medio (martello, incudine e staffa) fino alla coclea dell'orecchio interno. Qui le vibrazioni muovono una massa gelatinosa collegata alle cellule ciliate dell'organo del Corti, che trasformano lo stimolo meccanico in un impulso elettrochimico inviato al cervello lungo il nervo acustico."
+        },
+        {
+          "domanda": "Quali strutture garantiscono l'equilibrio rotazionale e quello gravitazionale?",
+          "risposta": "L'equilibrio rotazionale è affidato ai tre canali semicircolari disposti nelle tre dimensioni dello spazio: quando la testa ruota, il fluido interno si sposta in direzione opposta piegando le cellule ciliate. L'equilibrio gravitazionale (alto e basso) dipende invece dal vestibolo, che ospita utricolo e sacculo contenenti piccoli cristalli chiamati otoliti. Il movimento degli otoliti sulle cellule ciliate informa il cervello sulla posizione rispetto alla gravità, mentre un loro distacco genera vertigini."
+        }
+      ]
+    },
+    {
+      "titolo": "La vista e la fotorecezione: dall'evoluzione all'occhio umano",
+      "testo": "La capacità di percepire gli stimoli luminosi mediante fotorecettori è comparsa molto precocemente nell'evoluzione, manifestandosi già in organismi unicellulari. Un esempio significativo è il ciliato Blepharisma japonicum, che possiede un pigmento rosso chiamato blefarismina: a contatto con la luce questa molecola si ossida trasformandosi in ossiblefarismina, una sostanza tossica che spinge il protista a rifuggire le zone illuminate (fotofobia) e che funge al contempo da veleno difensivo contro i predatori. Negli animali pluricellulari gli organi visivi mostrano una notevole varietà strutturale legata allo stile di vita. Tra gli cnidari, le meduse natanti sviluppano recettori più complessi dei polipi sessili, fino a raggiungere nelle cubomeduse occhi dotati di retina simili a quelli dei vertebrati. I vermi piatti possiedono semplici ocelli capaci di distinguere unicamente la luce dal buio, senza percepire forme o colori. Molti artropodi, come gli insetti, sono invece provvisti di occhi composti formati da centinaia o migliaia di unità indipendenti chiamate ommatidi, ciascuna dotata di cornea, lente e cellule retiniche; tale architettura moltiplica l'immagine come una parete di schermi, rendendo l'animale estremamente sensibile al minimo movimento. I cefalopodi (seppie, calamari e polpi) e i vertebrati condividono infine un occhio globoso dotato di una camera ripiena di liquido trasparente, ma con una disposizione opposta delle cellule: i molluschi possiedono un occhio diretto in cui la luce colpisce subito i fotorecettori, mentre i vertebrati hanno un occhio inverso in cui i raggi attraversano prima le fibre nervose. Nell'uomo il bulbo oculare sferico è costituito da tre tonache concentriche. La tonaca fibrosa esterna è formata dalla sclera opaca, che anteriormente diventa trasparente dando origine alla cornea. La tonaca vascolare intermedia comprende la coroide, il corpo ciliare e il muscolo che regola l'apertura della pupilla (il cui riflesso di contrazione alla luce costituisce un importante test clinico di integrità del sistema nervoso periferico), oltre al cristallino che varia la propria curvatura per mettere a fuoco. La tonaca nervosa interna è la retina, collegata alla corteccia cerebrale tramite il nervo ottico. I raggi luminosi attraversano i mezzi di rifrazione (umor acqueo, cristallino e corpo vitreo) per convergere sulla retina, il cui centro geometrico, la fovea, garantisce la visione più nitida. Nel punto in cui il nervo ottico emerge dalla retina manca qualsiasi recettore, creando il cosiddetto punto cieco, normalmente compensato dal cervello. Le fibre provenienti dai due occhi si incrociano parzialmente nel chiasma ottico, consentendo la visione tridimensionale. Nella retina i fotorecettori, derivati da cellule ciliate modificate, si dividono in bastoncelli e coni. I bastoncelli costituiscono circa il 95% delle cellule fotosensibili, sono attivati da luci deboli per la visione notturna in bianco e nero e contengono la rodopsina, una proteina che sotto l'azione della luce si scinde in opsina e retinale generando l'impulso nervoso, per poi ricomporsi al buio. I coni, stimolati da luci intense, permettono la visione diurna a colori grazie a tre tipi cellulari sensibili rispettivamente al rosso, al verde e al blu. I geni per i coni del verde e del rosso risiedono sul cromosoma X, mentre quello del blu sul cromosoma 7: trattandosi di un carattere recessivo, il daltonismo rosso-verde colpisce quasi esclusivamente i maschi, che possiedono un solo cromosoma X privo di omologo compensativo.",
+      "check_points": [
+        {
+          "domanda": "Come si differenziano gli occhi composti degli artropodi dall'occhio dei vertebrati?",
+          "risposta": "Gli occhi composti degli artropodi sono costituiti da numerose unità visive indipendenti dette ommatidi, ognuna provvista di cornea, lente e cellule retiniche, che amplificano enormemente la percezione del movimento. I vertebrati, così come i molluschi cefalopodi, possiedono invece un occhio globoso singolo dotato di una camera piena di liquido trasparente e di un cristallino che focalizza l'immagine sulla retina. Tuttavia, mentre i cefalopodi hanno un occhio diretto, i vertebrati presentano un occhio inverso in cui la luce attraversa le fibre nervose prima di raggiungere i fotorecettori."
+        },
+        {
+          "domanda": "Quali sono le tre tonache dell'occhio umano e cosa sono la fovea e il punto cieco?",
+          "risposta": "Il bulbo oculare umano è formato dalla tonaca fibrosa esterna (sclera e cornea trasparente), dalla tonaca vascolare intermedia (coroide, corpo ciliare, pupilla e cristallino) e dalla tonaca nervosa interna, la retina. La fovea rappresenta il centro geometrico della retina ed è la zona deputata alla visione più definita e nitida. Il punto cieco corrisponde invece all'area di emergenza del nervo ottico, completamente priva di coni e bastoncelli, la cui assenza di segnale visivo viene compensata dal cervello."
+        },
+        {
+          "domanda": "Qual è il ruolo della rodopsina nei bastoncelli e perché il daltonismo è più frequente nei maschi?",
+          "risposta": "Nei bastoncelli, responsabili della visione notturna in condizioni di scarsa luminosità, è presente la rodopsina, una proteina fotosensibile che quando viene colpita dalla luce si scinde in opsina e retinale generando l'impulso nervoso, per poi ricostituirsi al buio. La visione a colori dipende invece dai coni per il rosso, il verde e il blu. Poiché i geni per i coni del verde e del rosso si trovano sul cromosoma X e le loro mutazioni sono recessive, i maschi (XY) manifestano il daltonismo molto più facilmente delle femmine (XX), che possono compensare con il secondo cromosoma X."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come avviene la propagazione del potenziale d'azione lungo un assone?",
+      "back": "In condizioni di riposo l'assone presenta una differenza di potenziale di circa -70 millivolt tra l'interno negativo e l'esterno positivo, mantenuta da proteine intracellulari cariche negativamente e da pompe ioniche che confinano gli ioni sodio (Na+) all'esterno e gli ioni potassio (K+) all'interno. Quando uno stimolo eccita il neurone, si aprono i canali gated del sodio e gli ioni Na+ entrano rapidamente nella cellula. Poiché le cariche positive si respingono, il potassio fuoriesce attraverso canali sempre aperti seguendo il proprio gradiente di concentrazione. Questo scambio ionico inverte localmente il segno del potenziale e si propaga in maniera graduale e unidirezionale lungo tutto l'assone senza mai poter tornare indietro. Il fenomeno segue il principio del tutto o nulla: la cellula o si attiva completamente oppure resta inattiva, modulando l'intensità del segnale tramite la frequenza degli impulsi."
+    },
+    {
+      "front": "Che cos'è la conduzione saltatoria e qual è il suo vantaggio evolutivo?",
+      "back": "La conduzione saltatoria è il meccanismo di propagazione dell'impulso nervoso tipico degli assoni rivestiti dalla guaina mielinica, presente negli organismi complessi come i vertebrati. Tale rivestimento isolante è formato dalle cellule di Schwann, particolari cellule gliali che si avvolgono a spirale attorno all'assone lasciando scoperti solo brevi intervalli regolari chiamati nodi di Ranvier. Poiché la presenza della guaina mielinica impedisce fisicamente gli scambi di ioni sodio e potassio attraverso la membrana rivestita, il potenziale d'azione non può avanzare in modo continuo ma è costretto a generarsi esclusivamente in corrispondenza dei nodi di Ranvier, saltando da un nodo al successivo. Questo meccanismo rende la trasmissione enormemente più efficiente e veloce: mentre negli assoni amielinici l'impulso viaggia a circa 1 metro al secondo, la conduzione saltatoria permette di raggiungere velocità fino a 100 metri al secondo."
+    },
+    {
+      "front": "Come funziona la trasmissione chimica attraverso la sinapsi?",
+      "back": "La sinapsi è il microscopico spazio di pochi nanometri che separa la terminazione dell'assone di un neurone presinaptico dal neurone postsinaptico successivo, impedendo il passaggio diretto della corrente elettrica. Quando il potenziale d'azione raggiunge l'estremità presinaptica, il segnale si trasforma da elettrico a chimico: piccole vescicole si aprono e rilasciano nella fessura sinaptica molecole mediatrici chiamate neurotrasmettitori, come l'acetilcolina, la noradrenalina o la dopamina. I neurotrasmettitori attraversano lo spazio sinaptico e si legano a recettori specifici posti sulla membrana del neurone postsinaptico, esercitando un'azione eccitatoria o inibitoria e ricreando un nuovo potenziale d'azione nella cellula ricevente. Subito dopo, enzimi specifici degradano o rimuovono rapidamente il neurotrasmettitore rilasciato, liberando i recettori affinché la sinapsi possa trasmettere nuovi impulsi in rapida successione."
+    },
+    {
+      "front": "Qual è il meccanismo d'azione del curaro e quale uso medico ne deriva?",
+      "back": "Il curaro è un potente veleno paralizzante che agisce a livello delle sinapsi interferendo con l'acetilcolina, il neurotrasmettitore responsabile dell'attivazione muscolare. Esso funziona come antagonista dell'acetilcolina: si lega ai medesimi recettori postsinaptici stimolando inizialmente l'impulso, ma presenta una differenza fatale rispetto al mediatore naturale. Mentre l'acetilcolina viene degradata istantaneamente da specifici enzimi per consentire l'arrivo di nuovi segnali, tali enzimi non sono in grado di eliminare il curaro. I recettori restano così occupati e bloccati in modo permanente, interrompendo la trasmissione nervosa verso i muscoli respiratori e causando la morte per asfissia. In medicina moderna il curaro trova tuttavia un prezioso impiego nella microchirurgia, specialmente sui neonati collegati a un polmone artificiale: paralizzando temporaneamente il sistema nervoso si evitano spasmi muscolari involontari fatali per l'intervento, per poi eliminare il farmaco al termine dell'operazione."
+    },
+    {
+      "front": "Come si è evoluto il sistema nervoso dai polipi ai mammiferi?",
+      "back": "L'organizzazione del sistema nervoso riflette direttamente lo stile di vita degli organismi. Nei polipi sessili, ancorati al substrato ed esposti a stimoli provenienti da qualsiasi direzione, manca un cervello centrale ed è presente solo una rete nervosa diffusa. Nei vermi piatti compare una prima centralizzazione con due gangli cerebrali anteriori (proto-cervelli) e due cordoni nervosi laterali uniti da commessure nel modello a scala a corda, capace già di forme di apprendimento associativo. Negli anellidi e negli artropodi si sviluppa un vero cervello differenziato accompagnato da una catena gangliare ventrale, posta cioè sul lato addominale. Nei vertebrati il cordone nervoso diventa dorsale e il prosencefalo si espande progressivamente fino ai mammiferi. Nell'uomo l'elevata capacità intellettiva non dipende dal peso assoluto del cervello né dal solo rapporto con la massa corporea, bensì dall'architettura a colonne neuronali della neocorteccia."
+    },
+    {
+      "front": "Quali sono le principali divisioni dell'encefalo umano e il ruolo del sistema limbico?",
+      "back": "L'encefalo umano comprende il prosencefalo, il mesencefalo e il rombencefalo. Il prosencefalo include il telencefalo, costituito dai due emisferi cerebrali rivestiti dalla corteccia grigia (che gestisce il 75% dei circuiti), e il diencefalo, sede del talamo (smistamento sensoriale eccetto l'olfatto) e dell'ipotalamo (regolazione dell'omeostasi di fame, sete, sonno e controllo della ghiandola pineale). Il mesencefalo si interpone tra cervello e cervelletto, mentre il rombencefalo comprende ponte, midollo allungato e cervelletto, deputato a postura, equilibrio e apprendimento motorio. Un'importante rete integrativa è il sistema limbico, che unisce funzioni istintive e razionali associando il piacere a bisogni primari; al suo interno l'amigdala attribuisce toni emotivi alle esperienze sensoriali legandole ai ricordi, mentre l'ippocampo e l'ipotalamo ospitano la memoria a lungo termine di tipo associativo o semantico."
+    },
+    {
+      "front": "Che differenza c'è tra sistema nervoso somatico (arco riflesso) e autonomo?",
+      "back": "Il Sistema Nervoso Periferico comprende i nervi e i gangli situati all'esterno del sistema nervoso centrale e si suddivide in somatico e autonomo. Il sistema somatico controlla la muscolatura volontaria ma media anche reazioni difensive immediate e inconsce attraverso l'arco riflesso: di fronte a uno stimolo improvviso, come la puntura di uno spillo o il colpo sul ginocchio, il segnale raggiunge il midollo spinale e ritorna direttamente al muscolo effettore senza attendere l'elaborazione cerebrale. Il sistema nervoso autonomo regola invece l'attività involontaria degli organi interni tramite due rami contrapposti. Il sistema simpatico impiega l'adrenalina come neurotrasmettitore eccitatorio per preparare il corpo alle risposte di lotta o fuga, accelerando il battito cardiaco e dilatando la pupilla; il sistema parasimpatico utilizza al contrario l'acetilcolina come mediatore inibitorio per promuovere il rilassamento e il recupero fisiologico."
+    },
+    {
+      "front": "Come funzionano i chemiorecettori nel gusto, nell'olfatto e nella comunicazione chimica?",
+      "back": "I chemiorecettori rappresentano i recettori sensoriali evolutivamente più antichi, da cui hanno avuto origine anche meccanorecettori e fotorecettori, e sono spesso dotati di ciglia. Negli organismi unicellulari come i protozoi ciliati consentono di legare i feromoni, molecole chimiche rilasciate nell'ambiente (a differenza degli ormoni interni) che regolano la divisione cellulare o la coniugazione sessuale; negli insetti permettono alle mosche di assaporare con le zampe e alle falene maschio di individuare femmine a chilometri tramite le antenne. Nell'uomo i chemiorecettori di lingua e palato percepiscono cinque gusti fondamentali: dolce, salato, acido, amaro e umami (legato al glutammato). Nella cavità nasale, filtrata dai peli, i recettori olfattivi rilevano con estrema sensibilità composti come l'odore di terra bagnata. Inoltre, gusto e olfatto attivano riflessi protettivi istintivi come il vomito contro sostanze acide o tossiche."
+    },
+    {
+      "front": "Come collaborano le parti dell'orecchio umano per l'udito e per l'equilibrio?",
+      "back": "L'orecchio umano è organizzato in tre distretti per la trasduzione dei suoni e il controllo dell'equilibrio. Nell'udito, il padiglione auricolare e il condotto dell'orecchio esterno convogliano le onde sonore fino alla membrana timpanica; la vibrazione mette in moto la catena degli ossicini dell'orecchio medio (martello, incudine e staffa, in cavità collegata alla tromba di Eustachio) trasmettendo l'energia meccanica alla coclea nell'orecchio interno. Qui le vibrazioni scuotono una massa gelatinosa collegata alle cellule ciliate dell'organo del Corti, generando un impulso inviato al cervello lungo il nervo acustico. Nello stesso labirinto osseo risiede l'apparato vestibolare per l'equilibrio: i tre canali semicircolari pieni di fluido rilevano l'equilibrio rotazionale, mentre utricolo e sacculo nel vestibolo contengono cristalli detti otoliti che percepiscono la gravità, struttura probabilmente evolutasi dalla linea laterale dei pesci."
+    },
+    {
+      "front": "Qual è la struttura dell'occhio umano e come funzionano coni, bastoncelli e daltonismo?",
+      "back": "Il bulbo oculare umano è formato da tre tonache concentriche: la tonaca fibrosa esterna (sclera opaca e cornea trasparente), la tonaca vascolare intermedia (coroide, corpo ciliare, pupilla con riflesso luminoso involontario e cristallino) e la tonaca nervosa interna, la retina. La luce attraversa i mezzi di rifrazione fino alla fovea, sede della visione nitida, evitando il punto cieco dove emerge il nervo ottico; le fibre dei due occhi si incrociano nel chiasma ottico per la visione tridimensionale. Nella retina, i bastoncelli (95% dei recettori) garantiscono la visione notturna in bianco e nero tramite la rodopsina, che si scinde alla luce in opsina e retinale. I coni consentono invece la visione diurna a colori grazie a tre tipi sensibili a rosso, verde e blu. Poiché i geni per rosso e verde risiedono sul cromosoma X con eredità recessiva (e il blu sul cromosoma 7), il daltonismo rosso-verde colpisce quasi esclusivamente i maschi."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In laboratorio, un verme piatto che ha rigurgitato un ciliato tossico smette di attaccarlo pur continuando a nutrirsi di parameci innocui; dopo una divisione clonale asessuale, però, riprende a ingerire il ciliato tossico. Quale spiegazione è corretta?",
+      "opzioni": [
+        {
+          "testo": "Il verme perde la memoria perché il sistema nervoso a scala a corda coordina soltanto il movimento e non può trattenere stimoli chimici.",
+          "corretta": false
+        },
+        {
+          "testo": "La memoria associativa viene cancellata perché la divisione clonale comporta una rigenerazione e un rinnovamento completo del sistema nervoso.",
+          "corretta": true
+        },
+        {
+          "testo": "La divisione clonale genera un individuo con recettori chimici immaturi nella coda rigenerata, mentre la testa originale conserva il ricordo della tossina.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I platelminti possono apprendere e memorizzare che una specifica preda è tossica, ma durante la divisione clonale il sistema nervoso si riorganizza da capo cancellando l'informazione acquisita. La prima opzione è errata perché l'esperimento smentisce proprio l'idea che il sistema nervoso dei vermi piatti serva solo alla locomozione. La terza opzione è insidiosa ma sbagliata, poiché dopo la separazione sia la parte con la testa vecchia sia quella nuova perdono la memoria della tossicità."
+    },
+    {
+      "domanda": "Qual è la differenza operativa fondamentale tra la segnalazione del sistema nervoso e quella del sistema endocrino nel coordinare le risposte dell'organismo?",
+      "opzioni": [
+        {
+          "testo": "Il sistema nervoso invia impulsi elettrochimici rapidi per risposte immediate su muscoli o ghiandole, mentre il sistema endocrino rilascia ormoni nel sangue per effetti più lenti ma duraturi.",
+          "corretta": true
+        },
+        {
+          "testo": "Il sistema nervoso utilizza molecole chimiche immesse nel circolo sanguigno per regolare il metabolismo, mentre il sistema endocrino genera segnali elettrici locali a breve durata.",
+          "corretta": false
+        },
+        {
+          "testo": "Il sistema nervoso controlla esclusivamente i riflessi involontari interni, mentre il sistema endocrino libera feromoni nell'ambiente esterno per modificare il metabolismo di altri individui.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il sistema nervoso viaggia lungo i neuroni garantendo velocità elevata e reazioni immediate, laddove gli ormoni endocrini devono circolare nel sangue fino alle cellule bersaglio risultando più lenti ma mantenendo il cambiamento metabolico più a lungo. Il secondo distrattore inverte esattamente i meccanismi dei due sistemi. Il terzo confonde gli ormoni, che agiscono dentro l'organismo produttore, con i feromoni secreti all'esterno."
+    },
+    {
+      "domanda": "Uno studente osserva che per sollevare un oggetto pesante un muscolo sviluppa una forza maggiore rispetto a quando solleva un foglio di carta. In che modo il singolo neurone trasmette questa diversa intensità di comando?",
+      "opzioni": [
+        {
+          "testo": "Genera un potenziale d'azione con un voltaggio superiore ai -70 millivolt di riposo, aprendo un numero maggiore di canali del potassio per amplificare la corrente.",
+          "corretta": false
+        },
+        {
+          "testo": "Rallenta la conduzione lungo l'assone attraverso le cellule di Schwann in modo che gli ioni sodio possano accumularsi più a lungo all'interno della membrana.",
+          "corretta": false
+        },
+        {
+          "testo": "Aumenta la frequenza con cui invia i potenziali d'azione nell'unità di tempo, poiché il singolo impulso ha ampiezza fissa e segue il principio del tutto o nulla.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Un neurone obbedisce alla legge del tutto o nulla, quindi può essere soltanto attivo o inattivo e non produce impulsi elettrici più potenti di altri. Per ottenere una stimolazione muscolare più intensa aumenta invece il numero di impulsi inviati rapidamente in sequenza. La prima opzione è il distrattore più frequente perché porta a pensare intuitivamente a un segnale di voltaggio maggiore, mentre la seconda inverte la funzione accelerante della mielina."
+    },
+    {
+      "domanda": "Perché un assone rivestito da cellule di Schwann conduce l'impulso nervoso fino a cento volte più velocemente rispetto a un assone amielinico?",
+      "opzioni": [
+        {
+          "testo": "Le cellule di Schwann aumentano la densità dei canali del sodio lungo l'intera membrana dell'assone, accelerando il flusso continuo della corrente elettrica.",
+          "corretta": false
+        },
+        {
+          "testo": "La guaina mielinica isola elettricamente i tratti rivestiti e costringe lo scambio ionico a rigenerarsi soltanto nei nodi di Ranvier scoperti tramite conduzione saltatoria.",
+          "corretta": true
+        },
+        {
+          "testo": "La guaina mielinica elimina lo spazio sinaptico tra neuroni adiacenti, permettendo al segnale elettrico di raggiungere il muscolo senza trasformarsi in messaggio chimico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Sotto la guaina mielinica formata dalle cellule di Schwann non può avvenire lo scambio di sodio e potassio, quindi il potenziale d'azione salta direttamente da un nodo di Ranvier scoperto al successivo raggiungendo i 100 metri al secondo. La prima opzione è errata perché descrive l'opposto di quanto accade: la mielina copre i tratti intermedi anziché moltiplicare i canali lungo tutto l'assone. La terza opzione confonde la conduzione lungo l'assone con la trasmissione chimica nella sinapsi."
+    },
+    {
+      "domanda": "In un intervento di microchirurgia su un neonato collegato a un polmone artificiale viene somministrato del curaro. Quale meccanismo sinaptico si verifica e perché è necessaria la ventilazione assistita?",
+      "opzioni": [
+        {
+          "testo": "Il curaro impedisce il riassorbimento della dopamina nella fessura sinaptica, causando una sovrastimolazione continua che irrigidisce la muscolatura involontaria.",
+          "corretta": false
+        },
+        {
+          "testo": "Il curaro distrugge le vescicole presinaptiche prima che rilascino l'acetilcolina, impedendo al potenziale d'azione di raggiungere la terminazione dell'assone.",
+          "corretta": false
+        },
+        {
+          "testo": "Il curaro occupa i recettori dell'acetilcolina senza poter essere degradato dagli enzimi cellulari, bloccando la trasmissione ai muscoli compresi quelli respiratori.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il curaro agisce come antagonista dell'acetilcolina: si lega ai recettori postsinaptici ma non viene eliminato dagli enzimi dedicati, mantenendo la sinapsi bloccata e paralizzando anche la respirazione, motivo per cui in chirurgia serve il polmone artificiale. La prima opzione attribuisce al curaro il meccanismo tipico della cocaina sulla dopamina. La seconda è errata perché il veleno agisce sui recettori postsinaptici dopo l'arrivo dell'impulso, non distruggendo le vescicole presinaptiche."
+    },
+    {
+      "domanda": "Qual è la differenza principale tra il meccanismo d'azione della cocaina e quello dell'eroina a livello del sistema nervoso?",
+      "opzioni": [
+        {
+          "testo": "La cocaina blocca la rimozione della dopamina prolungandone la stimolazione sinaptica, mentre l'eroina spinge l'organismo a produrre segnali inibitori che portano ad aumentare la dose.",
+          "corretta": true
+        },
+        {
+          "testo": "La cocaina si lega ai recettori dell'anandamide causando un effetto rebound di agitazione, mentre l'eroina accelera la degradazione enzimatica dell'acetilcolina nelle sinapsi.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambe le sostanze inibiscono il rilascio di neurotrasmettitori dalle vescicole presinaptiche, ma la cocaina agisce sul sistema simpatico e l'eroina sull'arco riflesso spinale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La cocaina impedisce il recupero della dopamina dalla fessura sinaptica lasciandola agire a lungo sul neurone postsinaptico, mentre l'eroina provoca una risposta compensatoria inibitoria che genera tolleranza e avvicina la dose attiva a quella letale. La seconda opzione è insidiosa perché mescola concetti reali della lezione, attribuendo però alla cocaina l'azione del THC della marijuana sull'anandamide. La terza opzione è falsa in quanto nessuna delle due agisce bloccando le vescicole sull'arco riflesso."
+    },
+    {
+      "domanda": "Appoggiando distrattamente una mano su uno spillo, una persona ritrae il braccio prima ancora di avvertire coscientemente il dolore. Quale circuito nervoso spiega questa rapidità?",
+      "opzioni": [
+        {
+          "testo": "L'informazione attiva immediatamente il sistema nervoso autonomo parasimpatico, che rilascia adrenalina per contrarre il muscolo prima che il talamo filtri il segnale.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo stimolo raggiunge il nervo spinale e torna direttamente al muscolo effettore tramite un arco riflesso del sistema periferico somatico, senza attendere l'elaborazione cerebrale.",
+          "corretta": true
+        },
+        {
+          "testo": "Il segnale passa attraverso il cervelletto e l'ipotalamo, che coordinano la postura e inviano una risposta motoria volontaria lungo la materia grigia corticale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'arco riflesso è una reazione immediata del sistema nervoso periferico somatico in cui il segnale arriva al midollo spinale e riparte subito verso il muscolo senza passare dall'elaborazione cosciente dell'encefalo. La prima opzione è sbagliata perché confonde il sistema somatico con quello autonomo e associa erroneamente l'adrenalina al parasimpatico anziché al simpatico. La terza descrive un percorso centrale più lento legato a postura, omeostasi e controllo volontario."
+    },
+    {
+      "domanda": "In seguito a una lesione cerebrale, un paziente formula frasi grammaticalmente corrette ma parla con voce piatta, priva di espressione emotiva, e fatica a cogliere il senso globale di un discorso. Quale area è stata danneggiata?",
+      "opzioni": [
+        {
+          "testo": "L'emisfero destro, poiché oltre alla percezione visiva d'insieme gestisce l'intonazione linguistica, le valenze emotive e la comprensione globale dei messaggi.",
+          "corretta": true
+        },
+        {
+          "testo": "L'emisfero sinistro, poiché rappresenta la sede principale dell'intelligenza razionale, della formulazione di ipotesi e della produzione articolata del linguaggio.",
+          "corretta": false
+        },
+        {
+          "testo": "Il talamo nel diencefalo, poiché smista le informazioni uditive e visive verso il midollo allungato impedendo il controllo del ritmo respiratorio durante il parlato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Lesioni all'emisfero destro compromettono la componente emotiva ed espressiva della voce, rendendo il parlato simile a una sintesi vocale, e riducono la comprensione d'insieme di testi e discorsi. Il secondo distrattore è molto insidioso perché uno studente tende a collegare qualunque disturbo del linguaggio all'emisfero sinistro, il quale però governa il pensiero razionale e la struttura logica della parola. Il talamo, invece, smista gli input sensoriali e non determina l'intonazione emotiva."
+    },
+    {
+      "domanda": "Dopo aver girato velocemente su una giostra ed essersi fermato di colpo, un bambino continua a sentire la testa girare per qualche secondo. Qual è la causa fisiologica di questa sensazione?",
+      "opzioni": [
+        {
+          "testo": "La catena degli ossicini nell'orecchio medio prosegue la sua vibrazione contro la membrana timpanica, inviando segnali residui attraverso la tromba di Eustachio.",
+          "corretta": false
+        },
+        {
+          "testo": "Le cellule ciliate dell'organo del Corti nella coclea restano piegate nella massa gelatinosa, trasmettendo un potenziale continuo lungo il nervo acustico.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli otoliti e il fluido nei canali semicircolari dell'orecchio interno continuano a muoversi per inerzia, stimolando ancora le cellule ciliate anche a corpo fermo.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Quando il corpo si arresta bruscamente, il fluido nei canali semicircolari e gli otoliti continuano a spostarsi per inerzia stimolando le cellule ciliate dell'apparato vestibolare. Ciò fa percepire al cervello un movimento rotatorio che in realtà è già terminato. Sia la prima sia la seconda opzione sono errate perché attribuiscono il fenomeno dell'equilibrio alle strutture dell'udito: ossicini, timpano, organo del Corti e nervo acustico trasducono infatti le onde sonore."
+    },
+    {
+      "domanda": "Perché in una stanza quasi buia una maglia rossa appare grigia, e per quale ragione genetica il daltonismo rosso-verde colpisce quasi esclusivamente i maschi?",
+      "opzioni": [
+        {
+          "testo": "Al buio i coni si spengono lasciando attivi i bastoncelli che percepiscono solo il blu, mentre il gene del daltonismo si trova sul cromosoma Y trasmesso per via paterna.",
+          "corretta": false
+        },
+        {
+          "testo": "Al buio lavorano solo i bastoncelli sensibili alla luce debole ma privi di percezione cromatica, mentre i geni per i coni rosso e verde sono recessivi e situati sul cromosoma X.",
+          "corretta": true
+        },
+        {
+          "testo": "La rodopsina dei coni si degrada completamente in assenza di luce intensa, e i geni dei tre colori risiedono sul cromosoma sette con eredità di tipo dominante.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Con poca luce si attivano soltanto i bastoncelli, che permettono la visione notturna in bianco e nero, mentre i coni responsabili dei colori richiedono luce intensa; inoltre i geni per i coni rosso e verde stanno sul cromosoma X e, essendo recessivi, nei maschi (XY) non hanno un omologo sano che li compensi. La prima opzione sbaglia sia attribuendo il blu ai bastoncelli sia collocando il gene sul cromosoma Y. La terza confonde la rodopsina dei bastoncelli con i coni e sposta erroneamente i geni del rosso e verde sul cromosoma 7."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
