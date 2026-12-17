@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "7 ottobre 2026 – Distinzione tra problemi e esercizi matematici",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dal contratto didattico e i problemi verbali standard ai problemi autentici, alla visione relazionale e alla dimostrazione per congetture",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere in modo netto tra problemi autentici ed esercizi o problemi verbali standard",
+      "Riconoscere le tre dimensioni di un problema matematico: soggettiva, motivazionale e temporale",
+      "Applicare il ciclo risolutivo in quattro fasi, valorizzando la verifica della plausibilità (looking back)",
+      "Progettare attività esplorative come la Corsa al 20 per favorire il pensiero produttivo e la generalizzazione",
+      "Superare la visione strumentale della matematica a favore di una visione relazionale e congetturale"
+    ],
+    "concetto_fondamentale": "Una situazione matematica non è un problema o un esercizio in assoluto, ma lo diventa in relazione alle competenze del soggetto, alla motivazione e al momento didattico in cui viene proposta. Passare dal pensiero riproduttivo degli esercizi al pensiero produttivo dei problemi autentici trasforma l'errore in risorsa e la matematica in una rete di significati.",
+    "nota_extra": "Quando studi o progetti un'attività matematica, non limitarti a ricordare la regola o a eseguire i calcoli: chiediti sempre perché una procedura funziona e verifica se il risultato finale ha senso nel contesto reale del problema.",
+    "domande_autovalutazione": [
+      "Quali sono le differenze principali tra un problema verbale standard e un problema autentico?",
+      "In che modo un semplice spostamento temporale nella sequenza didattica può trasformare un esercizio in un problema?",
+      "Perché lo schema fisso 'domanda, dati, operazione, risposta' può risultare controproducente in alcuni problemi, come quello dei passi di Maria, Renata e Fabio?",
+      "Che cosa dimostra il problema anomalo dei 215 gallinacei sul fenomeno della sospensione del senso e sul contratto didattico?",
+      "Quali sono le quattro fasi della risoluzione di un problema e perché gli studenti tendono a trascurare la prima, la seconda e soprattutto l'ultima?",
+      "In che cosa si differenzia la visione strumentale della matematica dalla visione relazionale e quali paure spingono spesso i docenti verso la prima?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "problema-vs-esercizio",
+      "titolo_breve": "1. Problema ed esercizio a confronto",
+      "sottotitolo": "Ostacolo, scelta e tre dimensioni fondamentali della situazione problematica",
+      "titolo_esteso": "1. Problema ed esercizio a confronto",
+      "testo_modale": "<p>Un <strong>problema</strong> è una situazione in cui occorre superare un ostacolo per raggiungere un obiettivo, senza disporre di una metodologia prefissata. L'etimologia greca rimanda a <em>pro-ballo</em> (gettarsi avanti) e allo scudo, simbolo della <strong>scelta</strong> tra avanzare o ritirarsi.</p><p>Al contrario, un <strong>esercizio</strong> (o problema verbale standard) è centrato sul piano operativo e serve a verificare conoscenze già note, inducendo un <strong>pensiero riproduttivo</strong> basato sul contratto didattico. Ogni problema possiede tre dimensioni chiave:</p><ul><li><strong>Soggettiva:</strong> dipende dalle competenze ed esperienze di chi lo affronta (contare tre caramelle per banco è un problema in prima primaria, un esercizio alle superiori).</li><li><strong>Motivazionale:</strong> riguarda lo scopo e la necessità intellettuale di costruire nuova conoscenza.</li><li><strong>Temporale:</strong> invertire l'ordine classico (prima la situazione problematica, poi il concetto) trasforma un esercizio in un problema autentico.</li></ul>"
+    },
+    {
+      "id": "contratto-didattico-e-senso",
+      "titolo_breve": "2. Contratto didattico e problemi anomali",
+      "sottotitolo": "Sospensione del senso, rigidità procedurali e le quattro fasi risolutive",
+      "titolo_esteso": "2. Contratto didattico e problemi anomali",
+      "testo_modale": "<p>I <strong>problemi verbali standard</strong> presentano dati in linguaggio naturale, tutti e soli necessari, e un'unica risposta attesa dall'insegnante. Questo alimenta il <strong>compromesso delle risposte corrette</strong> e porta gli alunni a percepire schemi come <em>domanda-dati-operazione-risposta</em> come un obbligo anziché come una risorsa.</p><p>L'uso di <strong>problemi anomali</strong> (come quello dei 215 gallinacei tra tacchini, polli e conigli) svela la <strong>sospensione del senso</strong>: molti studenti accettano 107,5 polli vivi senza accorgersi né dell'errore biologico né dell'impossibilità numerica. Per evitare il calcolo meccanico occorre educare alle quattro fasi iterative del problem solving:</p><ul><li><strong>Comprensione</strong> del testo e del contesto.</li><li><strong>Identificazione di un piano</strong> strategico.</li><li><strong>Sviluppo ed esecuzione</strong> del piano.</li><li><strong>Looking back:</strong> guardare indietro per verificare la plausibilità della soluzione nel contesto.</li></ul>"
+    },
+    {
+      "id": "corsa-al-20-e-didattica",
+      "titolo_breve": "3. La Corsa al 20 e la generalizzazione",
+      "sottotitolo": "Un problema autentico non realistico per costruire strategie e strutture matematiche",
+      "titolo_esteso": "3. La Corsa al 20 e la generalizzazione",
+      "testo_modale": "<p>Secondo le Indicazioni Nazionali, i problemi devono essere <strong>questioni autentiche e significative</strong>: aperte, sfidanti e ricche di senso matematico, anche quando non appartengono alla vita quotidiana. La <strong>Corsa al 20</strong> (partire da 0 o 1 e aggiungere 1 o 2 a turno fino a dire 20 per primi) ne è un esempio emblematico.</p><p>Il percorso didattico si articola in quattro fasi: gioco a coppie con raccolta dati, elaborazione e argomentazione della strategia vincente, confronto collettivo per validare o confutare le ipotesi, e modifica delle regole per astrarre la struttura matematica.</p><ul><li><strong>Ragionamento a ritroso:</strong> per arrivare a 20 occorre dire 17; sottraendo ripetutamente 3 si ottengono i numeri chiave 14, 11, 8, 5 e 2.</li><li><strong>Generalizzazione:</strong> cambiando il traguardo (es. 40) o i passi consentiti, il valore 3 emerge come somma dei possibili incrementi (1 + 2), svelando la struttura generale del gioco.</li></ul>"
+    },
+    {
+      "id": "visione-relazionale-e-congetture",
+      "titolo_breve": "4. Visione relazionale e dimostrazione",
+      "sottotitolo": "Superare la matematica come collezione di regole attraverso congetture e algebra",
+      "titolo_esteso": "4. Visione relazionale e dimostrazione",
+      "testo_modale": "<p>La <strong>visione strumentale</strong> concepisce la matematica come un insieme di formule e regole mnemoniche prive di motivazione (sintomo tipico: <em>\"non mi ricordo la regola\"</em>), alimentando la paura di sbagliare. La <strong>visione relazionale</strong>, invece, valorizza la rete di connessioni tra concetti e spinge a chiedersi sempre <strong>perché</strong> una procedura funzioni.</p><p>Per promuovere questa prospettiva occorre proporre attività di scoperta basate su <strong>congetture e dimostrazioni</strong>, come l'esplorazione della somma di tre numeri naturali consecutivi:</p><ul><li><strong>Congetture emerse:</strong> la somma è sempre multipla di 3 (triplo del numero centrale), aumenta di 3 tra terne consecutive ed è pari se il primo numero è dispari (e viceversa).</li><li><strong>Dimostrazione mirata:</strong> la manipolazione algebrica dipende dall'obiettivo; si raccoglie il 3 in <em>3n + 3 = 3(n + 1)</em> per mostrare la divisibilità per 3, oppure il 2 per dimostrare la parità o disparità.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Natura del problema matematico, etimologia e dimensioni fondamentali",
+      "testo": "La definizione di che cosa sia un problema matematico varia profondamente a seconda della prospettiva di chi lo osserva. Da un lato emerge una concezione che vede il problema come una situazione realistica e spesso quotidiana nella quale il soggetto si immedesima dall'interno, sentendo l'urgenza personale di trovare una via d'uscita. Dall'altro lato, l'indagine condotta da Rosetta Zan presso studenti dalla scuola primaria fino alla secondaria rivela una percezione scolastica molto diversa, ben sintetizzata dalla risposta di un bambino di terza primaria secondo cui un problema è una domanda in cui bisogna trovare per forza un numero che costituisce la soluzione. In questa seconda visione il compito è chiaramente eteroposto, imposto dall'esterno, e vincolato alla ricerca di un unico risultato numerico atteso dall'insegnante. Per superare questa visione riduttiva, un problema può essere caratterizzato come una situazione in cui si individua un ostacolo da superare in vista di un obiettivo preciso, senza disporre a priori di una metodologia prefissata per risolverlo. Questa definizione trova una conferma illuminante nell'etimologia greca del termine: problema deriva dal verbo pro-ballo, che significa gettarsi avanti, e nel tempo ha assunto il doppio significato di sfida e di scelta, arrivando a indicare lo scudo del soldato che di fronte al nemico deve decidere se avanzare o ritirarsi. Affrontare un problema significa quindi prendere decisioni. A questo si aggiunge un aspetto cruciale: una medesima situazione può configurarsi come problema per un soggetto e come semplice esercizio per un altro, in base alle competenze e alle esperienze pregresse. Chiedere quante caramelle servano per metterne tre su ciascun banco della prima fila rappresenta un autentico problema per un alunno di prima primaria che non conosce ancora la moltiplicazione, mentre si riduce a un esercizio immediato per uno studente delle superiori. Da questa relatività scaturiscono tre dimensioni essenziali di ogni problema: la dimensione soggettiva, legata a chi riceve il compito e alle sue risorse cognitive; la dimensione motivazionale, legata allo scopo e al bisogno intellettuale di conoscenza; e la dimensione temporale, relativa al momento in cui la situazione viene proposta rispetto alla spiegazione degli strumenti risolutivi. Invertire la sequenza didattica tradizionale, presentando prima il problema e costruendo poi insieme agli alunni il concetto matematico necessario per affrontarlo in modo economico, trasforma un esercizio meccanico in un apprendimento significativo.",
+      "check_points": [
+        {
+          "domanda": "Qual è il significato etimologico della parola problema e cosa suggerisce sul piano didattico?",
+          "risposta": "Il termine deriva dal greco pro-ballo, cioè gettarsi avanti, e indica sia l'ostacolo e la sfida sia lo scudo del soldato chiamato a scegliere se combattere o ritirarsi. Sul piano didattico, questa etimologia ricorda che un vero problema non si risolve applicando meccanicamente una regola, ma richiede al soggetto di prendere decisioni autonome davanti a una difficoltà. Senza scelta e incertezza metodologica non c'è problema, ma solo esecuzione."
+        },
+        {
+          "domanda": "In che senso la distinzione tra problema ed esercizio dipende dal soggetto?",
+          "risposta": "Una stessa consegna può richiedere inventiva e ricerca a chi non possiede ancora lo strumento risolutivo adatto, mentre risulta immediata per chi lo padroneggia già. Ad esempio, calcolare il totale di tre caramelle per ogni posto della prima fila è un problema per un bambino di prima primaria che deve inventare una strategia di conteggio, ma è un banale esercizio per chi conosce la moltiplicazione. La natura della situazione non risiede quindi solo nel testo, ma nel rapporto tra il testo e le competenze del risolutore."
+        },
+        {
+          "domanda": "Come agisce la dimensione temporale nel rendere significativo l'apprendimento?",
+          "risposta": "Nella didattica classica l'insegnante spiega prima le definizioni e le procedure, poi assegna situazioni in cui applicarle, riducendole a esercizi. Invertendo l'ordine temporale, cioè proponendo subito la situazione problematica, l'alunno avverte la necessità intellettuale di una nuova conoscenza per abbreviare o risolvere il percorso. In questo modo il concetto matematico viene scoperto e compreso come strumento utile anziché subito come regola astratta."
+        }
+      ]
+    },
+    {
+      "titolo": "Problemi verbali standard, contratto didattico e problemi autentici",
+      "testo": "Le Indicazioni Nazionali sottolineano che la risoluzione di problemi è un elemento caratteristico della pratica matematica e raccomandano di proporre questioni autentiche e significative. Un problema autentico si distingue per tre tratti fondamentali: è aperto, poiché ammette più strategie risolutive o più soluzioni; è sfidante, perché mette in gioco il risolutore sul piano cognitivo; ed è significativo, poiché confronta lo studente con veri significati matematici. Non è invece indispensabile che sia un compito di realtà legato alla vita quotidiana: anche giochi strutturati come la Corsa al 20 sono problemi autentici pur non avendo un contesto realistico. Nella pratica scolastica e nei libri di testo prevalgono però i problemi verbali standard, detti anche stereotipati. Essi sono formulati in linguaggio naturale, centrati esclusivamente sul piano operativo del calcolo, orientati a verificare abilità applicative anziché a costruire conoscenze e dominati dal cosiddetto compromesso delle risposte corrette, per cui l'insegnante attende solo che l'alunno produca il numero giusto, arrivando persino a raggruppare i problemi sotto titoli espliciti come 'problemi con la moltiplicazione'. Questi testi rispettano tutte le norme implicite del contratto didattico, ossia il sistema di aspettative reciproche tra docente e alunno: il problema è eteroposto, contiene una lista di dati in cui compaiono tutti e soli gli elementi necessari, pone una domanda con risposta unica e presuppone che il docente la conosca già. Tutto ciò induce un pensiero riproduttivo e imitativo. I problemi autentici, al contrario, mirano a costruire conoscenza, promuovono un pensiero produttivo e originale e risultano didatticamente fecondi anche quando non si raggiunge la soluzione corretta, esattamente come accade in una caccia al tesoro in cui esplorare una pista vuota serve comunque a escludere possibilità e a costruire una positiva cultura dell'errore. In questa cornice rientra anche la critica di Rosetta Zan all'imposizione rigida di schemi sul quaderno come domanda, dati, operazione, risposta o diagrammi di flusso: quando tali indicazioni diventano obblighi anziché risorse scelte in autonomia, possono ostacolare il ragionamento. Ne è prova il quesito INVALSI di quinta primaria su Maria, Renata e Fabio, che misurano a passi la lunghezza dell'aula ottenendo rispettivamente 26, 30 e 28 passi: stabilire chi ha il passo più lungo non richiede alcuna operazione aritmetica, ma solo un confronto basato sulla relazione d'ordine nei numeri naturali o sull'ordinamento delle frazioni con uguale numeratore (x/26 > x/28 > x/30). Inoltre, le Indicazioni richiamano il valore centrale della rappresentazione: esprimere uno stesso oggetto in forme diverse, come scrivere 12 come 48/4 oppure come 2² × 3, rivela proprietà nascoste e permette di risolvere problemi complessi, purché si conceda agli studenti il tempo necessario per esplorare e riflettere, scardinando l'idea che in matematica tutto debba risolversi in pochi minuti.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le caratteristiche tipiche dei problemi verbali standard e quali effetti producono?",
+          "risposta": "I problemi verbali standard sono formulati in linguaggio naturale, contengono tutti e soli i dati necessari, prevedono una sola risposta nota al docente e sono spesso inseriti in capitoli che suggeriscono già l'operazione da usare. Essi mirano alla verifica del calcolo piuttosto che alla costruzione di concetti e obbediscono al compromesso delle risposte corrette. Di conseguenza, inducono negli studenti un pensiero puramente riproduttivo e imitativo."
+        },
+        {
+          "domanda": "Perché un problema autentico è fecondo anche se lo studente non trova la soluzione?",
+          "risposta": "Un problema autentico richiede di prendere decisioni, formulare ipotesi e confrontare strategie diverse, proprio come in una caccia al tesoro in cui un tentativo andato a vuoto aiuta comunque a escludere strade errate. Questo processo costruisce competenze argomentative e contribuisce a creare una cultura di classe in cui l'errore non è demonizzato, ma vissuto come tappa naturale dell'esplorazione matematica."
+        },
+        {
+          "domanda": "Che cosa insegna il quesito INVALSI dei passi di Maria, Renata e Fabio rispetto agli schemi risolutivi tradizionali?",
+          "risposta": "Il quesito mostra che imporre sempre lo schema 'dati, operazione, risposta' può essere antifunzionale, perché per rispondere non occorre eseguire alcun calcolo numerico. Per stabilire che Maria ha il passo più lungo basta sfruttare la relazione d'ordine nei numeri naturali: a parità di lunghezza dell'aula, un numero minore di passi corrisponde a un passo maggiore, oppure confrontando le frazioni x/26, x/28 e x/30."
+        }
+      ]
+    },
+    {
+      "titolo": "Problemi anomali, sospensione del senso e il ciclo risolutivo in quattro fasi",
+      "testo": "Per scardinare le aspettative rigide del contratto didattico e stimolare lo spirito critico degli alunni, è utile proporre periodicamente i cosiddetti problemi anomali, ovvero testi che apparentemente ricalcano la struttura dei problemi verbali standard ma contengono incongruenze logiche o semantiche. Un esempio emblematico è il problema sperimentato in classe sul cortile di Gianni, in cui razzolano 215 gallinacei, di cui 2/5 sono tacchini, 1/2 sono polli e i rimanenti sono conigli, chiedendo quanti tacchini, polli e conigli possieda Gianni. L'analisi del testo mette in luce due nodi critici legati alla conoscenza enciclopedica richiamata da Rosetta Zan e alla coerenza matematica. In primo luogo, i conigli sono mammiferi e non appartengono alla categoria dei gallinacei; qualora gli alunni non conoscessero il significato della parola 'gallinacei', dovrebbero fermarsi e chiedere chiarimenti all'insegnante prima di procedere. In secondo luogo, eseguendo i calcoli meccanicamente, i 2/5 di 215 danno 86 tacchini, mentre 1/2 di 215 restituisce 107,5 polli: poiché il testo specifica che gli animali 'razzolano' nel cortile, si tratta di animali vivi, rendendo del tutto privo di senso un numero frazionario di polli. L'evidenza sperimentale mostra tuttavia che nessun bambino si è fermato a chiedere che cosa fossero i gallinacei e che la grande maggioranza ha scritto tranquillamente 107,5 come numero dei polli. Questo comportamento rivela il fenomeno della sospensione del senso durante la lezione di matematica: lo studente è convinto che all'insegnante non importi la plausibilità reale della situazione, ma solo il rispetto procedurale di un calcolo che restituisca un numero. Per contrastare questa deriva, la didattica deve rendere gli studenti consapevoli delle quattro fasi del processo risolutivo, che si susseguono in modo lineare o più spesso ciclico e iterativo. La prima fase è la comprensione del problema, spesso trascurata nonostante rappresenti una delle difficoltà maggiori; la seconda è l'identificazione di un piano, ossia l'elaborazione mentale di una strategia prima di scrivere operazioni; la terza è lo sviluppo ed esecuzione del piano, cioè il momento del calcolo vero e proprio; la quarta fase, fondamentale e quasi sempre ignorata, è il looking back, espressione inglese che indica il guardare indietro per ricontestualizzare il risultato e verificarne la plausibilità. È proprio il looking back che permette di accorgersi dell'assurdità di 107,5 polli vivi o di un'area negativa ottenuta in un problema di geometria: numericamente il risultato esiste, ma il suo significato geometrico o reale lo rende inaccettabile. Educare gli alunni a non saltare direttamente alla terza fase significa restituire pieno significato al ragionamento matematico.",
+      "check_points": [
+        {
+          "domanda": "Quali due anomalie presenta il problema dei 215 gallinacei nel cortile di Gianni?",
+          "risposta": "La prima anomalia riguarda la conoscenza enciclopedica, poiché il testo include i conigli dentro l'insieme dei 215 gallinacei nonostante non siano uccelli. La seconda anomalia è di natura matematica e semantica: calcolando 1/2 di 215 si ottiene 107,5, un risultato numericamente esatto ma assurdo se riferito a polli vivi che razzolano nel cortile."
+        },
+        {
+          "domanda": "Che cosa si intende per sospensione del senso nell'educazione matematica?",
+          "risposta": "È l'atteggiamento per cui gli studenti, guidati dalle attese implicite del contratto didattico, smettono di collegare i calcoli alla realtà e al significato del testo. Pur di consegnare un numero all'insegnante, eseguono operazioni su parole che non comprendono e accettano risultati impossibili, come 107,5 animali vivi, convinti che la matematica scolastica non debba avere senso."
+        },
+        {
+          "domanda": "Perché la fase del looking back è cruciale nel modello a quattro fasi della risoluzione dei problemi?",
+          "risposta": "Gli studenti tendono a concentrarsi quasi solo sulla terza fase, quella dell'esecuzione dei calcoli, trascurando comprensione, pianificazione e controllo finale. Il looking back consiste nel tornare indietro a esaminare il risultato ottenuto alla luce del contesto iniziale per valutarne la plausibilità, permettendo così di individuare errori di impostazione come aree negative o quantità frazionarie di oggetti indivisibili."
+        }
+      ]
+    },
+    {
+      "titolo": "La Corsa al 20: attività laboratoriale, validazione e generalizzazione",
+      "testo": "Per sperimentare concretamente che cosa significhi proporre un problema autentico in classe, la lezione analizza la sequenza didattica del gioco della Corsa al 20. Le regole sono semplici: due giocatori, A e B, si sfidano a turni alterni; A inizia scegliendo 0 oppure 1, e da quel momento ciascun giocatore risponde aggiungendo 1 o 2 al numero appena pronunciato dall'avversario, fino a quando uno dei due non arriva esattamente a 20 e vince la partita. Pur coinvolgendo soltanto semplici addizioni, la situazione costituisce un vero problema anche per chi padroneggia l'aritmetica, poiché non offre un metodo prefissato per assicurarsi la vittoria. L'attività si sviluppa in quattro fasi didattiche precise. Nella prima fase gli studenti giocano a coppie per familiarizzare con le regole e annotano l'andamento delle partite; nella seconda fase lavorano insieme per elaborare una strategia vincente e argomentarne il funzionamento. La chiave risolutiva emerge ragionando a ritroso: supponendo un gioco ottimale, chi arriva per primo a 17 è certo di vincere, perché se l'avversario aggiunge 1 arrivando a 18 egli potrà aggiungere 2 per raggiungere 20, mentre se l'avversario aggiunge 2 arrivando a 19 egli potrà aggiungere 1 e chiudere comunque a 20. Applicando lo stesso ragionamento a ritroso e sottraendo ripetutamente 3, si individuano tutti i numeri chiave: 17, 14, 11, 8, 5 e infine 2. Poiché il primo giocatore può partire solo da 0 o da 1, il secondo giocatore può sempre raggiungere il 2 (aggiungendo 2 allo 0 oppure 1 all'1) e mantenere il controllo della sequenza fino alla vittoria. Nella terza fase, il confronto collettivo guidato dal docente serve sia a validare le strategie corrette sia a confutare quelle errate mediante controesempi pratici, magari facendo sfidare due strategie opposte o intervenendo nel gioco. Nella quarta fase avviene il passaggio decisivo alla generalizzazione della struttura matematica sottostante: modificando le regole, per esempio portando il traguardo da 20 a 40, oppure cambiando gli incrementi consentiti (come 2 o 3, o introducendo una chiamata bonus), gli studenti scoprono che il passo chiave 3 non è casuale, ma corrisponde alla somma tra incremento minimo e incremento massimo (1 + 2), e che il numero iniziale vincente 2 è semplicemente il più piccolo valore raggiunto sottraendo ripetutamente 3 dal traguardo finale. Nel progettare questo percorso, il docente deve prevedere tempi adeguati alla riflessione e preparare sia domande stimolo per chi fatica a individuare il 17 o il percorso a ritroso, sia varianti per chi arriva rapidamente alla soluzione.",
+      "check_points": [
+        {
+          "domanda": "Come si dimostra a ritroso la strategia vincente nel gioco della Corsa al 20?",
+          "risposta": "Chi raggiunge 17 vince sicuramente al turno successivo, poiché qualsiasi mossa dell'avversario (+1 o +2) porta a 18 o 19, lasciando all'altro giocatore la possibilità di arrivare esattamente a 20. Ripetendo il ragionamento all'indietro di 3 in 3 si ottengono i numeri chiave 14, 11, 8, 5 e 2. Poiché chi inizia può dire solo 0 o 1, il secondo giocatore può sempre posizionarsi sul 2 e controllare l'intera partita."
+        },
+        {
+          "domanda": "Qual è il ruolo del docente durante il confronto collettivo e negli scenari di difficoltà?",
+          "risposta": "Il docente non deve anticipare la soluzione né incanalare forzatamente il pensiero degli alunni, ma guidare la discussione validando le strategie efficaci e confutando quelle fallaci attraverso il gioco stesso. Se gli studenti non individuano il 17 o si fermano lì senza risalire la sequenza, l'insegnante interviene con domande stimolo mirate; se invece risolvono in fretta, propone varianti ridondanti per mantenere alta la sfida."
+        },
+        {
+          "domanda": "Perché nella quarta fase dell'attività si modificano il numero finale o le regole degli incrementi?",
+          "risposta": "Modificare il traguardo, ad esempio passando da 20 a 40, o variare gli incrementi consentiti impedisce agli studenti di memorizzare numeri isolati come 17 o 2 e li spinge a cogliere la struttura matematica generale del gioco. In questo modo comprendono che la differenza costante 3 dipende dalla somma delle mosse possibili (1 + 2) e che la strategia funziona per qualsiasi coppia di parametri."
+        }
+      ]
+    },
+    {
+      "titolo": "Visione strumentale, visione relazionale ed esplorazione congetturale",
+      "testo": "Un nodo centrale nella formazione dei futuri insegnanti riguarda la concezione stessa della disciplina, distinguendo tra visione strumentale e visione relazionale della matematica. La visione strumentale interpreta la matematica come una collezione di formule vuote e di regole da memorizzare senza comprenderne la motivazione profonda. Sintomi evidenti di questo approccio emergono quando un alunno non sa spiegare perché abbia eseguito un certo passaggio oppure risponde 'non mi ricordo' davanti alla richiesta di calcolare il perimetro di un rettangolo, arrivando talvolta a moltiplicare i lati (confondendo il contorno con l'area) proprio perché privo del significato dei concetti. La visione relazionale concepisce invece la matematica come una rete di connessioni tra conoscenze, in cui addizione e sottrazione o moltiplicazione e divisione appaiono come operazioni legate e inverse, e in cui ci si interroga costantemente sul perché una procedura funzioni, usando la competenza matematica anche per valutare scelte pratiche come la convenienza tra un'offerta 'tre per due' e uno sconto del cinquanta per cento. Purtroppo la visione strumentale è ancora molto diffusa anche tra i docenti di scuola primaria, spesso perché appare più rassicurante: gli insegnanti temono di non saper valutare metodi alternativi proposti dagli alunni, di impiegare troppo tempo o di non saper rispondere a tutte le domande, dimenticando che il docente non è infallibile ma possiede strumenti culturali per esplorare insieme alla classe. Per promuovere la visione relazionale occorre trasformare l'apprendimento in scoperta attraverso attività di congettura e dimostrazione, come avviene nell'indagine sulla somma di tre numeri naturali consecutivi. Esplorando alcuni casi, emergono spontaneamente diverse congetture: la somma è sempre un multiplo di 3, coincide con il triplo del numero centrale, la differenza tra due somme consecutive è sempre 3, e infine la somma è dispari se il primo numero è pari mentre è pari se il primo numero è dispari (oltre a rimanere sempre un numero naturale per la chiusura di N rispetto all'addizione). Il passaggio alla dimostrazione può avvenire sia in linguaggio verbale sia in linguaggio algebrico, mostrando un principio fondamentale: la manipolazione simbolica non è arbitraria, ma guidata dall'obiettivo da provare. Indicando i tre numeri come n, n+1 e n+2, la somma è 3n + 3: per dimostrare che è multipla di 3 o il triplo del termine medio si raccoglie il 3 ottenendo 3(n+1). Per provare che due somme consecutive differiscono di 3 si calcola [(n+1)+(n+2)+(n+3)] - [n+(n+1)+(n+2)] = 3. Per la parità, se il primo numero è dispari (2a+1), la somma vale 6a + 6 e si raccoglie il 2, scrivendola come 2(3a+3) per evidenziare che è pari; se il primo numero è pari (2n), la somma vale 6n + 3 e, anziché raccogliere il 3, conviene raccogliere il 2 scrivendola come 2(3n+1) + 1 per mostrare il resto 1 tipico dei numeri dispari.",
+      "check_points": [
+        {
+          "domanda": "Quali sono i tratti distintivi della visione strumentale rispetto alla visione relazionale?",
+          "risposta": "La visione strumentale riduce la matematica a un insieme di regole e formule mnemoniche prive di giustificazione, generando frasi come 'non mi ricordo la regola' e paura di sbagliare. La visione relazionale la concepisce invece come una rete di collegamenti tra concetti, in cui si comprende il senso delle operazioni e ci si chiede sempre perché una procedura funzioni."
+        },
+        {
+          "domanda": "Perché molti insegnanti tendono a rifugiarsi in una didattica di tipo strumentale?",
+          "risposta": "L'approccio strumentale appare più sicuro e controllabile, mentre i docenti temono spesso di non saper valutare strategie originali degli studenti, di sforare i tempi programmati o di non conoscere la risposta a qualche domanda. Superare questa paura richiede di accettare che l'insegnante non detiene tutto il sapere in modo infallibile, ma possiede gli strumenti metodologici per guidare la ricerca."
+        },
+        {
+          "domanda": "In che modo l'obiettivo della dimostrazione guida la manipolazione algebrica nella somma di tre numeri consecutivi?",
+          "risposta": "Ottenuta l'espressione generale della somma, i passaggi algebrici si scelgono in funzione di ciò che si vuole provare. Se l'obiettivo è mostrare la divisibilità per 3 si raccoglie il 3 in 3n + 3 ottenendo 3(n + 1); se invece si parte da un numero pari 2n ottenendo 6n + 3 e si vuole dimostrare che la somma è dispari, si evita di raccogliere il 3 e si raccoglie il 2 scrivendo 2(3n + 1) + 1."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come si definisce un problema matematico e qual è la sua origine etimologica?",
+      "back": "Un problema matematico è una situazione caratterizzata dalla presenza di un ostacolo da superare in vista di un obiettivo preciso, senza che esista una metodologia prefissata e automatica per giungere alla soluzione. L'etimologia greca aiuta a cogliere la natura profonda di questo concetto: la parola problema deriva dal verbo pro-ballo, che significa letteralmente gettarsi avanti. Nel tempo il termine ha assunto il doppio significato di sfida e di scelta, arrivando a indicare lo scudo del soldato che, trovandosi davanti al nemico, deve decidere se avanzare per combattere oppure ritirarsi. Trasposto sul piano matematico e didattico, questo significa che un vero problema chiama sempre il soggetto a prendere decisioni autonome e ragionate, distinguendosi nettamente dall'applicazione meccanica di procedure già note."
+    },
+    {
+      "front": "Quali sono le tre dimensioni fondamentali di un problema matematico?",
+      "back": "Ogni situazione problematica in matematica è definita da tre dimensioni interconnesse: soggettiva, motivazionale e temporale. La dimensione soggettiva indica che una situazione è un problema o un esercizio sempre in relazione alle competenze ed esperienze di chi la affronta: contare tre caramelle per banco è un problema per un bambino di prima primaria, ma un esercizio per chi conosce la moltiplicazione. La dimensione motivazionale riguarda lo scopo per cui il problema viene posto e la capacità di far percepire all'alunno la necessità intellettuale della conoscenza. La dimensione temporale concerne il momento in cui il problema è proposto rispetto alla spiegazione dei concetti: invertendo l'ordine classico e presentando prima la situazione problematica, anche un potenziale esercizio diventa un autentico problema capace di generare apprendimento significativo."
+    },
+    {
+      "front": "Che cosa sono i problemi verbali standard e quali caratteristiche presentano?",
+      "back": "I problemi verbali standard, chiamati anche problemi stereotipati, sono le situazioni più diffuse nei libri di testo scolastici e rappresentano di fatto degli esercizi mascherati da testo narrativo. Essi sono formulati in linguaggio naturale, centrati sul piano operativo del calcolo, finalizzati alla verifica di abilità applicative anziché alla costruzione di nuove conoscenze, e orientati al compromesso delle risposte corrette. Seguono rigorosamente le regole del contratto didattico: sono eteroposti dall'insegnante, forniscono una lista di dati che contiene tutti e soli gli elementi necessari al calcolo, pongono una domanda con un'unica soluzione attesa e presuppongono che il docente conosca già tale risultato. Spesso sono persino raggruppati sotto titoli espliciti come 'problemi con la moltiplicazione', inducendo negli studenti un pensiero esclusivamente riproduttivo e imitativo."
+    },
+    {
+      "front": "Che cosa caratterizza un problema autentico secondo le Indicazioni Nazionali e la didattica?",
+      "back": "Un problema autentico è una questione significativa che si distingue per tre qualità essenziali: è aperto, poiché non vincola a un'unica strategia o a un'unica risposta; è sfidante, in quanto mette realmente in gioco le capacità cognitive dell'allievo; ed è significativo, perché lo confronta con veri concetti matematici. Non deve necessariamente coincidere con un compito realistico della vita quotidiana, poiché anche i giochi di strategia a struttura matematica soddisfano pienamente questi criteri. A differenza degli esercizi, i problemi autentici richiedono di prendere decisioni reali, sono rivolti alla costruzione di conoscenza, promuovono un pensiero produttivo e originale e risultano didatticamente fecondi anche qualora la soluzione non venga trovata, contribuendo a costruire una positiva cultura dell'errore in classe."
+    },
+    {
+      "front": "Perché l'imposizione di schemi rigidi sul quaderno può risultare antifunzionale?",
+      "back": "Nella pratica scolastica si chiede spesso ai bambini di organizzare la risoluzione di un problema seguendo una sequenza rigida sul quaderno: domanda, dati, operazione, risposta ed eventualmente disegno o diagramma di flusso. Come osserva Rosetta Zan, sebbene l'intenzione sia fornire un metodo, cioè una strada ordinata, gli alunni finiscono spesso per percepire tale schema come un obbligo imposto dall'insegnante anziché come una risorsa da scegliere in autonomia quando è utile. Un esempio emblematico è il quesito INVALSI sui passi di Maria (26), Renata (30) e Fabio (28) per misurare l'aula: stabilire chi ha il passo più lungo non richiede alcuna operazione aritmetica, ma un confronto basato sulla relazione d'ordine nei numeri naturali o tra frazioni con lo stesso numeratore, rendendo lo schema classico del tutto inapplicabile."
+    },
+    {
+      "front": "Che cosa emerge dal problema anomalo dei 215 gallinacei sul contratto didattico?",
+      "back": "Il problema dei 215 gallinacei nel cortile di Gianni (con 2/5 tacchini, 1/2 polli e i rimanenti conigli) è stato costruito appositamente per verificare l'influenza del contratto didattico. Il testo presenta due anomalie evidenti: i conigli non appartengono alla categoria biologica dei gallinacei e la metà di 215 restituisce 107,5, un numero frazionario impossibile per polli vivi che razzolano nel cortile. Nella sperimentazione in classe, tuttavia, nessun bambino si è fermato a chiedere il significato della parola 'gallinacei' e la maggioranza ha riportato tranquillamente 107,5 polli. Questo dimostra il fenomeno della sospensione del senso: gli studenti ritengono che durante la lezione di matematica conti soltanto eseguire calcoli per fornire un numero, indipendentemente dalla coerenza logica o reale della risposta."
+    },
+    {
+      "front": "Quali sono le quattro fasi del processo di risoluzione di un problema?",
+      "back": "La risoluzione efficace di un problema procede in modo lineare o, più frequentemente, ciclico e iterativo attraverso quattro fasi distinte. La prima è la comprensione del problema, che consiste nell'analizzare il testo, i termini usati e il contesto, e rappresenta una delle maggiori difficoltà per gli studenti. La seconda fase è l'identificazione di un piano, cioè la costruzione mentale di una strategia risolutiva prima di passare ai numeri. La terza fase è lo sviluppo ed esecuzione del piano, in cui si svolgono i calcoli previsti. La quarta e decisiva fase è il looking back, ovvero il guardare indietro per ricontestualizzare il risultato ottenuto e verificarne la plausibilità, evitando di accettare risposte assurde come un'area negativa in geometria o un numero decimale di animali vivi."
+    },
+    {
+      "front": "Qual è la strategia vincente della Corsa al 20 e come si generalizza?",
+      "back": "Nella Corsa al 20 due giocatori partono da 0 o 1 e aggiungono a turno 1 o 2 fino a raggiungere per primi il numero 20. Ragionando a ritroso, chi dice 17 vince con certezza al turno seguente, perché qualsiasi incremento dell'avversario (1 o 2) porta a 18 o 19, permettendo al primo di chiudere a 20. Sottraendo ripetutamente 3 si ottengono i numeri chiave 14, 11, 8, 5 e 2: poiché chi inizia può dire solo 0 o 1, il secondo giocatore può sempre raggiungere il 2 e assicurarsi la vittoria in caso di gioco ottimale. Modificando il traguardo (ad esempio 40) o gli incrementi consentiti, gli studenti scoprono la struttura matematica generale del gioco: il passo costante 3 corrisponde alla somma delle mosse possibili (1 + 2), rendendo la strategia indipendente dai singoli numeri scelti."
+    },
+    {
+      "front": "Qual è la differenza tra visione strumentale e visione relazionale della matematica?",
+      "back": "La visione strumentale concepisce la matematica come una collezione di formule vuote e di regole da applicare in modo mnemonico e meccanico, senza comprenderne le ragioni profonde. Si riconosce facilmente da sintomi come l'incapacità di giustificare un procedimento o l'affermazione 'non mi ricordo la regola', che porta ad esempio a confondere il perimetro di un rettangolo con l'area moltiplicandone i lati. Al contrario, la visione relazionale interpreta la matematica come una rete di connessioni tra conoscenze, in cui addizione e sottrazione o moltiplicazione e divisione sono viste come operazioni legate e ci si interroga costantemente sul perché una procedura funzioni. Promuovere la visione relazionale aiuta a superare la paura dell'errore e a sviluppare reali competenze matematiche."
+    },
+    {
+      "front": "Quali congetture e dimostrazioni emergono dallo studio della somma di tre numeri consecutivi?",
+      "back": "Esplorando la somma di tre numeri naturali consecutivi (n, n+1, n+2), gli studenti formulano diverse congetture: la somma è sempre un multiplo di 3, equivale al triplo del numero centrale, aumenta di 3 tra due terne consecutive ed è pari quando il primo numero è dispari (e dispari quando il primo è pari). La dimostrazione algebrica mostra come la manipolazione simbolica dipenda dall'obiettivo: sommando i tre termini si ottiene 3n + 3, che si riscrive come 3(n+1) raccogliendo il 3 per provare sia la divisibilità per 3 sia il triplo del numero intermedio. Per la parità, partendo da un numero dispari (2a+1) si ottiene 6a + 6 e si raccoglie il 2 scrivendo 2(3a+3); partendo invece da un numero pari (2n) si ottiene 6n + 3 e si raccoglie comunque il 2 nella forma 2(3n+1) + 1 per evidenziare il resto 1 tipico dei numeri dispari."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un insegnante di quinta primaria vuole introdurre la moltiplicazione per risolvere rapidamente somme ripetute. Invece di spiegare prima la regola e poi assegnare calcoli, propone subito alla classe una situazione in cui occorre contare le caramelle necessarie per i banchi. Quale effetto produce questa scelta didattica secondo la distinzione tra problema ed esercizio?",
+      "opzioni": [
+        {
+          "testo": "Trasforma la consegna in un problema verbale standard, perché gli alunni ricevono dati numerici in linguaggio naturale da elaborare.",
+          "corretta": false
+        },
+        {
+          "testo": "Mantiene la situazione come un vero problema, generando negli alunni il bisogno intellettuale di costruire lo strumento risolutivo.",
+          "corretta": true
+        },
+        {
+          "testo": "Riduce il carico cognitivo del compito, poiché elimina la fase di esplorazione e porta direttamente alla risposta corretta attesa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Invertendo l'ordine temporale classico, l'insegnante propone la situazione prima di fornire la procedura, facendo emergere negli alunni la necessità intellettuale della moltiplicazione come scorciatoia efficace. Il primo distrattore è insidioso perché confonde questa scelta con i problemi verbali standard: questi ultimi, invece, arrivano dopo la spiegazione e servono solo a verificare abilità già note. Anche l'idea di ridurre l'esplorazione è errata, perché al contrario questo approccio stimola la ricerca autonoma di strategie."
+    },
+    {
+      "domanda": "Nel progettare un problema autentico per la scuola primaria, qual è la differenza decisiva rispetto a un problema verbale standard?",
+      "opzioni": [
+        {
+          "testo": "Il problema autentico deve riprodurre una situazione della vita quotidiana, mentre il problema standard usa contesti astratti o fantastici.",
+          "corretta": false
+        },
+        {
+          "testo": "Il problema autentico richiede un tempo di esecuzione molto breve per evitare blocchi, mentre il problema standard prevede calcoli complessi.",
+          "corretta": false
+        },
+        {
+          "testo": "Il problema autentico lascia aperte le strategie e stimola il pensiero produttivo, mentre il problema standard orienta verso l'imitazione di una procedura nota.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Un problema autentico si caratterizza per essere aperto, sfidante e significativo, spingendo gli studenti a prendere decisioni originali e a costruire nuova conoscenza anziché imitare il docente. Il primo distrattore è molto comune ma sbagliato: un problema autentico non deve necessariamente essere legato alla vita quotidiana, come dimostra il gioco della Corsa al 20. Al contrario, i problemi verbali standard usano spesso contesti realistici apparenti ma restano chiusi sul piano operativo."
+    },
+    {
+      "domanda": "Nel quesito in cui Maria, Renata e Fabio misurano l'aula facendo rispettivamente 26, 30 e 28 passi, un alunno risponde correttamente che Maria ha il passo più lungo, ma si blocca quando gli si chiede di compilare lo schema 'dati, operazione, risposta'. Che cosa spiega meglio questa difficoltà?",
+      "opzioni": [
+        {
+          "testo": "La risoluzione si basa sulla relazione d'ordine nei numeri naturali e sul confronto, rendendo antifunzionale l'obbligo di esplicitare un'operazione aritmetica.",
+          "corretta": true
+        },
+        {
+          "testo": "L'alunno sta applicando la sospensione del senso, perché non riesce a collegare il numero dei passi alla lunghezza reale dell'aula.",
+          "corretta": false
+        },
+        {
+          "testo": "Il quesito contiene dati insufficienti per essere risolto senza prima introdurre il calcolo proporzionale e le frazioni equivalenti.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Per stabilire chi ha il passo più lungo non occorre eseguire alcuna operazione aritmetica, ma confrontare le quantità sfruttando l'ordinamento in N: a parità di lunghezza, meno passi implicano un passo più lungo. Il primo distrattore confonde il blocco procedurale con la sospensione del senso, quando invece l'alunno ha compreso benissimo il significato reale del quesito. Imporre lo schema rigido sul quaderno come obbligo anziché come risorsa diventa quindi un ostacolo artificiale."
+    },
+    {
+      "domanda": "Di fronte al problema dei 215 gallinacei nel cortile di Gianni, molti studenti calcolano la metà di 215 e scrivono senza esitazione che nel cortile razzolano 107,5 polli. Quale fase del processo risolutivo risulta principalmente saltata in questo comportamento?",
+      "opzioni": [
+        {
+          "testo": "L'esecuzione del piano di calcolo, poiché gli alunni applicano in modo impreciso la frazione rispetto al numero totale degli animali.",
+          "corretta": false
+        },
+        {
+          "testo": "L'identificazione di una strategia alternativa, perché gli alunni scelgono la divisione per due invece di usare il ragionamento a ritroso.",
+          "corretta": false
+        },
+        {
+          "testo": "La fase finale del looking back, cioè il controllo retrospettivo sulla plausibilità del risultato numerico rispetto al contesto reale descritto.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Gli studenti si concentrano esclusivamente sulla terza fase (l'esecuzione del calcolo) e ottengono un risultato aritmeticamente esatto, ma omettono il looking back, ovvero il guardare indietro per verificare se 107,5 abbia senso per polli vivi che razzolano. Il primo distrattore è errato proprio perché il calcolo della metà di 215 è corretto sul piano aritmetico, ma assurdo su quello semantico. Anche la strategia a ritroso non c'entra con questo tipo di problema."
+    },
+    {
+      "domanda": "Durante una verifica sperimentale, nessun bambino chiede chiarimenti sul significato del termine 'gallinacei' pur dovendo suddividere il totale in tacchini, polli e conigli. Che cosa rivela questo silenzio rispetto alle aspettative implicite del contratto didattico?",
+      "opzioni": [
+        {
+          "testo": "I bambini deducono il significato biologico del termine dal contesto numerico, superando l'ostacolo linguistico grazie alle competenze pregresse.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli alunni ritengono che in matematica la comprensione semantica del testo sia secondaria rispetto al dovere di produrre un numero tramite calcoli.",
+          "corretta": true
+        },
+        {
+          "testo": "Gli studenti evitano di fare domande perché temono che chiedere spiegazioni lessicali venga valutato come un errore procedurale dall'insegnante.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il silenzio dei bambini mostra la sospensione del senso indotta dal contratto didattico: essi danno per scontato che l'insegnante voglia soltanto una risposta numerica e che il significato reale del testo non conti. Il primo distrattore è infondato perché, se avessero colto il significato biologico di gallinacei, si sarebbero accorti dell'incongruenza dei conigli. Il terzo distrattore sposta l'attenzione sulla paura di essere valutati, mentre il nodo centrale è la convinzione che in matematica non serva capire le parole."
+    },
+    {
+      "domanda": "Dopo aver giocato alla Corsa al 20 e aver individuato che occorre raggiungere il 17 e poi risalire di 3 in 3 fino al 2, una classe cambia il traguardo finale portandolo a 40 e lasciando invariati gli incrementi di 1 o 2. Quale obiettivo didattico persegue l'insegnante proponendo questa modifica?",
+      "opzioni": [
+        {
+          "testo": "Portare gli alunni a generalizzare la struttura matematica del gioco, scoprendo il legame tra il passo costante 3 e le mosse consentite.",
+          "corretta": true
+        },
+        {
+          "testo": "Verificare la rapidità di calcolo mentale dei ragazzi, trasformando l'attività esplorativa in un esercizio ripetitivo sull'addizione.",
+          "corretta": false
+        },
+        {
+          "testo": "Favorire il primo giocatore nella partita, modificando la parità del traguardo affinché la strategia vincente cambi completamente.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Cambiare il numero finale da 20 a 40 impedisce agli studenti di fermarsi a memorizzare i numeri specifici (17, 14, 2) e li spinge a cogliere che si deve sempre sottrarre 3, scoprendo che 3 deriva dalla somma delle chiamate possibili (1 + 2). Il secondo distrattore fraintende lo scopo dell'attività, che resta esplorativo e strutturale, non meccanico. Anche il terzo distrattore è falso, poiché con il 40 la logica a ritroso resta identica e porta a 37, 34 e così via fino a 1."
+    },
+    {
+      "domanda": "Durante il confronto collettivo sulla Corsa al 20, uno studente sostiene che per vincere basti iniziare per primi, basandosi sul fatto che nelle sue partite di prova ha vinto chi ha parlato per primo. Come dovrebbe intervenire il docente per favorire l'argomentazione?",
+      "opzioni": [
+        {
+          "testo": "Spiegare subito alla classe la sequenza dei numeri chiave a partire dal 17, così da correggere l'errore prima che si consolidi.",
+          "corretta": false
+        },
+        {
+          "testo": "Mettere alla prova l'ipotesi facendo giocare lo studente contro una strategia ottimale o contro il docente stesso, affinché emerga la confutazione dal gioco.",
+          "corretta": true
+        },
+        {
+          "testo": "Accettare la risposta come valida per il gruppo di prova, sottolineando che nei problemi aperti qualsiasi strategia personale porta a risultati fecondi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel confronto collettivo il docente deve validare le strategie efficaci e confutare quelle errate usando il feedback diretto del gioco, ad esempio giocando come secondo giocatore contro lo studente per dimostrare che iniziare per primi non garantisce la vittoria. Il primo distrattore viola il principio di non anticipare la soluzione, sostituendo la scoperta con la trasmissione diretta. Il terzo distrattore confonde la fecondità didattica dell'errore con l'accettazione acritica di una strategia sbagliata."
+    },
+    {
+      "domanda": "Qual è la differenza sostanziale tra chi possiede una visione strumentale della matematica e chi adotta una visione relazionale?",
+      "opzioni": [
+        {
+          "testo": "Chi ha una visione strumentale usa la matematica per risolvere problemi pratici quotidiani, mentre chi ha una visione relazionale preferisce l'astrazione teorica.",
+          "corretta": false
+        },
+        {
+          "testo": "Chi ha una visione strumentale evita di memorizzare le procedure di calcolo, mentre chi ha una visione relazionale si affida unicamente alle formule rapide.",
+          "corretta": false
+        },
+        {
+          "testo": "Chi ha una visione strumentale vede regole isolate da ricordare meccanicamente, mentre chi ha una visione relazionale collega i concetti e ne ricerca il perché.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La visione strumentale riduce la matematica a una collezione di formule vuote da applicare a memoria, mentre la visione relazionale costruisce una rete di connessioni tra le conoscenze e indaga le ragioni delle procedure. Il primo distrattore sfrutta un equivoco terminologico molto frequente: qui 'strumentale' non significa 'utile nella vita pratica', bensì 'ridotto a regola meccanica priva di motivazione'. Il secondo distrattore inverte esattamente i due concetti."
+    },
+    {
+      "domanda": "Un docente mostra alla classe che il numero 12 può essere scritto anche come 48/4 oppure scomposto come 2² × 3. Perché questo passaggio tra rappresentazioni diverse è considerato centrale nell'attività matematica?",
+      "opzioni": [
+        {
+          "testo": "Ogni rappresentazione mette in luce proprietà differenti dello stesso oggetto, offrendo flessibilità e nuove prospettive per affrontare i problemi.",
+          "corretta": true
+        },
+        {
+          "testo": "Scrivere i numeri sotto forma di frazione o potenza abbrevia i tempi di esecuzione, eliminando la necessità di verificare la plausibilità finale.",
+          "corretta": false
+        },
+        {
+          "testo": "Serve a mostrare agli alunni che in matematica esistono molteplici risultati finali possibili anche per una semplice espressione aritmetica.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Rappresentare lo stesso numero in forme diverse rivela aspetti nascosti: 48/4 evidenzia che 12 è divisore di 48, mentre 2² × 3 ne mostra la struttura prima, favorendo la flessibilità risolutiva. Il secondo distrattore è sbagliato perché nessuna notazione elimina la necessità di verificare il senso del risultato. Il terzo distrattore confonde l'equivalenza di diverse scritture dello stesso oggetto con l'esistenza di risultati numerici differenti."
+    },
+    {
+      "domanda": "Volendo dimostrare che la somma di tre numeri naturali consecutivi è dispari quando il primo numero è pari (2n), uno studente ottiene l'espressione 6n + 3. Quale passaggio algebrico successivo è coerente con l'obiettivo della dimostrazione?",
+      "opzioni": [
+        {
+          "testo": "Raccogliere il fattore 3 scrivendo 3(2n + 1), perché questa forma mette immediatamente in evidenza la disparità del risultato.",
+          "corretta": false
+        },
+        {
+          "testo": "Raccogliere il fattore 2 scrivendo 2(3n + 1) + 1, per mostrare che la somma corrisponde a un numero pari aumentato di una unità.",
+          "corretta": true
+        },
+        {
+          "testo": "Sostituire a n alcuni valori numerici pari consecutivi, verificando che le somme ottenute terminano con una cifra dispari.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In una dimostrazione algebrica la manipolazione dell'espressione dipende dall'obiettivo: per provare che un numero è dispari occorre scriverlo come doppio di un intero più uno, cioè 2(3n + 1) + 1. Il primo distrattore è molto insidioso perché raccogliere il 3 è algebricamente corretto, ma dimostra la divisibilità per 3 e non la disparità. Il terzo distrattore descrive una semplice verifica su esempi particolari, utile per formulare congetture ma insufficiente come dimostrazione generale."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
