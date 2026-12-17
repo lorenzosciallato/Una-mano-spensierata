@@ -145,7 +145,8 @@ html.natale:not(.xn-semplice) .subj-card::before{
   content:''; position:absolute; left:14px; right:14px; bottom:0; height:1px; pointer-events:none;
   background:linear-gradient(90deg, transparent, rgba(216,188,133,.5), transparent);
 }
-html.natale:not(.xn-semplice) .subj-card::after{
+html.natale:not(.xn-semplice) .subj-card::after{display:none;}
+html.natale:not(.xn-semplice) .year-head + .subj-card::after{display:block;
   content:''; position:absolute; left:-14px; top:-15px; width:44px; height:34px; pointer-events:none; z-index:2;
   background:var(--xn-agrifoglio) no-repeat center / contain; transform:scaleX(-1); opacity:.95;
 }
