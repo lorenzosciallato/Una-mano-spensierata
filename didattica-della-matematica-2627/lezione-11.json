@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "5 novembre 2026 – Descrizione di processi e sequenze geometriche",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dal conteggio di processi geometrici alle funzioni lineari, fino ai modelli insiemistici ed estrazioni probabilistiche.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Analizzare il processo di risoluzione piuttosto che il solo risultato numerico nelle sequenze geometriche.",
+      "Tradurre diverse strategie di conteggio visivo in espressioni algebriche equivalenti.",
+      "Interpretare una formula a due parametri come famiglia di funzioni lineari al variare della variabile indipendente.",
+      "Distinguere l'approccio probabilistico a priori da quello statistico a posteriori.",
+      "Modellare eventi composti tramite operazioni tra insiemi e calcolarne la probabilità con e senza reimmissione."
+    ],
+    "concetto_fondamentale": "In matematica le formule algebriche non sono semplici regole estratte da una tabella numerica, ma la traduzione simbolica di processi geometrici o logici; allo stesso modo, la probabilità modella l'incertezza traducendo i connettivi logici del linguaggio naturale in operazioni tra insiemi.",
+    "nota_extra": "Quando ricavi una formula da una sequenza o da un problema di probabilità, verifica sempre il significato di ogni termine rispetto alla situazione concreta ed esegui un controllo di plausibilità sul risultato finale.",
+    "domande_autovalutazione": [
+      "Perché una proporzione diretta non funziona per trovare il numero di stecchini della 130ª figura in una sequenza di triangoli adiacenti?",
+      "In che modo le espressioni nk - (n - 1), k + (k - 1)(n - 1) e (k - 1)n + 1 corrispondono a tre diverse strategie di conteggio?",
+      "Cosa cambia graficamente nel piano cartesiano quando si studia S = nk - n + 1 fissando k rispetto a quando si fissa n?",
+      "Qual è la differenza fondamentale tra probabilità e statistica nel modo di stimare il grado di fiducia di un evento?",
+      "Come si collegano i connettivi logici 'e', 'o', 'non' alle operazioni insiemistiche di intersezione, unione e complementare?",
+      "Perché l'estrazione con reimmissione garantisce l'indipendenza degli eventi mentre quella senza reimmissione modifica la probabilità della seconda estrazione?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "processi-conteggio-equivalenza",
+      "titolo_breve": "1. Processi di conteggio ed equivalenza algebrica",
+      "sottotitolo": "Dal conteggio visivo dei lati alla generalizzazione per poligoni di k lati.",
+      "titolo_esteso": "1. Processi di conteggio ed equivalenza algebrica",
+      "testo_modale": "<p>L'analisi di una sequenza di <strong>poligoni regolari adiacenti</strong> che condividono un lato sposta l'attenzione dal singolo risultato al <strong>processo di risoluzione</strong>. Per una fila di n triangoli equilateri si possono adottare strategie diverse che producono espressioni algebriche equivalenti.</p><ul><li><strong>Conteggio globale con sottrazione:</strong> si contano tutti i lati come se le figure fossero separate e si sottraggono i lati in comune, ottenendo 3n - (n - 1) e, in generale per poligoni di k lati, <strong>nk - (n - 1)</strong>.</li><li><strong>Primo modulo completo più successivi:</strong> si contano tutti i k lati del primo poligono e (k - 1) lati per ciascuno dei restanti (n - 1), ottenendo <strong>k + (k - 1)(n - 1)</strong>.</li><li><strong>Moduli aperti più chiusura:</strong> si contano (k - 1) lati per ogni poligono e si aggiunge infine 1 lato di chiusura, ottenendo <strong>(k - 1)n + 1</strong>.</li></ul><p>Un ragionamento proporzionale diretto fallisce perché i lati condivisi impediscono la proporzionalità diretta tra numero di poligoni e numero di stecchini.</p>"
+    },
+    {
+      "id": "analisi-funzionale-parametri",
+      "titolo_breve": "2. Analisi funzionale della relazione S = nk - n + 1",
+      "sottotitolo": "Come cambia la funzione lineare fissando il numero di lati o il numero di figure.",
+      "titolo_esteso": "2. Analisi funzionale della relazione S = nk - n + 1",
+      "testo_modale": "<p>La formula generale <strong>S = nk - n + 1</strong> lega il numero di stecchini S al numero di moduli n e al numero di lati k di ciascun modulo. La stessa relazione genera due famiglie diverse di <strong>funzioni lineari</strong> a seconda della variabile scelta come indipendente.</p><ul><li><strong>k costante, n variabile:</strong> si ottengono rette del tipo y = (k - 1)x + 1 (come 2x + 1 per i triangoli o 3x + 1 per i quadrati). Non rappresentano una <strong>proporzionalità diretta</strong> perché non passano per l'origine, ma passano tutte per il punto <strong>(0, 1)</strong> e si avvicinano all'asse y all'aumentare di k.</li><li><strong>n costante, k variabile:</strong> si ottengono rette del tipo y = nx - (n - 1) (come y = x per n = 1, y = 2x - 1 per n = 2). Passano tutte per il punto <strong>(1, 1)</strong> e hanno ordinata all'origine sempre più bassa al crescere di n.</li></ul><p>In entrambi i casi il dominio reale del problema è limitato al primo quadrante per valori interi positivi.</p>"
+    },
+    {
+      "id": "probabilita-statistica-insiemi",
+      "titolo_breve": "3. Probabilità, statistica e modello insiemistico",
+      "sottotitolo": "Confronto tra approccio a priori e a posteriori e operazioni sugli eventi.",
+      "titolo_esteso": "3. Probabilità, statistica e modello insiemistico",
+      "testo_modale": "<p>Nel nucleo tematico <strong>Dati e previsioni</strong>, probabilità e statistica condividono l'obiettivo di valutare il <strong>grado di fiducia</strong> nel verificarsi di un evento, ma seguono strade opposte. La <strong>probabilità</strong> adotta un approccio teorico a priori basato sul rapporto tra casi favorevoli e casi possibili; la <strong>statistica</strong> usa un approccio a posteriori basato sull'osservazione empirica di molte prove e su campioni rappresentativi.</p><ul><li><strong>Intersezione (connettivo e):</strong> A ∩ B si verifica quando accadono sia A sia B; per eventi indipendenti vale P(A ∩ B) = P(A) · P(B).</li><li><strong>Unione (connettivo o inclusivo):</strong> A ∪ B si verifica quando accade almeno uno tra A e B; per eventi incompatibili le probabilità si sommano.</li><li><strong>Complementare (connettivo non):</strong> Ā rappresenta il non verificarsi di A e vale sempre <strong>P(Ā) = 1 - P(A)</strong>.</li></ul>"
+    },
+    {
+      "id": "estrazioni-reimmissione-controlli",
+      "titolo_breve": "4. Estrazioni con e senza reimmissione",
+      "sottotitolo": "Modellizzazione di prove ripetute, indipendenza e controlli di plausibilità.",
+      "titolo_esteso": "4. Estrazioni con e senza reimmissione",
+      "testo_modale": "<p>Nelle estrazioni successive da una scatola con 10 gettoni (5 rossi, 3 blu, 2 gialli), la modalità di estrazione determina la struttura probabilistica del problema.</p><ul><li><strong>Con reimmissione:</strong> il gettone estratto viene rimesso nella scatola, mantenendo costante la composizione e rendendo gli eventi <strong>indipendenti</strong>. La probabilità di estrarre due rossi è (5/10) · (5/10) = 1/4.</li><li><strong>Senza reimmissione:</strong> la scatola si riduce a 9 gettoni dopo la prima estrazione e gli eventi risultano <strong>dipendenti</strong>; la probabilità di ottenere due rossi scende a (5/10) · (4/9) = 2/9.</li><li><strong>Eventi di colore diverso:</strong> si scompone l'evento nell'unione di casi incompatibili usando il complementare: (R1 ∩ R̄2) ∪ (G1 ∩ Ḡ2) ∪ (B1 ∩ B̄2), sommando poi i rispettivi prodotti.</li></ul><p>Come <strong>controllo di plausibilità</strong>, ogni probabilità calcolata deve risultare compresa tra 0 e 1.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Sequenze geometriche, processi di conteggio ed errori tipici",
+      "testo": "L'analisi delle sequenze geometriche parte dall'osservazione di una successione di figure formate da triangoli equilateri costruiti con stecchini, in cui ogni triangolo condivide esattamente un lato con il successivo. Prima ancora di calcolare valori numerici, è essenziale saper descrivere verbalmente la configurazione in modo che chi non la vede possa ricostruirla, spostando così l'attenzione dal prodotto finale al processo che lo genera. Quando si chiede quanti stecchini compongano la figura 10 (21 stecchini), la figura 27 o la figura 130 (261 stecchini), emergono due grandi famiglie di approcci: quello puramente aritmetico basato su una tabella e quello geometrico basato sul conteggio visivo dei lati. Nell'approccio tabellare si associa al numero di figura (1, 2, 3, 4) il numero di stecchini (3, 5, 7, 9) e si individua una regolarità numerica: il numero di stecchini è il doppio del numero della figura più uno, oppure la somma del numero della figura e del suo successivo, ossia n + (n + 1). Tuttavia, una relazione ricavata solo da pochi casi in tabella non garantisce di per sé che la regola continui a valere per la figura 130 o la figura 270 senza una giustificazione strutturale. La validazione arriva proprio collegando la formula al modo in cui si contano gli stecchini nella figura. Una prima strategia consiste nel contare tutti i 3 lati di ciascuno degli n triangoli, come se fossero separati, per poi sottrarre i lati in comune che altrimenti verrebbero contati due volte: poiché n triangoli adiacenti condividono n - 1 lati, si ottiene 3n - (n - 1), che per n = 10 dà 3 · 10 - 9 = 21 e per n = 130 dà 3 · 130 - 129 = 261. Una seconda strategia conta tutti i 3 lati del primo triangolo a sinistra e solo 2 lati per ognuno dei successivi n - 1 triangoli, portando a 3 + 2(n - 1). Una terza strategia, corrispondente direttamente a 2n + 1, conta 2 lati aperti per ciascun triangolo e aggiunge infine 1 solo stecchino per chiudere l'ultima figura. Al contrario, impostare una proporzione diretta come 10 : 21 = 130 : x (che porta all'errato risultato 273) è concettualmente sbagliato: la proporzionalità diretta varrebbe solo se i triangoli fossero tutti separati tra loro o tutti privi del lato di chiusura, ma la condivisione dei lati rompe la proporzionalità. Anche formule come 3 · 129 + 1 risultano errate perché non corrispondono a nessuna configurazione geometrica coerente.",
+      "check_points": [
+        {
+          "domanda": "Perché il ragionamento proporzionale 10 : 21 = 130 : x fallisce in questo problema?",
+          "risposta": "La proporzionalità diretta tra numero di triangoli e numero di stecchini non sussiste perché i triangoli adiacenti condividono un lato tra loro. Una relazione proporzionale si avrebbe soltanto se i triangoli fossero completamente separati (3 stecchini ciascuno) oppure tutti aperti senza il lato finale di chiusura (2 stecchini ciascuno). Di conseguenza, il calcolo proporzionale produce il valore errato 273 anziché 261."
+        },
+        {
+          "domanda": "In che modo la formula 2n + 1 corrisponde a una precisa strategia di conteggio visivo?",
+          "risposta": "L'espressione 2n + 1 non è soltanto una regolarità aritmetica osservata in tabella, ma descrive un preciso modo di contare la figura. Si considerano 2 lati aperti per ciascuno degli n triangoli della fila, formando una serie di strutture aperte consecutive. Infine si aggiunge 1 unico lato conclusivo che chiude l'intera sequenza."
+        },
+        {
+          "domanda": "Cosa giustifica il termine sottrattivo (n - 1) nella formula 3n - (n - 1)?",
+          "risposta": "Contando 3 lati per ciascuno degli n triangoli è come se si considerassero tutte le figure staccate l'una dall'altra. Così facendo, però, ogni lato condiviso tra due triangoli adiacenti viene contato due volte anziché una. Poiché in una fila di n triangoli i punti di giunzione sono esattamente uno in meno rispetto al numero di figure, occorre sottrarre n - 1 lati."
+        }
+      ]
+    },
+    {
+      "titolo": "Generalizzazione ai poligoni regolari di k lati",
+      "testo": "Il passo successivo nello studio della sequenza consiste nel sostituire il triangolo equilatero con un poligono regolare generico di k lati, chiamato modulo, mantenendo la regola secondo cui ogni poligono della fila condivide esattamente un lato con il successivo. Esplorando casi particolari come il quadrato (k = 4), il pentagono regolare (k = 5) e l'esagono (k = 6), emerge una regolarità immediata nelle formule: passando da k = 3 a k = 4 la legge diventa 3n + 1, per k = 5 diventa 4n + 1 e così via, mostrando che il coefficiente di n è sempre pari a k - 1, ossia un lato in meno rispetto al numero di lati del singolo poligono. Per convincersi che questa generalizzazione valga per qualunque valore di n e di k senza dover disegnare centinaia di figure, è fondamentale ricondurre ciascuna espressione simbolica alla sua strategia di conteggio geometrico. Seguendo il metodo del conteggio separato con sottrazione delle giunzioni, ciascuno degli n poligoni contribuisce con k lati e si devono sottrarre gli n - 1 lati condivisi tra poligoni consecutivi, ottenendo la formula nk - (n - 1). Seguendo invece il metodo del primo modulo completo, il primo poligono contribuisce con tutti i suoi k lati, mentre ciascuno dei restanti n - 1 poligoni contribuisce con k - 1 lati, portando all'espressione k + (k - 1)(n - 1). Infine, secondo la strategia dei moduli aperti con chiusura finale, si contano k - 1 lati per ogni singolo poligono (come una sequenza di forme aperte simili a una C nel caso dei quadrati) e si aggiunge 1 lato finale di chiusura, scrivendo (k - 1)n + 1. Sviluppando i calcoli algebrici, tutte e tre le espressioni si riducono esattamente alla stessa forma canonica S = nk - n + 1. Questa equivalenza algebrica dimostra un principio didattico centrale: espressioni simboliche diverse possono essere algebricamente identiche pur raccontando processi cognitivi e percorsi di conteggio visivo molto differenti tra loro.",
+      "check_points": [
+        {
+          "domanda": "Come si modifica il coefficiente di n passando dai triangoli ai quadrati e ai pentagoni?",
+          "risposta": "Passando dai triangoli ai quadrati e poi ai pentagoni, il coefficiente che moltiplica il numero di figure n non diminuisce né cresce casualmente, ma rimane sempre uguale a k - 1. Per i triangoli (k = 3) si ha 2n + 1, per i quadrati (k = 4) si ha 3n + 1 e per i pentagoni (k = 5) si ottiene 4n + 1. Questo accade perché ogni nuovo poligono aggiunto alla fila apporta effettivamente tutti i suoi lati tranne quello condiviso."
+        },
+        {
+          "domanda": "Qual è il significato geometrico dell'espressione k + (k - 1)(n - 1)?",
+          "risposta": "Questa scrittura traduce una strategia di conteggio sequenziale che parte da un estremo della fila. Il primo poligono viene contato integralmente con tutti i suoi k lati. Ciascuno dei successivi n - 1 poligoni viene invece contato con k - 1 lati, poiché il lato di contatto con la figura precedente è già stato incluso."
+        },
+        {
+          "domanda": "Perché è importante verificare l'equivalenza algebrica tra nk - (n - 1) e (k - 1)n + 1?",
+          "risposta": "Verificare che entrambe le espressioni si sviluppano in nk - n + 1 garantisce che strategie di conteggio visivo diverse conducano esattamente allo stesso risultato numerico per qualunque n e k. Inoltre, il legame con l'immagine fornisce una dimostrazione convincente della validità della formula anche per figure molto grandi, come la 270ª, senza doverle disegnare."
+        }
+      ]
+    },
+    {
+      "titolo": "Analisi funzionale della formula nel nucleo Relazioni e funzioni",
+      "testo": "La formula S = nk - n + 1 permette di approfondire il nucleo tematico delle relazioni e funzioni, mostrando come una medesima legge matematica possa essere letta da prospettive diverse a seconda di quale grandezza si sceglie come variabile indipendente e quale si mantiene costante. Nel primo caso si studia la relazione tra il numero di stecchini S (posto sull'asse delle ordinate y) e il numero di moduli n della figura (posto sull'asse delle ascisse x), fissando di volta in volta il numero di lati k del poligono. Poiché il poligono più semplice ha 3 lati (k ≥ 3), si ottiene una famiglia di funzioni lineari della forma y = (k - 1)x + 1: in particolare y = 2x + 1 per i triangoli, y = 3x + 1 per i quadrati, y = 4x + 1 per i pentagoni e y = 5x + 1 per gli esagoni. Nel piano cartesiano (considerando il primo quadrante, dove per il problema reale x e y assumono valori interi positivi), tutte queste funzioni sono rappresentate da rette che non passano per l'origine, confermando visivamente che non si tratta di proporzionalità diretta. Tutte le rette della famiglia condividono un punto fisso comune di coordinate (0, 1), che corrisponde al lato di chiusura costante presente nella formula; all'aumentare di k, il coefficiente angolare (k - 1) cresce e le rette si inclinano progressivamente avvicinandosi all'asse y, poiché a parità di numero di figure un poligono con più lati richiede più stecchini. Nel secondo caso si ribalta il punto di vista: si fissa il numero di moduli n e si lascia variare k (posto ora sull'asse x) per osservare come cambia il numero di stecchini S (sull'asse y). Si ottiene la famiglia di rette y = nx - (n - 1): per n = 1 si ha y = x, per n = 2 si ha y = 2x - 1, per n = 3 si ha y = 3x - 2, per n = 4 si ha y = 4x - 3 e per n = 5 si ha y = 5x - 4. Anche in questa prospettiva le relazioni sono lineari, ma cambiano le proprietà geometriche della famiglia: tutte le rette passano per il punto comune (1, 1), mentre l'ordinata all'origine -(n - 1) diventa sempre più bassa al crescere di n. Aumentando il numero di figure n, il coefficiente angolare cresce e le rette ruotano in senso antiorario schiacciandosi verso l'asse y, rispecchiando il fatto che a parità di lati del modulo l'aggiunta di figure incrementa rapidamente il numero totale di stecchini.",
+      "check_points": [
+        {
+          "domanda": "Cosa hanno in comune le rette che rappresentano S in funzione di n al variare di k?",
+          "risposta": "Fissando k e ponendo n sull'asse delle ascisse, si ottengono rette del tipo y = (k - 1)x + 1. Tutte queste rette passano per il punto comune (0, 1), che riflette il termine costante +1 della formula. Inoltre, al crescere del numero di lati k del poligono, la pendenza aumenta e le rette si avvicinano sempre più all'asse delle ordinate."
+        },
+        {
+          "domanda": "Come cambia la rappresentazione grafica quando si fissa n e si fa variare k?",
+          "risposta": "Ponendo k sull'asse delle ascisse e fissando il numero di figure n, la legge assume la forma y = nx - (n - 1). Le rette di questa nuova famiglia non passano più per (0, 1), ma condividono tutte il punto di intersezione (1, 1). Al crescere di n, la loro ordinata all'origine scende progressivamente verso valori sempre più negativi e le rette ruotano in senso antiorario."
+        },
+        {
+          "domanda": "Come si collega il grafico cartesiano alla negazione della proporzionalità diretta?",
+          "risposta": "Una relazione di proporzionalità diretta è rappresentata nel piano cartesiano da una retta passante per l'origine (0, 0). Le rette ottenute per S in funzione di n intersecano invece l'asse y nel punto (0, 1), rendendo evidente anche dal punto di vista grafico che la legge è lineare ma non proporzionale."
+        }
+      ]
+    },
+    {
+      "titolo": "Dati e previsioni: probabilità, statistica e operazioni sugli eventi",
+      "testo": "Il nucleo tematico Dati e previsioni raccoglie due branche fondamentali della matematica: la probabilità e la statistica. Entrambe condividono lo stesso obiettivo di fondo, ossia stabilire con quale grado di fiducia ci si può attendere che un determinato evento si verifichi, ma si distinguono nettamente per il metodo con cui raggiungono tale valutazione. La probabilità adotta un approccio teorico a priori: non ha bisogno di attendere che gli esperimenti vengano eseguiti, poiché determina la probabilità di un evento attraverso il rapporto tra il numero di casi favorevoli e il numero di casi possibili. Per esempio, la probabilità di estrarre una carta di bastoni da un mazzo di 40 carte è 10/40, così come la probabilità di ottenere 3 lanciando un dado equilibrato a sei facce è 1/6. La statistica, invece, adotta un approccio a posteriori basato sull'osservazione empirica: per stimare la probabilità dello stesso esito occorre eseguire un numero N molto elevato di prove e calcolare il rapporto tra il numero di volte in cui l'evento si è effettivamente verificato e il numero totale di prove effettuate. Su pochi tentativi i due approcci possono divergere, mentre per un numero altissimo di prove tendono a convergere. Nella statistica è inoltre cruciale la scelta del campione, che deve essere ampio e rappresentativo della popolazione studiata per evitare distorsioni, come accadrebbe misurando l'altezza delle sedicenni soltanto in una palestra di basket. Per formalizzare il calcolo probabilistico, la matematica utilizza gli insiemi come modello degli eventi: gli eventi elementari corrispondono a singoli esiti (come R3, il dado rosso dà 3), mentre gli eventi composti si costruiscono tramite operazioni insiemistiche legate ai connettivi logici. L'intersezione A ∩ B corrisponde al connettivo 'e' e si verifica quando accadono entrambi gli eventi; se gli eventi sono indipendenti, cioè l'accadere dell'uno non influenza l'altro, vale la regola del prodotto P(A ∩ B) = P(A) · P(B). L'unione A ∪ B corrisponde al connettivo 'o' inclusivo e si verifica quando accade almeno uno dei due eventi; se gli eventi sono incompatibili, le probabilità si sommano. Il complementare Ā corrisponde al connettivo 'non' e rappresenta il non verificarsi di A, con probabilità sempre pari a P(Ā) = 1 - P(A). Nel lancio simultaneo di un dado rosso e uno blu (36 coppie possibili in una tabella a doppia entrata), si verifica così che P(R3) = 1/6, P(R3 ∩ B2) = 1/6 · 1/6 = 1/36, P(R3 ∪ B3) = 11/36 (contando 6 esiti sulla riga del 3 rosso e 6 sulla colonna del 3 blu, sottraendo l'esito comune per non contarlo due volte) e P(R̄2) = 5/6.",
+      "check_points": [
+        {
+          "domanda": "Cosa accomuna e cosa distingue probabilità e statistica?",
+          "risposta": "Probabilità e statistica condividono l'obiettivo di valutare il grado di fiducia nel verificarsi di un evento. Tuttavia, la probabilità opera a priori su base teorica tramite il rapporto tra casi favorevoli e casi possibili, senza eseguire prove. La statistica opera invece a posteriori osservando la frequenza relativa su un grande numero di prove e su campioni rappresentativi."
+        },
+        {
+          "domanda": "In che modo i connettivi logici si traducono in operazioni tra eventi?",
+          "risposta": "Il connettivo 'e' si traduce nell'intersezione tra insiemi, che richiede il verificarsi simultaneo di entrambi gli eventi. Il connettivo 'o' inclusivo corrisponde all'unione, che si verifica quando accade almeno uno degli eventi considerati. Infine, il connettivo 'non' corrisponde al complementare dell'evento, la cui probabilità è sempre 1 meno la probabilità dell'evento stesso."
+        },
+        {
+          "domanda": "Perché la probabilità che il dado rosso o il dado blu diano 3 è 11/36 e non 12/36?",
+          "risposta": "Nella tabella a doppia entrata delle 36 coppie possibili, la riga in cui il dado rosso vale 3 contiene 6 coppie favorevoli e la colonna in cui il dado blu vale 3 ne contiene altre 6. Tuttavia, la coppia in cui entrambi i dadi danno 3 appartiene sia alla riga sia alla colonna e verrebbe contata due volte sommandole semplicemente. Escludendo il doppio conteggio si ottengono esattamente 11 casi favorevoli su 36."
+        }
+      ]
+    },
+    {
+      "titolo": "Estrazioni ripetute con e senza reimmissione e controlli di plausibilità",
+      "testo": "L'applicazione del modello insiemistico a prove ripetute emerge con chiarezza nel problema di una scatola contenente 10 gettoni indistinguibili al tatto: 5 rossi, 3 blu e 2 gialli, da cui si effettuano due estrazioni successive. Per formalizzare correttamente gli eventi conviene introdurre notazioni indicizzate per l'ordine di estrazione, come R1 (primo gettone estratto rosso), R2 (secondo gettone estratto rosso), G1, G2, B1 e B2. Quando le estrazioni avvengono con reimmissione, dopo aver osservato il primo gettone lo si rimette nella scatola prima della seconda prova: questa situazione è analoga al lancio di un dado o di una moneta, poiché la composizione dell'urna resta invariata (sempre 10 gettoni) e gli eventi risultano indipendenti. Pertanto, la probabilità di estrarre due gettoni rossi (evento R1 ∩ R2) si calcola moltiplicando le singole probabilità: P(R1) · P(R2) = (5/10) · (5/10) = 1/4. Se invece le estrazioni avvengono senza reimmissione, la composizione della scatola cambia dopo il primo pescaggio: qualora il primo gettone estratto sia rosso (evento con probabilità 5/10), nella scatola rimangono 9 gettoni totali di cui soltanto 4 rossi. Gli eventi non sono più indipendenti e la probabilità di ottenere due gettoni rossi diventa (5/10) · (4/9) = 2/9, risultando leggermente inferiore rispetto al caso con reimmissione. Per calcolare la probabilità di estrarre due gettoni di colore diverso (nel caso con reimmissione), conviene evitare di elencare tutte le possibili coppie miste sfruttando invece l'evento complementare sulla seconda estrazione: l'evento equivale a dire che il primo è rosso e il secondo non è rosso, oppure il primo è giallo e il secondo non è giallo, oppure il primo è blu e il secondo non è blu, ovvero (R1 ∩ R̄2) ∪ (G1 ∩ Ḡ2) ∪ (B1 ∩ B̄2). Poiché al primo pescaggio i tre colori sono eventi incompatibili tra loro, l'unione si traduce nella somma dei tre contributi: (5/10) · (5/10) + (2/10) · (8/10) + (3/10) · (7/10), dove è importante notare che il secondo fattore 5/10 rappresenta concettualmente i 5 gettoni non rossi (1 - 5/10), così come 8/10 rappresenta 1 - 2/10 e 7/10 rappresenta 1 - 3/10. Al termine di qualsiasi calcolo probabilistico è buona norma eseguire un controllo di plausibilità: il risultato deve essere strettamente compreso tra 0 e 1, poiché valori maggiori di 1 (come 27) sono impossibili per definizione e il valore 0 indicherebbe un evento impossibile.",
+      "check_points": [
+        {
+          "domanda": "Cosa cambia concettualmente tra estrazione con reimmissione ed estrazione senza reimmissione?",
+          "risposta": "Con la reimmissione il gettone viene reinserito nella scatola prima della seconda estrazione, quindi la composizione dell'urna resta costante e le due prove sono indipendenti. Senza reimmissione, invece, il numero totale di gettoni scende da 10 a 9 e diminuisce di uno anche il numero di gettoni del colore già estratto. Di conseguenza, la probabilità della seconda estrazione dipende dall'esito della prima."
+        },
+        {
+          "domanda": "Come si scompone in modo efficiente l'evento 'due gettoni di colore diverso'?",
+          "risposta": "Anziché elencare tutte le sei coppie ordinate di colori differenti, si fissa il colore del primo gettone e si richiede che il secondo sia del colore complementare. Si ottiene così l'unione di tre eventi incompatibili: (R1 ∩ R̄2) ∪ (G1 ∩ Ḡ2) ∪ (B1 ∩ B̄2). Essendo incompatibili alla prima estrazione, le rispettive probabilità possono essere semplicemente sommate."
+        },
+        {
+          "domanda": "Quali controlli di plausibilità vanno fatti dopo aver calcolato una probabilità?",
+          "risposta": "Il primo controllo consiste nel verificare che il valore numerico ottenuto non superi mai 1 e non sia negativo, poiché ogni probabilità deve appartenere all'intervallo tra 0 e 1. Inoltre, se l'evento ha una reale possibilità di verificarsi, il risultato non può essere 0. Questi rapidi controlli permettono di individuare immediatamente errori di calcolo o di impostazione."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Perché nella sequenza di triangoli adiacenti non funziona la proporzione 10 : 21 = 130 : x?",
+      "back": "La proporzione diretta non funziona perché il numero di stecchini della figura non è direttamente proporzionale al numero di triangoli che la compongono. Affinché sussista una proporzionalità diretta, ogni nuovo triangolo aggiunto alla sequenza dovrebbe contribuire sempre con lo stesso numero di lati senza eccezioni, come accadrebbe se i triangoli fossero completamente separati (3 stecchini ciascuno, quindi 3n) oppure tutti aperti senza il lato di chiusura finale (2 stecchini ciascuno, quindi 2n). Nella configurazione data, invece, ogni triangolo condivide un lato con il successivo e il primo mantiene il lato di chiusura: ciò introduce il termine costante +1 nella formula 2n + 1, rendendo la dipendenza lineare ma non proporzionale e portando la proporzione al risultato errato 273 anziché 261."
+    },
+    {
+      "front": "Quali strategie di conteggio portano alle formule nk - (n - 1), k + (k - 1)(n - 1) e (k - 1)n + 1?",
+      "back": "Le tre espressioni rappresentano tre modi visivi distinti di contare gli stecchini di n poligoni regolari adiacenti di k lati. La formula nk - (n - 1) corrisponde al conteggio di tutti i k lati per ciascuno degli n poligoni come se fossero separati, sottraendo poi gli n - 1 lati condivisi tra figure consecutive per evitare il doppio conteggio. La formula k + (k - 1)(n - 1) corrisponde a contare integralmente tutti i k lati del primo poligono e aggiungere k - 1 lati per ciascuno dei restanti n - 1 poligoni. Infine, la formula (k - 1)n + 1 corrisponde a contare k - 1 lati per ogni singolo modulo (lasciando ciascun poligono aperto) e aggiungere infine 1 unico lato di chiusura. Algebricamente sono tutte equivalenti a nk - n + 1."
+    },
+    {
+      "front": "Qual è il significato grafico della famiglia di rette S in funzione di n a k fissato?",
+      "back": "Quando si considera S = nk - n + 1 come funzione del numero di moduli n (posto sull'asse x) mantenendo costante il numero di lati k del singolo poligono, si ottiene la famiglia di funzioni lineari y = (k - 1)x + 1, con k ≥ 3. Graficamente, nel primo quadrante, si tratta di rette che non passano per l'origine, confermando l'assenza di proporzionalità diretta, e che intersecano tutte l'asse delle ordinate nel punto comune (0, 1), espressione grafica del lato finale di chiusura sempre presente. Al crescere del parametro k (passando da triangoli a quadrati, pentagoni ed esagoni), il coefficiente angolare k - 1 aumenta e le rette si inclinano progressivamente avvicinandosi all'asse y, poiché a parità di numero di figure occorrono più stecchini."
+    },
+    {
+      "front": "Come si comporta la famiglia di rette S in funzione di k quando si fissa il numero di figure n?",
+      "back": "Quando si fissa il numero di poligoni n e si sceglie come variabile indipendente il numero di lati k del singolo modulo (posto sull'asse x), la relazione S = nk - n + 1 diventa y = nx - (n - 1). Per n = 1 si ottiene la retta y = x, per n = 2 la retta y = 2x - 1, per n = 3 la retta y = 3x - 2 e così via. Tutte le rette di questa famiglia passano per il punto fisso (1, 1) nel piano cartesiano. Inoltre, al crescere del parametro n, l'ordinata all'origine -(n - 1) assume valori sempre più bassi (0, -1, -2, -3), mentre il coefficiente angolare aumenta facendo ruotare le rette in senso antiorario verso l'asse y."
+    },
+    {
+      "front": "Qual è la differenza fondamentale tra probabilità e statistica nel nucleo Dati e previsioni?",
+      "back": "Probabilità e statistica condividono lo stesso obiettivo generale, cioè valutare con quale grado di fiducia ci si può attendere il verificarsi di un certo evento, ma differiscono profondamente nel metodo di indagine. La probabilità utilizza un approccio teorico a priori: stabilisce la probabilità di un evento prima ancora di eseguire esperimenti, calcolando il rapporto tra il numero di casi favorevoli e il numero totale di casi possibili (ad esempio 1/6 per l'uscita del 3 su un dado equilibrato). La statistica adotta invece un approccio empirico a posteriori: osserva un numero molto elevato N di prove effettive e stima la probabilità tramite la frequenza relativa, avendo cura di selezionare un campione ampio e rappresentativo per evitare distorsioni. All'aumentare indefinito delle prove, i due approcci tendono a convergere."
+    },
+    {
+      "front": "Come vengono modellati gli eventi composti e quali connettivi corrispondono a intersezione, unione e complementare?",
+      "back": "Nella teoria della probabilità gli eventi vengono modellati come insiemi all'interno di un insieme universo di probabilità totale 1: gli esiti elementari rappresentano eventi semplici, mentre le combinazioni logiche generano eventi composti tramite operazioni insiemistiche. L'intersezione A ∩ B corrisponde al connettivo logico 'e' e rappresenta il verificarsi simultaneo sia di A sia di B. L'unione A ∪ B corrisponde al connettivo 'o' in senso inclusivo e rappresenta il verificarsi di almeno uno tra A e B (solo A, solo B oppure entrambi). Infine, l'evento complementare Ā corrisponde al connettivo 'non' e indica il non verificarsi dell'evento A; la sua probabilità soddisfa sempre la regola P(Ā) = 1 - P(A)."
+    },
+    {
+      "front": "Quando vale la regola P(A ∩ B) = P(A) · P(B) e come si applica al lancio di due dadi?",
+      "back": "La formula P(A ∩ B) = P(A) · P(B) è valida quando i due eventi A e B sono indipendenti, cioè quando il verificarsi dell'uno non influenza in alcun modo la probabilità che si verifichi l'altro. Un esempio tipico è il lancio simultaneo di un dado rosso e di un dado blu: l'esito del primo dado non condiziona quello del secondo. Se si cerca la probabilità che il dado rosso dia 3 e il dado blu dia 2 (evento R3 ∩ B2), essendo P(R3) = 1/6 e P(B2) = 1/6, si ottiene (1/6) · (1/6) = 1/36. Lo stesso risultato emerge contando i casi nella tabella a doppia entrata delle 36 coppie possibili, dove una sola coppia soddisfa entrambe le condizioni."
+    },
+    {
+      "front": "Come si calcola la probabilità dell'unione R3 ∪ B3 nel lancio di un dado rosso e uno blu?",
+      "back": "L'evento R3 ∪ B3 indica che il dado rosso oppure il dado blu (o entrambi) mostrano il numero 3. Utilizzando una tabella a doppia entrata con i 6 possibili esiti del dado rosso sulle righe e i 6 esiti del dado blu sulle colonne, lo spazio totale conta 36 coppie equiprobabili. La riga corrispondente a R3 contiene 6 coppie favorevoli e la colonna corrispondente a B3 ne contiene altre 6. Poiché i due eventi non sono incompatibili, la coppia centrale (3, 3) appartiene sia alla riga sia alla colonna e verrebbe contata due volte se si sommassero semplicemente 6 + 6. Contando una sola volta l'intersezione si ottengono 6 + 6 - 1 = 11 casi favorevoli, per una probabilità totale di 11/36."
+    },
+    {
+      "front": "Come cambia la probabilità di estrarre due gettoni rossi da una scatola con 5 rossi, 3 blu e 2 gialli con e senza reimmissione?",
+      "back": "Nel caso di due estrazioni con reimmissione, dopo aver osservato il primo gettone lo si rimette nella scatola: la composizione resta sempre di 10 gettoni e gli eventi R1 e R2 sono indipendenti. La probabilità di R1 ∩ R2 è quindi il prodotto P(R1) · P(R2) = (5/10) · (5/10) = 1/4. Nel caso senza reimmissione, invece, il primo gettone estratto non viene reinserito: se alla prima prova esce rosso (probabilità 5/10), nella scatola rimangono soltanto 9 gettoni totali e 4 di essi sono rossi. Gli eventi non sono più indipendenti e la probabilità di estrarre due gettoni rossi diventa (5/10) · (4/9) = 2/9, inferiore a 1/4."
+    },
+    {
+      "front": "Come si imposta e si calcola la probabilità di estrarre due gettoni di colore diverso con reimmissione?",
+      "back": "Per calcolare la probabilità di ottenere due gettoni di colore diverso in due estrazioni con reimmissione da una scatola con 5 rossi, 3 blu e 2 gialli, conviene usare l'evento complementare alla seconda estrazione anziché elencare tutte le coppie miste. L'evento si scrive come (R1 ∩ R̄2) ∪ (G1 ∩ Ḡ2) ∪ (B1 ∩ B̄2): il primo è rosso e il secondo non è rosso, oppure il primo è giallo e il secondo non è giallo, oppure il primo è blu e il secondo non è blu. Poiché alla prima estrazione i colori si escludono a vicenda, i tre eventi composti sono incompatibili e le loro probabilità si sommano, mentre ciascuna intersezione si calcola per indipendenza come prodotto: (5/10)(5/10) + (2/10)(8/10) + (3/10)(7/10)."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente calcola gli stecchini della 130ª figura di triangoli adiacenti usando la proporzione 10 : 21 = 130 : x e ottiene 273 anziché 261. Quale spiegazione chiarisce perché il suo procedimento è errato?",
+      "opzioni": [
+        {
+          "testo": "La proporzione è inadeguata perché, aumentando il numero di figure, i triangoli successivi al decimo modificano la propria ampiezza angolare alterando il conteggio.",
+          "corretta": false
+        },
+        {
+          "testo": "La proporzione richiede di conoscere prima il valore esatto della 27ª figura, altrimenti il rapporto tra i termini medi e gli estremi risulta approssimato.",
+          "corretta": false
+        },
+        {
+          "testo": "I triangoli adiacenti condividono un lato con il precedente, quindi il numero totale di stecchini cresce in modo lineare ma non direttamente proporzionale.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La proporzionalità diretta varrebbe soltanto se i triangoli fossero completamente separati oppure privi del lato di chiusura finale, perché in quel caso ogni figura aggiungerebbe esattamente lo stesso numero di lati senza un termine fisso iniziale. Poiché invece i triangoli condividono un lato, la legge è lineare con intercetta unitaria (2n + 1) e non proporzionale. Il distrattore sul valore della 27ª figura è insidioso perché richiama un'altra domanda dell'esercizio, ma nessuna proporzione tra termini intermedi può correggere una relazione che non è di proporzionalità diretta."
+    },
+    {
+      "domanda": "In un lavoro di gruppo, due studenti scrivono formule diverse per n poligoni regolari adiacenti di k lati: Marco scrive nk - (n - 1), mentre Chiara scrive (k - 1)n + 1. Che cosa differenzia i due approcci?",
+      "opzioni": [
+        {
+          "testo": "Marco conta i lati considerando i poligoni separati per poi sottrarre le giunzioni interne, mentre Chiara conta moduli aperti e aggiunge un lato di chiusura.",
+          "corretta": true
+        },
+        {
+          "testo": "Marco applica la formula generale valida per qualunque poligono regolare, mentre Chiara usa una relazione aritmetica valida solo per i triangoli equilateri.",
+          "corretta": false
+        },
+        {
+          "testo": "Marco conta integralmente i k lati del primo poligono e riduce i successivi, mentre Chiara somma il numero della figura al suo valore consecutivo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le due espressioni sono algebricamente equivalenti a nk - n + 1, ma traducono strategie di conteggio visivo differenti: nk - (n - 1) sottrae gli n - 1 lati condivisi contati due volte, mentre (k - 1)n + 1 somma n figure aperte da k - 1 lati e chiude con un singolo lato finale. Il terzo distrattore è insidioso perché mescola altre due strategie effettivamente citate a lezione (quella di k + (k - 1)(n - 1) e quella tabellare n + n + 1), che però non corrispondono né alla scrittura di Marco né a quella di Chiara."
+    },
+    {
+      "domanda": "Uno studente osserva in tabella che per 1, 2 e 3 triangoli gli stecchini sono 3, 5 e 7, e propone la formula 3 · 129 + 1 per la 130ª figura. Perché questa espressione non può rappresentare un conteggio coerente?",
+      "opzioni": [
+        {
+          "testo": "Perché aggiunge un lato di chiusura finale dopo aver contato i lati condivisi, sovrastimando il risultato di una quantità pari al numero dei triangoli.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché corrisponde a contare tre lati completi per ciascuno dei primi 129 triangoli e un solo lato per l'ultimo, ignorando i lati effettivamente condivisi.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché in una successione geometrica regolare il moltiplicatore deve essere diminuito di un'unità rispetto al numero di figura, ottenendo due lati per figura.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'espressione 3 · 129 + 1 dà 388 e nasce da un errore di interpretazione del conteggio visivo: ipotizza 3 lati pieni per i primi 129 triangoli e 1 solo lato per il 130°, trascurando che tra i primi 129 triangoli vi sono 128 lati in comune. Il terzo distrattore è insidioso perché confonde il numero dei lati del poligono (k, che nella strategia corretta si riduce a k - 1 = 2) con il numero d'ordine della figura (n), producendo una regola priva di senso geometrico."
+    },
+    {
+      "domanda": "Passando da una fila di triangoli a una fila di quadrati e poi di pentagoni regolari adiacenti, una studentessa prevede che il coefficiente di n nella formula (k - 1)n + 1 diminuisca progressivamente. Quale previsione è corretta?",
+      "opzioni": [
+        {
+          "testo": "Il coefficiente di n rimane costante a due unità indipendentemente dal poligono scelto, poiché ogni nuova figura condivide soltanto un lato con la precedente.",
+          "corretta": false
+        },
+        {
+          "testo": "Il coefficiente di n raddoppia a ogni passaggio poligonale, poiché passando da tre a quattro e cinque lati cresce proporzionalmente anche il perimetro interno.",
+          "corretta": false
+        },
+        {
+          "testo": "Il coefficiente di n aumenta mantenendosi inferiore di una unità rispetto ai lati del modulo, passando da due nei triangoli a tre nei quadrati e quattro nei pentagoni.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nella formula (k - 1)n + 1 il coefficiente che moltiplica il numero di figure n è k - 1, quindi cresce all'aumentare del numero di lati k del poligono: vale 2 per i triangoli, 3 per i quadrati e 4 per i pentagoni. Il primo distrattore è particolarmente insidioso perché si appoggia a un fatto vero della configurazione (si condivide un solo lato), ma dimentica che i lati effettivamente aggiunti da ciascun nuovo poligono dipendono dal totale k dei suoi lati."
+    },
+    {
+      "domanda": "In che modo differiscono nel piano cartesiano le famiglie di rette ottenute da S = nk - n + 1 quando si fissa k rispetto a quando si fissa n?",
+      "opzioni": [
+        {
+          "testo": "Fissando k le rette passano per l'origine mostrando proporzionalità diretta, mentre fissando n intersecano l'asse delle ordinate in punti progressivamente crescenti.",
+          "corretta": false
+        },
+        {
+          "testo": "Fissando k le rette condividono il punto (0, 1) e aumentano la pendenza, mentre fissando n condividono il punto (1, 1) abbassando l'ordinata all'origine.",
+          "corretta": true
+        },
+        {
+          "testo": "Fissando k le rette ruotano in senso orario allontanandosi dall'asse verticale, mentre fissando n restano parallele tra loro mantenendo invariato il coefficiente angolare.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Quando si fissa k, la funzione y = (k - 1)x + 1 genera rette con intercetta fissa in (0, 1) e pendenza crescente al crescere di k; quando invece si fissa n, la funzione y = nx - (n - 1) genera rette che passano per (1, 1) e la cui ordinata all'origine -(n - 1) diventa sempre più bassa. Il primo distrattore è insidioso perché attribuisce la proporzionalità diretta a uno dei due casi, mentre nessuna delle due famiglie (a eccezione di n = 1 nel secondo caso) passa per l'origine."
+    },
+    {
+      "domanda": "Osservando i grafici di S in funzione del numero di figure n per triangoli, quadrati e pentagoni, uno studente nota che le rette si avvicinano progressivamente all'asse verticale. Qual è la ragione geometrica di questo comportamento?",
+      "opzioni": [
+        {
+          "testo": "A parità di numero di figure sulla riga, l'impiego di poligoni con un numero maggiore di lati richiede una quantità più elevata di stecchini complessivi.",
+          "corretta": true
+        },
+        {
+          "testo": "All'aumentare dei lati del singolo modulo diminuisce il numero dei lati condivisi tra figure adiacenti, facendo crescere più rapidamente la pendenza della retta.",
+          "corretta": false
+        },
+        {
+          "testo": "La presenza costante del lato di chiusura iniziale sposta l'intercetta verticale verso valori più alti, costringendo le rette a ruotare verso l'asse orizzontale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Sull'asse orizzontale è rappresentato il numero di moduli n e su quello verticale il numero di stecchini S: fissato un valore di n, un poligono con più lati genera un valore maggiore di S, quindi la retta sale più ripidamente accostandosi all'asse y. Il secondo distrattore è insidioso perché inventa una diminuzione dei lati condivisi, quando in realtà in ogni configurazione della fila il numero di lati condivisi dipende solo da n (rimanendo n - 1) e non da k."
+    },
+    {
+      "domanda": "Qual è la differenza fondamentale tra l'approccio probabilistico e quello statistico nel valutare la fiducia verso l'uscita di una carta di bastoni da un mazzo di 40 carte?",
+      "opzioni": [
+        {
+          "testo": "La probabilità richiede un campione rappresentativo estratto dal mazzo, mentre la statistica applica subito il rapporto tra dieci carte favorevoli e quaranta totali.",
+          "corretta": false
+        },
+        {
+          "testo": "La probabilità si limita al calcolo su pochi tentativi ravvicinati, mentre la statistica garantisce risultati identici indipendentemente dal numero di prove effettuate.",
+          "corretta": false
+        },
+        {
+          "testo": "La probabilità calcola a priori il rapporto teorico tra casi favorevoli e possibili, mentre la statistica stima il risultato a posteriori osservando molte estrazioni effettive.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Probabilità e statistica condividono l'obiettivo di misurare il grado di fiducia in un evento, ma la probabilità opera a priori su base teorica (10/40 senza eseguire prove), mentre la statistica opera a posteriori tramite osservazione empirica su un numero elevato di prove e su un campione ben scelto. Il primo distrattore è insidioso perché inverte esattamente i ruoli dei due approcci, attribuendo alla probabilità il campionamento tipico della statistica e viceversa."
+    },
+    {
+      "domanda": "Lanciando simultaneamente un dado rosso e un dado blu, uno studente somma 1/6 + 1/6 = 12/36 per calcolare la probabilità che almeno uno dei due mostri il numero 3. Dove si trova l'errore nel suo ragionamento?",
+      "opzioni": [
+        {
+          "testo": "Ha contato due volte l'esito in cui entrambi i dadi mostrano il tre, perché i due eventi non sono incompatibili tra loro.",
+          "corretta": true
+        },
+        {
+          "testo": "Ha trattato il connettivo logico inclusivo come un'intersezione tra eventi indipendenti, mentre avrebbe dovuto moltiplicare le due frazioni elementari.",
+          "corretta": false
+        },
+        {
+          "testo": "Ha considerato trentasei coppie possibili nella tabella a doppia entrata, trascurando che l'ordine dei colori tra rosso e blu non influisce sul risultato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nella tabella a doppia entrata delle 36 coppie, la riga in cui il dado rosso dà 3 contiene 6 coppie e la colonna in cui il dado blu dà 3 ne contiene 6, ma la coppia (3, 3) appartiene a entrambe e viene contata due volte se si sommano semplicemente le probabilità: il valore corretto è 11/36. Il secondo distrattore è insidioso perché confonde l'unione ('o') con l'intersezione ('e'), suggerendo di moltiplicare le probabilità anziché gestire correttamente la sovrapposizione."
+    },
+    {
+      "domanda": "Da una scatola con 5 gettoni rossi, 3 blu e 2 gialli si estraggono due gettoni consecutivi. Come si modifica la probabilità di ottenere due gettoni rossi passando dall'estrazione con reimmissione a quella senza reimmissione?",
+      "opzioni": [
+        {
+          "testo": "Rimane pari a 1/4 in entrambi i casi, poiché la prima estrazione di un gettone rosso non altera il rapporto iniziale tra rossi e totali.",
+          "corretta": false
+        },
+        {
+          "testo": "Scende da 1/4 a 2/9, perché dopo aver estratto il primo gettone rosso restano nove gettoni complessivi di cui solo quattro sono rossi.",
+          "corretta": true
+        },
+        {
+          "testo": "Aumenta da 1/4 a 5/18, perché la diminuzione dei gettoni totali nella scatola accresce il peso relativo dei gettoni rossi ancora disponibili.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Con reimmissione gli eventi sono indipendenti e la probabilità vale (5/10) · (5/10) = 1/4; senza reimmissione, invece, estratto il primo rosso rimangono 9 gettoni di cui 4 rossi, portando il prodotto a (5/10) · (4/9) = 2/9. Il terzo distrattore è insidioso perché coglie correttamente il calo del denominatore da 10 a 9, ma dimentica che anche i gettoni rossi favorevoli al numeratore diminuiscono da 5 a 4."
+    },
+    {
+      "domanda": "Per calcolare la probabilità di estrarre due gettoni di colore diverso con reimmissione dalla scatola da 10 gettoni, uno studente scrive (5/10)(5/10) + (2/10)(8/10) + (3/10)(7/10) e ottiene un valore maggiore di 1. Cosa indica con certezza questo esito?",
+      "opzioni": [
+        {
+          "testo": "Indica che i tre eventi composti alla prima estrazione sono indipendenti tra loro e vanno quindi moltiplicati anziché sommati al passaggio finale.",
+          "corretta": false
+        },
+        {
+          "testo": "Indica che nel secondo fattore di ciascun termine andava sottratta una unità al denominatore per tenere conto del gettone già osservato.",
+          "corretta": false
+        },
+        {
+          "testo": "Indica che è presente un errore materiale di calcolo aritmetico, poiché la formula impostata è corretta e una probabilità non può superare l'unità.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "L'impostazione (R1 ∩ R̄2) ∪ (G1 ∩ Ḡ2) ∪ (B1 ∩ B̄2) è corretta perché scompone l'evento in tre casi incompatibili alla prima estrazione, sommando i prodotti (5/10)(5/10) + (2/10)(8/10) + (3/10)(7/10) = 62/100; ottenere un numero superiore a 1 rivela quindi un errore di calcolo grazie al controllo di plausibilità sull'intervallo [0, 1]. Il secondo distrattore è insidioso perché introduce la regola della mancata reimmissione in un problema esplicitamente definito con reimmissione."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
