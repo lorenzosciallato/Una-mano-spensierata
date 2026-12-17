@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "14 ottobre 2026 – Errori concettuali negli calcoli con numeri interi",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Analisi delle difficoltà cognitive negli alunni, classificazione degli ostacoli di apprendimento e significato matematico degli algoritmi di moltiplicazione",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Interpretare gli errori concettuali nelle espressioni aritmetiche e le discrepanze tra linguaggio verbale e rappresentazione sulla linea dei numeri.",
+      "Distinguere gli ostacoli di natura cognitiva, epistemologica e didattica nell'apprendimento della matematica.",
+      "Riconoscere i modelli primitivi e le generalizzazioni improprie tra insiemi numerici diversi.",
+      "Comprendere il passaggio dal come si esegue un algoritmo al perché matematico che lo giustifica.",
+      "Confrontare l'algoritmo classico in colonna con procedure alternative sul piano operativo, cognitivo e didattico."
+    ],
+    "concetto_fondamentale": "L'insegnamento efficace dell'aritmetica non può limitarsi all'addestramento meccanico delle procedure di calcolo, ma deve rendere visibili i significati matematici sottostanti attraverso l'analisi degli errori, l'uso consapevole dei conflitti cognitivi e il confronto tra algoritmi diversi.",
+    "nota_extra": "Quando analizzi una procedura di calcolo o un errore di uno studente, prova sempre a tradurre i passaggi grafici e simbolici nella corrispondente espressione aritmetica esplicita: questo esercizio allena a individuare le proprietà delle operazioni e i nodi concettuali nascosti.",
+    "domande_autovalutazione": [
+      "Quale errore concettuale commette Tom nel passaggio da 143 - (50 + 3) a 143 - 50 + 3 e perché il segno di uguale gioca un ruolo decisivo?",
+      "In che modo la rappresentazione sulla linea dei numeri può rivelare incoerenze non visibili nelle spiegazioni verbali o scritte degli studenti?",
+      "Quali sono le differenze tra ostacoli cognitivi, epistemologici e didattici e su quali il docente può intervenire più direttamente?",
+      "Perché l'idea che la moltiplicazione produca sempre un risultato maggiore dei fattori è un modello primitivo e come si supera didatticamente?",
+      "Quali proprietà matematiche e quale scomposizione del numero giustificano l'algoritmo classico della moltiplicazione in colonna e l'inserimento dello zero nella seconda riga?",
+      "Quali vantaggi cognitivi e didattici offre la moltiplicazione a gelosia rispetto all'algoritmo tradizionale in colonna?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "errori-linea-numeri",
+      "titolo_breve": "1. Errori concettuali e linea dei numeri",
+      "sottotitolo": "Dalla scomposizione errata della sottrazione al conflitto cognitivo sulle rappresentazioni grafiche",
+      "titolo_esteso": "1. Errori concettuali e linea dei numeri",
+      "testo_modale": "<p>L'analisi del calcolo <strong>143 - 53</strong> svolto da Tom mostra come la scomposizione associativa <strong>143 - (50 + 3)</strong> degeneri nell'espressione errata <strong>143 - 50 + 3</strong> quando le parentesi vengono eliminate meccanicamente senza cambiare il segno del 3. In questa prospettiva, il segno <strong>=</strong> viene letto in modo unidirezionale come un comando a calcolare da sinistra verso destra anziché come una relazione di equivalenza simmetrica.</p><p>Chiedendo a due studentesse di scuola secondaria di primo grado di interpretare il ragionamento di Tom sulla <strong>linea dei numeri</strong>, emerge una forte discrasia tra ciò che viene espresso a parole e ciò che viene disegnato:</p><ul><li><strong>Confusione tra operatore e risultato</strong>: nella prima rappresentazione i numeri sottratti vengono posti sotto la linea al posto dei risultati parziali, violando l'ordinamento intrinseco dei numeri (il 3 non può trovarsi tra 50 e 143).</li><li><strong>Incoerenza tra calcolo e orientamento</strong>: nella seconda rappresentazione il +3 viene scritto sopra la freccia e calcolato come somma (dando 96), ma la freccia è orientata a sinistra come una sottrazione e il 96 precede il 93.</li><li><strong>Conflitto cognitivo</strong>: per far emergere l'errore senza correggerlo in modo direttivo, è efficace evidenziare l'impossibilità che 96 preceda 93 sulla retta orientata.</li></ul>"
+    },
+    {
+      "id": "ostacoli-modelli-primitivi",
+      "titolo_breve": "2. Ostacoli e modelli primitivi",
+      "sottotitolo": "Classificazione delle difficoltà in matematica e ruolo delle generalizzazioni improprie",
+      "titolo_esteso": "2. Ostacoli e modelli primitivi",
+      "testo_modale": "<p>In didattica della matematica le difficoltà di apprendimento possono essere classificate in tre categorie non rigide ma utili per orientare l'azione educativa:</p><ul><li><strong>Ostacoli cognitivi</strong>: derivano dalla natura intrinseca del contenuto, come il passaggio dal finito all'infinito (esempio della corrispondenza biunivoca tra i numeri naturali e i loro quadrati, che li rende equipollenti nonostante uno sia sottoinsieme dell'altro) o lo studio di frazioni, limiti, derivate e integrali.</li><li><strong>Ostacoli epistemologici</strong>: rispecchiano difficoltà storiche della disciplina, come l'incommensurabilità tra lato e diagonale del quadrato, privi di un sottomultiplo comune.</li><li><strong>Ostacoli didattici</strong>: dipendono dalle scelte di presentazione dell'insegnante, ad esempio proporre figure geometriche sempre in posizione prototipica (quadrato con base orizzontale) o problemi aritmetici sempre con numeri semplicissimi.</li></ul><p>Un caso tipico di ostacolo cognitivo è il <strong>modello primitivo</strong> della moltiplicazione come somma ripetuta: valido nei numeri naturali, genera disagio davanti a equazioni come <strong>8 × ? = 2</strong> perché induce a credere che il prodotto debba essere sempre maggiore dei fattori. Superare tali ostacoli richiede di esporre gli studenti a <strong>conflitti cognitivi</strong> e integrare i modelli iniziali con nuovi significati.</p>"
+    },
+    {
+      "id": "proprieta-e-algoritmi",
+      "titolo_breve": "3. Proprietà e senso degli algoritmi",
+      "sottotitolo": "Dal come si esegue una procedura in colonna al perché matematico che la rende valida",
+      "titolo_esteso": "3. Proprietà e senso degli algoritmi",
+      "testo_modale": "<p>Le quattro operazioni aritmetiche possiedono significati molteplici (trasformazione, confronto, ripartizione, continenza) e proprietà che vanno insegnate in modo funzionale al calcolo, non come nomenclatura astratta. L'addizione gode delle proprietà associativa e commutativa, ma la cosiddetta <strong>proprietà dissociativa non esiste</strong>: è semplicemente la proprietà associativa letta da destra verso sinistra grazie alla bidirezionalità dell'uguale.</p><p>Il racconto di Asimov <strong>Nove volte sette</strong>, con il tecnico Aub capace di eseguire moltiplicazioni su carta senza saper spiegare perché il 3 vada scritto sotto il 2 di 21, illustra il limite dell'apprendimento puramente meccanico. La padronanza matematica richiede invece di unire la componente del <strong>how</strong> (come eseguire i passi) e quella del <strong>why</strong> (perché funzionano).</p><p>Nell'algoritmo in colonna di <strong>75 × 23</strong>, ogni passaggio poggia sulla <strong>scomposizione polinomiale</strong> in potenze di dieci e sulle proprietà <strong>associativa</strong> e <strong>distributiva</strong>:</p><ul><li><strong>Prima riga (75 × 3 = 225)</strong>: il riporto di 1 in 3 × 5 = 15 rappresenta una decina (1 × 10) da sommare alle decine successive.</li><li><strong>Lo zero nella seconda riga (75 × 20 = 1500)</strong>: segnala che si sta moltiplicando per 2 × 10, trasformando il risultato di 75 × 2 in decine.</li></ul>"
+    },
+    {
+      "id": "algoritmi-alternativi-confronto",
+      "titolo_breve": "4. Algoritmi alternativi a confronto",
+      "sottotitolo": "Moltiplicazione a gelosia, egizia e per rette e nodi come strumenti di flessibilità didattica",
+      "titolo_esteso": "4. Algoritmi alternativi a confronto",
+      "testo_modale": "<p>Presentare algoritmi alternativi per lo stesso calcolo (come <strong>75 × 23 = 1725</strong>) scardina l'idea che esista un'unica procedura rigida e mette in luce strutture matematiche differenti:</p><ul><li><strong>Moltiplicazione a gelosia</strong>: utilizza una griglia divisa in diagonali in cui ogni cifra dei due fattori viene moltiplicata singolarmente separando decine e unità; la somma lungo le diagonali ricostruisce il risultato secondo la notazione posizionale.</li><li><strong>Moltiplicazione egizia</strong>: procede per <strong>raddoppi successivi</strong> del fattore maggiore (75, 150, 300, 600, 1200) e scompone l'altro fattore come somma di potenze di due (23 = 16 + 4 + 2 + 1), applicando direttamente la proprietà distributiva.</li><li><strong>Moltiplicazione per rette e nodi</strong>: rappresenta decine e unità come fasci di segmenti paralleli che si intersecano, contando i punti di incrocio per ordine di grandezza.</li></ul><p>Nel confronto tra l'algoritmo in colonna e quello a <strong>gelosia</strong>, quest'ultimo riduce il <strong>carico cognitivo</strong>: la struttura grafica gestisce l'allineamento posizionale, elimina l'obbligo di memorizzare i riporti e lo zero segnaposto e rende <strong>indifferente l'ordine</strong> con cui si riempiono le caselle.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "L'analisi degli errori concettuali e il ruolo della linea dei numeri",
+      "testo": "L'analisi di un errore di calcolo nella scuola primaria e secondaria offre una finestra privilegiata sui processi mentali degli studenti. Nel caso della sottrazione 143 - 53, un alunno di nome Tom scompone correttamente il sottraendo 53 in 50 + 3 secondo la proprietà associativa dell'addizione, scrivendo 143 - (50 + 3). Tuttavia, giudicando le parentesi troppo complicate, le elimina nel passaggio successivo e trascrive 143 - 50 + 3. Questo errore non è casuale, ma nasce da una concettualizzazione precisa: le parentesi vengono trattate come un involucro grafico da rimuovere per semplificare l'espressione, senza comprendere che il segno meno davanti alla parentesi agisce sull'intera somma e richiede quindi di sottrarre sia 50 sia 3. Inoltre, questa difficoltà rivela una concezione rigida del segno di uguale, interpretato fin dalla scuola primaria come un comando unidirezionale a eseguire un calcolo da sinistra verso destra anziché come una relazione di equivalenza simmetrica e bidirezionale. Quando si espone un'espressione prima nella forma compatta e poi nella sua scomposizione strategica, il significato delle parentesi cambia: non indicano soltanto l'operazione da svolgere per prima, ma esplicitano una strategia di calcolo mentale che si traduce in due sottrazioni successive. Chiedendo a due studentesse di scuola secondaria di primo grado, Lisa e Anna, di interpretare il ragionamento di Tom e di rappresentarlo sulla linea dei numeri, emerge un fenomeno didattico fondamentale: la discrasia tra il registro verbale e il registro grafico. A parole le ragazze sembrano riconoscere l'errore di Tom, spiegando che dopo aver tolto 50 occorre sottrarre anche 3. Tuttavia, nei loro disegni sulla retta numerica compaiono gravi incoerenze concettuali. Nella prima rappresentazione, le studentesse collocano sotto la linea dei numeri le quantità sottratte anziché i risultati parziali, scrivendo 3 e 50 al posto dei valori raggiunti e violando l'ordinamento intrinseco della linea dei numeri, dove il 3 non può collocarsi tra 50 e 143. Nella seconda rappresentazione compiono un passo avanti ponendo -50 e +3 sopra le frecce e calcolando correttamente 143 - 50 = 93, ma subito dopo ottengono 96 sommando 3 pur disegnando una freccia orientata verso sinistra, come se fosse una sottrazione in ordine cronologico, e posizionano il 96 a sinistra del 93. Per aiutare lo studente a superare tali confusioni senza limitarsi a correggerlo dall'esterno, l'intervento didattico efficace consiste nel generare un conflitto cognitivo: far notare che sulla linea dei numeri ordinata il 96 non può precedere il 93 e che il 93 deve trovarsi tra il 96 e il 143. Solo nella fase finale del confronto le studentesse giungono alla concettualizzazione corretta, rappresentando 143 - 53 come due frecce consecutive rivolte a sinistra, corrispondenti a -50 e poi -3.",
+      "check_points": [
+        {
+          "domanda": "Perché Tom commette l'errore di scrivere 143 - 50 + 3 partendo da 143 - (50 + 3)?",
+          "risposta": "Tom applica correttamente la scomposizione di 53 in 50 + 3, ma considera le parentesi come un elemento troppo complesso da eliminare direttamente. Togliendole in modo puramente formale, lascia invariato il segno più davanti al 3 e non riconosce che il segno meno iniziale deve distribuirsi su entrambi i termini della somma. Questo porta a sommare 3 invece di sottrarlo."
+        },
+        {
+          "domanda": "Che cosa rivela il confronto tra le spiegazioni verbali e i disegni di Lisa e Anna sulla linea dei numeri?",
+          "risposta": "Il confronto evidenzia una netta discrasia tra registro verbale e rappresentazione grafica. Pur affermando correttamente a parole che bisognerebbe sottrarre 3, nei disegni le studentesse confondono le quantità sottratte con i risultati parziali, orientano a sinistra una freccia etichettata con +3 e invertono l'ordine di 93 e 96 sulla retta. Analizzare solo le risposte scritte avrebbe quindi nascosto le loro reali difficoltà concettuali."
+        },
+        {
+          "domanda": "Come si può far emergere l'errore sulla linea dei numeri senza dichiararlo direttamente?",
+          "risposta": "L'insegnante può stimolare un conflitto cognitivo facendo leva sulle proprietà intrinseche della linea dei numeri, in particolare sul suo ordinamento crescente. Chiedendo allo studente di verificare la posizione reciproca dei numeri segnati, emerge l'incongruenza logica per cui 96 non può trovarsi prima di 93 procedendo da sinistra verso destra. Questo scontro con le proprietà dello strumento grafico spinge l'allievo a rivedere l'orientamento delle frecce e il segno dell'operazione."
+        }
+      ]
+    },
+    {
+      "titolo": "Ostacoli nell'apprendimento matematico e modelli primitivi",
+      "testo": "Per interpretare in modo rigoroso gli errori degli studenti e prevenire blocchi nell'apprendimento, la didattica della matematica classifica gli ostacoli in tre grandi categorie: cognitivi, epistemologici e didattici. Sebbene questa tripartizione non costituisca una separazione a compartimenti stagni, essa fornisce un quadro teorico indispensabile per orientare le scelte dell'insegnante. Gli ostacoli di natura cognitiva sono legati alle difficoltà intrinseche del contenuto matematico stesso, che richiede un salto concettuale rispetto alle esperienze precedenti dello studente. Ne sono esempi classici lo studio dei limiti, delle derivate, degli integrali, delle frazioni rispetto ai numeri interi e, soprattutto, il ragionamento sull'infinito. Confrontando l'insieme dei numeri naturali N con l'insieme dei quadrati dei numeri naturali, emerge spontaneamente un conflitto: poiché i quadrati formano un sottoinsieme proprio dei naturali, negli insiemi finiti ciò implicherebbe una cardinalità minore. Tuttavia, nel dominio dell'infinito è possibile stabilire una corrispondenza biunivoca che associa a ogni numero naturale il proprio quadrato, dimostrando che i due insiemi sono equipollenti e hanno la stessa cardinalità, esattamente come accade tra i punti del segmento unitario e quelli dell'intera retta reale. Gli ostacoli di natura epistemologica riguardano invece difficoltà concettuali già emerse nello sviluppo storico della matematica, come la scoperta dell'incommensurabilità tra il lato e la diagonale di un quadrato, per i quali non è possibile individuare un sottomultiplo comune attraverso la misurazione empirica. Infine, gli ostacoli di natura didattica rappresentano la categoria su cui il docente esercita il potere di intervento più diretto, poiché dipendono dal modo in cui i contenuti vengono presentati in classe. Disegnare per anni il quadrato esclusivamente con il lato orizzontale o il triangolo isoscele sempre appoggiato sulla base induce gli alunni a non riconoscere tali figure quando vengono ruotate, scambiando un quadrato ruotato per un rombo; allo stesso modo, proporre problemi aritmetici sempre con calcoli immediati fa credere allo studente di aver sbagliato ogni volta che incontra un risultato meno semplice. Strettamente connesso agli ostacoli cognitivi è il concetto di modello primitivo, ovvero l'idea iniziale con cui si apprende un concetto e che viene poi estesa impropriamente ad ambiti numerici più ampi. La moltiplicazione viene introdotta nella scuola primaria come somma ripetuta: tale modello è prezioso come ancora cognitiva nei numeri naturali, dove il prodotto risulta sempre maggiore dei fattori, ma genera disagio davanti a situazioni come 8 × ? = 2 o nella moltiplicazione con numeri negativi e frazionari. Proprio come un bambino che ipergeneralizza la regola del participio passato dicendo ho levato l'acqua commettendo un errore intelligente, l'alunno estende le proprietà valide in N a Z e Q. Non basta evitare di enunciare regole false: il docente deve conoscere questi ostacoli, integrare il modello primitivo con altre interpretazioni ed esporre attivamente gli studenti a conflitti cognitivi controllati.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra ostacolo cognitivo, epistemologico e didattico?",
+          "risposta": "L'ostacolo cognitivo nasce dalla difficoltà intrinseca del concetto matematico, come l'infinito o le frazioni. L'ostacolo epistemologico riflette un nodo problematico emerso storicamente nella disciplina, come l'incommensurabilità tra lato e diagonale del quadrato. L'ostacolo didattico dipende invece dalle scelte rappresentative del docente, come proporre figure geometriche solo in posizione prototipica o esercizi sempre troppo semplici."
+        },
+        {
+          "domanda": "Perché il confronto tra i numeri naturali e i loro quadrati genera un conflitto cognitivo?",
+          "risposta": "Perché applicando l'intuizione valida per gli insiemi finiti si tende a pensare che un sottoinsieme proprio, come quello dei quadrati rispetto a N, debba contenere meno elementi. Nell'infinito, invece, l'esistenza di una corrispondenza biunivoca tra ogni naturale e il suo quadrato dimostra che i due insiemi sono equipollenti. Esporre gli studenti a questo paradosso permette di stabilizzare il sapere rendendo visibile la specificità del concetto di infinito."
+        },
+        {
+          "domanda": "Che cos'è un modello primitivo nel caso della moltiplicazione e come deve gestirlo il docente?",
+          "risposta": "Il modello primitivo è la prima rappresentazione con cui si introduce un concetto, nel caso della moltiplicazione la somma ripetuta. Se non viene affiancato da altri modelli, induce la convinzione errata che moltiplicando si ottenga sempre un numero più grande, creando spiazzamento davanti a fattori frazionari o negativi. Il docente non deve rinunciare all'aggancio iniziale della somma ripetuta, ma deve integrarlo progressivamente e sottolineare esplicitamente questi casi critici."
+        }
+      ]
+    },
+    {
+      "titolo": "Significati e proprietà delle quattro operazioni aritmetiche",
+      "testo": "Un insegnamento orientato alla comprensione profonda sposta l'attenzione dalla memorizzazione meccanica dei nomi e delle procedure ai significati matematici che le operazioni veicolano e al ruolo funzionale delle loro proprietà. Le quattro operazioni aritmetiche non sono gesti eseguiti a caso su coppie di numeri, ma modelli di situazioni diverse: l'addizione esprime significati di trasformazione, cambio, completamento di quanto manca per rendere uguale, combinazione tra parte e tutto o confronto; la sottrazione rimanda alle azioni di togliere e completare; la moltiplicazione nasce come somma ripetuta ma deve aprirsi ad altre interpretazioni; la divisione si articola principalmente nei due significati di ripartizione e di continenza. Anche le proprietà delle operazioni vengono spesso dimenticate dagli studenti proprio perché insegnate in modo estrinseco, come etichette mnemoniche scollegate da ciò che consentono di fare nel calcolo. L'addizione gode della proprietà associativa, secondo cui sostituendo a due addendi la loro somma il risultato non cambia, e della proprietà commutativa, per la quale cambiando l'ordine degli addendi il risultato rimane invariato. In ambito didattico è fondamentale chiarire che la cosiddetta proprietà dissociativa, nonostante compaia ancora in alcuni testi scolastici, non esiste: essa è un errore concettuale, poiché corrisponde semplicemente alla proprietà associativa letta da destra verso sinistra in virtù della bidirezionalità del segno di uguale. La sottrazione gode invece esclusivamente della proprietà invariantiva, in base alla quale sommando o sottraendo uno stesso numero sia al minuendo sia al sottraendo la differenza non cambia. La moltiplicazione presenta una struttura analoga a quella additiva, godendo delle proprietà associativa e commutativa, e introduce il ponte fondamentale tra le due strutture attraverso la proprietà distributiva rispetto all'addizione e alla sottrazione: il prodotto di un fattore per una somma o una differenza equivale alla somma o alla differenza dei prodotti del fattore per ciascun termine. La divisione gode della proprietà invariantiva e della proprietà distributiva rispetto alla somma e alla sottrazione, ma con una restrizione essenziale: la distributività si applica esclusivamente al dividendo e mai al divisore. Inoltre, nel passaggio dall'aritmetica all'algebra avviene una trasformazione strutturale decisiva: la sottrazione scompare come operazione autonoma per confluire insieme all'addizione nella somma algebrica, in cui il segno meno opera sia come operatore binario sia come operatore unario davanti ai numeri negativi; parallelamente, la divisione si riduce alla moltiplicazione per l'inverso del divisore.",
+      "check_points": [
+        {
+          "domanda": "Perché la cosiddetta proprietà dissociativa viene definita un errore concettuale?",
+          "risposta": "La proprietà dissociativa non esiste come proprietà autonoma perché coincide esattamente con la proprietà associativa letta da destra verso sinistra. Questa distinzione artificiale nasce dalla cattiva abitudine di interpretare il segno di uguale in modo unidirezionale anziché come relazione simmetrica. Riconoscere la bidirezionalità dell'uguaglianza rende del tutto superflua e concettualmente scorretta l'idea di una proprietà dissociativa separata."
+        },
+        {
+          "domanda": "Come si applica correttamente la proprietà distributiva alla divisione?",
+          "risposta": "La divisione gode della proprietà distributiva rispetto all'addizione e alla sottrazione, oltre che della proprietà invariantiva. Tuttavia, tale distributività può essere applicata soltanto al dividendo, scomponendo la somma o la differenza da dividere in addendi o termini singoli divisi per lo stesso divisore. Non è invece mai possibile distribuire il dividendo rispetto a una somma o differenza posta al divisore."
+        },
+        {
+          "domanda": "Che cosa cambia nelle operazioni quando si passa dall'aritmetica all'algebra?",
+          "risposta": "In ambito algebrico le quattro operazioni aritmetiche si riducono sostanzialmente a due: la somma algebrica e la moltiplicazione. Addizione e sottrazione si unificano perché, lavorando con numeri positivi e negativi, il segno meno può fungere sia da operatore binario sia da operatore unario davanti a un numero. Analogamente, la divisione viene ricondotta alla moltiplicazione per l'inverso del divisore, come accade nel calcolo tra frazioni."
+        }
+      ]
+    },
+    {
+      "titolo": "Dal come al perché: il racconto di Asimov e la moltiplicazione in colonna",
+      "testo": "Una delle domande più profonde che i bambini pongono a scuola riguarda il motivo per cui le procedure di calcolo imparate in classe funzionino sempre. Per esplorare questo nodo didattico risulta illuminante l'estratto dal racconto Nove volte sette di Isaac Asimov, in cui un modesto tecnico di nome Aub mostra a un generale e a un deputato la propria capacità di moltiplicare numeri sulla carta senza usare la calcolatrice. Aub calcola 17 × 23 = 391 seguendo una sequenza rigida e memorizzata, ma quando il deputato gli chiede perché il risultato di 3 × 1 debba essere scritto proprio sotto il 2 di 21, il tecnico non sa rispondere e ammette che è difficile da spiegare, giustificando il procedimento solo con l'abitudine e la verifica empirica sulla calcolatrice. Questo episodio mette in luce due facce della matematica: da un lato emergono implicitamente la scomposizione dei numeri, il valore posizionale delle cifre e le proprietà distributiva e associativa; dall'altro si manifesta il limite di un insegnamento puramente mnemonico e tradizionalista, capace al massimo di destare curiosità ma incapace di fornire giustificazioni. Come sottolinea la letteratura didattica sul passaggio dal how al why, la piena padronanza di una procedura matematica richiede due componenti inseparabili: la capacità di eseguire la sequenza dei passi e la consapevolezza delle ragioni matematiche che ne garantiscono la validità. Un algoritmo non è un'imposizione arbitraria, bensì una scorciatoia costruita dopo aver compreso la strada più lunga, proprio come chi in vacanza esplora i possibili percorsi verso una meta il primo giorno per poi seguire automaticamente quello più comodo nei giorni successivi. Applicando questa analisi alla moltiplicazione in colonna 75 × 23 = 1725, emerge che l'algoritmo poggia su due pilastri: le proprietà associativa e distributiva e la scomposizione polinomiale del numero in potenze di dieci. Scrivendo 75 × 23 come (70 + 5) × (20 + 3) e applicando la distributiva, si ottiene 75 × 20 + 70 × 3 + 5 × 3. Quando si dice tre per cinque fa quindici, scrivo cinque e riporto uno, quel riporto rappresenta in realtà una decina (1 × 10) che viene aggiunta al prodotto successivo 3 × 70 = 210, generando il risultato parziale 225. Nella seconda riga, l'inserimento dello zero sotto il 5 delle unità non è un trucco meccanico: segnala che rimane da calcolare 75 × 20, cioè 75 × 2 × 10, dove il fattore 10 produce automaticamente uno zero alla cifra delle unità e permette di moltiplicare direttamente 75 × 2 ottenendo 150 decine, ossia 1500, che sommate a 225 danno 1725.",
+      "check_points": [
+        {
+          "domanda": "Quale limite didattico emerge dal personaggio di Aub nel racconto Nove volte sette di Asimov?",
+          "risposta": "Aub rappresenta la perfetta padronanza procedurale priva di comprensione concettuale: sa eseguire correttamente la moltiplicazione in colonna e ricorda a memoria le tabelline, ma non sa spiegare perché le cifre vadano incolonnate in quel modo. Il suo approccio è rigido e mnemonico, fondato sulla ripetizione e sul controllo con la calcolatrice anziché sul ragionamento matematico. Pur potendo incuriosire, non è in grado di trasmettere il significato profondo delle operazioni."
+        },
+        {
+          "domanda": "Che cosa significa padroneggiare una procedura secondo la prospettiva dal how al why?",
+          "risposta": "Significa integrare due dimensioni complementari: saper seguire correttamente la sequenza operativa dei passi e conoscere le ragioni matematiche che spiegano perché quella sequenza funziona. L'insegnamento tradizionale tende a cristallizzarsi solo sul primo aspetto, generando inconsapevolezza negli studenti. Comprendere il perché trasforma l'algoritmo da regola imposta a scorciatoia consapevole."
+        },
+        {
+          "domanda": "Qual è il significato matematico dello zero inserito nella seconda riga della moltiplicazione in colonna 75 × 23?",
+          "risposta": "Lo zero indica che, dopo aver calcolato 75 × 3, resta da eseguire il prodotto 75 × 20, che può essere riscritto come 75 × 2 × 10. La moltiplicazione per 10 genera necessariamente uno zero nella posizione delle unità del risultato parziale. Questo consente di calcolare semplicemente 75 × 2 trattando il risultato come decine, ossia 1500."
+        }
+      ]
+    },
+    {
+      "titolo": "Algoritmi alternativi di moltiplicazione e confronto didattico",
+      "testo": "Una strategia didattica efficace per spostare l'attenzione dal semplice come si fa al perché si fa così consiste nel presentare algoritmi alternativi a quello tradizionale in colonna, mostrando che procedure grafiche diverse giungono allo stesso risultato sfruttando strutture matematiche differenti. Nel calcolo di 75 × 23 = 1725, un primo esempio storico è la moltiplicazione a gelosia, così chiamata perché la griglia ricorda le finestre con grate dietro cui si celava la donna amata. Si costruisce una tabella in cui si scrivono le cifre del primo fattore in alto e quelle del secondo lungo un lato; ogni casella, divisa da una diagonale, accoglie il prodotto delle due cifre corrispondenti separando le decine in alto a sinistra e le unità in basso a destra (7 × 2 = 14, 5 × 2 = 10, 7 × 3 = 21, 5 × 3 = 15). Prolungando le diagonali e sommando i numeri lungo ciascuna di esse si ottengono i valori 1, 7 (da 2 + 4 + 1), 2 (da 0 + 1 + 1) e 5, che ricostruiti secondo il valore posizionale delle migliaia, centinaia, decine e unità producono 1725. Un secondo algoritmo è la moltiplicazione egizia, basata sui raddoppi successivi del fattore maggiore: partendo da 75 × 1 = 75, si raddoppiano entrambi i valori ottenendo 150 (×2), 300 (×4), 600 (×8) e 1200 (×16), fermandosi prima di 32 perché supera 23. Il secondo fattore viene poi ricostruito come somma di potenze di due, cioè 23 = 16 + 4 + 2 + 1, e l'espressione corrispondente 75 × (1 + 2 + 4 + 16) permette, tramite la proprietà distributiva, di sommare i relativi raddoppi (75 + 150 + 300 + 1200 = 1725). Una terza modalità, impiegata spesso nella scuola primaria, è la moltiplicazione per rette e nodi, in cui decine e unità dei fattori sono rappresentate da fasci di segmenti paralleli che si incrociano: contando i punti di intersezione raggruppati per ordine posizionale si ricava il prodotto finale. Confrontando sul piano operativo e didattico l'algoritmo classico in colonna con la moltiplicazione a gelosia emergono differenze rilevanti. Sebbene i singoli calcoli elementari sulle cifre siano identici, nella gelosia il carico cognitivo è sostenuto dalla griglia grafica: non occorre ricordare a mente i riporti durante i prodotti, non bisogna inserire lo zero segnaposto e l'incolonnamento è guidato dalle diagonali. Soprattutto, mentre nell'algoritmo in colonna è obbligatorio rispettare un ordine sequenziale rigido pena l'errore, nella gelosia le caselle possono essere riempite in qualsiasi ordine.",
+      "check_points": [
+        {
+          "domanda": "Come funziona la moltiplicazione egizia e quale proprietà matematica rende esplicita?",
+          "risposta": "La moltiplicazione egizia procede per raddoppi successivi del fattore maggiore associati alle potenze di due (1, 2, 4, 8, 16...), fermandosi prima di superare l'altro fattore. Successivamente si individua la combinazione di potenze di due la cui somma restituisce il secondo fattore e si sommano i corrispondenti valori raddoppiati. Questo procedimento rende immediatamente visibile l'applicazione della proprietà distributiva della moltiplicazione rispetto all'addizione."
+        },
+        {
+          "domanda": "In che modo la moltiplicazione a gelosia ricostruisce il risultato finale a partire dalla griglia?",
+          "risposta": "Ogni casella della griglia separa in modo netto le decine dalle unità del prodotto tra una cifra di un fattore e una cifra dell'altro. Sommando i numeri lungo le diagonali prolungate si ottengono valori che corrispondono direttamente alle unità, alle decine, alle centinaia e alle migliaia. La ricostruzione del risultato finale avviene quindi applicando la notazione posizionale in base dieci a ciascuna somma diagonale."
+        },
+        {
+          "domanda": "Quali vantaggi cognitivi e operativi presenta la moltiplicazione a gelosia rispetto a quella in colonna?",
+          "risposta": "La moltiplicazione a gelosia alleggerisce la memoria di lavoro perché elimina la necessità di tenere a mente i riporti parziali e di ricordare lo zero segnaposto nella seconda riga. La struttura grafica partiziona i calcoli e gestisce automaticamente il valore posizionale attraverso le diagonali. Inoltre, libera lo studente dal vincolo di un ordine rigido di esecuzione, permettendo di compilare le caselle in qualsiasi sequenza senza compromettere il risultato."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Qual è l'errore concettuale nell'espressione 143 - (50 + 3) = 143 - 50 + 3?",
+      "back": "L'errore nasce dal tentativo di scomporre il sottraendo 53 in 50 + 3 tramite la proprietà associativa dell'addizione, eliminando però le parentesi in modo puramente formale perché giudicate troppo complicate da gestire. Così facendo, il segno meno che precede la parentesi non viene applicato al secondo addendo, trasformando una sottrazione di somma in una sottrazione seguita da un'addizione. Alla base di questa difficoltà vi è anche una concezione rigida del segno di uguale, letto soltanto come comando procedurale da sinistra verso destra anziché come relazione di equivalenza simmetrica che esplicita una strategia di calcolo. Per essere corretta, l'espressione deve tradursi in due sottrazioni successive, cioè 143 - 50 - 3, preservando l'intera quantità da togliere."
+    },
+    {
+      "front": "Quali incoerenze emergono nelle rappresentazioni sulla linea dei numeri di Lisa e Anna?",
+      "back": "Analizzando le produzioni delle due studentesse di scuola secondaria di primo grado emerge una netta discrasia tra il registro verbale e quello grafico. Sebbene a parole sembrino individuare l'errore di Tom e affermino che bisogna sottrarre 3, nei disegni sulla linea dei numeri commettono errori strutturali significativi. Nella prima rappresentazione collocano sotto la retta le quantità sottratte anziché i risultati parziali, violando l'ordinamento intrinseco dei numeri poiché il 3 non può trovarsi tra 50 e 143. Nella seconda rappresentazione spostano correttamente -50 e +3 sopra le frecce, ma disegnano la freccia del +3 rivolta verso sinistra pur calcolando 93 + 3 = 96, finendo per collocare il 96 a sinistra del 93."
+    },
+    {
+      "front": "Come si definiscono gli ostacoli cognitivi, epistemologici e didattici?",
+      "back": "La didattica della matematica distingue tre tipologie di ostacoli non rigidamente separate ma utili per interpretare le difficoltà degli studenti. Gli ostacoli cognitivi dipendono dalla natura intrinseca del contenuto da apprendere, come accade nel passaggio dal finito all'infinito, nelle frazioni, nei limiti o negli integrali. Gli ostacoli epistemologici rispecchiano invece nodi concettuali già emersi nella storia della disciplina, come l'impossibilità di misurare la diagonale del quadrato mediante un sottomultiplo comune del lato. Gli ostacoli didattici derivano infine dalle modalità con cui il docente presenta i contenuti, ad esempio mostrando sempre figure geometriche in posizione prototipica o proponendo esclusivamente calcoli elementari, ed è proprio su questi che l'insegnante ha il massimo potere di intervento."
+    },
+    {
+      "front": "Perché l'insieme dei numeri naturali e l'insieme dei loro quadrati hanno la stessa cardinalità?",
+      "back": "A prima vista, poiché l'insieme dei quadrati dei numeri naturali è contenuto come sottoinsieme proprio nell'insieme dei numeri naturali N, l'intuizione costruita sugli insiemi finiti porta spontaneamente a ritenere che i quadrati siano meno numerosi. Tuttavia, nel dominio dell'infinito questa regola non vale più e genera un tipico conflitto cognitivo legato alle difficoltà intrinseche del concetto di infinito. Associando a ogni numero naturale il proprio quadrato (0 con 0, 1 con 1, 2 con 4, 3 con 9, 4 con 16 e così via) si costruisce infatti una corrispondenza biunivoca tra i due insiemi. La presenza di tale corrispondenza dimostra che i due insiemi sono equipollenti e possiedono esattamente la stessa cardinalità, proprio come accade confrontando i punti di un segmento unitario con quelli dell'intera retta reale."
+    },
+    {
+      "front": "Che cos'è un modello primitivo e quale problema crea nella moltiplicazione?",
+      "back": "Un modello primitivo è la concezione iniziale attraverso cui un concetto matematico viene appreso nei primi anni di scuola e che tende poi a essere estesa impropriamente ad ambiti numerici più ampi. La moltiplicazione viene introdotta come somma ripetuta, un modello molto funzionale nell'insieme dei numeri naturali perché rende intuitivo il calcolo e fa sì che il prodotto sia sempre maggiore dei fattori. Tuttavia, quando si passa ai numeri interi relativi o ai razionali, questa aspettativa entra in crisi, provocando spiazzamento davanti a situazioni come 8 × ? = 2. Il docente deve mantenere la somma ripetuta come aggancio iniziale, ma integrarla con altri modelli ed esporre gli alunni a conflitti cognitivi mirati."
+    },
+    {
+      "front": "Perché la proprietà dissociativa dell'addizione non esiste?",
+      "back": "Nonostante alcuni libri di testo continuino ancora a citarla, la cosiddetta proprietà dissociativa non esiste come proprietà matematica autonoma e rappresenta un vero errore concettuale. Secondo la proprietà associativa dell'addizione, sostituendo a due addendi la loro somma il risultato finale dell'operazione non cambia. Poiché il segno di uguale esprime una relazione di equivalenza simmetrica e bidirezionale, tale proprietà può essere letta indifferentemente da sinistra verso destra oppure da destra verso sinistra, scomponendo un numero in una somma equivalente. Chiamare proprietà dissociativa la lettura inversa dell'uguaglianza significa ignorare la bidirezionalità del segno di uguale e introdurre una regola superflua che alimenta negli studenti una visione puramente procedurale e frammentata del calcolo aritmetico."
+    },
+    {
+      "front": "Quali sono i limiti della proprietà distributiva della divisione e cosa accade in algebra?",
+      "back": "La divisione gode della proprietà invariantiva e della proprietà distributiva rispetto all'addizione e alla sottrazione, ma quest'ultima presenta un vincolo strutturale fondamentale: può essere applicata esclusivamente al dividendo e mai al divisore. Ciò significa che la somma o la differenza di più termini divisa per un numero equivale alla somma o alla differenza dei quozienti di ciascun termine per quel divisore, mentre l'operazione inversa sul divisore non è valida. Quando si passa dall'aritmetica all'algebra, inoltre, il quadro delle quattro operazioni si semplifica drasticamente: addizione e sottrazione si fondono nella somma algebrica grazie al doppio ruolo binario e unario del segno meno, mentre la divisione si trasforma in una moltiplicazione per l'inverso del divisore, come avviene nel calcolo tra frazioni."
+    },
+    {
+      "front": "Cosa insegna il racconto Nove volte sette di Asimov sul rapporto tra how e why?",
+      "back": "Nell'estratto di Asimov il tecnico Aub esegue correttamente 17 × 23 = 391 su carta, ma non è in grado di spiegare perché il 3 vada scritto sotto il 2 di 21, limitandosi a rispondere che è difficile da spiegare e che funziona così sulla calcolatrice. Questa scena evidenzia la frattura tra l'addestramento meccanico e la comprensione concettuale. Secondo la didattica orientata al passaggio dal how al why, padroneggiare una procedura significa unire due componenti essenziali: saper eseguire la sequenza dei passi e conoscere le ragioni matematiche che ne garantiscono la validità. Un apprendimento puramente mnemonico e acritico, spesso favorito dall'insegnamento tradizionale, priva lo studente del controllo consapevole sugli algoritmi."
+    },
+    {
+      "front": "Come si giustifica matematicamente l'algoritmo in colonna di 75 × 23?",
+      "back": "L'algoritmo in colonna di 75 × 23 funziona grazie alla combinazione della scomposizione polinomiale dei numeri in potenze di dieci e delle proprietà associativa e distributiva dell'addizione e della moltiplicazione. Riscrivendo l'operazione come (70 + 5) × (20 + 3), si ottiene 75 × 20 + 70 × 3 + 5 × 3. Nella prima riga, 3 × 5 = 15 porta a scrivere 5 e riportare 1 perché quel 10 equivale a 1 × 10 da sommare alle decine successive, ottenendo 225. Nella seconda riga si scrive uno zero sotto il 5 perché resta da calcolare 75 × 20, ossia 75 × 2 × 10: il fattore 10 genera lo zero alle unità e consente di moltiplicare 75 × 2 ottenendo 1500, la cui somma con 225 dà 1725."
+    },
+    {
+      "front": "Quali differenze didattiche e cognitive separano la moltiplicazione a gelosia da quella in colonna?",
+      "back": "Pur utilizzando gli stessi prodotti elementari tra cifre, la moltiplicazione a gelosia e quella in colonna differiscono profondamente sul piano operativo e cognitivo. Nella procedura in colonna lo studente deve ricordare a mente i riporti, inserire lo zero segnaposto per tenere conto delle decine, curare l'allineamento e rispettare un ordine di esecuzione rigoroso. Nella moltiplicazione a gelosia, invece, la griglia con le diagonali assorbe gran parte del carico cognitivo: separa visivamente decine e unità in ogni casella, elimina la gestione mentale dei riporti durante i prodotti parziali e guida automaticamente la somma finale secondo il valore posizionale. Inoltre, le caselle possono essere riempite in qualsiasi ordine senza compromettere la correttezza del risultato."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente deve calcolare 143 - 53, scompone il secondo numero scrivendo 143 - (50 + 3) e poi elimina le parentesi ottenendo 143 - 50 + 3. Quale intervento didattico aiuta lo studente a correggere l'errore comprendendone la radice concettuale?",
+      "opzioni": [
+        {
+          "testo": "Fargli notare che quando si scrive un'espressione con le parentesi bisogna eseguire prima il calcolo al loro interno invece di toglierle.",
+          "corretta": false
+        },
+        {
+          "testo": "Mostrargli che la scomposizione strategica di 53 richiede di sottrarre entrambe le parti ottenute, trasformando il passaggio in due sottrazioni successive.",
+          "corretta": true
+        },
+        {
+          "testo": "Ricordargli che per la proprietà dissociativa dell'addizione il numero 53 può essere diviso solo in addendi positivi senza usare il segno meno.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La risposta corretta coglie il senso strategico della scomposizione: scrivere 143 - (50 + 3) serve a facilitare il calcolo mentale, quindi togliere le parentesi significa sottrarre prima 50 e poi ancora 3. Il primo distrattore è insidioso perché è vero in generale nell'ordine delle operazioni, ma non aiuta a capire l'errore: in una strategia di scomposizione le parentesi si possono sciogliere, purché si mantenga la sottrazione su entrambi i termini. Il terzo distrattore richiama invece una proprietà inesistente e confonde il ruolo del segno meno."
+    },
+    {
+      "domanda": "Analizzando le produzioni di due studentesse che rappresentano 143 - 50 + 3 sulla linea dei numeri, un docente nota che a parole spiegano correttamente di dover sottrarre 3, ma nel disegno disegnano una freccia verso sinistra etichettata con +3 e scrivono 96 a sinistra di 93. Che cosa indica questa discrepanza?",
+      "opzioni": [
+        {
+          "testo": "Una confusione tra il registro verbale e quello grafico, che rende insufficiente valutare la comprensione solo dalle risposte scritte.",
+          "corretta": true
+        },
+        {
+          "testo": "Una difficoltà legata esclusivamente all'uso delle parentesi nell'espressione aritmetica iniziale prima della rappresentazione.",
+          "corretta": false
+        },
+        {
+          "testo": "L'incapacità di eseguire a mente il calcolo 143 - 50, che porta a invertire l'ordine crescente dei numeri naturali sulla retta.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le due studentesse mostrano una chiara discrasia tra ciò che riescono a verbalizzare e ciò che rappresentano graficamente sulla linea dei numeri, dove orientano la freccia secondo l'ordine cronologico della sottrazione pur sommando 3. Leggere soltanto il testo scritto avrebbe portato a pensare che avessero compreso il ragionamento corretto. Il terzo distrattore è sbagliato perché il calcolo 143 - 50 = 93 è stato eseguito correttamente: il nodo critico sta nel coordinamento tra segno dell'operazione, verso della freccia e ordinamento della retta."
+    },
+    {
+      "domanda": "In una classe di scuola primaria, gli alunni riconoscono subito un quadrato quando ha la base orizzontale, ma lo chiamano rombo non appena viene ruotato di 45 gradi. Che differenza passa tra questo ostacolo e la difficoltà di concepire che i numeri naturali e i loro quadrati abbiano la stessa cardinalità?",
+      "opzioni": [
+        {
+          "testo": "Il primo è un ostacolo cognitivo legato alla percezione visiva delle figure, mentre il secondo è un ostacolo didattico dovuto a una presentazione prototipica.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo è un ostacolo epistemologico emerso nella storia della geometria, mentre il secondo è un ostacolo cognitivo superabile solo con il calcolo numerico.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo è un ostacolo didattico modificabile variando gli esempi in classe, mentre il secondo è un ostacolo cognitivo legato alla natura dell'infinito.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Riconoscere un quadrato solo con il lato orizzontale deriva dall'averlo presentato in posizione prototipica, ed è quindi un ostacolo didattico su cui l'insegnante può intervenire direttamente ruotando le figure. Al contrario, la difficoltà nel confrontare l'insieme N con quello dei suoi quadrati nasce dalla natura intrinseca dell'infinito, costituendo un ostacolo cognitivo. Il primo distrattore è particolarmente insidioso perché inverte esattamente le due categorie, scambiando un effetto delle scelte di insegnamento per un limite intrinseco del contenuto."
+    },
+    {
+      "domanda": "Uno studente osserva che l'insieme dei quadrati dei numeri naturali è contenuto dentro l'insieme N, con elementi come il 2 che appartengono a N ma non ai quadrati, e conclude che N ha più elementi. Quale argomento permette di generare un conflitto cognitivo risolutivo?",
+      "opzioni": [
+        {
+          "testo": "Spiegare che negli insiemi infiniti non è possibile stabilire un confronto quantitativo perché manca un limite superiore definito.",
+          "corretta": false
+        },
+        {
+          "testo": "Mostrare che è possibile associare in modo biunivoco ogni numero naturale al suo quadrato, rendendo i due insiemi equipollenti.",
+          "corretta": true
+        },
+        {
+          "testo": "Ricordare che anche un segmento unitario contiene meno punti di una retta reale pur essendo entrambi formati da infiniti elementi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il conflitto cognitivo nasce dallo scontro tra l'intuizione valida negli insiemi finiti, dove una parte propria ha meno elementi del tutto, e il comportamento dell'infinito. Costruire una corrispondenza biunivoca tra ogni naturale n e n² dimostra che i due insiemi hanno la stessa cardinalità e sono quindi equipollenti. Il terzo distrattore è sbagliato proprio su una condizione fondamentale: anche tra l'intervallo [0, 1] e la retta reale esiste una corrispondenza biunivoca che assegna loro lo stesso numero di punti."
+    },
+    {
+      "domanda": "Davanti all'uguaglianza 8 × ? = 2, uno studente che conosce bene le operazioni si sente spiazzato prima di trovare la soluzione. Quale comportamento didattico previene questa difficoltà senza rinunciare ai vantaggi iniziali della somma ripetuta?",
+      "opzioni": [
+        {
+          "testo": "Integrare progressivamente il modello della somma ripetuta con altre interpretazioni della moltiplicazione, evidenziando cosa accade fuori dai numeri naturali.",
+          "corretta": true
+        },
+        {
+          "testo": "Evitare di introdurre la moltiplicazione come somma ripetuta nella scuola primaria, partendo direttamente dal lavoro con le frazioni.",
+          "corretta": false
+        },
+        {
+          "testo": "Chiarire agli alunni che il prodotto risulta inferiore a uno dei fattori soltanto quando si moltiplica per un numero negativo in ambito algebrico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La somma ripetuta funge da utile modello primitivo e ancora cognitiva nei numeri naturali, ma induce la convinzione che moltiplicare produca un risultato più grande dei fattori. Per evitare questa generalizzazione impropria, l'insegnante deve mantenere l'aggancio iniziale e affiancarlo nel tempo ad altri modelli, sottolineando ciò che cambia in Z e in Q. Il secondo distrattore è un'eccessiva semplificazione che elimina uno strumento didattico prezioso, mentre il terzo sbaglia il dettaglio numerico perché già nei razionali positivi (come 8 × 1/2) il prodotto può ridursi."
+    },
+    {
+      "domanda": "Nel confronto tra la struttura delle operazioni in aritmetica e quella in algebra, che cosa distingue il ruolo della proprietà associativa rispetto alla cosiddetta proprietà dissociativa?",
+      "opzioni": [
+        {
+          "testo": "La proprietà associativa permette di unire due addendi, mentre la dissociativa regola il passaggio dall'uguaglianza aritmetica alla somma algebrica.",
+          "corretta": false
+        },
+        {
+          "testo": "La proprietà associativa si applica solo da sinistra verso destra, mentre la dissociativa interviene quando si scompone un numero in fattori primi.",
+          "corretta": false
+        },
+        {
+          "testo": "La proprietà dissociativa non esiste come regola autonoma, ma coincide con la proprietà associativa letta al contrario grazie alla bidirezionalità dell'uguale.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La cosiddetta proprietà dissociativa, pur comparendo in alcuni testi, è un errore concettuale perché corrisponde alla stessa proprietà associativa applicata da destra verso sinistra. Tale lettura bidirezionale è garantita dal fatto che il segno di uguale esprime una relazione di equivalenza simmetrica, non un comando a calcolare in un solo verso. Il primo distrattore è insidioso perché mescola due concetti reali della lezione — l'uguale e la somma algebrica — attribuendo loro una proprietà inesistente."
+    },
+    {
+      "domanda": "Un alunno deve calcolare un'espressione con una divisione e prova ad applicare la proprietà distributiva sia quando la somma è al dividendo sia quando è al divisore. Quale conseguenza deriva da questa scelta?",
+      "opzioni": [
+        {
+          "testo": "Il risultato resta corretto in entrambi i casi, purché si applichi contemporaneamente anche la proprietà invariantiva ai due termini.",
+          "corretta": false
+        },
+        {
+          "testo": "Il calcolo riesce soltanto quando la somma o la differenza si trova al dividendo, poiché la divisione non è distributiva rispetto al divisore.",
+          "corretta": true
+        },
+        {
+          "testo": "La procedura funziona in aritmetica con i numeri naturali, ma perde validità nel passaggio all'algebra dove la divisione diventa somma algebrica.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La divisione gode della proprietà invariantiva e della proprietà distributiva rispetto all'addizione e alla sottrazione, ma quest'ultima vale esclusivamente quando si scompone il dividendo. Applicarla al divisore altera il significato dell'operazione e produce un risultato errato. Il terzo distrattore è sbagliato per due motivi: confonde una restrizione strutturale della divisione con il passaggio all'algebra e attribuisce alla divisione la trasformazione in somma algebrica, che riguarda invece addizione e sottrazione mentre la divisione diventa moltiplicazione per l'inverso."
+    },
+    {
+      "domanda": "Nel racconto di Asimov, il tecnico Aub esegue correttamente 17 × 23 su carta, ma non sa spiegare perché scrive il 3 sotto il 2 di 21. In una classe, quale limite didattico rispecchia questa situazione?",
+      "opzioni": [
+        {
+          "testo": "La separazione tra l'abilità procedurale del come si fa e la comprensione matematica del perché quella sequenza di passi funziona.",
+          "corretta": true
+        },
+        {
+          "testo": "L'uso eccessivo delle tabelline memorizzate a memoria che impedisce di applicare la scomposizione polinomiale nelle moltiplicazioni a una cifra.",
+          "corretta": false
+        },
+        {
+          "testo": "L'inadeguatezza dell'algoritmo in colonna rispetto al metodo egizio quando i fattori superano la decina e richiedono un riporto.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'episodio di Aub illustra la frattura tra la componente procedurale (how) e quella giustificativa (why): conoscere a memoria le regole e verificarle con la calcolatrice permette di ottenere il risultato ma non di comprendere il valore posizionale delle cifre. Il secondo distrattore è fuorviante perché le tabelline sono un supporto utile al calcolo, mentre il problema reale risiede nell'apprendimento acritico dell'algoritmo. Anche il terzo distrattore è errato, poiché l'algoritmo in colonna funziona perfettamente oltre la decina se se ne comprendono le basi."
+    },
+    {
+      "domanda": "Durante l'esecuzione in colonna di 75 × 23, dopo aver scritto 225 nella prima riga si inserisce uno zero sotto il 5 nella seconda riga prima di calcolare 75 × 2. Quale giustificazione matematica rende ragione di questo passaggio?",
+      "opzioni": [
+        {
+          "testo": "Lo zero serve a compensare il riporto di 1 generato da 3 × 5 = 15 nella prima riga, mantenendo l'allineamento delle unità.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo zero riflette il prodotto 75 × 20 visto come 75 × 2 × 10, dove il fattore 10 sposta il risultato parziale alle decine.",
+          "corretta": true
+        },
+        {
+          "testo": "Lo zero applica la proprietà commutativa tra 75 e 23, trasformando il calcolo iniziale in una somma ripetuta di decine.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Per la scomposizione polinomiale e la proprietà distributiva, dopo 75 × 3 rimane da calcolare 75 × 20, che equivale a 75 × 2 × 10. Moltiplicare per 10 produce uno zero alla cifra delle unità, giustificando perché si scriva lo zero segnaposto e si proceda poi con 75 × 2 ottenendo 150 decine, ossia 1500. Il primo distrattore è un'invenzione plausibile per chi ricorda solo meccanicamente i riporti, ma confonde il riporto di 1 × 10 della prima riga con il cambio di ordine posizionale della seconda."
+    },
+    {
+      "domanda": "Un docente propone di calcolare 75 × 23 sia in colonna sia con il metodo a gelosia per alleviare le difficoltà di uno studente. Quale vantaggio distingue in modo decisivo la moltiplicazione a gelosia rispetto a quella in colonna?",
+      "opzioni": [
+        {
+          "testo": "Evita di dover eseguire i prodotti elementari tra singole cifre come 7 × 3 o 5 × 2, sostituendoli con raddoppi successivi.",
+          "corretta": false
+        },
+        {
+          "testo": "Riduce il carico cognitivo gestendo graficamente riporti e valore posizionale, e consente di riempire le caselle in qualsiasi ordine.",
+          "corretta": true
+        },
+        {
+          "testo": "Permette di ottenere il risultato finale senza ricorrere alla notazione posizionale in base dieci al momento delle somme diagonali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel metodo a gelosia i prodotti tra cifre restano gli stessi dell'algoritmo in colonna, ma la griglia con le diagonali assorbe il carico cognitivo: separa decine e unità in ogni casella, elimina i riporti a mente e lo zero segnaposto, e libera dal vincolo di seguire un ordine sequenziale fisso. Il primo distrattore confonde la gelosia con la moltiplicazione egizia, basata sui raddoppi successivi. Il terzo distrattore è falso perché le somme lungo le diagonali ricostruiscono il 1725 proprio sfruttando la notazione posizionale."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
