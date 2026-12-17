@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "La biodiversita",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalle particelle virali subcellulari ai batteri fino alla straordinaria complessità biologica ed ecologica degli eucarioti unicellulari.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere il concetto di biodiversità e il ruolo evolutivo e genetico dei virus pur non essendo organismi viventi.",
+      "Distinguere la struttura, la classificazione e la rilevanza medica dei procarioti (batteri, cianobatteri e rickettsie).",
+      "Analizzare l'organizzazione cellulare, i meccanismi di locomozione e le strategie trofiche dei protisti.",
+      "Spiegare le interazioni predatore-preda mediate dagli estrusomi, l'osmoregolazione e i cicli riproduttivi dei ciliati.",
+      "Collegare lo studio dei protisti alle applicazioni biomediche, ai fenomeni ecologici delle maree rosse e alle principali parassitosi umane."
+    ],
+    "concetto_fondamentale": "La biodiversità abbraccia l'insieme delle specie viventi sul pianeta e include, per il loro impatto evolutivo e genomico, anche i virus; tra i veri organismi viventi, i protisti rappresentano gli eucarioti più semplici a livello di organismo ma possiedono le cellule singole più complesse in natura, poiché un'unica cellula deve svolgere tutte le funzioni vitali.",
+    "nota_extra": "Per padroneggiare l'argomento, costruisci una mappa comparativa tra virus, batteri, rickettsie e protisti focalizzandoti su tre criteri: organizzazione cellulare (acellulare, procariotica, eucariotica), modalità di riproduzione e rapporti ecologici o patogeni con gli altri organismi.",
+    "domande_autovalutazione": [
+      "Perché i virus vengono trattati nello studio della biodiversità pur non essendo considerati organismi viventi e in che modo la trascrittasi inversa dei retrovirus modifica il dogma centrale della biologia?",
+      "Quali caratteristiche strutturali distinguono i batteri dalle cellule eucariotiche e perché la parete batterica è il bersaglio privilegiato degli antibiotici?",
+      "Per quali motivi le rickettsie sono state considerate una forma intermedia tra virus e batteri e quali prove le collocano oggi tra i Proteobatteri?",
+      "In che senso la cellula di un protista è più complessa di una cellula specializzata di un mammifero come un neurone o un epatocita?",
+      "Come funzionano il movimento ameboide, il battito ciliare e gli estrusomi nei protisti e quali analogie evolutive presentano con i metazoi?",
+      "Qual è il ruolo del vacuolo contrattile nei protisti d'acqua dolce e come si differenzia la coniugazione dalla riproduzione asessuale per mitosi?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "virus-e-retrovirus",
+      "titolo_breve": "1. Virus e retrovirus",
+      "sottotitolo": "Particelle subcellulari parassite che influenzano l'evoluzione e il genoma dei viventi.",
+      "titolo_esteso": "1. Virus e retrovirus",
+      "testo_modale": "<p>I <strong>virus</strong> non sono organismi viventi, ma rientrano nello studio della biodiversità perché hanno contribuito all'evoluzione e alla composizione del genoma di tutti gli organismi, incluso il DNA umano. Sono particelle subcellulari visibili solo al microscopio elettronico (dimensioni nell'ordine dei nanometri) e agiscono come <strong>parassiti obbligati a livello genico</strong>.</p><ul><li><strong>Struttura del virione:</strong> un acido nucleico (DNA o RNA) racchiuso in un rivestimento proteico detto <strong>capside</strong> (spesso icosaedrico, simile a un dado a venti facce), talvolta dotato di proteine superficiali <strong>spike</strong> per l'adesione alle cellule ospiti (come nell'adenovirus e nel coronavirus).</li><li><strong>Retrovirus e trascrittasi inversa:</strong> virus a RNA come l'HIV utilizzano l'enzima <strong>trascrittasi inversa</strong> per trascrivere l'RNA virale in DNA all'interno della cellula ospite, invertendo il dogma centrale della biologia (DNA → RNA → proteine) e aprendo la strada a terapie geniche contro i tumori.</li></ul>"
+    },
+    {
+      "id": "batteri-e-rickettsie",
+      "titolo_breve": "2. Batteri e rickettsie",
+      "sottotitolo": "Organismi unicellulari procarioti del regno delle Monere e forme parassite intermedie.",
+      "titolo_esteso": "2. Batteri e rickettsie",
+      "testo_modale": "<p>I <strong>batteri</strong> sono i più semplici organismi viventi veri e propri: unicellulari, con cellula <strong>procariotica</strong> priva di nucleo delimitato da membrana (il DNA, spesso un unico cromosoma, si trova nel <strong>nucleoide</strong>) e dotata esclusivamente di ribosomi come organelli. Insieme ai <strong>cianobatteri</strong> (in passato detti erroneamente alghe azzurre) e agli Archea formano il regno delle <strong>Monere</strong>.</p><ul><li><strong>Parete batterica e antibiotici:</strong> il rivestimento esterno alla membrana cellulare è il bersaglio specifico degli antibiotici, che uccidono i procarioti con danni minimi alle cellule eucariotiche.</li><li><strong>Le rickettsie:</strong> un tempo ritenute intermedie tra virus e batteri perché sono <strong>endoparassiti cellulari obbligati</strong> (coltivabili in vitro come i virus), possiedono DNA proprio, struttura cellulare e nome scientifico binominale, e sono classificate tra i Proteobatteri. Trasmesse da artropodi come le zecche, causano malattie quali la febbre bottonosa (<em>Rickettsia conorii</em>) e il tifo esantematico (<em>Rickettsia prowazekii</em>).</li></ul>"
+    },
+    {
+      "id": "biologia-dei-protisti",
+      "titolo_breve": "3. Biologia dei protisti",
+      "sottotitolo": "Eucarioti unicellulari ad altissima specializzazione intracellulare, movimento e nutrizione.",
+      "titolo_esteso": "3. Biologia dei protisti",
+      "testo_modale": "<p>I <strong>protisti</strong> sono eucarioti unicellulari distribuiti in quasi tutti i supergruppi eucariotici. Sebbene siano gli eucarioti più semplici come organismi, ogni singola cellula è più complessa di qualsiasi cellula di un metazoo, poiché concentra al suo interno tutte le funzioni vitali attraverso un'elevata <strong>specializzazione intracellulare</strong>.</p><ul><li><strong>Locomozione:</strong> avviene tramite <strong>ciglia</strong> (corte e numerose, con battito efficace e di recupero, talvolta fuse in cirri per camminare), <strong>flagelli</strong> (pochi e lunghi, con moto sinusoidale o a elica; stessa struttura interna ad assonema di tubulina delle ciglia umane) o <strong>pseudopodi</strong> (prolungamenti citoplasmatici delle amebe basati sulla conversione tra plasmasol fluido e plasmagel solido).</li><li><strong>Nutrizione ed escrezione:</strong> comprendono forme autotrofe fotosintetiche (alghe unicellulari) ed eterotrofe (saprozoiche o fagotrofiche, spesso con citostoma e vacuoli alimentari). Nei protisti d'acqua dolce, il <strong>vacuolo contrattile</strong> espelle per sistole e diastole l'acqua entrata per osmosi e i rifiuti liquidi.</li></ul>"
+    },
+    {
+      "id": "ecologia-ricerca-e-parassiti",
+      "titolo_breve": "4. Predazione, applicazioni e parassiti",
+      "sottotitolo": "Estrusomi, scoperte biomediche, maree rosse e malattie umane da protozoi.",
+      "titolo_esteso": "4. Predazione, applicazioni e parassiti",
+      "testo_modale": "<p>Le interazioni ecologiche dei protisti rivaleggiano per complessità con quelle animali grazie agli <strong>estrusomi</strong>, organuli a doppia membrana che scaricano contenuti all'esterno senza rompere la cellula (<strong>tricocisti</strong> meccaniche, <strong>toxocisti</strong> e pecticisti predatorie, <strong>pigmentocisti</strong> e <strong>granulocisti</strong> chimiche come blefarismina e stentorina, simili all'ipericina).</p><ul><li><strong>Ricerca e ambiente:</strong> il <strong>climacostolo</strong> di <em>Climacostomum virens</em> induce apoptosi selettiva nelle cellule tumorali (via p53); da <em>Chlamydomonas</em> (proteina <em>channelrhodopsin</em>) nasce l'<strong>optogenetica</strong>. Fioriture massive di dinoflagellati causano le «maree rosse» e intossicazioni da bioaccumulo come la <strong>ciguatera</strong>.</li><li><strong>Protisti parassiti:</strong> <em>Plasmodium</em> causa la <strong>malaria</strong> (trasmessa dalla zanzara <em>Anopheles</em> come ospite definitivo, con picchi febbrili dovuti alla rottura sincronizzata dei globuli rossi); <em>Toxoplasma</em> causa la <strong>toxoplasmosi</strong> (trasmessa soprattutto da carni poco cotte e, più raramente, da oocisti nelle feci feline), grave negli immunodepressi e in gravidanza.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "1. Biodiversità, virus e meccanismo dei retrovirus",
+      "testo": "La biodiversità rappresenta l'insieme di tutte le specie che esistono sul nostro pianeta e viene comunemente esplorata analizzando le caratteristiche principali degli organismi suddivisi nei grandi gruppi o regni dei viventi. In questo quadro rientrano anche i virus, nonostante non siano organismi viventi a pieno titolo e, a rigore etimologico, il termine biodiversità si riferisca alla varietà della vita. L'inclusione dei virus è giustificata dal loro enorme contributo alla biodiversità attuale e alla storia evolutiva del genoma di tutti gli organismi naturali, compreso l'essere umano, il cui DNA porta tracce consistenti di antiche integrazioni di DNA virale. Dal punto di vista strutturale, i virus sono particelle subcellulari minuscole, grandi pochi nanometri (dove un nanometro corrisponde a un millesimo di micron e un micron a un millesimo di millimetro), motivo per cui risultano invisibili al microscopio ottico e possono essere osservati soltanto al microscopio elettronico. La singola particella virale, definita virione, è estremamente semplice: è formata da un acido nucleico, che può essere DNA oppure RNA (distinguendo così DNA virus e RNA virus), avvolto da un rivestimento proteico protettivo chiamato capside. Tridimensionalmente la testa o il capside di molti virus assume una geometria icosaedrica, del tutto analoga a un dado a venti facce. I virus acquisiscono proprietà assimilabili a quelle di un sistema vivente solo quando entrano in contatto con una cellula ospite, eucariotica o procariotica a seconda del tipo di virus, poiché sono parassiti obbligati a livello genico: non possiedono macchinari autonomi per replicarsi e devono sfruttare la sintesi proteica della cellula infettata, costringendola a interrompere il proprio metabolismo normale fino a provocarne talvolta la morte, come avviene con il virus del mosaico del tabacco nelle cellule vegetali della pianta di tabacco. Dal capside si dipartono spesso proteine superficiali chiamate proteine spike, simili a punte di spillo, essenziali per riconoscere e legare le cellule bersaglio. Negli adenovirus, responsabili di raffreddori, tonsilliti e faringiti, la particella comprensiva di proteine spike misura circa 60-90 nanometri; nei coronavirus, come quello della COVID-19, la proteina spike è invece organizzata come un trimero che conferisce l'aspetto morfologico di una piccola corona. Nel corso della diffusione del coronavirus, modificazioni della proteina spike hanno spostato il bersaglio dall'epitelio polmonare profondo, responsabile delle polmoniti iniziali, alle vie respiratorie superiori come gola e bronchi, rendendo la patologia più simile a un'influenza. Un caso emblematico è il virus dell'HIV, agente dell'AIDS (immunodeficienza umana), che è un retrovirus a RNA provvisto di un enzima peculiare chiamato trascrittasi inversa. Mentre il dogma centrale della biologia formulato da Watson e Crick stabiliva che l'informazione genetica fluisce unidirezionalmente dal DNA all'RNA e da questo alle proteine, la trascrittasi inversa compie il percorso opposto trascrivendo l'RNA virale in DNA. Legandosi alla cellula umana tramite la proteina spike, l'HIV penetra all'interno, apre il capside e rilascia sia l'RNA virale sia la trascrittasi inversa; quest'ultima converte l'RNA in DNA che si integra nel DNA nucleare dell'ospite. Quando la cellula trascrive il proprio DNA in RNA messaggero e lo invia ai ribosomi, finisce per tradurre anche le istruzioni virali, smettendo di produrre le proprie proteine e assemblando nuovi virus fino alla rottura cellulare e al contagio di altre cellule. La scoperta della trascrittasi inversa ha inoltre rivoluzionato le biotecnologie, permettendo di sintetizzare DNA a partire da RNA e rendendo possibili numerose terapie geniche contro i tumori.",
+      "check_points": [
+        {
+          "domanda": "Perché i virus sono inclusi nello studio della biodiversità pur non essendo organismi viventi?",
+          "risposta": "I virus non sono organismi viventi perché sono particelle subcellulari incapaci di riprodursi autonomamente. Tuttavia, vengono inclusi nello studio della biodiversità perché contribuiscono in modo significativo all'evoluzione e alla variabilità biologica, avendo lasciato nel corso del tempo numerose sequenze virali integrate nel genoma di tutti i viventi, compreso il DNA umano. Acquistano caratteristiche funzionali simili a quelle di un sistema vivente solo quando infettano una cellula ospite."
+        },
+        {
+          "domanda": "Come è strutturato un virione e qual è il ruolo delle proteine spike?",
+          "risposta": "La singola particella virale, o virione, è costituita da un acido nucleico centrale, che può essere DNA o RNA, racchiuso all'interno di un rivestimento proteico protettivo chiamato capside, spesso di forma icosaedrica. Dal capside sporgono frequentemente le proteine spike, strutture proteiche che servono al virus per legarsi specificamente ai recettori delle cellule ospiti e penetrare al loro interno. La loro conformazione e mutazione determinano quali tessuti vengono infettati, come osservato nel passaggio dai polmoni alle vie aeree superiori nei coronavirus."
+        },
+        {
+          "domanda": "Che cos'è la trascrittasi inversa e perché ha modificato il dogma centrale della biologia?",
+          "risposta": "La trascrittasi inversa è un enzima caratteristico dei retrovirus a RNA, come l'HIV, capace di trascrivere l'RNA virale in DNA all'interno della cellula ospite. Questo meccanismo ha integrato il dogma centrale di Watson e Crick, secondo cui l'informazione genetica procedeva solo dal DNA all'RNA e alle proteine. Oltre a spiegare il ciclo infettivo dell'HIV, tale enzima è oggi uno strumento fondamentale in laboratorio per manipolare l'RNA, sintetizzare DNA e sviluppare terapie geniche."
+        }
+      ]
+    },
+    {
+      "titolo": "2. I procarioti: batteri, cianobatteri e rickettsie",
+      "testo": "Passando dalle particelle virali ai veri organismi viventi, le forme di vita più semplici esistenti in natura sono i batteri. Ogni batterio è un organismo unicellulare costituito da una singola cellula procariotica, caratterizzata cioè dall'assenza di un nucleo morfologicamente definito e delimitato da una membrana nucleare. Le loro dimensioni sono microscopiche, generalmente comprese tra 0,3 e 1,5 micron, benché esistano anche specie di dimensioni maggiori. All'interno della cellula batterica il patrimonio genetico, costituito spesso da un unico cromosoma di DNA, è concentrato in una regione priva di membrana chiamata nucleoide. Gli unici organelli cellulari presenti nel citoplasma sono i ribosomi, deputati alla sintesi proteica, mentre all'esterno della membrana cellulare si trova un rivestimento rigido detto parete batterica. Dal punto di vista sistematico, i batteri costituiscono insieme ai cianobatteri e agli Archea il regno delle Monere. I cianobatteri rappresentano un gruppo particolare di batteri fotosintetici che nei vecchi manuali venivano denominati alghe azzurre; tale termine è stato giustamente abbandonato perché essi non hanno alcuna parentela con le alghe vere e proprie, che sono organismi eucariotici appartenenti al regno vegetale. I batteri mostrano una diffusione ubiquitaria in tutti gli ambienti naturali: vivono nel terreno, nelle acque dolci e marine, sulla superficie o all'interno di piante e animali. In ambito didattico la loro presenza può essere facilmente dimostrata senza bisogno di microscopi utilizzando piastre Petri contenenti agar, una sostanza nutritiva estratta dalle alghe: appoggiando sull'agar una mano sporca, una mano lavata oppure oggetti di uso quotidiano come telefoni cellulari o anelli, dopo circa una settimana si sviluppano colonie batteriche visibili a occhio nudo formate da milioni di cellule. In campo medico la struttura della parete batterica riveste un'importanza cruciale, poiché costituisce il bersaglio specifico su cui agiscono gli antibiotici. Grazie alla differenza strutturale tra cellula procariotica e cellula eucariotica, gli antibiotici distruggono i batteri arrecando danni minimi alle cellule umane (pur potendo causare effetti collaterali o affaticare il fegato), offrendo un supporto decisivo quando il sistema immunitario non riesce a contenere un'infezione. Accanto ai batteri comuni esistono microrganismi particolari chiamati rickettsie, storicamente considerati una forma intermedia tra virus e batteri ma oggi collocati con certezza tra i batteri, e più precisamente tra i Proteobatteri. L'equivoco storico derivava dal loro stile di vita: come i virus, le rickettsie sono endoparassiti cellulari obbligati che sopravvivono e si riproducono soltanto all'interno di cellule ospiti, ragione per cui devono essere studiate e coltivate in vitro con metodiche analoghe a quelle virali. Tuttavia, tale condizione parassitaria è un'acquisizione evolutiva secondaria accompagnata dalla perdita di molte funzioni metaboliche; le rickettsie possiedono infatti un proprio DNA, una struttura cellulare distinta dal capside virale e una denominazione scientifica binominale con genere ed epiteto specifico, prerogativa esclusiva degli organismi viventi. Le rickettsie sono agenti patogeni per l'uomo trasmessi generalmente da artropodi vettori quali pulci, pidocchi, acari e soprattutto zecche; tra le malattie più rilevanti si segnalano la febbre bottonosa, causata da Rickettsia conorii, e il tifo esantematico o petecchiale, provocato da Rickettsia prowazekii.",
+      "check_points": [
+        {
+          "domanda": "Quali sono gli elementi strutturali essenziali della cellula procariotica batterica?",
+          "risposta": "La cellula batterica è priva di nucleo delimitato da membrana e concentra il proprio DNA, solitamente organizzato in un unico cromosoma, in una zona chiamata nucleoide. Nel citoplasma gli unici organelli presenti sono i ribosomi, mentre esternamente alla membrana cellulare la cellula è protetta da una parete batterica. Questa semplicità strutturale distingue nettamente i batteri dalle cellule eucariotiche."
+        },
+        {
+          "domanda": "Perché gli antibiotici sono efficaci contro i batteri senza distruggere le cellule umane?",
+          "risposta": "Gli antibiotici agiscono in modo selettivo colpendo la parete batterica, una struttura caratteristica dei procarioti che è assente nelle cellule animali eucariotiche. Questa diversità di bersaglio e di meccanismo d'azione permette di eliminare i batteri patogeni dall'organismo causando alle cellule umane un danno estremamente ridotto, limitato ad alcuni possibili effetti collaterali o a un sovraccarico epatico."
+        },
+        {
+          "domanda": "Come si collocano tassonomicamente le rickettsie e perché in passato erano assimilate ai virus?",
+          "risposta": "Le rickettsie sono oggi classificate tra i batteri, in particolare nel gruppo dei Proteobatteri, poiché possiedono un proprio DNA, un'organizzazione cellulare e un nome scientifico binominale. In passato venivano considerate forme intermedie con i virus perché sono endoparassiti cellulari obbligati incapaci di vivere fuori dalle cellule ospiti e richiedono metodi di coltivazione in vitro simili a quelli virali, un adattamento acquisito secondariamente durante l'evoluzione."
+        }
+      ]
+    },
+    {
+      "titolo": "3. I protisti: organizzazione cellulare, classificazione, movimento e nutrizione",
+      "testo": "I protisti rappresentano gli organismi eucariotici più semplici dal punto di vista dell'organizzazione corporea, essendo esclusivamente unicellulari, ma costituiscono al contempo le cellule più complesse esistenti in natura. Se si confronta un protista ciliato con un organismo pluricellulare come un gatto, l'animale appare immensamente più complesso nel suo insieme; tuttavia, confrontando una singola cellula specializzata umana o felina — come un neurone, un epatocita, una cellula cardiaca o epiteliale — con un protista, quest'ultimo risulta sempre molto più elaborato, poiché un'unica cellula deve assolvere autonomamente a tutte le funzioni vitali di un intero organismo. Sul piano sistematico la classificazione dei protisti è profondamente mutata grazie ai dati genetici moderni: mentre nei testi tradizionali essi costituivano un unico phylum (Protisti o Protozoi) suddiviso in classi come ciliati e flagellati, oggi le antiche classi sono state elevate al rango di phyla (ad esempio il phylum dei Ciliofori per i ciliati) e i protisti risultano distribuiti in quasi tutti i supergruppi degli eucarioti, con una particolare concentrazione nei Cromalveolati. Non esistono protisti pluricellulari, sebbene alcune specie formino colonie in cui gli individui unicellulari cooperano realizzando una prima divisione del lavoro tra cellule somatiche, dedite a nutrizione e protezione, e cellule riproduttive; proprio questa organizzazione coloniale è alla base della teoria evolutiva che spiega l'origine degli organismi pluricellulari o metazoi. All'interno della singola cellula del protista si osserva un'alta specializzazione intracellulare (termine da non confondere con intercellulare, che indica i rapporti tra cellule diverse), resa possibile da organuli eucariotici comuni altamente differenziati, come mitocondri e apparato del Golgi, e da organuli esclusivi non presenti in altri regni. Alcuni protisti rispondono agli stimoli ambientali manifestando forme primordiali di riflessi e istinti, mentre altri si proteggono mediante un esoscheletro o guscio rigido, come le amebe tecate e i foraminiferi: questi ultimi costruiscono gusci di carbonato di calcio provvisti di piccoli fori attraverso cui fuoriescono gli pseudopodi e i loro resti fossili, risalenti anche a 300-400 milioni di anni fa, compongono alcune sabbie marine e costituiscono dal 60 al 70% dei blocchi calcarei delle piramidi di Cheope e Micerino. Per spostarsi negli ambienti umidi, nelle acque dolci e nei mari, i protisti utilizzano tre apparati principali: ciglia, flagelli e pseudopodi. Ciglia e flagelli condividono esattamente la stessa struttura interna, l'assonema costituito dalla proteina tubulina, una soluzione evolutiva conservata fino agli organi sensoriali e respiratori dei vertebrati, come la linea laterale dei pesci, l'orecchio interno e le cellule polmonari umane. Essi differiscono per numero, lunghezza e dinamica del movimento: i flagelli sono pochi (da uno a otto) e lunghi, con moto sinusoidale o a elica, mentre le ciglia sono corte e presenti a migliaia o centinaia di migliaia, operando come remi attraverso un battito efficace che spinge la cellula e un battito di recupero in cui il ciglio si ripiega aderente alla membrana; alcuni ciliati come Euplotes fondono inoltre più ciglia in cirri per camminare sul substrato, mentre Stentor adotta uno stile di vita sedentario (non propriamente sessile, perché può staccarsi dal supporto e nuotare). Le amebe, prive di forma fissa, si muovono invece mediante pseudopodi sfruttando la transizione reversibile del citoplasma tra uno stato interno più fluido (plasmasol o endoplasma) e uno stato periferico più gelatinoso (plasmagel o ectoplasma), avanzando come il cingolo di un carro armato, come osservabile nella rapida specie d'acqua dolce Pelomyxa palustris e nei leucociti del sangue umano. Sul piano trofico i protisti esibiscono tutte le modalità nutritive: comprendono autotrofi fotosintetici, spesso chiamati alghe unicellulari pur non appartenendo al regno vegetale (come Euglena e Chlamydomonas), ed eterotrofi (storicamente detti protozoi, ossia «animali primordiali» in quanto progenitori degli animali), suddivisi in forme saprozoiche che assorbono nutrienti disciolti nei liquidi e forme fagotrofiche che ingeriscono particelle solide, batteri o altri protisti attraverso una bocca cellulare detta citostoma e li digeriscono nei vacuoli alimentari.",
+      "check_points": [
+        {
+          "domanda": "Perché la cellula di un protista è considerata più complessa di una cellula di un animale pluricellulare?",
+          "risposta": "Nei metazoi le cellule si specializzano per formare tessuti e organi, suddividendo le funzioni tra milioni di unità diverse. Nei protisti, invece, tutte le funzioni vitali — nutrizione, movimento, difesa, osmoregolazione e riproduzione — devono essere svolte all'interno di un'unica cellula. Ciò richiede un'elevata specializzazione intracellulare e la presenza di organuli esclusivi assenti nelle cellule dei pluricellulari."
+        },
+        {
+          "domanda": "Qual è la differenza tra ciglia e flagelli e quale legame evolutivo hanno con i vertebrati?",
+          "risposta": "Ciglia e flagelli possiedono la medesima struttura interna, l'assonema formato da tubulina, ma differiscono per numero, dimensioni e tipo di movimento: i flagelli sono pochi e lunghi con moto sinusoidale o a elica, mentre le ciglia sono corte e numerosissime e nuotano alternando un battito efficace a uno di recupero. Questa stessa struttura molecolare è stata conservata dall'evoluzione ed è presente anche nella linea laterale dei pesci, nell'orecchio interno e nelle cellule polmonari dell'uomo."
+        },
+        {
+          "domanda": "Come si realizza il movimento ameboide tramite pseudopodi?",
+          "risposta": "Le amebe spostano il proprio citoplasma fluido interno, chiamato plasmasol o endoplasma, verso un punto periferico della cellula tramite microfilamenti, generando un prolungamento detto pseudopodio. Giunto all'estremità anteriore, il plasmasol si trasforma in plasmagel più rigido formando una parete tubulare, mentre nella parte posteriore il plasmagel si riconverte in plasmasol fluido. Questo ciclo continuo fa avanzare la cellula in modo analogo al cingolo di un carro armato, un meccanismo condiviso anche dai globuli bianchi umani."
+        }
+      ]
+    },
+    {
+      "titolo": "4. Predazione, estrusomi, osmoregolazione e riproduzione nei protisti",
+      "testo": "Le interazioni ecologiche tra protisti raggiungono un grado di raffinatezza paragonabile a quello degli animali superiori, al punto che il concetto zoologico di predazione è stato esteso anche agli organismi unicellulari. Proprio come avviene tra un lupo e la sua preda, il protista predatore individua il bersaglio attraverso segnali ambientali e mette in atto strategie d'attacco efficaci, mentre la preda percepisce il pericolo e attiva meccanismi di fuga o difesa. Protagonisti di questa dinamica cellulare sono gli estrusomi, organuli circondati da doppia membrana esclusivi di molti ciliati, flagellati e dinoflagellati, così chiamati perché possono estrudere o scaricare all'esterno il proprio contenuto in modo fisiologico senza provocare la rottura della cellula, per poi essere nuovamente sintetizzati o riempiti con dispendio energetico. Gli estrusomi assumono forme e funzioni diverse a seconda della specie. Le tricocisti del paramecio costituiscono una difesa meccanica: contenute allo stato liquido all'interno dell'organulo, al momento dello stimolo vengono espulse in pochi millisecondi e condensano istantaneamente in lunghe lance sottili che colpiscono e allontanano il predatore. Altri ciliati impiegano invece toxocisti, estrusomi carichi di sostanze tossiche che paralizzano o uccidono le prede iniettando il veleno come aghi ipodermici, in un meccanismo funzionalmente analogo alle cnidocisti delle meduse. Il predatore ubiquitario Dileptus, ad esempio, utilizza una proboscide dotata di toxocisti alla base della bocca cellulare per immobilizzare prede anche voluminose prima di inghiottirle, mentre Didinium è un predatore altamente specializzato che caccia esclusivamente il paramecio: per neutralizzare la scarica delle tricocisti del paramecio, Didinium lancia dapprima pecticisti simili ad arpioni che lo tengono ancorato alla preda mentre le tricocisti si dissolvono, per poi paralizzarla con le toxocisti e inglobarla. Ancora più sorprendente è il ciliato Coleps, presente anche nelle grotte di Frasassi e negli stagni, che attacca in gruppo prede molto più grandi come Euplotes, invertebrati o persino uova di zebrafish, uccidendole mediante toxocisti contenenti elevate concentrazioni di acidi grassi tossici. Esistono inoltre pigmentocisti e granulocisti a funzione difensiva: Blepharisma deve la sua colorazione rosso-rosata alla blefarismina e Stentor coeruleus il suo blu intenso alla stentorina, entrambi composti policiclici aromatici chimicamente affini all'ipericina prodotta dalla pianta di iperico (erba di San Giovanni) per difendersi dai parassiti. Il grande ciliato Spirostomum ambiguum, lungo fino a tre millimetri, utilizza invece granulocisti contenenti mono-idrochinone, una sostanza tossica simile alla varechina che respinge predatori come Climacostomum, come dimostrato sperimentalmente inducendo la scarica preventiva degli estrusomi tramite shock termico a 1-2 °C e osservando la successiva vulnerabilità della cellula. Oltre alla difesa e alla predazione, i protisti d'acqua dolce devono affrontare costantemente il problema osmotico: poiché il loro citoplasma è molto più salato dell'acqua dolce circostante e la membrana cellulare è semipermeabile, l'acqua tende a entrare continuamente nella cellula rischiando di farla scoppiare. La regolazione del bilancio idrico, detta osmoregolazione, è affidata al vacuolo contrattile (a forma di stella nel paramecio), una pompa cellulare che si riempie d'acqua durante la fase di diastole attraverso piccoli canali e la espelle bruscamente all'esterno mediante un poro durante la fase di sistole, svolgendo contemporaneamente una funzione escretoria simile a quella di un piccolo rene per eliminare i rifiuti liquidi. Infine, per quanto riguarda la riproduzione, negli eucarioti unicellulari compare per la prima volta nell'evoluzione la divisione mitotica: la mitosi coincide qui con la riproduzione asessuale, poiché la divisione della cellula genera due nuovi individui identici. Accanto ad essa molti protisti compiono processi sessuali con o senza formazione di uno zigote. Nei ciliati, dotati di un macronucleo deputato alle funzioni vitali ordinarie e di un micronucleo riservato alla sfera sessuale, si verifica la coniugazione: due cellule si riconoscono, eseguono la meiosi, si scambiano i nuclei gametici rinnovando il proprio patrimonio genetico e si separano nuovamente in due individui geneticamente rinnovati, dimostrando che il processo sessuale è distinto dalla moltiplicazione numerica.",
+      "check_points": [
+        {
+          "domanda": "Che cosa sono gli estrusomi e come differiscono tricocisti e toxocisti?",
+          "risposta": "Gli estrusomi sono organuli a doppia membrana tipici dei protisti che scaricano all'esterno il loro contenuto senza danneggiare la cellula e possono essere rigenerati nel tempo. Le tricocisti, caratteristiche del paramecio, svolgono una difesa meccanica condensando in millisecondi in lance solide per respingere i predatori. Le toxocisti contengono invece tossine iniettabili per paralizzare le prede o difendersi, ricordando funzionalmente le cnidocisti delle meduse."
+        },
+        {
+          "domanda": "In che modo Didinium riesce a predare il paramecio nonostante le sue difese?",
+          "risposta": "Didinium è un ciliato predatore altamente specializzato sul paramecio che possiede due diversi tipi di estrusomi: pecticisti e toxocisti. Quando il paramecio scarica le tricocisti per allontanarlo, Didinium resta comunque agganciato alla preda grazie ai pecticisti, che funzionano come piccoli arpioni. Una volta che le tricocisti si sono dissolte nell'ambiente, Didinium raggiunge nuovamente il paramecio e lo paralizza con le toxocisti per poi ingoiarlo."
+        },
+        {
+          "domanda": "Qual è il ruolo dei due tipi di nucleo nei ciliati e come avviene la coniugazione?",
+          "risposta": "I ciliati possiedono un macronucleo di dimensioni maggiori, responsabile della gestione delle attività metaboliche e vitali quotidiane della cellula, e un micronucleo più piccolo che interviene esclusivamente nei processi sessuali. Durante la coniugazione, due cellule si appaiano, compiono la meiosi e si scambiano i nuclei gametici per rinnovare il proprio patrimonio genetico. Al termine del processo si separano due cellule geneticamente rinnovate, senza aumento del numero di individui."
+        }
+      ]
+    },
+    {
+      "titolo": "5. Applicazioni biomediche, fenomeni ecologici e protisti parassiti",
+      "testo": "Lo studio dei protisti non riveste soltanto un interesse ecologico o evolutivo di base, ma produce rilevanti ricadute biotecnologiche, biomediche e sanitarie. Un esempio significativo riguarda il ciliato Climacostomum virens, un organismo eterotrofo dalla tipica colorazione verde dovuta alla presenza di alghe unicellulari simbionti nel citoplasma, che gli consentono di resistere più a lungo in assenza di cibo. I suoi granulocisti corticali contengono il climacostolo, un lipide resorcinolico formato da un anello benzenico legato a una lunga coda carboniosa, studiato attraverso la microscopia in campo scuro mentre viene scaricato come una nuvoletta invisibile contro i predatori. Osservando che questa molecola risulta innocua per alcuni vermi piatti ma tossica per altri organismi, i ricercatori ne hanno saggiato la tossicità differenziale su diverse linee cellulari tumorali umane e murine, tra cui leucemie e carcinomi squamosi, scoprendo che il climacostolo inibisce la crescita tumorale e induce la morte cellulare programmata per apoptosi risparmiando invece le cellule endoteliali sane. Esperimenti successivi su topi trapiantati con tumore umano hanno confermato in vivo la riduzione della massa tumorale attraverso l'attivazione della proteina p53, aprendo la strada a studi clinici avanzati su derivati ingegnerizzati della molecola. Un'altra straordinaria applicazione proviene dal flagellato fotosintetico unicellulare Chlamydomonas, il cui studio ha valso il premio Nobel per la medicina e la fisiologia ai pionieri dell'optogenetica: pur essendo privo di occhi, questo protista si avvicina o si allontana dalla luce grazie alla proteina canale channelrhodopsin; inserendo tale proteina nei neuroni, è stato possibile attivare o disattivare selettivamente circuiti neuronali mediante impulsi luminosi. Sul versante ecologico e sanitario, alcuni protisti flagellati, in particolare i dinoflagellati («flagellati terribili»), possono generare fioriture massive note storicamente come «maree rosse», spesso favorite dall'inquinamento e dall'eutrofizzazione delle acque. Il termine è tecnicamente impreciso perché non ha legami con le maree lunari e perché i protisti coinvolti possono conferire colori diversi, essere incolori o persino bioluminescenti; tuttavia, queste esplosioni demografiche sottraggono ossigeno provocando morie di pesci e liberano potenti tossine, come quelle prodotte da Alexandrium. Nei mari tropicali i dinoflagellati producono ciguatossine liposolubili che si accumulano lungo la catena alimentare dai vegetali marini ai pesci erbivori fino ai predatori e all'uomo (fenomeno del bioaccumulo), causando la ciguatera: un'intossicazione che colpisce ogni anno 10.000-50.000 persone provocando diarrea e gravi danni neurotossici irreversibili, poiché le tossine non vengono distrutte dalla cottura. Fenomeni analoghi di colorazione delle acque si verificano anche nei bacini dolci, come nel Lago di Garda a opera del ciliato Stentor amethystinus (produttore della tossina ametistina, simile a stentorina e blefarismina) o nello storico Lago di Tovel, la cui colorazione rossa estiva dovuta a un flagellato endemico diminuì drasticamente dopo il divieto di scaricare letame dalle fattorie, lasciando spazio a specie non colorate come Dunaliella e rendendo necessario estrarre il DNA del flagellato dalle vecchie cartoline immerse nel lago. Infine, diversi protisti sono pericolosi parassiti umani. La malaria, a lungo attribuita all'«aria malsana» delle paludi prima che Ronald Ross ne identificasse l'agente nel protozoo Plasmodium trasmesso dalla zanzara Anopheles, richiede due ospiti: nella zanzara (ospite definitivo) avviene la riproduzione sessuale, mentre nell'uomo (ospite intermedio) si svolge la fase asessuale dapprima nel fegato e poi nei globuli rossi, la cui rottura sincronizzata scatena improvvisi picchi febbrili fino a 39 °C. Un altro parassita diffuso è Toxoplasma, ospitato nell'intestino dei gatti ma capace di formare cisti nei tessuti di roditori, bovini, suini, ovini e nell'uomo: la toxoplasmosi è generalmente lieve nei soggetti sani, ma può essere grave negli individui immunodepressi e nelle donne in gravidanza, causando toxoplasmosi congenita con danni al sistema nervoso fetale (ritenuta responsabile di circa il 2% dei ritardi mentali). Il contagio avviene principalmente ingerendo carne cruda o poco cotta (incluso il prosciutto) e solo con probabilità molto inferiore attraverso le oocisti presenti nelle feci feline.",
+      "check_points": [
+        {
+          "domanda": "Che cos'è il climacostolo e perché è studiato nella ricerca oncologica?",
+          "risposta": "Il climacostolo è un lipide resorcinolico isolato dai granulocisti del ciliato Climacostomum virens che mostra una spiccata tossicità differenziale. In laboratorio e in vivo su modelli murini ha dimostrato di inibire la proliferazione di diverse linee tumorali inducendo apoptosi attraverso la proteina p53, risultando invece molto meno tossico per le cellule endoteliali normali. Questa selettività lo rende un candidato promettente per lo sviluppo di nuovi farmaci antitumorali."
+        },
+        {
+          "domanda": "Qual è l'origine dell'optogenetica e come funziona il meccanismo scoperto in Chlamydomonas?",
+          "risposta": "L'optogenetica nasce dallo studio del protista flagellato fotosintetico Chlamydomonas, che regola il proprio orientamento rispetto alla luce mediante una proteina canale chiamata channelrhodopsin. Quando questa proteina viene attivata dalla luce, il protista si dirige verso la sorgente luminosa per compiere la fotosintesi, mentre si allontana quando è disattivata. Trasferendo questa proteina nei neuroni, i ricercatori riescono ad attivare o disattivare specifiche cellule nervose con la luce."
+        },
+        {
+          "domanda": "Come si svolge il ciclo biologico del parassita della malaria tra uomo e zanzara?",
+          "risposta": "Il protozoo Plasmodium necessita di due ospiti per completare il proprio ciclo: la zanzara del genere Anopheles funge da ospite definitivo, all'interno del quale si verifica la riproduzione sessuale, mentre l'uomo (o altri mammiferi) è l'ospite intermedio della fase asessuale. Iniettato tramite le ghiandole salivari della zanzara, il parassita colonizza prima le cellule del fegato e poi invade i globuli rossi, moltiplicandosi fino a farli scoppiare in modo sincronizzato e causando i caratteristici picchi febbrili elevati."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Perché i virus non sono organismi viventi ma rientrano nello studio della biodiversità?",
+      "back": "I virus sono particelle subcellulari minuscole, visibili solo al microscopio elettronico perché grandi pochi nanometri, prive di un metabolismo autonomo. Sono parassiti obbligati a livello genico: non possono riprodursi da soli ma devono infettare una cellula ospite, eucariotica o procariotica, sfruttandone i ribosomi e la sintesi proteica per replicare il proprio materiale genetico e assemblare nuovi virioni, spesso causando la morte della cellula stessa come avviene con il virus del mosaico del tabacco. Pur non essendo viventi, vengono inclusi nello studio della biodiversità perché acquistano caratteristiche funzionali di un sistema vivente all'interno dell'ospite e perché hanno contribuito profondamente all'evoluzione di tutti gli organismi naturali: gran parte del genoma attuale dei viventi, compreso il DNA umano, contiene infatti sequenze derivate da antiche integrazioni di DNA virale."
+    },
+    {
+      "front": "Qual è la struttura di un virione e come agisce la trascrittasi inversa nei retrovirus?",
+      "back": "Un virione è costituito da un acido nucleico centrale, che può essere DNA oppure RNA (distinguendo così DNA virus e RNA virus), racchiuso da un rivestimento proteico chiamato capside, spesso dotato di geometria icosaedrica simile a un dado a venti facce. Dal capside possono sporgere proteine spike che mediano il legame con la cellula bersaglio, come accade negli adenovirus e nei coronavirus. Nei retrovirus a RNA, come il virus dell'HIV responsabile dell'AIDS, all'interno del capside è presente anche l'enzima trascrittasi inversa. Dopo l'ingresso nella cellula ospite, questo enzima trascrive l'RNA virale in DNA, invertendo il flusso previsto dal dogma centrale della biologia di Watson e Crick. Il DNA virale si integra nel nucleo cellulare e induce i ribosomi a sintetizzare proteine virali fino alla rottura della cellula, fornendo al contempo alle biotecnologie uno strumento essenziale per le terapie geniche."
+    },
+    {
+      "front": "Quali sono le caratteristiche della cellula procariotica batterica e perché la parete è importante in medicina?",
+      "back": "I batteri sono gli organismi viventi veri e propri più semplici esistenti in natura: sono unicellulari, microscopici (di solito tra 0,3 e 1,5 micron) e formati da una cellula procariotica priva di un nucleo morfologicamente definito. Il loro DNA, generalmente composto da un unico cromosoma, si trova in una regione citoplasmatica non delimitata da membrana chiamata nucleoide. Gli unici organelli presenti sono i ribosomi, mentre esternamente alla membrana cellulare si trova un rivestimento rigido detto parete batterica. Insieme ai cianobatteri — impropriamente chiamati alghe azzurre nei vecchi testi — e agli Archea, i batteri formano il regno delle Monere. In medicina la parete batterica riveste un'importanza fondamentale perché rappresenta il bersaglio elettivo degli antibiotici: colpendo una struttura esclusiva dei procarioti, questi farmaci uccidono i batteri risparmiando quasi del tutto le cellule eucariotiche umane."
+    },
+    {
+      "front": "Cosa sono le rickettsie e come si distinguono dai virus e dai batteri comuni?",
+      "back": "Le rickettsie sono microrganismi patogeni che per lungo tempo sono stati considerati una forma intermedia tra virus e batteri, ma che la tassonomia moderna colloca con certezza tra i batteri, precisamente nel gruppo dei Proteobatteri. La somiglianza con i virus riguarda esclusivamente il loro stile di vita: sono endoparassiti cellulari obbligati che possono sopravvivere e riprodursi solo all'interno di cellule ospiti e che richiedono pertanto tecniche di coltivazione e studio in vitro analoghe a quelle virali. Tuttavia, questa condizione è un adattamento evolutivo secondario legato alla perdita di diverse funzioni metaboliche; le rickettsie possiedono infatti un proprio DNA, un'organizzazione cellulare distinta dal capside virale e un nome scientifico binominale proprio dei viventi. Trasmesse da artropodi quali zecche, pulci, pidocchi e acari, causano patologie umane come la febbre bottonosa (Rickettsia conorii) e il tifo esantematico (Rickettsia prowazekii)."
+    },
+    {
+      "front": "Perché un protista è contemporaneamente l'eucariote più semplice e la cellula più complessa?",
+      "back": "I protisti sono organismi eucariotici esclusivamente unicellulari, nei quali tutte le funzioni vitali si svolgono all'interno di un'unica cellula. Confrontati a livello di intero organismo con un animale pluricellulare come un gatto, risultano indubbiamente gli eucarioti più semplici. Tuttavia, se si confronta la singola cellula di un protista con una singola cellula specializzata di un mammifero — ad esempio un neurone, una cellula epatica, cardiaca o cutanea — il protista risulta sempre molto più complesso. Nei metazoi le cellule si organizzano in tessuti e organi suddividendo i compiti, mentre nel protista un'unica cellula deve gestire autonomamente nutrizione, respirazione, movimento, difesa, osmoregolazione e riproduzione. Ciò richiede un'elevatissima specializzazione intracellulare, ottenuta tramite organuli eucariotici comuni altamente differenziati e organuli esclusivi tipici soltanto di alcuni phyla di protisti."
+    },
+    {
+      "front": "Come si differenziano i principali meccanismi di locomozione nei protisti?",
+      "back": "Per muoversi negli ambienti umidi, nelle acque dolci e nei mari, i protisti hanno evoluto tre principali sistemi di locomozione: ciglia, flagelli e pseudopodi. Ciglia e flagelli possiedono esattamente la stessa architettura interna, chiamata assonema e composta dalla proteina tubulina, una struttura conservata dall'evoluzione fino alla linea laterale dei pesci e alle cellule dell'orecchio interno e dei polmoni umani. I flagelli sono pochi e lunghi e spingono la cellula con un movimento sinusoidale o a elica, mentre le ciglia sono corte e numerosissime e funzionano come remi alternando un battito efficace e un battito di recupero (in alcuni ciliati come Euplotes si fondono in cirri per camminare). Le amebe, prive di forma fissa, si spostano invece tramite pseudopodi, convertendo il citoplasma fluido interno (plasmasol) in citoplasma gelatinoso periferico (plasmagel) per avanzare come il cingolo di un carro armato."
+    },
+    {
+      "front": "Che cosa sono gli estrusomi e quali funzioni svolgono nei protisti ciliati?",
+      "back": "Gli estrusomi sono organuli cellulari delimitati da una doppia membrana, caratteristici di molti protisti ciliati, flagellati e dinoflagellati, capaci di scaricare all'esterno il proprio contenuto in risposta a uno stimolo senza provocare la rottura della cellula. Dopo la scarica possono essere nuovamente riempiti o riformati utilizzando energia cellulare. Essi svolgono ruoli fondamentali nelle complesse interazioni predatore-preda tra unicellulari. Le tricocisti del paramecio, ad esempio, offrono una difesa meccanica condensando in millisecondi in lunghe lance solide per respingere i predatori. Altri estrusomi, come le toxocisti di Dileptus e Didinium (coadiuvate dai pecticisti a forma di arpione), iniettano tossine paralizzanti nelle prede in modo analogo alle cnidocisti delle meduse, mentre Coleps utilizza acidi grassi tossici e specie come Blepharisma, Stentor coeruleus e Spirostomum ambiguum impiegano pigmentocisti o granulocisti difensive."
+    },
+    {
+      "front": "Qual è la funzione del vacuolo contrattile e come si riproducono i protisti?",
+      "back": "Nei protisti che vivono in acqua dolce, come il paramecio, il citoplasma interno è molto più salato rispetto all'ambiente esterno; attraverso la membrana cellulare semipermeabile l'acqua tende quindi a entrare continuamente nella cellula, rischiando di farla gonfiare ed esplodere. Il vacuolo contrattile mantiene l'osmoregolazione funzionando come una pompa cellulare: nella fase di diastole si riempie d'acqua tramite piccoli canali e nella fase di sistole si svuota repentinamente attraverso un poro esterno, eliminando anche sostanze liquide di rifiuto come un piccolo rene. Per quanto riguarda la riproduzione, negli eucarioti unicellulari compare per la prima volta la mitosi, che coincide con la riproduzione asessuale. Molti protisti attuano anche fenomeni sessuali: nei ciliati il macronucleo gestisce la vita cellulare quotidiana, mentre il micronucleo presiede alla coniugazione, durante la quale due cellule compiono meiosi e si scambiano nuclei gametici rinnovandosi geneticamente."
+    },
+    {
+      "front": "Quali applicazioni biomediche derivano dallo studio di Climacostomum virens e Chlamydomonas?",
+      "back": "Lo studio dei protisti offre importanti applicazioni in ambito biomedico e biotecnologico. Dal ciliato Climacostomum virens, un organismo eterotrofo di colore verde per la presenza di alghe simbionti nel citoplasma, è stato isolato dai granulocisti corticali il climacostolo, un lipide resorcinolico utilizzato naturalmente per difendersi dai predatori. Testato su diverse linee cellulari, il climacostolo ha mostrato una notevole tossicità differenziale: uccide per apoptosi le cellule tumorali umane e murine (mediante la proteina p53) risparmiando invece le cellule endoteliali sane, e ha ridotto tumori umani trapiantati nei topi. Un altro caso esemplare riguarda il flagellato fotosintetico Chlamydomonas, che si orienta verso la luce grazie alla proteina canale channelrhodopsin; l'inserimento di questa proteina nei neuroni ha dato origine all'optogenetica, premiata con il Nobel, consentendo di attivare o disattivare circuiti cerebrali tramite impulsi luminosi."
+    },
+    {
+      "front": "Quali sono i rischi sanitari legati ai dinoflagellati marini e ai protisti parassiti come Plasmodium e Toxoplasma?",
+      "back": "Alcuni dinoflagellati marini, spesso favoriti dall'eutrofizzazione, danno origine a fioriture massive chiamate storicamente «maree rosse» che sottraggono ossigeno all'acqua e rilasciano tossine. Nelle aree tropicali le ciguatossine liposolubili prodotte da questi protisti si accumulano lungo la catena alimentare dai vegetali marini ai pesci fino all'uomo per bioaccumulo, causando la ciguatera, un'intossicazione resistente alla cottura che provoca disturbi gastrointestinali e danni neurotossici irreversibili. Sul fronte dei parassiti umani, il protozoo Plasmodium è l'agente della malaria: trasmesso dalla zanzara Anopheles (ospite definitivo della fase sessuale), compie nell'uomo (ospite intermedio) la fase asessuale prima nel fegato e poi nei globuli rossi, la cui rottura sincronizzata causa picchi febbrili improvvisi. Infine Toxoplasma, parassita intestinale dei gatti, provoca la toxoplasmosi soprattutto tramite carne cruda o poco cotta (o raramente feci feline), risultando pericolosa negli immunodepressi e in gravidanza per possibili danni neurologici al nascituro."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un ricercatore studia un nuovo virus a RNA capace di integrare la propria informazione genetica nel DNA nucleare della cellula ospite, modificandone la sintesi proteica. Quale elemento deve necessariamente possedere questo virus oltre al capside e all'RNA?",
+      "opzioni": [
+        {
+          "testo": "Una proteina spike trimerica capace di legarsi esclusivamente alle cellule dell'epitelio polmonare superiore.",
+          "corretta": false
+        },
+        {
+          "testo": "Un enzima di trascrittasi inversa che converta l'RNA virale in DNA prima dell'integrazione nel nucleo.",
+          "corretta": true
+        },
+        {
+          "testo": "Un proprio corredo di ribosomi subcellulari per tradurre direttamente l'RNA messaggero nel citoplasma.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Per integrare il proprio genoma a RNA nel DNA nucleare dell'ospite, un retrovirus necessita della trascrittasi inversa, l'enzima che inverte il flusso del dogma centrale trascrivendo l'RNA in DNA. L'opzione sui ribosomi è il distrattore più insidioso ma è errata, perché i virus sono parassiti obbligati privi di apparato di sintesi proteica proprio e dipendono interamente dai ribosomi della cellula infettata. La proteina spike, invece, serve per l'ingresso cellulare in virus come i coronavirus e non compie la retrotrascrizione."
+    },
+    {
+      "domanda": "In laboratorio un microrganismo patogeno può essere coltivato in vitro soltanto all'interno di cellule ospiti vive, proprio come un virus, ma viene comunque classificato tra i Proteobatteri. Quale caratteristica giustifica questa collocazione tassonomica?",
+      "opzioni": [
+        {
+          "testo": "Possiede un proprio DNA, una struttura cellulare distinta dal capside e un nome scientifico binominale.",
+          "corretta": true
+        },
+        {
+          "testo": "Presenta una parete rigida di carbonato di calcio analoga a quella dei foraminiferi fossili marini.",
+          "corretta": false
+        },
+        {
+          "testo": "È in grado di sopravvivere nell'ambiente esterno formando colonie visibili su piastre di agar nutritivo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le rickettsie, pur essendo endoparassiti cellulari obbligati con metodi di coltivazione simili a quelli virali, sono veri organismi viventi dotati di DNA proprio, organizzazione cellulare e nomenclatura binominale, caratteri che le collocano tra i Proteobatteri. Il distrattore sulle piastre di agar è fuorviante perché descrive i batteri a vita libera, mentre le rickettsie hanno perso molte funzioni metaboliche e non crescono fuori dalle cellule ospiti. Il riferimento al carbonato di calcio riguarda invece i gusci di alcuni protisti, non i procarioti."
+    },
+    {
+      "domanda": "Un paziente assume un antibiotico per curare un'infezione batterica: i batteri vengono eliminati, mentre le cellule del paziente subiscono danni minimi. Quale differenza strutturale spiega questa azione selettiva del farmaco?",
+      "opzioni": [
+        {
+          "testo": "I batteri possiedono ribosomi nel citoplasma per la sintesi proteica, organelli del tutto assenti nelle cellule umane.",
+          "corretta": false
+        },
+        {
+          "testo": "Il DNA batterico è privo di membrana nucleare e risulta quindi esposto all'attacco diretto degli antibiotici.",
+          "corretta": false
+        },
+        {
+          "testo": "La cellula batterica è rivestita da una parete batterica esterna alla membrana, struttura assente nelle cellule animali.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Gli antibiotici colpiscono in modo specifico la parete batterica, un rivestimento rigido tipico dei procarioti che manca nelle cellule eucariotiche umane, riducendo così la tossicità per l'ospite. Il distrattore sul DNA privo di membrana nucleare è insidioso perché descrive una reale differenza tra procarioti ed eucarioti (il nucleoide), ma non è il bersaglio degli antibiotici descritto nella lezione. L'affermazione sui ribosomi è errata perché anche le cellule umane utilizzano i ribosomi per tradurre le proteine."
+    },
+    {
+      "domanda": "Confrontando un protista ciliato come il paramecio con un singolo neurone umano, quale affermazione coglie la differenza fondamentale nella loro organizzazione biologica?",
+      "opzioni": [
+        {
+          "testo": "Il neurone possiede un numero maggiore di organuli specializzati perché appartiene a un organismo pluricellulare evoluto.",
+          "corretta": false
+        },
+        {
+          "testo": "La cellula del paramecio è più complessa di quella del neurone perché deve svolgere da sola ogni funzione vitale.",
+          "corretta": true
+        },
+        {
+          "testo": "Il paramecio manca di un vero nucleo cellulare ed è quindi strutturalmente più semplice rispetto a una cellula nervosa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Pur essendo l'organismo eucariotico più semplice nel suo complesso rispetto a un animale, un protista possiede una singola cellula molto più complessa di un neurone o di un epatocita umano, poiché deve gestire autonomamente nutrizione, movimento, difesa ed escrezione. Molti studenti scelgono il distrattore sul neurone più ricco di organuli confondendo la complessità dell'intero organismo pluricellulare con quella della singola cellula specializzata. L'assenza di nucleo è invece una caratteristica dei batteri procarioti, non dei protisti eucarioti."
+    },
+    {
+      "domanda": "Osservando al microscopio un'ameba d'acqua dolce come Pelomyxa palustris che avanza rapidamente sul vetrino, quale meccanismo citoplasmatico sta guidando il movimento della cellula?",
+      "opzioni": [
+        {
+          "testo": "Il plasmasol interno scorre in avanti e si solidifica in plasmagel al fronte, mentre nella parte posteriore avviene l'inverso.",
+          "corretta": true
+        },
+        {
+          "testo": "Migliaia di ciglia fuse in cirri alternano un battito efficace e uno di recupero lungo la membrana cellulare.",
+          "corretta": false
+        },
+        {
+          "testo": "Il plasmagel esterno spinge il nucleo verso la parte posteriore della cellula, trascinando il citoplasma fluido.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel movimento ameboide i microfilamenti spingono il plasmasol fluido (endoplasma) verso l'estremità anteriore dello pseudopodio, dove si trasforma in plasmagel più rigido formando una parete tubulare, mentre posteriormente il plasmagel torna fluido, facendo avanzare la cellula come il cingolo di un carro armato. Il distrattore sulla spinta del plasmagel verso il retro è particolarmente insidioso perché utilizza i termini corretti della lezione ma inverte la direzione del flusso e della causa del movimento. Le ciglia fuse in cirri appartengono invece a ciliati come Euplotes, non alle amebe."
+    },
+    {
+      "domanda": "In una coltura mista, un paramecio scarica le proprie tricocisti non appena entra in contatto con il predatore Didinium, ma viene comunque catturato e inghiottito poco dopo. Come riesce Didinium a superare questa difesa?",
+      "opzioni": [
+        {
+          "testo": "Sfrutta le proprie ciglia per nuotare più velocemente del paramecio e lo avvolge con pseudopodi temporanei.",
+          "corretta": false
+        },
+        {
+          "testo": "Attacca la preda in gruppo insieme ad altri individui, neutralizzandola con elevate dosi di acidi grassi.",
+          "corretta": false
+        },
+        {
+          "testo": "Resta ancorato al paramecio tramite pecticisti simili ad arpioni e, dissolte le tricocisti, lo paralizza con le toxocisti.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Didinium è un predatore specializzato che dispone di due tipi di estrusomi: i pecticisti, che funzionano come arpioni per rimanere agganciato alla preda mentre le tricocisti si dissolvono, e le toxocisti, che iniettano tossine paralizzanti. Il distrattore sull'attacco di gruppo con acidi grassi descrive fedelmente un meccanismo reale della lezione, ma appartiene al ciliato Coleps contro prede come Euplotes o uova di pesce, non a Didinium. Il riferimento agli pseudopodi mescola invece le strategie delle amebe con quelle dei ciliati."
+    },
+    {
+      "domanda": "In un esperimento, un ciliato d'acqua dolce come il paramecio subisce un blocco improvviso della funzionalità dei suoi vacuoli contrattili. Quale conseguenza si verificherà rapidamente per la cellula?",
+      "opzioni": [
+        {
+          "testo": "La cellula perderà acqua verso l'esterno per osmosi fino a disidratarsi e collassare su se stessa.",
+          "corretta": false
+        },
+        {
+          "testo": "L'acqua entrerà continuamente attraverso la membrana semipermeabile facendo gonfiare la cellula fino a farla scoppiare.",
+          "corretta": true
+        },
+        {
+          "testo": "Il protista non riuscirà più a catturare batteri tramite il citostoma né a formare nuovi vacuoli alimentari.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il citoplasma di un ciliato d'acqua dolce è molto più salato rispetto all'ambiente esterno, perciò l'acqua entra di continuo per osmosi attraverso la membrana semipermeabile; senza la pompa del vacuolo contrattile (alternanza di diastole e sistole), la cellula si gonfia fino a esplodere. Il distrattore sulla disidratazione è un errore classico di inversione del gradiente osmotico, che avverrebbe solo in un ambiente esterno più salato del citoplasma. Il citostoma e i vacuoli alimentari riguardano invece la digestione e non l'osmoregolazione."
+    },
+    {
+      "domanda": "Che differenza funzionale distingue la coniugazione dei ciliati dalla normale divisione per mitosi osservata nello stesso gruppo di protisti?",
+      "opzioni": [
+        {
+          "testo": "La coniugazione scambia i micronuclei rinnovando il patrimonio genetico di due cellule senza aumentarne il numero.",
+          "corretta": true
+        },
+        {
+          "testo": "La coniugazione permette a una singola cellula di dividersi rapidamente generando due individui geneticamente identici.",
+          "corretta": false
+        },
+        {
+          "testo": "La mitosi utilizza il micronucleo per formare uno zigote, mentre la coniugazione sfrutta il macronucleo per nutrire la colonia.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nella coniugazione due ciliati si appaiano, compiono meiosi e si scambiano i nuclei gametici derivati dal micronucleo: al termine si separano due cellule geneticamente rinnovate, senza moltiplicazione numerica. La divisione rapida in due individui identici descrive invece la mitosi, che nei protisti coincide con la riproduzione asessuale e rappresenta il distrattore più frequente. La terza opzione inverte i ruoli dei due nuclei, poiché il macronucleo regola le funzioni vitali quotidiane e non la sessualità."
+    },
+    {
+      "domanda": "Durante una fioritura di dinoflagellati in una zona costiera tropicale, i pescatori locali cuociono accuratamente i pesci catturati prima di mangiarli, ma sviluppano comunque gravi sintomi neurotossici. Perché la cottura non ha evitato l'intossicazione?",
+      "opzioni": [
+        {
+          "testo": "I dinoflagellati sopravvivono alle alte temperature grazie a un guscio rigido protettivo di carbonato di calcio.",
+          "corretta": false
+        },
+        {
+          "testo": "Le ciguatossine liposolubili accumulate nei tessuti dei pesci non sono esseri viventi e resistono al calore della cottura.",
+          "corretta": true
+        },
+        {
+          "testo": "La colorazione rossa delle alghe unicellulari trasforma l'ossigeno disciolto nell'acqua in acidi grassi tossici.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La cottura uccide i dinoflagellati eventualmente presenti, ma non distrugge le ciguatossine, molecole chimiche liposolubili che si sono bioaccumulate nella carne dei pesci lungo la catena alimentare e causano la ciguatera. Il distrattore sul guscio di carbonato di calcio confonde i dinoflagellati con i foraminiferi e attribuisce erroneamente la tossicità alla sopravvivenza del protista anziché alla stabilità chimica della tossina. La terza opzione mescola impropriamente il fenomeno dell'eutrofizzazione con le tossine di Coleps."
+    },
+    {
+      "domanda": "Un paziente con sospetta malaria manifesta improvvisi picchi febbrili fino a 39 °C intervallati da fasi in cui sembra stare bene. Quale evento del ciclo del parassita Plasmodium spiega questo andamento clinico?",
+      "opzioni": [
+        {
+          "testo": "La zanzara Anopheles inietta periodicamente nuove dosi di parassita durante la fase sessuale nel sangue umano.",
+          "corretta": false
+        },
+        {
+          "testo": "Le cisti del protozoo migrano dal tessuto intestinale ai muscoli dopo l'ingestione di carne bovina poco cotta.",
+          "corretta": false
+        },
+        {
+          "testo": "I globuli rossi infettati dal parassita esplodono in maniera sincronizzata liberando il protozoo nel flusso sanguigno.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nell'uomo, che funge da ospite intermedio per la fase asessuale di Plasmodium, il parassita si moltiplica prima nel fegato e poi nei globuli rossi; quando questi ultimi scoppiano in modo sincronizzato liberando i parassiti nel sangue, scatenano i bruschi picchi febbrili. Il distrattore sulla zanzara Anopheles è ingannevole perché cita il vettore reale, ma la fase sessuale avviene dentro la zanzara (ospite definitivo) e i picchi febbrili dipendono dal ciclo ematico interno al paziente. Il riferimento alle cisti nella carne riguarda invece la toxoplasmosi."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
