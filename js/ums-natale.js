@@ -88,16 +88,11 @@
 
   /* ---------------- neve all'ingresso ---------------- */
   function neve() {
-    var gia = false;
-    try { gia = sessionStorage.getItem('ums-natale-neve') === '1'; sessionStorage.setItem('ums-natale-neve', '1'); } catch (e) {}
-    if (gia || RIDUCI || !document.getElementById('brandStage') || document.body.classList.contains('app-mode')) return;
-    var cv = document.createElement('canvas'); cv.id = 'xn-neve'; cv.className = 'xn-deco'; cv.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(cv);
-    var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2), W, H, f = [], vivo = true, raf;
-    function misura() { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
-    misura();
-    var N = Math.round(Math.min(160, W * H / 8000));
-    for (var i = 0; i < N; i++) { var z = Math.random(); f.push({ x: Math.random() * W, y: Math.random() * H - H, r: .8 + z * 2.6, v: .25 + z * .9, o: Math.random() * 6.28, a: .35 + z * .55 }); }
+    // la neve cade ogni volta che si è sulla schermata iniziale della home;
+    // si ferma con «Inizia» e riparte quando si torna alla schermata iniziale
+    if (RIDUCI || !document.getElementById('brandStage')) return;
+    var cv = null, ctx, dpr = Math.min(window.devicePixelRatio || 1, 2), W, H, f = [], vivo = false, raf;
+    function misura() { if (!cv) return; W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
     function passo() {
       if (!vivo) return;
       ctx.clearRect(0, 0, W, H);
@@ -108,12 +103,25 @@
       }
       raf = requestAnimationFrame(passo);
     }
-    passo();
-    function ferma() { if (!vivo) return; vivo = false; cv.classList.add('via'); setTimeout(function () { cancelAnimationFrame(raf); cv.remove(); }, 1500); }
-    new MutationObserver(function () { if (document.body.classList.contains('app-mode') || !root.classList.contains('natale')) ferma(); })
-      .observe(document.body, { attributes: true, attributeFilter: ['class'] });
-    new MutationObserver(function () { if (!root.classList.contains('natale')) ferma(); }).observe(root, { attributes: true, attributeFilter: ['class'] });
+    function parti() {
+      if (vivo || !root.classList.contains('natale') || document.body.classList.contains('app-mode')) return;
+      if (cv) { cv.remove(); cv = null; }
+      cv = document.createElement('canvas'); cv.id = 'xn-neve'; cv.className = 'xn-deco'; cv.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(cv); ctx = cv.getContext('2d'); misura();
+      f = []; var N = Math.round(Math.min(160, W * H / 8000));
+      for (var i = 0; i < N; i++) { var z = Math.random(); f.push({ x: Math.random() * W, y: Math.random() * H - H, r: .8 + z * 2.6, v: .25 + z * .9, o: Math.random() * 6.28, a: .35 + z * .55 }); }
+      vivo = true; passo();
+    }
+    function ferma() {
+      if (!vivo) return; vivo = false;
+      var c = cv; cv = null; c.classList.add('via');
+      setTimeout(function () { cancelAnimationFrame(raf); c.remove(); }, 1500);
+    }
+    function controlla() { if (document.body.classList.contains('app-mode')) ferma(); else parti(); }
+    new MutationObserver(controlla).observe(document.body, { attributes: true, attributeFilter: ['class'] });
     window.addEventListener('resize', misura);
+    window.addEventListener('pageshow', function () { setTimeout(controlla, 50); });
+    controlla();
   }
 
   /* ---------------- interruttore ---------------- */
