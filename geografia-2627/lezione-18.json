@@ -1,25 +1,355 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "26 ottobre 2026 – Sessione di consulenza per preparazione esame",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Coordinate geografiche, indicatori demografici, fenomeni naturali, geoeconomia degli ambienti e approccio alla realtà territoriale",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Orientarsi nello spazio reale e sul reticolo geografico mediante punti cardinali, latitudine e longitudine in sistema sessagesimale.",
+      "Calcolare tassi, quozienti, incrementi medi annui e costruire grafici demografici gestendo dati inutili e serie storiche incomplete.",
+      "Comprendere i meccanismi di tsunami, vulcani, forme costiere, erosione e adattamenti vegetali ai biomi aridi.",
+      "Analizzare la geoeconomia degli ambienti, la trasformazione delle risorse energetiche e le dinamiche geopolitiche tra produttori e consumatori.",
+      "Applicare i concetti geografici alla realtà concreta del territorio superando la semplice memorizzazione."
+    ],
+    "concetto_fondamentale": "La geografia studia e interpreta la realtà complessa del territorio: i modelli, le formule, le tabelle e le definizioni servono a leggere i fenomeni reali, dai punti su un reticolo alle dinamiche demografiche, dai rischi naturali agli scambi energetici.",
+    "nota_extra": "Non limitarti a memorizzare riassunti o definizioni isolate: cerca sempre di verificare cosa significa ogni concetto nella realtà del tuo territorio, collega tra loro argomenti diversi e consulta con attenzione anche le tabelle di sintesi.",
+    "domande_autovalutazione": [
+      "Perché nel calcolo della latitudine e della longitudine si utilizza il sistema sessagesimale e qual è il significato dell'indicazione di 00 primi quando un punto cade esattamente su una linea del reticolo?",
+      "In che modo si imposta il calcolo di un tasso demografico e come si gestisce un periodo temporale non intero, ad esempio dal 31 dicembre al 30 giugno dell'anno successivo?",
+      "Come si rappresenta in un diagramma o istogramma una serie storica in cui manca il dato relativo a un'annata o a un censimento?",
+      "Qual è il meccanismo che genera uno tsunami e quali differenze esistono tra la descrizione storica delle conseguenze e la misurazione del fenomeno?",
+      "In che modo le condizioni climatiche influenzano l'adattamento delle piante nelle zone aride e quali relazioni legano gli ambienti litoranei alla geoeconomia e al concetto di waterfront?",
+      "Quali segni lascia sul territorio la trasformazione delle energie naturali e quali dinamiche geopolitiche interessano la produzione e il consumo di idrocarburi?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "coordinate-e-orientamento",
+      "titolo_breve": "1. Reticolo geografico e orientamento",
+      "sottotitolo": "Latitudine, longitudine, sistema sessagesimale e punti cardinali nella realtà",
+      "titolo_esteso": "1. Reticolo geografico e orientamento",
+      "testo_modale": "<p>Il reticolo geografico è formato da linee orizzontali, i <strong>paralleli</strong>, e da linee verticali, i <strong>meridiani</strong>. Per determinare la posizione di un punto si utilizza un <strong>sistema sessagesimale</strong>, analogo a quello delle ore e dei minuti: ogni grado si suddivide in 60 primi e il geoide completo misura 360 gradi.</p><ul><li><strong>Conversione delle frazioni di grado:</strong> metà grado corrisponde a 30 primi, un terzo a 20 primi, due terzi a 40 primi e tre quarti a 45 primi; non possono esistere valori superiori a 60 primi.</li><li><strong>Precisione puntuale:</strong> se un punto si trova esattamente su un parallelo o su un meridiano occorre indicare <strong>00 primi</strong> (ad esempio 15° 00'), distinguendo l'individuazione di un punto preciso da quella di una semplice area.</li><li><strong>Direzione di lettura:</strong> non si conta sempre dal basso verso l'alto o da sinistra a destra, poiché la direzione dipende dal quadrante rispetto all'Equatore e al meridiano di riferimento.</li><li><strong>Orientamento reale:</strong> i punti cardinali vanno riferiti alla realtà fisica (la stella polare a nord, l'uso della bussola, il sorgere del sole a oriente/levante e l'esposizione solare delle pareti).</li></ul>"
+    },
+    {
+      "id": "demografia-tassi-grafici",
+      "titolo_breve": "2. Indicatori demografici e grafici",
+      "sottotitolo": "Logica dei tassi, frazioni d'anno e rappresentazione dei dati mancanti",
+      "titolo_esteso": "2. Indicatori demografici e grafici",
+      "testo_modale": "<p>Nei calcoli demografici relativi a <strong>tassi, quozienti, indici e indicatori</strong> (natalità, mortalità, immigrazione, emigrazione, mortalità infantile, densità del popolamento), il fenomeno studiato va sempre posto al <strong>numeratore</strong> e rapportato alla popolazione di riferimento al <strong>denominatore</strong>.</p><ul><li><strong>Scelta della base (100 o 1000):</strong> moltiplicare per 1000 invece che per 100 serve a eliminare gli zeri dopo la virgola quando i valori sono molto bassi, come avviene per i tassi di natalità in Italia e in Europa occidentale, dove il tasso di fertilità è prossimo a 1 figlio per donna contro la soglia di 2,1 necessaria al mantenimento della popolazione.</li><li><strong>Dati inutili e frazioni d'anno:</strong> nei problemi possono comparire dati superflui da escludere; se l'intervallo temporale non coincide con un anno intero (ad esempio dal 31 dicembre al 30 giugno), l'incremento va diviso per la frazione corretta di anno su base 12 (1,5 anni per un anno e mezzo; 0,33 per un terzo; 0,75 per tre quarti).</li><li><strong>Grafici con dati mancanti:</strong> nella costruzione di diagrammi e istogrammi, se manca un'annata (come il censimento italiano saltato durante la Seconda guerra mondiale), si lascia lo spazio sull'asse delle ascisse e si collega l'andamento con una linea tratteggiata.</li></ul>"
+    },
+    {
+      "id": "dinamica-terrestre-e-biomi",
+      "titolo_breve": "3. Fenomeni fisici, coste e biomi",
+      "sottotitolo": "Tsunami, vulcani, morfologia costiera e adattamento delle piante al clima",
+      "titolo_esteso": "3. Fenomeni fisici, coste e biomi",
+      "testo_modale": "<p>I fenomeni fisici terrestri collegano la dinamica interna del pianeta alle forme superficiali e agli ecosistemi. Lo <strong>tsunami</strong> è un maremoto anomalo generato nella grande maggioranza dei casi da un terremoto sottomarino lungo una faglia attiva (più raramente da frane o eruzioni vulcaniche), che sposta la massa d'acqua generando onde che impattano sulle coste popolate.</p><ul><li><strong>Vulcani e faglie:</strong> accanto ai vulcani italiani attivi (Etna, Stromboli, Vesuvio) ed estinti (laziali e toscani), esistono vulcani oceanici e sottomarini lungo le faglie; occorre considerare la forma dell'edificio vulcanico, la fluidità della lava, i materiali prodotti e la diversa reazione in ambiente aereo o subacqueo.</li><li><strong>Forme del rilievo e delle coste:</strong> le coste (falesie, valloni, fiordi) influenzano in modo attrattivo o repulsivo gli insediamenti umani; in ambito continentale agiscono processi come l'erosione eolica e la formazione dei meandri fluviali.</li><li><strong>Clima e vegetazione:</strong> le condizioni climatiche determinano i biomi e la produzione; nelle zone aride e secche le piante sviluppano tessuti rigidi, secchi e sclerotizzati e trasformano le foglie in spine per difendersi dalla scarsità d'acqua e dai predatori.</li></ul>"
+    },
+    {
+      "id": "geoeconomia-energia-territorio",
+      "titolo_breve": "4. Geoeconomia, energia e realtà",
+      "sottotitolo": "Ambienti economici, risorse energetiche, geopolitica e lettura del territorio",
+      "titolo_esteso": "4. Geoeconomia, energia e realtà",
+      "testo_modale": "<p>La <strong>geoeconomia degli ambienti</strong> analizza le attività umane nei diversi contesti fisici: ambienti sotterranei, montani, collinari, litorali e marittimi. Questi concetti si collegano trasversalmente allo studio delle città e dei siti insediativi, come dimostra il concetto di <strong>waterfront</strong>, direttamente legato alle attività marittime e litoranee.</p><ul><li><strong>Energia e paesaggio:</strong> la trasformazione delle forze naturali per produrre energia utile all'uomo lascia segni visibili sul territorio in ogni epoca, attraverso dighe, invasi artificiali, mulini, centrali idroelettriche e termoelettriche.</li><li><strong>Geopolitica delle risorse:</strong> la distribuzione disomogenea delle risorse genera scambi nazionali e sovranazionali tra i paesi produttori e i paesi consumatori, in particolare nel settore degli idrocarburi.</li><li><strong>Dal testo alla realtà:</strong> ogni testo geografico è una semplificazione della realtà complessa; comprendere davvero la geografia significa riportare ogni concetto al proprio territorio concreto e saperlo spiegare con lessico scientifico adeguato.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Orientamento reale, punti cardinali e reticolo geografico",
+      "testo": "Lo studio dello spazio geografico parte dalla capacità di orientarsi tanto nella realtà fisica quanto sulla rappresentazione cartografica mediante il reticolo geografico. Il reticolo è costituito da un insieme di linee orizzontali, i paralleli, e di linee verticali, i meridiani, che consentono di individuare con precisione la posizione di qualsiasi punto sulla superficie terrestre attraverso le coordinate di latitudine e longitudine. Per padroneggiare il calcolo delle coordinate è fondamentale comprendere che l'unità di misura non segue il sistema decimale, bensì il sistema sessagesimale: esattamente come avviene nell'insegnamento del tempo, dove sessanta minuti formano un'ora e ventiquattro ore formano un giorno, nei gradi geografici sessanta primi compongono un grado e il geoide completo è suddiviso in trecentosessanta gradi. Quando si lavora su un reticolo in cui è indicato il valore di un solo parallelo e di un solo meridiano, il primo passaggio logico consiste nel numerare tutte le altre linee orizzontali e verticali. Questo accorgimento evita un errore molto frequente legato alle abitudini culturali di lettura, che portano istintivamente a contare dal basso verso l'alto e da sinistra verso destra; in realtà, la direzione del conteggio cambia a seconda del quadrante rappresentato, poiché ci si può trovare a nord o a sud dell'Equatore, a cavallo dell'Equatore stesso, oppure a est o a ovest del meridiano di riferimento e nei diversi fusi orari. Anche in assenza di carta millimetrata è possibile stimare i primi convertendo le frazioni geometriche del quadrato: metà grado equivale a trenta primi, tre quarti a quarantacinque primi, un terzo a venti primi e due terzi a quaranta primi, ricordando che sessanta è il limite massimo e che un valore come settantacinque primi è privo di senso. Inoltre, quando un punto giace esattamente sulla linea di un parallelo o di un meridiano, è indispensabile scrivere esplicitamente zero zero primi dopo il grado, perché senza i primi si identifica solo un'area generica, come nella battaglia navale, anziché un punto esatto. Sul piano dell'orientamento reale, occorre infine superare l'errore di associare meccanicamente il nord alla direzione davanti a sé senza essersi prima orientati con la bussola o con la stella polare: collegare i riferimenti topologici a termini geografici come oriente, levante o sorgere del sole e osservare fenomeni concreti, come la diversa esposizione solare delle pareti di un edificio tra mattina e pomeriggio, permette di radicare i punti cardinali nella realtà quotidiana.",
+      "check_points": [
+        {
+          "domanda": "Perché è necessario indicare 00 primi quando un punto si trova esattamente su un parallelo o su un meridiano?",
+          "risposta": "Indicare zero zero primi dopo il grado permette di passare dall'individuazione generica di un'area alla localizzazione precisa di un punto specifico sul reticolo. Se si omette l'indicazione dei primi, la coordinata rimane incompleta e richiama la logica approssimativa della battaglia navale, che identifica un intero riquadro. Specificare i primi esatti consente invece di fornire una posizione univoca e geometricamente definita."
+        },
+        {
+          "domanda": "Come si convertono le principali frazioni di grado in primi senza usare la carta millimetrata?",
+          "risposta": "Poiché un grado è suddiviso in sessanta primi secondo il sistema sessagesimale, le frazioni di spazio all'interno del quadrato del reticolo si traducono proporzionalmente su base sessanta. La metà di un grado corrisponde a trenta primi, un terzo a venti primi, due terzi a quaranta primi e tre quarti a quarantacinque primi. Il valore sessanta rappresenta il limite massimo oltre il quale scatta il grado successivo."
+        },
+        {
+          "domanda": "Perché non si può contare automaticamente dal basso verso l'alto e da sinistra verso destra su un reticolo?",
+          "risposta": "L'abitudine culturale porta a leggere gli assi dal basso verso l'alto e da sinistra verso destra, ma la numerazione di paralleli e meridiani dipende dallo stralcio di superficie terrestre rappresentato. Il reticolo può trovarsi nell'emisfero australe, a cavallo dell'Equatore oppure a ovest o a est del meridiano di riferimento. Per questo motivo conviene sempre ricavare e scrivere i valori di tutte le linee prima di calcolare o posizionare i punti."
+        }
+      ]
+    },
+    {
+      "titolo": "Indicatori demografici, tassi di variazione e costruzione di grafici",
+      "testo": "L'analisi geografica della popolazione si fonda sull'uso di tassi, quozienti, indici e indicatori che traducono in misura quantitativa le dinamiche demografiche e la distribuzione del popolamento. La regola strutturale alla base di questi indicatori è unitaria: il concetto o il fenomeno che si intende misurare va collocato al numeratore, mentre la popolazione di riferimento va posta al denominatore. Nel caso del tasso di natalità, ad esempio, si dividono i bambini nati in un determinato anno per la popolazione totale di riferimento e si moltiplica il risultato per cento oppure per mille. Questa stessa impostazione concettuale governa il calcolo del tasso di mortalità, del tasso di immigrazione, del tasso di emigrazione e del tasso di mortalità infantile, così come l'analisi della crescita naturale, della decrescita e della densità di popolazione. Nella lettura dei problemi demografici è essenziale selezionare esclusivamente i dati pertinenti, scartando eventuali dati inutili inseriti per verificare la comprensione del meccanismo: se si chiede il tasso di natalità conoscendo abitanti, nati e morti, il numero dei morti non entra nel calcolo. Per quanto riguarda la scelta tra moltiplicare per cento o per mille, dal punto di vista statistico e didattico si ricorre al per mille quando i valori risultano molto bassi, al fine di eliminare gli zeri superflui dopo la virgola. È ciò che accade in Italia e in gran parte dell'Europa occidentale negli ultimi trent'anni: poiché il tasso di fertilità necessario a mantenere stabile la popolazione è pari a due virgola uno figli per donna in età fertile, mentre in Italia il valore è prossimo a uno, la dinamica naturale non garantisce il ricambio e i tassi di natalità risultano molto ridotti. Un'ulteriore attenzione riguarda l'arco temporale dell'incremento medio annuo quando le date non coincidono con l'anno solare completo. Se si confronta una popolazione al trentuno dicembre di un anno con quella al trenta giugno dell'anno successivo, l'incremento va diviso per uno virgola cinque anni prima di essere rapportato alla popolazione iniziale e moltiplicato per cento. Le frazioni d'anno vanno calcolate sui dodici mesi, convertendo ad esempio un terzo d'anno in zero virgola trentatré, due terzi in zero virgola sessantasei e tre quarti in zero virgola settantacinque, evitando sia l'errore di scrivere zero virgola sei per giugno o zero virgola undici per novembre, sia il calcolo superfluo dei giorni o degli anni bisestili. Infine, nella costruzione di diagrammi e istogrammi su serie storiche, come la popolazione scolastica per quinquenni, se un'annata manca (come il censimento italiano saltato durante la Seconda guerra mondiale tra il periodo prebellico e il cinquantuno), occorre comunque lasciare lo spazio corrispondente sull'asse delle ascisse e collegare i valori adiacenti con un tratteggio anziché con una linea continua. È inoltre importante distinguere il piano del calcolo quantitativo da quello dell'interpretazione causale, come spiegare le cause delle migrazioni, la migrazione a catena o le cause della mortalità infantile.",
+      "check_points": [
+        {
+          "domanda": "Come si imposta la formula di un tasso demografico e quando si preferisce moltiplicare per 1000?",
+          "risposta": "In tutti i tassi e quozienti demografici il fenomeno analizzato (come i nati, i morti, gli immigrati o gli emigrati) va posto al numeratore, mentre al denominatore si inserisce la popolazione di riferimento. Si moltiplica per mille anziché per cento quando i valori del fenomeno sono molto bassi, così da evitare la presenza di troppi zeri dopo la virgola. Questo criterio è oggi comune nei paesi europei occidentali a bassa natalità."
+        },
+        {
+          "domanda": "Come si calcola l'incremento medio annuo se il periodo va dal 31 dicembre di un anno al 30 giugno dell'anno successivo?",
+          "risposta": "Poiché tra il trentuno dicembre e il trenta giugno dell'anno seguente trascorre un anno e mezzo, la variazione assoluta della popolazione va prima divisa per uno virgola cinque. Il risultato ottenuto rappresenta l'incremento medio annuo, che viene poi diviso per la popolazione iniziale e moltiplicato per cento. Ragionare per frazioni di dodici mesi evita errori di conversione e calcoli inutili sui singoli giorni."
+        },
+        {
+          "domanda": "Come vanno gestiti i dati mancanti nella costruzione di un diagramma o istogramma storico?",
+          "risposta": "Quando in una serie temporale regolare manca un'annata o un censimento, non bisogna comprimere l'asse orizzontale eliminando il periodo privo di dati. È necessario lasciare sull'asse delle ascisse lo spazio esatto corrispondente all'intervallo mancante. Nel tracciare l'andamento tra il dato precedente e quello successivo si utilizza inoltre una linea tratteggiata anziché continua per segnalare l'assenza di rilevazione diretta."
+        }
+      ]
+    },
+    {
+      "titolo": "Dinamica terrestre, forme del rilievo e relazioni tra clima e biomi",
+      "testo": "La geografia fisica esamina i processi endogeni ed esogeni che modellano la superficie terrestre e le relazioni che legano le condizioni climatiche agli ecosistemi e ai biomi. Tra i fenomeni più rilevanti legati alla tettonica rientra lo tsunami, termine che indica un maremoto anomalo. Nella stragrande maggioranza dei casi, lo tsunami ha origine da un terremoto sottomarino, ossia da un movimento tellurico generato lungo una faglia attiva che provoca uno spostamento improvviso della sovrastante colonna d'acqua, dando vita a onde che si propagano fino a impattare sulle coste; più raramente può essere innescato da frane o da eruzioni vulcaniche. L'analisi geografica di questo fenomeno implica una valutazione del rischio, soprattutto quando le coste sono densamente popolate e occorre stimare i danni. Nel corso della storia, l'approccio allo studio dei maremoti è mutato: gli autori dell'antichità descrivevano soprattutto le conseguenze visibili sulle coste, mentre la misurazione scientifica dell'entità del fenomeno e dell'altezza delle onde è stata tentata in epoca successiva ed ex-post, anche in relazione a maremoti storicamente avvenuti nel bacino del Mediterraneo. Accanto ai terremoti e alle faglie, un ruolo centrale nella dinamica terrestre è svolto dal vulcanismo. La penisola italiana presenta un'ampia casistica di vulcani, placche tettoniche e faglie, che comprende vulcani attivi facilmente riconoscibili come l'Etna, lo Stromboli e il Vesuvio, nonché apparati estinti in aree laziali e toscane. Esistono tuttavia anche altre tipologie di vulcani, come quelli oceanici e marittimi situati lungo le faglie sottomarine, meno immediatamente percepibili nell'esperienza comune. Per comprenderne il funzionamento occorre visualizzare l'edificio vulcanico rispetto alla linea della superficie terrestre, distinguendo i casi in cui si costruisce un rilievo per accumulo eruttivo dai contesti in cui le faglie si allontanano, e analizzando la fluidità della lava, i materiali emessi e il diverso comportamento dell'eruzione in ambiente aereo oppure subacqueo. Sul versante del modellamento superficiale, la geografia fisica distingue inoltre diverse forme costiere, quali la falesia, il vallone e il fiordo, ciascuna delle quali esercita un effetto favorevole o repulsivo sull'insediamento umano, accanto a fenomeni continentali come l'erosione eolica e la formazione dei meandri fluviali. Infine, l'interazione tra ambiente fisico e componente biologica si manifesta nei biomi e nel nesso stretto tra condizioni climatiche, vegetazione e produzione. Un esempio emblematico di adattamento è offerto dalle piante xerofile delle zone aride e secche, che non dispongono di acqua abbondante: per sopravvivere, queste piante sviluppano tessuti secchi, rigidi e sclerotizzati e trasformano le foglie in spine, difendendosi così sia dalla riduzione di umidità sia dall'attacco dei predatori.",
+      "check_points": [
+        {
+          "domanda": "Che cos'è uno tsunami e quali cause possono generarlo?",
+          "risposta": "Lo tsunami è un maremoto anomalo caratterizzato da onde generate dallo spostamento di una massa d'acqua marina. Nella grande maggioranza dei casi è causato da un terremoto sottomarino lungo una faglia attiva, che trasmette l'impulso alla colonna d'acqua sovrastante. Solo in misura più marginale può derivare da frane sottomarine o costiere oppure da eruzioni vulcaniche."
+        },
+        {
+          "domanda": "Quali aspetti distinguono i diversi tipi di vulcani e la loro dinamica eruttiva?",
+          "risposta": "I vulcani si differenziano per contesto geologico, come i vulcani terrestri attivi o estinti presenti in Italia rispetto ai vulcani oceanici situati lungo le faglie. Per comprenderli bisogna osservare la posizione rispetto alla superficie terrestre, il movimento delle faglie che possono allontanarsi e la costruzione dell'edificio vulcanico. Determinanti sono inoltre la fluidità della lava, i materiali prodotti e il fatto che l'eruzione avvenga in ambiente aereo o subacqueo."
+        },
+        {
+          "domanda": "In che modo le piante delle zone aride si adattano alle condizioni climatiche?",
+          "risposta": "Le piante tipiche delle zone aride e secche, dette xerofile, sopravvivono alla scarsità d'acqua attraverso specifici adattamenti strutturali. Esse sviluppano tessuti secchi, rigidi e sclerotizzati e modificano le proprie foglie trasformandole in spine. Questa trasformazione riduce la dispersione di umidità e costituisce al tempo stesso una difesa fisica contro eventuali predatori."
+        }
+      ]
+    },
+    {
+      "titolo": "Geoeconomia degli ambienti, risorse energetiche e lettura del territorio",
+      "testo": "La geografia umana ed economica indaga il modo in cui le società organizzano lo spazio e utilizzano le risorse offerte dai diversi ambienti fisici. Un ambito fondamentale è la geoeconomia degli ambienti, che studia le potenzialità produttive e insediative degli ambienti sotterranei, montani, collinari, litorali e marittimi. Questi concetti non vanno considerati a compartimenti stagni, poiché la realtà territoriale è unitaria e richiede continui collegamenti trasversali: comprendere le dinamiche economiche di un ambiente litoraneo o marittimo, ad esempio, permette di dedurre e inquadrare immediatamente il significato di un concetto come quello di waterfront, strettamente connesso alle attività portuali, marittime e costiere, così come la conformazione delle coste e dei siti influisce sullo sviluppo delle città. Un secondo pilastro della geoeconomia riguarda la localizzazione delle risorse naturali e la trasformazione delle forze della natura per produrre energia utile all'uomo nel corso delle diverse epoche storiche. Questo processo lascia segni materiali profondi e leggibili nel paesaggio: la costruzione di mulini, dighe, invasi artificiali, centrali idroelettriche e centrali termoelettriche testimonia l'adattamento tecnico e infrastrutturale del territorio ai bisogni energetici umani. Poiché i luoghi in cui si trovano le risorse naturali e si produce energia non coincidono sempre con i luoghi in cui l'energia viene consumata, si attivano complesse dinamiche geopolitiche ed economiche fondate su scambi a scala nazionale e sovranazionale, come avviene in modo evidente per i paesi produttori e i paesi consumatori di idrocarburi, i cui dati sono spesso sintetizzati in tabelle comparative fondamentali per comprendere gli equilibri mondiali. Tutto questo apparato concettuale rimanda al senso profondo del metodo geografico: la geografia affronta la realtà concreta, che per sua natura è complessa e interconnessa. I manuali e le sintesi operano inevitabilmente una semplificazione della realtà per renderla trasmissibile; tuttavia, imparare a memoria la semplificazione o i riassunti fa perdere i dettagli essenziali e impedisce di ragionare davanti a casi nuovi. L'esercizio autentico per verificare la propria comprensione consiste nel compiere il percorso inverso: partire dal concetto astratto letto nel testo e chiedersi che cosa significhi concretamente nella propria città, nella propria frazione o nel proprio ambiente di vita. Saper leggere e interpretare il territorio richiede inoltre di padroneggiare un lessico tecnico-scientifico preciso, evitando espressioni generiche, e di saper modulare la spiegazione di una stessa realtà a interlocutori di età diverse, integrando la geografia con altre discipline come la matematica, l'italiano e l'arte e immagine.",
+      "check_points": [
+        {
+          "domanda": "Qual è il legame tra la geoeconomia degli ambienti litoranei e il concetto di waterfront?",
+          "risposta": "La geoeconomia degli ambienti litoranei e marittimi analizza le attività economiche, insediative e produttive che si sviluppano lungo le coste. Il concetto di waterfront si colloca esattamente all'interno di questo contesto, indicando le aree urbane e costiere legate alle attività marittime e litoranee. Collegare i due concetti dimostra come i temi geografici siano trasversali e non isolati in singoli capitoli."
+        },
+        {
+          "domanda": "Quali segni territoriali e dinamiche geopolitiche derivano dalla produzione di energia?",
+          "risposta": "La trasformazione delle forze naturali in energia utile lascia sul territorio infrastrutture visibili come mulini, dighe, invasi artificiali, centrali idroelettriche e centrali termoelettriche. Poiché le aree di estrazione o produzione non coincidono spesso con quelle di consumo, nascono scambi commerciali e relazioni geopolitiche a scala nazionale e sovranazionale. Questo squilibrio geografico è particolarmente evidente nel rapporto tra paesi produttori e consumatori di idrocarburi."
+        },
+        {
+          "domanda": "Perché in geografia è rischioso studiare a memoria le semplificazioni del testo?",
+          "risposta": "I testi geografici semplificano inevitabilmente una realtà che è invece complessa e articolata. Memorizzare un riassunto ridotto fa perdere i dettagli e blocca la capacità di ragionamento non appena si dimentica una parola o si affronta un collegamento trasversale. Comprendere la geografia significa invece saper riportare ogni concetto alla realtà concreta del territorio in cui si vive."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come funziona il sistema sessagesimale applicato alle coordinate geografiche?",
+      "back": "Il sistema sessagesimale è la base di misura utilizzata sia per il tempo (sessanta minuti in un'ora, ventiquattro ore in un giorno) sia per le coordinate geografiche di latitudine e longitudine. In questo sistema, ogni grado di arco è suddiviso in sessanta primi e l'intero geoide terrestre misura trecentosessanta gradi. Quando si lavora su un reticolo geografico privo di carta millimetrata, la stima dei primi avviene convertendo le frazioni geometriche del quadrato su base sessanta: metà grado corrisponde a trenta primi, un terzo a venti primi, due terzi a quaranta primi e tre quarti a quarantacinque primi. Poiché il valore massimo è sessanta, indicare valori superiori come settantacinque primi costituisce un errore concettuale evidente. Inoltre, se un punto cade esattamente sulla linea di un meridiano o di un parallelo, occorre indicare zero zero primi per definire un punto preciso anziché un'area generica."
+    },
+    {
+      "front": "Quali accorgimenti servono per leggere e numerare correttamente un reticolo geografico?",
+      "back": "Un reticolo geografico è formato da linee orizzontali chiamate paralleli e da linee verticali chiamate meridiani. Quando l'esercizio fornisce il valore di un solo parallelo e di un solo meridiano, il primo passaggio fondamentale è ricavare e scrivere il valore numerico di tutte le altre linee del reticolo prima di procedere alla lettura o al posizionamento dei punti. Questa operazione previene l'errore dovuto all'abitudine culturale di contare sempre dal basso verso l'alto e da sinistra verso destra. Infatti, a seconda dello stralcio di superficie terrestre rappresentato, il reticolo può trovarsi a nord o a sud dell'Equatore, a cavallo dell'Equatore stesso, oppure a est o a ovest del meridiano di riferimento e dei relativi fusi orari. Numerare preliminarmente tutte le linee chiarisce subito la direzione crescente o decrescente dei gradi e riduce il margine di errore."
+    },
+    {
+      "front": "Come si imposta il calcolo dei tassi e dei quozienti demografici?",
+      "back": "Tutti i tassi, i quozienti, gli indici e gli indicatori demografici condividono la medesima struttura logica: il concetto o il fenomeno specifico che si vuole misurare va inserito al numeratore, mentre la popolazione di riferimento va collocata al denominatore. Nel caso del tasso di natalità, ad esempio, si dividono i bambini nati nell'anno considerato per la popolazione totale e si moltiplica il risultato per cento o per mille. La stessa logica si applica al tasso di mortalità, al tasso di immigrazione, al tasso di emigrazione e alla mortalità infantile. Nella risoluzione dei problemi occorre inoltre prestare attenzione alla presenza di eventuali dati inutili: se in una città di centomila abitanti nascono mille bambini e muoiono novecento persone, per calcolare il tasso di natalità il dato sui novecento morti va ignorato perché non pertinente al numeratore."
+    },
+    {
+      "front": "Perché negli indicatori demografici si usa talvolta il per mille invece del per cento?",
+      "back": "Dal punto di vista del calcolo matematico, impostare correttamente il rapporto tra il fenomeno al numeratore e la popolazione al denominatore è il passaggio essenziale, sia che si moltiplichi per cento sia che si moltiplichi per mille. Tuttavia, sul piano statistico e didattico si preferisce moltiplicare per mille quando i valori del fenomeno studiato sono molto bassi, perché ciò consente di eliminare almeno uno zero dopo la virgola e di rendere il numero più leggibile. Un esempio concreto è rappresentato dai tassi di natalità in Italia e in gran parte dell'Europa occidentale negli ultimi trent'anni. Poiché per mantenere stabile la popolazione servirebbe un tasso di fertilità di due virgola uno figli per donna in età fertile, mentre in Italia il valore è prossimo a uno, le nascite sono molto ridotte e l'uso del per mille risulta più pratico."
+    },
+    {
+      "front": "Come si calcola l'incremento medio annuo su un periodo temporale non intero?",
+      "back": "Quando si deve calcolare l'incremento medio annuo della popolazione tra due date che non coincidono con anni solari interi, occorre rapportare la variazione alla durata effettiva espressa in anni su base dodici mesi. Ad esempio, se una popolazione passa da sedicimila abitanti al trentuno dicembre duemilaventicinque a sedicimilacinquecento abitanti al trenta giugno duemilaventisei, l'intervallo temporale è di un anno e mezzo. L'incremento assoluto di cinquecento abitanti va quindi diviso per uno virgola cinque, poi diviso per la popolazione iniziale di sedicimila abitanti e infine moltiplicato per cento. Le frazioni d'anno seguono lo stesso principio: un terzo d'anno vale zero virgola trentatré, due terzi zero virgola sessantasei, tre quarti zero virgola settantacinque e un quarto zero virgola venticinque. È sbagliato usare il numero del mese, come scrivere zero virgola sei per giugno."
+    },
+    {
+      "front": "Come si rappresentano i dati mancanti in un diagramma o istogramma storico?",
+      "back": "Nella costruzione di un diagramma o di un istogramma basato su una serie temporale regolare, ad esempio l'andamento della popolazione scolastica maschile e femminile rilevata ogni cinque anni, può capitare che manchi il dato relativo a un'annata specifica. In questa situazione non bisogna eliminare la colonna temporale mancante avvicinando le annate adiacenti, perché si falserebbe la scala cronologica sull'asse delle ascisse. Occorre invece indicare comunque sull'asse delle X lo spazio corrispondente all'annata priva di rilevazione. Quando si traccia la linea che mostra l'andamento del fenomeno tra il periodo precedente e quello successivo al vuoto statistico, non si utilizza una linea continua ma un tratteggio, per segnalare l'assenza del dato intermedio, esattamente come avviene nelle statistiche italiane per il censimento saltato durante la Seconda guerra mondiale fino al cinquantuno."
+    },
+    {
+      "front": "Che cos'è uno tsunami e come si valuta storicamente il fenomeno?",
+      "back": "Lo tsunami è un maremoto anomalo costituito da onde di grande energia generate dallo spostamento improvviso di una massa d'acqua marina. Nella stragrande maggioranza dei casi l'evento è innescato da un terremoto sottomarino, cioè da un movimento tellurico lungo una faglia attiva che solleva o abbassa la colonna d'acqua sovrastante propagando le onde fino alla costa; più raramente può essere provocato da frane o da eruzioni vulcaniche. Quando le onde raggiungono coste popolate si pone un problema evidente di valutazione del rischio e di stima dei danni. Esiste inoltre una differenza nel modo di documentare il fenomeno nel tempo: nell'antichità gli autori descrivevano principalmente le conseguenze distruttive lasciate sul territorio, mentre la misurazione quantitativa dell'entità dell'evento e dell'altezza delle onde è stata tentata in epoca successiva ed ex-post, anche per maremoti avvenuti nel Mediterraneo."
+    },
+    {
+      "front": "Come si studiano i vulcani in relazione alle faglie e all'ambiente eruttivo?",
+      "back": "Lo studio geografico e didattico dei vulcani richiede di distinguere le diverse tipologie e di visualizzarne il comportamento rispetto alla superficie terrestre. In Italia esiste una notevole varietà che comprende vulcani attivi come l'Etna, lo Stromboli e il Vesuvio, oltre ad apparati estinti in aree laziali e toscane, inseriti in una penisola ricca di placche tettoniche, faglie e terremoti. Accanto a questi esistono però anche vulcani oceanici e marittimi situati lungo le faglie sottomarine, meno immediatamente percepibili rispetto a quelli terrestri. Per comprenderli occorre osservare se si forma un edificio vulcanico per accumulo oppure se si è in presenza di faglie che si allontanano, analizzando inoltre la maggiore o minore fluidità della lava, i materiali eruttati e la diversa reazione che si verifica quando l'eruzione avviene in ambiente aereo oppure in ambiente subacqueo."
+    },
+    {
+      "front": "Come si adattano le piante xerofile ai climi aridi e secchi?",
+      "back": "Le piante xerofile rappresentano un esempio significativo del legame diretto tra condizioni climatiche, biomi e caratteristiche della vegetazione. Vivendo in zone aride e secche caratterizzate dalla scarsità o dall'assenza di acqua disponibile, queste specie sviluppano specifici adattamenti strutturali per riuscire a sopravvivere in quel territorio. In particolare, tendono ad assumere tessuti secchi, rigidi e sclerotizzati e a trasformare le proprie foglie in spine. Questa modificazione fisica svolge una duplice funzione protettiva: da un lato limita la perdita di umidità in un ambiente soggetto a forte aridità, dall'altro costituisce una difesa concreta contro eventuali predatori che potrebbero attaccarle. Comprendere il meccanismo di adattamento all'ambiente permette di cogliere il significato reale del termine scientifico al di là della semplice memorizzazione lessicale."
+    },
+    {
+      "front": "Quali trasformazioni territoriali e geopolitiche sono legate alla produzione di energia?",
+      "back": "La produzione di energia nasce dalla capacità umana di individuare dove sono localizzate le risorse naturali e di trasformare le forze della natura in energia utile in ogni epoca storica. Questa attività lascia segni profondi e riconoscibili sul territorio attraverso la costruzione di impianti e infrastrutture, tra cui i mulini, le dighe, gli invasi artificiali, le centrali idroelettriche e le centrali termoelettriche. Poiché la distribuzione geografica delle risorse naturali non coincide quasi mai con la distribuzione dei centri di consumo, il settore energetico genera intense dinamiche geopolitiche e flussi di scambio a scala nazionale e sovranazionale. Questo squilibrio territoriale emerge con particolare chiarezza nel commercio degli idrocarburi tra paesi produttori e paesi consumatori, un tema i cui dati fondamentali vengono sintetizzati anche nelle tabelle comparative presenti nei testi geografici."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente individua su un reticolo geografico un punto che cade esattamente sull'incrocio tra un parallelo e un meridiano e trascrive la coordinata indicando solo i gradi (es. 15° N), omettendo i primi. Perché questa scelta è imprecisa?",
+      "opzioni": [
+        {
+          "testo": "Perché i gradi privi di primi si esprimono nel sistema decimale anziché in quello sessagesimale.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché senza indicare 00 primi si identifica un'intera fascia del reticolo invece di un punto esatto.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché l'assenza dei primi impedisce di stabilire se la linea appartenga ai paralleli o ai meridiani.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Indicare esplicitamente 00 primi dopo il grado è necessario per passare dall'individuazione generica di un'area, simile alla logica della battaglia navale, alla localizzazione univoca di un punto preciso. Anche quando la posizione coincide esattamente con una linea del reticolo, il valore dei primi non va sottinteso ma dichiarato come zero. Il primo distrattore è insidioso perché richiama il sistema sessagesimale, ma confonde l'omissione dei primi con un cambio di sistema di misura."
+    },
+    {
+      "domanda": "Su un reticolo geografico relativo all'emisfero australe compaiono soltanto i valori di un parallelo e di un meridiano. Uno studente inizia subito a localizzare i punti contando i gradi dal basso verso l'alto. Quale problema rischia di incontrare?",
+      "opzioni": [
+        {
+          "testo": "Ottiene comunque la posizione corretta del punto, ma scambia tra loro latitudine e longitudine.",
+          "corretta": false
+        },
+        {
+          "testo": "Produce valori superiori a sessanta primi perché il conteggio dal basso altera la scala del geoide.",
+          "corretta": false
+        },
+        {
+          "testo": "Rischia di leggere i gradi nella direzione sbagliata, poiché a sud dell'Equatore la numerazione cresce verso il basso.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "L'abitudine culturale porta a contare dal basso verso l'alto e da sinistra verso destra, ma su uno stralcio di reticolo la direzione di crescita dei gradi cambia a seconda dell'emisfero e del quadrante rappresentato. A sud dell'Equatore i valori di latitudine aumentano procedendo verso il basso, quindi è fondamentale numerare prima tutte le linee del reticolo. Il secondo distrattore è fuorviante perché mescola il tema dell'orientamento delle linee con il limite sessagesimale di sessanta primi per grado."
+    },
+    {
+      "domanda": "Lavorando su un reticolo disegnato su un semplice foglio bianco senza carta millimetrata, uno studente osserva un punto situato a tre quarti della distanza tra due paralleli distanti un grado. Quale valore di primi deve assegnare?",
+      "opzioni": [
+        {
+          "testo": "45 primi, poiché l'intervallo di un grado si divide in sessanta parti uguali.",
+          "corretta": true
+        },
+        {
+          "testo": "75 primi, poiché tre quarti dell'unità corrispondono a settantacinque centesimi di grado.",
+          "corretta": false
+        },
+        {
+          "testo": "40 primi, poiché le stime geometriche sul reticolo si calcolano procedendo per terzi di grado.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le coordinate geografiche adottano il sistema sessagesimale, in cui ogni grado è suddiviso in sessanta primi proprio come un'ora è composta da sessanta minuti. Calcolando i tre quarti di sessanta si ottengono esattamente 45 primi. Il distrattore dei 75 primi rappresenta l'errore più frequente di chi ragiona in base decimale, dimenticando che sessanta è il valore massimo raggiungibile prima di passare al grado successivo."
+    },
+    {
+      "domanda": "Durante un'attività sull'orientamento, un'insegnante indica ai bambini che il Nord si trova \"davanti a loro\" senza verificare la posizione reale nello spazio. Qual è il limite principale di questa scelta rispetto al metodo geografico?",
+      "opzioni": [
+        {
+          "testo": "Trascura la differenza tra emisfero boreale e australe, rendendo impossibile applicare i fusi orari.",
+          "corretta": false
+        },
+        {
+          "testo": "Sovappone un riferimento topologico legato al corpo a un punto cardinale fisso che richiede bussola o riferimenti reali.",
+          "corretta": true
+        },
+        {
+          "testo": "Impedisce di collegare il sorgere del sole, che avviene a settentrione, con l'esposizione delle pareti dell'aula.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Dire che davanti a sé c'è il Nord è deviante perché i termini topologici (davanti, dietro, destra, sinistra) dipendono dall'osservatore, mentre i punti cardinali vanno ancorati alla realtà fisica tramite la bussola, la stella polare o il sorgere del sole a oriente. Osservare l'esposizione solare reale delle pareti dell'aula tra mattina e pomeriggio rafforza proprio questo legame concreto. Il terzo distrattore è sbagliato perché inverte i punti cardinali, collocando erroneamente il sorgere del sole a settentrione anziché a oriente."
+    },
+    {
+      "domanda": "In un problema su una città di 100.000 abitanti dove in un anno si registrano 1.000 nati e 900 morti, uno studente sottrae i morti dai nati prima di dividere per la popolazione per trovare il tasso di natalità. Che errore sta commettendo?",
+      "opzioni": [
+        {
+          "testo": "Sta invertendo numeratore e denominatore, poiché la popolazione totale va divisa per il numero dei nati.",
+          "corretta": false
+        },
+        {
+          "testo": "Sta applicando la base cento anziché la base mille, alterando la proporzione tra nascite e decessi.",
+          "corretta": false
+        },
+        {
+          "testo": "Sta calcolando il saldo naturale anziché il tasso di natalità, includendo un dato sui decessi che qui è inutile.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nei tassi demografici al numeratore va posto esclusivamente il fenomeno studiato, cioè i 1.000 nati nel caso del tasso di natalità, rapportati alla popolazione totale al denominatore. Il numero dei morti costituisce un dato inutile inserito per verificare la capacità di selezionare le informazioni pertinenti; sottraendolo si ottiene invece la variazione naturale. Il primo distrattore è insidioso perché riguarda la struttura della frazione, ma lo studente non ha invertito i termini bensì alterato il numeratore."
+    },
+    {
+      "domanda": "Mettendo a confronto l'uso del fattore 100 e del fattore 1000 nel calcolo degli indicatori demografici, quale motivo spiega la preferenza per il per mille nel misurare la natalità attuale in Italia?",
+      "opzioni": [
+        {
+          "testo": "Con valori di natalità molto bassi, moltiplicare per mille elimina uno zero dopo la virgola migliorando la leggibilità.",
+          "corretta": true
+        },
+        {
+          "testo": "Moltiplicare per mille compensa un tasso di fertilità inferiore alla soglia di ricambio di 2,1 figli per donna.",
+          "corretta": false
+        },
+        {
+          "testo": "La base mille si utilizza per le serie storiche pluriennali, mentre la base cento serve per i dati di un singolo anno.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Dal punto di vista concettuale impostare il rapporto con la base 100 o 1000 è equivalente, ma in statistica si sceglie il per mille quando i valori sono così ridotti da generare troppi zeri dopo la virgola. In Italia e in Europa occidentale la natalità è molto bassa, con una fertilità prossima a un figlio per donna contro la soglia di 2,1 necessaria al mantenimento della popolazione. Il secondo distrattore è ingannevole perché cita un dato reale sulla fertilità, ma attribuisce al fattore di scala la capacità di compensare un fenomeno demografico."
+    },
+    {
+      "domanda": "Una località passa da 16.000 abitanti al 31 dicembre 2025 a 16.500 abitanti al 30 giugno 2026. Per trovare l'incremento medio annuo, uno studente divide i 500 nuovi abitanti per 0,6 anziché per 1,5. Qual è l'origine dell'errore?",
+      "opzioni": [
+        {
+          "testo": "Ha trascurato di verificare se il 2026 fosse un anno bisestile prima di dividere l'incremento per i giorni esatti.",
+          "corretta": false
+        },
+        {
+          "testo": "Ha convertito il mese di giugno nel suo numero ordinale anziché calcolare la durata in frazioni di dodici mesi.",
+          "corretta": true
+        },
+        {
+          "testo": "Ha rapportato l'incremento alla popolazione iniziale del 2025 invece che alla popolazione finale del giugno 2026.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Tra il 31 dicembre 2025 e il 30 giugno 2026 intercorre un anno e mezzo, quindi l'incremento di 500 abitanti va diviso per 1,5 prima di essere rapportato alla popolazione iniziale di 16.000 abitanti. Usare 0,6 deriva dall'errore di leggere giugno come sesto mese in base decimale invece di considerare metà anno su base dodici. Il primo distrattore è insidioso perché richiama il dettaglio del calendario, ma il calcolo per giorni esatti e anni bisestili è superfluo rispetto alle frazioni d'anno."
+    },
+    {
+      "domanda": "Nel tracciare un grafico sull'andamento quinquennale della popolazione scolastica, uno studente si accorge che manca la rilevazione di un quinquennio intermedio. Come deve rappresentare questa assenza?",
+      "opzioni": [
+        {
+          "testo": "Lascia libero lo spazio di quel quinquennio sull'asse orizzontale e collega i valori vicini con un tratteggio.",
+          "corretta": true
+        },
+        {
+          "testo": "Elimina dall'asse delle ascisse l'annata priva di dato, unendo i due quinquenni disponibili con una linea continua.",
+          "corretta": false
+        },
+        {
+          "testo": "Inserisce una colonna provvisoria ricavata dalla media dei due valori adiacenti, distinguendola con un colore diverso.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Quando in una serie storica manca un dato, come accadde in Italia per il censimento saltato durante la Seconda guerra mondiale, l'asse delle ascisse deve mantenere la scansione temporale regolare lasciando lo spazio vuoto. Collegare il dato precedente e quello successivo con una linea tratteggiata segnala che manca la rilevazione intermedia senza inventare valori. Il secondo distrattore è un errore comune perché comprime la scala temporale e fa apparire continuo un intervallo che invece presenta una lacuna."
+    },
+    {
+      "domanda": "Confrontando il modo in cui gli autori dell'antichità documentavano gli tsunami rispetto all'approccio scientifico moderno, qual è la differenza principale?",
+      "opzioni": [
+        {
+          "testo": "Le testimonianze antiche attribuivano i maremoti solo ai sismi, mentre oggi si collegano soprattutto alle frane costiere.",
+          "corretta": false
+        },
+        {
+          "testo": "Nell'antichità si misurava l'altezza delle onde sulle faglie oceaniche trascurando gli impatti sulle aree abitate.",
+          "corretta": false
+        },
+        {
+          "testo": "Le fonti antiche descrivevano soprattutto le conseguenze sulle coste, mentre la misurazione dell'evento è stata tentata ex-post.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Gli tsunami sono maremoti anomali generati nella stragrande maggioranza dei casi da terremoti sottomarini lungo faglie attive, e in misura marginale da frane o eruzioni vulcaniche. Mentre gli autori antichi si concentravano sugli effetti visibili e sui danni subiti dalle coste, la stima quantitativa dell'entità del fenomeno e dell'altezza delle onde è un'operazione moderna condotta anche ex-post. Il primo distrattore è ingannevole perché inverte il peso reale delle cause, attribuendo alle frane il ruolo principale che spetta invece ai terremoti."
+    },
+    {
+      "domanda": "In che modo lo studio della trasformazione delle forze naturali in energia si collega necessariamente alle dinamiche geopolitiche?",
+      "opzioni": [
+        {
+          "testo": "Perché le centrali idroelettriche e gli invasi possono sorgere soltanto lungo i confini marittimi dei paesi produttori.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché le aree in cui si trovano le risorse e si produce energia non coincidono spesso con i luoghi di consumo.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché gli impianti energetici uniformano il paesaggio rendendo equivalenti gli ambienti montani e quelli litoranei.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La trasformazione delle risorse naturali lascia segni concreti sul territorio come mulini, dighe, invasi artificiali e centrali termoelettriche o idroelettriche. Poiché la localizzazione delle fonti energetiche non coincide con i centri di domanda, si attivano scambi nazionali e sovranazionali che coinvolgono direttamente la geopolitica, come avviene tra paesi produttori e consumatori di idrocarburi. Il terzo distrattore è sbagliato perché ogni ambiente mantiene specifiche caratteristiche geoeconomiche e gli impianti non annullano le differenze tra montagna e costa."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
