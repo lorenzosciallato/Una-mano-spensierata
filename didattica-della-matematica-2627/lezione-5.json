@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "15 ottobre 2026 – Confronto tra algoritmi di moltiplicazione",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dall'analisi delle espressioni aritmetiche nei diversi algoritmi alla teoria della mediazione semiotica e all'uso didattico della griglia dei numeri.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Ricostruire le espressioni aritmetiche sottese ai diversi algoritmi di moltiplicazione a partire dai rispettivi diagrammi.",
+      "Valutare le implicazioni didattiche del confronto tra algoritmi e promuovere la flessibilità nell'uso dei segni.",
+      "Comprendere i concetti fondamentali della teoria della mediazione semiotica: artefatto, strumento, schemi d'uso e potenziale semiotico.",
+      "Analizzare l'evoluzione dai segni situati ai segni matematici attraverso l'orchestrazione di cicli didattici.",
+      "Progettare attività con la griglia dei numeri per favorire la validazione, le rappresentazioni non canoniche e il passaggio dall'aritmetica all'algebra."
+    ],
+    "concetto_fondamentale": "Comprendere il perché matematico dietro le procedure di calcolo permette di trasformare oggetti e rappresentazioni (come algoritmi, righelli o griglie numeriche) in veri mediatori semiotici, guidando gli studenti dai segni legati al contesto concreto fino al sapere matematico condiviso.",
+    "nota_extra": "Per assimilare bene questa lezione, esercitati a disegnare lo schema della mediazione semiotica collegandolo a un esempio concreto (come il quadernone o la griglia dei numeri) e prova a esplicitare quali segni situati dovrebbero evolvere in segni matematici.",
+    "domande_autovalutazione": [
+      "Come si traduce in espressione aritmetica il risultato ottenuto con la moltiplicazione in colonna rispetto a quello della moltiplicazione a gelosia?",
+      "Perché nella moltiplicazione per rette e nodi si sommano tra loro le intersezioni miste tra decine e unità?",
+      "Quali vantaggi didattici offre la presentazione di algoritmi alternativi rispetto al solo algoritmo tradizionale in colonna?",
+      "Qual è la differenza sostanziale tra un artefatto e uno strumento nella teoria della mediazione semiotica?",
+      "In che modo si distinguono i segni situati dai segni matematici e qual è il ruolo del docente nella loro evoluzione?",
+      "Come permette la griglia dei numeri di avviare una transizione naturale dall'aritmetica all'algebra?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "algoritmi-espressioni",
+      "titolo_breve": "1. Algoritmi ed espressioni",
+      "sottotitolo": "Ricostruire il perché del calcolo dai diagrammi di quattro algoritmi diversi.",
+      "titolo_esteso": "1. Algoritmi ed espressioni",
+      "testo_modale": "<p>Il confronto tra <strong>moltiplicazione in colonna</strong>, <strong>a gelosia</strong>, <strong>egizia</strong> e <strong>per rette e nodi</strong> mostra come uno stesso prodotto (75 × 23 = 1725) emerga attraverso scomposizioni e proprietà differenti.</p><ul><li><strong>In colonna:</strong> mantiene integro il 75 e scompone il 23 in 3 + 20, generando i prodotti parziali 225 e 1500.</li><li><strong>A gelosia:</strong> scompone entrambi i fattori in decine e unità ((70 + 5) × (20 + 3)), separando nettamente i ruoli posizionali nelle caselle divise in diagonale.</li><li><strong>Egizia:</strong> procede per raddoppiamento continuo e ricostruisce il 23 come somma di potenze di due (16 + 4 + 2 + 1).</li><li><strong>Rette e nodi:</strong> traduce le cifre in segmenti colorati e conta le intersezioni, facendo emergere gli stessi prodotti parziali della gelosia.</li></ul>"
+    },
+    {
+      "id": "valore-didattico-flessibilita",
+      "titolo_breve": "2. Didattica e flessibilità",
+      "sottotitolo": "Superare il pensiero unico procedurale, valorizzare l'errore e non ingabbiarsi nei segni.",
+      "titolo_esteso": "2. Didattica e flessibilità",
+      "testo_modale": "<p>Confrontare algoritmi diversi educa a non considerare l'unica procedura conosciuta come l'unica possibile, superando il <strong>pensiero unico</strong> e offrendo strategie alternative a chi incontra difficoltà con un metodo specifico.</p><ul><li><strong>Flessibilità dei segni:</strong> i colori o gli schemi (come decine e unità distinte cromaticamente) aiutano a riconoscere i ruoli posizionali, ma non devono diventare gabbie rigide che paralizzano lo studente.</li><li><strong>Cultura di classe e argomentazione:</strong> nel modello del <strong>laboratorio di matematica</strong> (Indicazioni Nazionali del 2012), l'errore non va demonizzato ma vissuto come parte naturale della scoperta, e gli studenti vengono abituati a giustificare le proprie strategie in situazioni aperte.</li></ul>"
+    },
+    {
+      "id": "mediazione-semiotica",
+      "titolo_breve": "3. Mediazione semiotica",
+      "sottotitolo": "Artefatto, strumento, potenziale semiotico ed evoluzione dai segni situati ai segni matematici.",
+      "titolo_esteso": "3. Mediazione semiotica",
+      "testo_modale": "<p>Nella <strong>teoria della mediazione semiotica</strong>, un <strong>artefatto</strong> è un oggetto reale o virtuale utilizzabile per diversi compiti; diventa uno <strong>strumento</strong> quando il soggetto lo carica dei propri <strong>schemi d'uso</strong>.</p><ul><li><strong>Potenziale semiotico:</strong> è l'insieme delle relazioni tra artefatto, consegna, sapere matematico, schemi d'uso e segni prodotti, che il docente deve analizzare a priori.</li><li><strong>Evoluzione dei segni:</strong> i <strong>segni situati</strong> (gesti, parole, tacche legate al compito specifico) devono evolvere, tramite il ciclo didattico e la discussione guidata dal docente, in <strong>segni matematici</strong> universali, armonizzando i significati personali con il sapere sapiente.</li></ul>"
+    },
+    {
+      "id": "griglia-dei-numeri",
+      "titolo_breve": "4. La griglia dei numeri",
+      "sottotitolo": "Percorsi, validazione, rappresentazioni non canoniche e passaggio all'algebra.",
+      "titolo_esteso": "4. La griglia dei numeri",
+      "testo_modale": "<p>La <strong>griglia dei numeri</strong> (tavola 10 × 10) permette di progettare attività aperte basate su spostamenti tramite frecce colorate associate a operazioni costanti (come +10, +9, -1).</p><ul><li><strong>Validazione e molteplicità:</strong> un percorso da 16 a 82 ammette più soluzioni e rappresentazioni non canoniche del numero; per essere valido deve raggiungere la meta, tradurre solo movimenti consentiti e non uscire dai confini della griglia.</li><li><strong>Verso l'algebra:</strong> considerando le frecce su caselle vuote, l'azione passa da operazione su un numero specifico (16 + 10) a <strong>operatore generale</strong> (+10, fino a x + 10), favorendo la transizione dall'aritmetica all'algebra.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Confronto tra i quattro algoritmi di moltiplicazione ed espressioni aritmetiche",
+      "testo": "L'analisi comparata di quattro diversi algoritmi di moltiplicazione applicati alla medesima operazione, 75 per 23 uguale a 1725, consente di spostare l'attenzione dal semplice funzionamento meccanico delle procedure alla comprensione profonda del perché matematico che genera il risultato. Nella moltiplicazione in colonna tradizionale, il diagramma finale mostra due numeri intermedi fondamentali, 225 e 1500, la cui somma restituisce 1725. Per rendere conto esattamente di ciò che accade nello schema, l'espressione aritmetica più fedele mantiene intatto il primo fattore 75 e scompone il secondo fattore 23 in 3 più 20, applicando la proprietà distributiva per ottenere 75 per 3 più 75 per 20. Sebbene sia matematicamente lecito scomporre ulteriormente anche il 75 in 70 più 5, così facendo si perderebbero i riferimenti visivi diretti ai due addendi 225 e 1500 presenti nel diagramma in colonna. Diversa è la logica della moltiplicazione a gelosia, costruita su una tabella a doppia entrata in cui ogni casella è divisa diagonalmente per separare le decine dalle unità. Qui entrambi i fattori vengono scomposti secondo il valore posizionale, trasformando 75 per 23 in (70 più 5) per (20 più 3). I prodotti parziali che emergono nelle caselle sono 14 (da 7 per 2, ossia 14 per 100), 10 (da 5 per 2, ossia 10 per 10), 21 (da 7 per 3, ossia 21 per 10) e 15 (da 5 per 3). La somma lungo le diagonali ricostruisce le singole cifre posizionali di 1725. Questo schema separa con chiarezza decine e unità, consentendo di calcolare i prodotti parziali in qualsiasi ordine e di estendere facilmente la struttura a numeri di tre cifre tramite una tabella tre per tre. La moltiplicazione egizia si fonda invece sul raddoppiamento progressivo continuo: si affianca il primo fattore 75 al numero 1 e si raddoppiano entrambe le colonne ottenendo 2 e 150, 4 e 300, 8 e 600, 16 e 1200, fermandosi prima di 32 poiché 32 supera il secondo fattore 23. Applicando la scomposizione additiva e la proprietà associativa, si riscrive 23 come somma di potenze di due presenti nella tabella, ossia 16 più 4 più 2 più 1, e tramite la proprietà distributiva si somma 1200 più 300 più 150 più 75. In casi particolari, come moltiplicare per 31, è persino possibile spingersi fino a 32 e poi sottrarre 1, giustificando la scorciatoia attraverso le proprietà delle operazioni. Infine, la moltiplicazione per rette e nodi traduce le cifre in fasci di segmenti paralleli di colori distinti per decine e unità: sette segmenti neri e cinque celesti per 75, incrociati con due neri e tre celesti per 23. Contando le intersezioni per ciascuna combinazione cromatica si ottengono 15 nodi celeste-celeste, 21 e 10 nodi negli incroci misti tra nero e celeste, e 14 nodi nero-nero. Emerge così che gli elementi numerici prodotti da rette e nodi coincidono esattamente con quelli della gelosia, e i due gruppi di incroci misti vengono sommati tra loro perché condividono il medesimo ruolo posizionale di decine moltiplicate per unità.",
+      "check_points": [
+        {
+          "domanda": "Quale espressione aritmetica descrive fedelmente la moltiplicazione in colonna per 75 × 23?",
+          "risposta": "L'espressione più aderente al diagramma in colonna è 75 × (3 + 20) = 75 × 3 + 75 × 20 = 225 + 1500 = 1725. In questo procedimento il primo fattore non viene scomposto, mentre il secondo viene diviso in unità e decine. Questa scrittura rispecchia direttamente i due numeri intermedi visibili sotto la linea di calcolo prima della somma finale."
+        },
+        {
+          "domanda": "Come funziona la moltiplicazione egizia per calcolare 75 × 23?",
+          "risposta": "Si costruisce una tabella partendo dalla coppia 1 e 75 e raddoppiando progressivamente entrambi i valori fino a 16 e 1200, arrestandosi prima di 32 perché maggiore di 23. Successivamente si individua nella colonna di sinistra un insieme di numeri la cui somma è 23, cioè 16 + 4 + 2 + 1. Sommando i corrispondenti valori raddoppiati nella colonna di destra (1200 + 300 + 150 + 75) si ottiene 1725 per proprietà distributiva."
+        },
+        {
+          "domanda": "Qual è il legame tra la moltiplicazione a gelosia e quella per rette e nodi?",
+          "risposta": "Entrambi gli algoritmi scompongono entrambi i fattori in decine e unità e generano esattamente gli stessi prodotti parziali: 14 centinaia, 21 decine, 10 decine e 15 unità. Nella gelosia questi valori sono collocati nelle caselle della tabella divise in diagonale, mentre in rette e nodi corrispondono al conteggio delle intersezioni tra segmenti di diverso colore. I gruppi misti (21 e 10) si sommano perché rappresentano entrambi il prodotto tra decine e unità."
+        }
+      ]
+    },
+    {
+      "titolo": "Implicazioni didattiche del confronto, flessibilità dei segni e cultura di classe",
+      "testo": "Esaminare algoritmi di calcolo differenti non risponde a una mera curiosità storica, ma riveste una funzione didattica ed educativa centrale. Il primo beneficio consiste nel mettere in discussione ciò che appare ovvio per abitudine: poiché nella pratica scolastica si tende a eseguire la moltiplicazione sempre in colonna, si finisce per percepirla come l'unica procedura esistente. Acquisire consapevolezza dell'esistenza di alternative contrasta il pensiero unico, abituando a interrogarsi sul funzionamento delle regole anziché accettarle passivamente. Sul piano inclusivo e dell'apprendimento, conoscere più algoritmi per la moltiplicazione, così come per la divisione o per la risoluzione dei problemi, offre al docente risorse preziose per supportare studenti che incontrano difficoltà specifiche con la procedura standard: cambiare rappresentazione o algoritmo può sbloccare la comprensione e valorizzare stili cognitivi differenti, fermo restando che una scelta consapevole richiede di aver maturato una padronanza di base. Un secondo aspetto cruciale riguarda il rapporto con i segni utilizzati nelle rappresentazioni. Nell'algoritmo per rette e nodi, l'uso di colori diversi per decine e unità funge da segno che permette di distinguere qualitativamente gli incroci e il loro valore posizionale. Tuttavia, nella pratica didattica occorre evitare che lo studente resti ingabbiato nei segni stessi, come accade quando i bambini interiorizzano rigidamente associazioni del tipo che le decine debbano essere sempre rosse e le unità sempre blu, o quando applicano meccanicamente schemi fissi per i problemi come dati, domanda, disegno e svolgimento. Il segno è utile finché sostiene il ragionamento, ma diventa un ostacolo se paralizza; per questo è necessario educare alla flessibilità. Tutto ciò si inserisce nella costruzione di una specifica cultura di classe, che richiede tempi lunghi e coerenza metodologica. A differenza di una tradizione scolastica in cui la matematica era priva di parole e ridotta a esecuzioni silenziose alla lavagna, l'approccio laboratoriale promosso dalle Indicazioni Nazionali del 2012 concepisce il laboratorio non come spazio fisico, bensì come situazione in cui si ipotizza, si sperimenta, si negoziano significati e si argomenta. In tale cultura di classe, l'errore non va demonizzato ma vissuto in modo naturale, esattamente come accade in una caccia al tesoro in cui cercare un indizio nel posto sbagliato non genera frustrazione ma orienta il passo successivo. Proporre situazioni non deterministiche e confrontare strategie diverse abitua gli studenti a sostenere e giustificare il proprio punto di vista.",
+      "check_points": [
+        {
+          "domanda": "Perché è importante presentare algoritmi alternativi nella didattica della matematica?",
+          "risposta": "Presentare più algoritmi rompe l'idea che esista un unico modo corretto di calcolare e aiuta a comprendere le proprietà matematiche sottostanti alle procedure. Dal punto di vista inclusivo, offre una strada alternativa agli studenti che trovano ostico l'algoritmo tradizionale in colonna. Inoltre, sviluppa spirito critico e flessibilità nel valutare quale strategia sia più conveniente in una data situazione."
+        },
+        {
+          "domanda": "Quale rischio comporta un uso rigido dei segni nella scuola primaria?",
+          "risposta": "Il rischio è che lo studente rimanga intrappolato nel segno invece di usarlo come supporto al pensiero matematico. Ad esempio, un bambino può credere che le decine esistano solo se scritte in rosso o bloccarsi se manca la sequenza rigida dati-domanda-disegno-svolgimento. I segni devono facilitare la distinzione di ruoli e concetti, ma l'insegnante deve educare alla flessibilità per evitare che diventino vincoli paralizzanti."
+        },
+        {
+          "domanda": "Come viene inteso l'errore nella cultura di classe e nel laboratorio di matematica?",
+          "risposta": "Nel laboratorio di matematica, inteso secondo le Indicazioni Nazionali del 2012 come situazione di sperimentazione e negoziazione di significati, l'errore è considerato un evento naturale del processo di scoperta. Come in una caccia al tesoro, verificare un'ipotesi che si rivela infondata non è un fallimento da evitare a tutti i costi, ma un'informazione utile per proseguire. Questo clima favorisce l'argomentazione e la discussione aperta."
+        }
+      ]
+    },
+    {
+      "titolo": "La Teoria della Mediazione Semiotica: artefatto, strumento e potenziale semiotico",
+      "testo": "La teoria della mediazione semiotica costituisce uno dei contributi più originali della ricerca italiana in didattica della matematica, formalizzata in un articolo del 2008 da due ricercatrici attive tra Modena e Siena. Il punto di partenza è la distinzione tra artefatto e strumento. Un artefatto è qualsiasi oggetto, reale o virtuale, che permette di svolgere un compito e raggiungere uno scopo, senza essere legato biunivocamente a una sola funzione: come una clava poteva servire all'uomo primitivo per cacciare, fare rumore o difendersi, così in classe un quadernone, un righello o la linea dei numeri possono prestarsi a compiti molteplici. L'artefatto in sé è oggettivo; esso si trasforma in strumento nel momento in cui un soggetto specifico lo carica di una componente soggettiva, ovvero degli schemi d'uso, che rappresentano le modalità concrete con cui l'individuo o il gruppo impiega l'oggetto per risolvere la consegna. Di conseguenza, uno stesso artefatto può dare origine a strumenti diversi. L'esempio della consegna aperta di misurare la lunghezza del banco utilizzando un quadernone mostra chiaramente questo meccanismo: alcuni studenti aprono il quadernone per lungo per riportarlo meno volte, altri lo dispongono in verticale o in orizzontale, attivando schemi d'uso differenti per mediare il concetto di misura standardizzata. Analogamente, chiedendo di disegnare un rettangolo su un foglio a quadretti con l'artefatto righello, emergono schemi d'uso distinti che sfruttano proprietà geometriche diverse: c'è chi traccia un segmento orizzontale, poi uno verticale consecutivo e chiude la figura sfruttando la perpendicolarità incorporata nella carta quadrettata (che funge anch'essa da artefatto portatore dell'angolo di novanta gradi), e chi invece traccia due segmenti paralleli e congruenti e ne congiunge gli estremi sfruttando prima il parallelismo e poi la perpendicolarità. Inoltre, uno stesso artefatto come il righello può essere usato per compiti differenti, ad esempio confrontare la lunghezza di due pezzi di spago allineandoli sullo zero senza nemmeno leggere la misura numerica, oppure misurando ciascuno o calcolandone la differenza. L'insieme complessivo delle relazioni tra l'artefatto, il compito assegnato, il sapere matematico in gioco, gli schemi d'uso attivati e i segni prodotti costituisce il potenziale semiotico dell'artefatto. Quando un docente progetta un'attività, deve compiere un'analisi a priori di tale potenziale semiotico, prevedendo quali comportamenti, schemi e segni emergeranno dalla consegna.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra artefatto e strumento?",
+          "risposta": "L'artefatto è l'oggetto materiale o virtuale considerato nella sua dimensione oggettiva, come un righello, un quadernone o una griglia numerica. Lo strumento nasce quando un soggetto utilizza l'artefatto per svolgere un compito specifico, caricandolo di una componente soggettiva costituita dai propri schemi d'uso. Pertanto, lo stesso artefatto può diventare strumenti diversi a seconda di chi lo usa e di come lo impiega."
+        },
+        {
+          "domanda": "Cosa dimostra l'esempio del disegno di un rettangolo su carta quadrettata con il righello?",
+          "risposta": "Dimostra che anche una consegna molto semplice attiva schemi d'uso differenti che sfruttano proprietà matematiche diverse, come la perpendicolarità tra lati consecutivi oppure il parallelismo e la congruenza dei lati opposti. Inoltre evidenzia che spesso interagiscono più artefatti contemporaneamente: in questo caso il righello fornisce la linearità, mentre la carta quadrettata incorpora già il concetto di angolo di novanta gradi."
+        },
+        {
+          "domanda": "Che cosa si intende per potenziale semiotico di un artefatto?",
+          "risposta": "Il potenziale semiotico è l'insieme di tutte le relazioni che intercorrono tra l'artefatto, la consegna data agli studenti, il sapere matematico che si intende veicolare, gli schemi d'uso attivabili e i segni prodotti durante l'attività. Prima di proporre l'attività in classe, il docente deve svolgere un'analisi a priori di questo potenziale. Questo gli permette di anticipare le possibili reazioni degli studenti e guidarli verso l'obiettivo didattico."
+        }
+      ]
+    },
+    {
+      "titolo": "Lo schema della mediazione semiotica, evoluzione dei segni e cicli didattici",
+      "testo": "Il nucleo operativo della teoria della mediazione semiotica è racchiuso in uno schema strutturale che pone al centro l'artefatto come mediatore, ossia ponte, su due dimensioni fondamentali. Da un lato l'artefatto media tra il mondo dell'allievo, fatto di esperienze e conoscenze iniziali, e il mondo della cultura ufficiale rappresentata dal docente, cioè il sapere sapiente. Dall'altro lato media tra ciò che è di competenza dell'insegnante, ovvero la formulazione della consegna e la scelta del sapere matematico da veicolare, e ciò che viene prodotto dallo studente durante l'attività: i segni. In questo contesto teorico, il termine segno assume un'accezione semantica molto ampia, comprendendo qualsiasi manifestazione esterna prodotta dal discente mentre affronta il compito o riflette su di esso: parole, espressioni facciali, gesti, suoni, disegni, grafici o tracce materiali. Questi segni si distinguono in due categorie principali con passaggi intermedi. I segni situati sono strettamente ancorati allo specifico artefatto e alla consegna particolare: nell'esempio della misurazione del banco con il quadernone, sono segni situati le tacche fatte sul bordo, il gesto di riportare il quadernone o espressioni deittiche come 'l'ho riportato dieci volte'; analogamente, sulla linea dei numeri, l'archetto disegnato per rappresentare uno spostamento è un segno situato comprensibile solo dentro quel diagramma. L'obiettivo didattico consiste nel far evolvere tali segni situati in segni matematici, cioè espressioni universali, indipendenti dal compito contingente e dall'artefatto utilizzato, comprensibili da chiunque, come l'enunciato 'il banco è lungo 136 centimetri' o la scrittura aritmetica 143 meno 50 meno 3. Come sottolineano le ricercatrici nell'articolo del 2008, tuttavia, la funzione di mediazione semiotica non si attiva automaticamente con il solo uso dell'oggetto: richiede un insegnante consapevole del potenziale semiotico, capace di integrare i significati matematici ufficiali con i significati personali degli studenti. Ogni soggetto possiede infatti immagini personali dei concetti (come associare l'idea di funzione esclusivamente a una curva sul piano cartesiano, trascurando le funzioni a punti), e il docente deve partire da queste ancore per armonizzarle con il sapere sapiente senza ignorarle né creare conflitti. Operativamente, tale evoluzione avviene orchestrando cicli didattici scanditi in fasi precise: il docente propone la consegna; gli studenti lavorano con l'artefatto a coppie o in piccolo gruppo affinché la necessità di comunicare favorisca l'emergere di segni situati; infine il docente analizza le produzioni e guida una discussione matematica collettiva per far evolvere i segni situati in segni matematici condivisi.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra segni situati e segni matematici?",
+          "risposta": "I segni situati sono produzioni verbali, gestuali o grafiche legate strettamente al compito specifico e all'artefatto usato, come le tacche sul banco per riportare il quadernone o l'archetto sulla linea dei numeri. I segni matematici sono invece rappresentazioni universali e decontestualizzate, comprensibili anche senza conoscere il compito iniziale, come dire che il banco misura 136 centimetri o scrivere 143 - 50 - 3. Il passaggio dai primi ai secondi costituisce il cuore della mediazione semiotica."
+        },
+        {
+          "domanda": "Perché l'artefatto non funziona automaticamente come mediatore semiotico?",
+          "risposta": "Perché la mediazione semiotica richiede l'intervento consapevole dell'insegnante, che deve conoscere il potenziale semiotico dell'artefatto e orchestrare l'attività. Il docente deve saper leggere i segni prodotti dagli studenti e collegare i loro significati personali, cioè le immagini mentali spontanee che possiedono di un concetto, con i significati matematici ufficiali del sapere sapiente. Senza questa regia didattica, l'oggetto resta un semplice supporto pratico."
+        },
+        {
+          "domanda": "Come si articola un ciclo didattico nella teoria della mediazione semiotica?",
+          "risposta": "Il ciclo inizia con la consegna aperta proposta dal docente e prosegue con il lavoro degli studenti sull'artefatto, svolto preferibilmente a coppie o in piccoli gruppi per stimolare la comunicazione e quindi la produzione esplicita di segni. Successivamente, l'insegnante raccoglie e analizza queste produzioni individuali o di gruppo. La fase conclusiva è la discussione matematica collettiva, in cui il docente guida la condivisione dei segni situati per farli evolvere in segni matematici."
+        }
+      ]
+    },
+    {
+      "titolo": "La griglia dei numeri: percorsi, validazione e transizione verso l'algebra",
+      "testo": "La griglia dei numeri, costituita da una tavola quadrata di dieci righe e dieci colonne contenente i numeri da 1 a 100, rappresenta un artefatto particolarmente ricco per attività didattiche flessibili. Il docente può scegliere se introdurla descrivendone subito la struttura per righe e colonne oppure lasciarla esplorare autonomamente agli studenti. Un compito significativo consiste nell'associare alle otto direzioni di movimento sulla griglia altrettante frecce colorate: ad esempio, salire di una casella (freccia gialla) corrisponde a meno 10, salire in diagonale a destra (freccia oro) a meno 9, scendere di una casella (freccia verde) a più 10, scendere in diagonale a sinistra (freccia grigia) a più 9, spostarsi a sinistra (freccia viola) a meno 1 e a destra (freccia rossa) a più 1. Agli studenti viene chiesto di tracciare un percorso dalla casella 16 alla casella 82 usando solo i movimenti consentiti e di tradurre poi tale percorso grafico in una scrittura aritmetica. Questo quesito aperto non possiede un'unica soluzione e genera immediatamente discussione: un gruppo può scendere con la freccia verde fino a 46 e poi usare la grigia fino a 82 scrivendo 16 + 10×3 + 9×4; un altro può scendere fino a 86 e spostarsi a sinistra con la viola scrivendo 16 + 10×7 - 4 (dove il -4 traduce quattro applicazioni della freccia -1); un altro ancora può scrivere 16 + 3 + 9×7. Oltre a stimolare il confronto su criteri impliciti come l'assenza di diagonali o il minor numero di cambi di direzione, l'attività mostra che il numero 82 può essere espresso tramite molteplici rappresentazioni non canoniche oltre alla scrittura decimale standard. Emerge inoltre il problema cruciale della validazione: per stabilire se un percorso o un'espressione siano validi non basta verificare che il risultato aritmetico sia 82, come accadrebbe scrivendo 16 + 66. Occorrono tre condizioni formulate sia geometricamente sia aritmeticamente: raggiungere la casella finale 82, utilizzare esclusivamente operazioni corrispondenti alle frecce consentite e non uscire mai dai confini della griglia (sei passi a destra da 16 porterebbero fuori tavola). L'attività si presta anche al percorso inverso, chiedendo di disegnare il tracciato a partire dall'espressione aritmetica per esercitare il passaggio tra registri di rappresentazione. Infine, la griglia favorisce una transizione naturale dall'aritmetica all'algebra: inizialmente i bambini leggono ogni freccia come un'operazione ancorata alla casella di partenza, ad esempio 16 - 10 o 16 + 1; ragionando invece su una casella vuota, la freccia si trasforma in un operatore generale indipendente dal punto di partenza (-10, +1, +10), aprendo spontaneamente alla generalizzazione simbolica del tipo 'un qualsiasi numero più 10', ossia x + 10. Lavorare con griglie completamente vuote (come trovare il percorso dalla palma al tesoro) o parzialmente vuote per confrontare affermazioni di studenti fittizi consente inoltre di scardinare le rigidità del contratto didattico.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le tre condizioni di validità di un percorso sulla griglia dei numeri?",
+          "risposta": "In primo luogo, il percorso deve partire dal numero assegnato e raggiungere esattamente la casella di arrivo richiesta, come andare da 16 a 82. In secondo luogo, ogni passaggio deve corrispondere esclusivamente a una delle operazioni associate alle frecce consentite. Infine, il tracciato non deve mai oltrepassare i bordi della griglia: un'espressione come 16 + 66 dà 82 aritmeticamente, ma è invalida perché farebbe uscire dalla tavola."
+        },
+        {
+          "domanda": "In che modo la griglia dei numeri facilita il passaggio dall'aritmetica all'algebra?",
+          "risposta": "All'inizio gli studenti associano le frecce al numero specifico della casella di partenza, interpretandole come operazioni particolari quali 16 + 1 oppure 16 - 10. Quando però si rappresentano le frecce a partire da una casella vuota, queste vengono comprese indipendentemente dal numero iniziale, trasformandosi in operatori generali (+1, -10). Da qui risulta naturale introdurre l'idea di 'un qualsiasi numero più dieci' e quindi la scrittura algebrica x + 10."
+        },
+        {
+          "domanda": "Cosa sono le rappresentazioni non canoniche di un numero emerse con la griglia?",
+          "risposta": "Sono scritture aritmetiche diverse dalla forma decimale standard che tuttavia identificano esattamente lo stesso valore numerico. Nell'attività dalla casella 16 alla 82, espressioni come 16 + 10×3 + 9×4 oppure 16 + 10×7 - 4 rappresentano tutte il numero 82 in modi differenti. Questo aiuta gli studenti a comprendere che gli oggetti matematici non sono monolitici, ma possono essere visti in modi diversi a seconda dell'obiettivo."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come si ricava l'espressione aritmetica corrispondente alla moltiplicazione in colonna per 75 × 23?",
+      "back": "Nella moltiplicazione in colonna per 75 × 23, il diagramma operativo mostra due risultati intermedi specifici prima della somma finale: 225 e 1500, la cui addizione restituisce 1725. Per rendere conto in modo fedele di ciò che il diagramma rende visibile, l'espressione aritmetica più aderente mantiene integro il primo fattore 75 e scompone esclusivamente il secondo fattore 23 nella somma delle sue unità e delle sue decine, cioè 3 + 20. Applicando la proprietà distributiva della moltiplicazione rispetto all'addizione si ottiene quindi 75 × (3 + 20) = 75 × 3 + 75 × 20 = 225 + 1500 = 1725. Sebbene scomporre anche il 75 in 70 + 5 sia aritmeticamente corretto, questa scelta non rispecchierebbe direttamente gli elementi numerici mostrati dall'algoritmo in colonna."
+    },
+    {
+      "front": "Quale scomposizione caratterizza la moltiplicazione a gelosia e quali vantaggi strutturali offre?",
+      "back": "La moltiplicazione a gelosia utilizza una tabella a doppia entrata in cui ogni casella è divisa da una diagonale per separare le decine dalle unità, scomponendo entrambi i fattori secondo il loro valore posizionale. Nel caso di 75 × 23, l'operazione diventa (70 + 5) × (20 + 3), generando quattro prodotti parziali distinti: 70 × 20 (14 centinaia), 5 × 20 (10 decine), 70 × 3 (21 decine) e 5 × 3 (15 unità), le cui cifre vengono poi sommate lungo le diagonali per ottenere 1725. Il principale vantaggio strutturale di questo schema consiste nel separare con grande chiarezza i ruoli posizionali delle cifre, permettendo di calcolare i singoli prodotti parziali in qualsiasi ordine e di estendere agevolmente la procedura a numeri con più cifre."
+    },
+    {
+      "front": "Come funziona l'algoritmo della moltiplicazione egizia e quali proprietà matematiche utilizza?",
+      "back": "La moltiplicazione egizia si basa sul principio del raddoppiamento progressivo continuo. Si costruisce una tabella a due colonne scrivendo nella prima riga il numero 1 a destra e il primo fattore a sinistra (ad esempio 1 e 75), per poi raddoppiare ripetutamente entrambe le colonne: 2 e 150, 4 e 300, 8 e 600, 16 e 1200. Ci si arresta quando l'ulteriore raddoppiamento supererebbe il secondo fattore (32 è maggiore di 23). A questo punto si applica la proprietà associativa scomponendo 23 come somma di potenze di due presenti nella tabella, ossia 16 + 4 + 2 + 1, e tramite la proprietà distributiva si sommano i corrispondenti valori dell'altra colonna: 1200 + 300 + 150 + 75 = 1725. È possibile anche usare strategie sottrattive, come raddoppiare fino a 32 per moltiplicare per 31 e poi togliere 1."
+    },
+    {
+      "front": "Che relazione matematica lega la moltiplicazione per rette e nodi alla moltiplicazione a gelosia?",
+      "back": "La moltiplicazione per rette e nodi rappresenta i fattori tramite fasci di segmenti paralleli di colori diversi per distinguere decine e unità: per 75 × 23 si tracciano sette segmenti neri e cinque celesti incrociati con due neri e tre celesti. Contando le intersezioni per combinazione di colori emergono 15 nodi celeste-celeste, 21 e 10 nodi negli incroci misti tra nero e celeste, e 14 nodi nero-nero. Questi valori numerici coincidono esattamente con i prodotti parziali della moltiplicazione a gelosia, poiché entrambi gli algoritmi scompongono sia il moltiplicando sia il moltiplicatore in decine e unità. Inoltre, i due gruppi misti (21 e 10) vengono sommati insieme perché rivestono il medesimo ruolo posizionale, corrispondendo entrambi al prodotto tra decine di un fattore e unità dell'altro."
+    },
+    {
+      "front": "Perché è didatticamente utile confrontare algoritmi diversi ed evitare la rigidità nei segni?",
+      "back": "Confrontare più algoritmi di calcolo aiuta innanzitutto a superare il cosiddetto pensiero unico, cioè la convinzione errata che l'unica procedura conosciuta per abitudine (come la moltiplicazione in colonna) sia la sola esistente o l'unica valida. Dal punto di vista didattico e inclusivo, padroneggiare algoritmi alternativi consente all'insegnante di offrire una strategia diversa agli studenti che incontrano ostacoli con una specifica tecnica, principio estendibile anche alla divisione e alla risoluzione di problemi. Parallelamente, quando si usano segni distintivi come i colori per decine e unità, è essenziale educare alla flessibilità: i segni sono strumenti di supporto utili solo finché aiutano il ragionamento, mentre diventano controproducenti se ingabbiano lo studente in automatismi rigidi e paralizzanti."
+    },
+    {
+      "front": "Qual è la distinzione tra artefatto, schema d'uso e strumento nella teoria della mediazione semiotica?",
+      "back": "Nella teoria della mediazione semiotica, l'artefatto è definito come un oggetto reale o virtuale utilizzabile per svolgere compiti diversi, considerato nella sua natura oggettiva e non legato biunivocamente a un'unica funzione, come un quadernone, un righello o una griglia numerica. Lo schema d'uso rappresenta invece la modalità operativa concreta con cui un singolo soggetto o un gruppo impiega l'artefatto per affrontare una specifica consegna, come disporre un quadernone in verticale oppure aprirlo per lungo per misurare un banco. Lo strumento nasce dall'unione tra l'artefatto oggettivo e questa componente soggettiva data dagli schemi d'uso attivati. Pertanto, uno stesso artefatto può trasformarsi in strumenti differenti a seconda delle strategie adottate dagli studenti."
+    },
+    {
+      "front": "Cosa si intende per potenziale semiotico di un artefatto e perché richiede un'analisi a priori?",
+      "back": "Il potenziale semiotico di un artefatto è costituito dall'insieme articolato delle relazioni che collegano l'artefatto stesso, la consegna didattica assegnata agli studenti, il sapere matematico che l'insegnante intende veicolare, gli schemi d'uso che possono essere attivati e i segni prodotti durante l'attività. Secondo l'impostazione teorica introdotta nell'articolo del 2008, un artefatto non svolge automaticamente la funzione di mediatore semiotico: ciò avviene solo grazie alla consapevolezza dell'insegnante. Per questo motivo, prima di portare l'attività in classe, il docente deve svolgere un'accurata analisi a priori del potenziale semiotico, prevedendo quali schemi, difficoltà e segni emergeranno, sia sul piano dei significati personali degli alunni sia sul piano dei significati matematici ufficiali."
+    },
+    {
+      "front": "Come si distinguono i segni situati dai segni matematici nello schema della mediazione semiotica?",
+      "back": "Nello schema della mediazione semiotica, i segni comprendono ogni produzione esterna dello studente durante l'attività, inclusi gesti, parole, espressioni facciali, disegni o tracce materiali. I segni situati sono le produzioni iniziali strettamente ancorate allo specifico artefatto e alla consegna particolare: ad esempio, le tacche fatte sul banco per riportare il quadernone, la frase deittica 'l'ho riportato dieci volte' o l'archetto disegnato sulla linea dei numeri. Questi segni contengono già un'idea matematica, ma risultano comprensibili solo all'interno del contesto concreto. I segni matematici rappresentano invece il punto di arrivo universale e decontestualizzato, indipendente dall'artefatto e dalla consegna iniziale, comprensibile da chiunque, come l'enunciato 'il banco è lungo 136 centimetri' o l'espressione aritmetica 143 - 50 - 3."
+    },
+    {
+      "front": "Come si struttura un ciclo didattico e qual è il ruolo del docente tra significati personali e sapere sapiente?",
+      "back": "Un ciclo didattico nella teoria della mediazione semiotica si articola in fasi sequenziali orchestrate dall'insegnante. Il docente assegna innanzitutto una consegna aperta da svolgere con l'artefatto; successivamente gli studenti lavorano a coppie o in piccoli gruppi, poiché la necessità di comunicare tra pari stimola l'emergere di segni situati verbali, gestuali e scritti. L'insegnante raccoglie e analizza tali produzioni, per poi guidare una discussione matematica collettiva volta a far evolvere i segni situati in segni matematici. In tutto questo percorso il docente funge da mediatore tra due mondi che coesistono sempre in ogni soggetto: i significati personali (le immagini mentali spontanee costruite dallo studente, come pensare una funzione solo come curva) e il sapere sapiente ufficiale, armonizzandoli senza ignorarne alcuno né generare conflitti."
+    },
+    {
+      "front": "In che modo la griglia dei numeri supporta la validazione dei percorsi e il passaggio dall'aritmetica all'algebra?",
+      "back": "Nell'attività sulla griglia dei numeri 10 × 10 con frecce colorate associate a spostamenti aritmetici costanti (come +10, +9 o -1), il compito di andare da una casella a un'altra ammette molteplici soluzioni e rappresentazioni non canoniche dello stesso numero. Per stabilire la validità di un percorso occorre verificare tre condizioni sia geometriche sia aritmetiche: raggiungere la casella finale, utilizzare solo operazioni corrispondenti alle frecce consentite e non uscire mai dai confini della griglia. Inoltre, la griglia favorisce una transizione naturale verso l'algebra: inizialmente i bambini leggono ogni freccia come un'operazione legata alla casella di partenza (come 16 + 10), ma lavorando su caselle vuote la freccia diventa un operatore generale indipendente dal numero iniziale (+10), conducendo spontaneamente alla generalizzazione simbolica 'un qualsiasi numero più 10', ossia x + 10."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Nel diagramma della moltiplicazione in colonna per 75 × 23 compaiono i due numeri intermedi 225 e 1500. Uno studente propone l'espressione (70 + 5) × (20 + 3) per spiegare da dove nasce il risultato finale. Perché questa scrittura, pur essendo aritmeticamente corretta, non rispecchia fedelmente lo schema in colonna?",
+      "opzioni": [
+        {
+          "testo": "Perché applica la proprietà associativa al posto di quella distributiva, alterando l'ordine naturale dei fattori nell'operazione.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché scompone anche il primo fattore, facendo perdere il legame diretto con i prodotti parziali visibili nello schema.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché impedisce di sommare le decine con le unità, rendendo impossibile ricostruire la cifra delle centinaia nel risultato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'espressione più aderente al diagramma in colonna è 75 × (3 + 20) = 75 × 3 + 75 × 20, che mantiene integro il 75 e genera direttamente i due addendi intermedi 225 e 1500. Scomporre anche il 75 in 70 + 5 corrisponde invece alla logica della gelosia o di rette e nodi, facendo scomparire dal calcolo il riferimento visivo al 225 e al 1500. Il distrattore sulla proprietà associativa è insidioso perché richiama una proprietà reale usata altrove nella lezione, ma qui la scomposizione sfrutta comunque la proprietà distributiva."
+    },
+    {
+      "domanda": "Confrontando la moltiplicazione a gelosia e quella per rette e nodi applicate a 75 × 23, si osserva che in entrambi gli algoritmi compaiono i valori 14, 21, 10 e 15. Qual è la differenza determinante nel modo in cui i due procedimenti gestiscono il valore posizionale di questi prodotti parziali?",
+      "opzioni": [
+        {
+          "testo": "Nella gelosia la separazione tra decine e unità avviene tramite caselle divise in diagonale, mentre in rette e nodi attraverso incroci cromatici da raggruppare per ruolo posizionale.",
+          "corretta": true
+        },
+        {
+          "testo": "Nella gelosia i prodotti parziali vanno calcolati procedendo da destra verso sinistra, mentre in rette e nodi l'ordine del conteggio delle intersezioni è libero.",
+          "corretta": false
+        },
+        {
+          "testo": "Nella gelosia i numeri 21 e 10 restano separati fino alla fine, mentre in rette e nodi vengono moltiplicati tra loro prima della somma finale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Entrambi gli algoritmi scompongono sia il moltiplicando sia il moltiplicatore in decine e unità, generando gli stessi prodotti parziali. La differenza risiede nel supporto rappresentativo: la gelosia usa una tabella a doppia entrata con diagonali che incanalano le cifre per ordine di grandezza, mentre rette e nodi usa colori diversi per distinguere le intersezioni e richiede di sommare gli incroci misti (21 e 10) perché condividono il ruolo di decine per unità. L'opzione sull'ordine obbligatorio da destra a sinistra è falsa perché proprio la gelosia consente di calcolare i prodotti parziali in qualsiasi ordine."
+    },
+    {
+      "domanda": "Eseguendo 75 × 23 con la moltiplicazione egizia, uno studente raddoppia fino alla riga 16 → 1200 e si ferma. Un compagno gli suggerisce che, se l'operazione fosse invece 75 × 31, converrebbe fare un raddoppiamento in più fino a 32. Quale ragionamento matematico giustifica questa strategia?",
+      "opzioni": [
+        {
+          "testo": "Con il raddoppiamento fino a 32 si evita di applicare la proprietà distributiva, riducendo il calcolo a una sola operazione di base.",
+          "corretta": false
+        },
+        {
+          "testo": "Superando il valore del secondo fattore si ottiene direttamente una stima per eccesso che sostituisce l'uso della tabella.",
+          "corretta": false
+        },
+        {
+          "testo": "Si può calcolare il prodotto per 32 e poi sottrarre una volta 75, riducendo il numero di righe da sommare rispetto alla scomposizione additiva.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nella moltiplicazione egizia per 31, la scomposizione additiva richiederebbe di sommare cinque righe della tabella (16 + 8 + 4 + 2 + 1), mentre spingersi fino a 32 permette di applicare la proprietà distributiva in forma sottrattiva (75 × (32 - 1) = 2400 - 75). Questa scelta dimostra come la conoscenza delle proprietà delle operazioni consenta di selezionare la strategia più conveniente. Il primo distrattore è ingannevole perché sembra semplificare la procedura, ma in realtà la sottrazione stessa si giustifica proprio grazie alla proprietà distributiva."
+    },
+    {
+      "domanda": "Durante un'attività di calcolo alla scuola primaria, un alunno afferma di non riuscire a distinguere le decine dalle unità perché sulla scheda non sono state colorate rispettivamente di rosso e di blu. Cosa rivela questa difficoltà dal punto di vista didattico?",
+      "opzioni": [
+        {
+          "testo": "Che l'alunno non ha ancora interiorizzato la differenza tra proprietà commutativa e associativa nella scrittura posizionale dei numeri.",
+          "corretta": false
+        },
+        {
+          "testo": "Che il segno cromatico, invece di sostenere il ragionamento, si è trasformato in un vincolo rigido che ostacola l'autonomia risolutiva.",
+          "corretta": true
+        },
+        {
+          "testo": "Che il docente ha introdotto la discussione collettiva prima che la classe padroneggiasse gli algoritmi tradizionali in colonna.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I segni, come i colori usati per distinguere unità e decine in rette e nodi, hanno la funzione di aiutare a riconoscere i diversi ruoli posizionali. Tuttavia, se vengono applicati in modo meccanico e ripetitivo, possono ingabbiare e paralizzare lo studente quando il supporto visivo cambia o manca, proprio come accade con gli schemi fissi dati-domanda-disegno-svolgimento. Il distrattore sulle proprietà delle operazioni è fuorviante perché sposta l'attenzione su regole algebriche che non spiegano la dipendenza dal colore."
+    },
+    {
+      "domanda": "Nella prospettiva del laboratorio di matematica richiamata dalle Indicazioni Nazionali del 2012, perché proporre situazioni non deterministiche con più strategie risolutive favorisce una positiva cultura dell'errore?",
+      "opzioni": [
+        {
+          "testo": "Perché elimina la possibilità di commettere sbagli nei calcoli, permettendo a ciascun alunno di considerare valido il proprio procedimento.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché consente all'insegnante di valutare la classe tramite esercizi individuali alla lavagna, evitando il confronto verbale tra pari.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché abitua gli studenti a esplorare ipotesi, trattando un tentativo infruttuoso come un indizio utile per orientare la ricerca e l'argomentazione.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nel laboratorio di matematica, inteso come situazione di sperimentazione e negoziazione di significati, l'errore viene vissuto in modo naturale, come nella metafora della caccia al tesoro in cui cercare un indizio nel posto sbagliato aiuta a procedere oltre. Le situazioni aperte stimolano inoltre gli alunni a giustificare e sostenere il proprio punto di vista davanti a strategie diverse. Il primo distrattore è insidioso perché confonde la molteplicità di soluzioni valide con l'assenza di criteri di correttezza, mentre la validazione rimane fondamentale."
+    },
+    {
+      "domanda": "Nel quadro della teoria della mediazione semiotica, qual è la differenza sostanziale tra un artefatto e uno strumento quando una classe usa un righello per disegnare un rettangolo su carta quadrettata?",
+      "opzioni": [
+        {
+          "testo": "Il righello è l'oggetto considerato nella sua dimensione oggettiva, mentre diventa strumento quando lo studente lo carica dei propri schemi d'uso per svolgere la consegna.",
+          "corretta": true
+        },
+        {
+          "testo": "Il righello è uno strumento finché serve per tracciare linee dritte, mentre diventa artefatto quando viene abbinato alla struttura della carta quadrettata.",
+          "corretta": false
+        },
+        {
+          "testo": "Il righello costituisce l'artefatto materiale, mentre lo strumento coincide con la definizione geometrica ufficiale del rettangolo fornita dal docente.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'artefatto è l'oggetto reale o virtuale nella sua natura oggettiva, utilizzabile per scopi diversi; lo strumento nasce invece quando un soggetto impiega quell'oggetto per un compito specifico, caricandolo di una componente soggettiva data dagli schemi d'uso. Per questo motivo uno stesso righello può diventare strumenti diversi a seconda di come ciascuno lo adopera. Il secondo distrattore inverte esattamente la relazione tra i due termini, mentre il terzo confonde lo strumento con il sapere matematico."
+    },
+    {
+      "domanda": "Chiedendo agli studenti di disegnare un rettangolo su un foglio a quadretti con il righello, uno traccia prima un lato orizzontale e uno verticale consecutivo, mentre un altro traccia due lati orizzontali paralleli e poi ne unisce gli estremi. Cosa evidenzia questa situazione riguardo al potenziale semiotico?",
+      "opzioni": [
+        {
+          "testo": "Mostra che la stessa consegna può attivare schemi d'uso differenti che mobilitano proprietà geometriche diverse, come la perpendicolarità o il parallelismo.",
+          "corretta": true
+        },
+        {
+          "testo": "Dimostra che il righello da solo è sufficiente a generare l'angolo di novanta gradi, rendendo superflua la struttura della carta quadrettata.",
+          "corretta": false
+        },
+        {
+          "testo": "Indica che il secondo studente sta applicando una procedura incoerente, poiché la costruzione del rettangolo richiede di partire da due lati consecutivi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Anche un compito semplice può generare schemi d'uso distinti: il primo studente privilegia subito la perpendicolarità tra lati consecutivi, mentre il secondo sfrutta prima il parallelismo e la congruenza dei lati opposti. In entrambi i casi, inoltre, il successo dipende dalla cooperazione tra il righello e la carta quadrettata, che incorpora già l'angolo retto. Il secondo distrattore è insidioso perché trascura proprio il ruolo della carta quadrettata come secondo artefatto indispensabile per l'angolo di 90 gradi."
+    },
+    {
+      "domanda": "Nella teoria della mediazione semiotica, cosa distingue un segno situato (come le tacche sul banco riportando un quadernone o un archetto sulla linea dei numeri) da un segno matematico (come '136 centimetri' o '143 - 50 - 3')?",
+      "opzioni": [
+        {
+          "testo": "Il segno situato è prodotto in forma scritta sul quaderno, mentre il segno matematico emerge attraverso gesti ed espressioni orali durante il lavoro.",
+          "corretta": false
+        },
+        {
+          "testo": "Il segno situato riguarda le attività geometriche concrete, mentre il segno matematico appartiene all'ambito delle operazioni aritmetiche formali.",
+          "corretta": false
+        },
+        {
+          "testo": "Il segno situato è comprensibile solo in relazione al compito e all'artefatto usato, mentre il segno matematico è universale e indipendente dal contesto d'origine.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "I segni situati sono produzioni verbali, gestuali o grafiche legate strettamente alla consegna contingente e all'oggetto impiegato: senza conoscere l'attività del quadernone o la linea dei numeri, le tacche o l'archetto risultano opachi. I segni matematici rappresentano invece espressioni condivise e decontestualizzate che chiunque può interpretare. Il primo distrattore è ingannevole perché riduce erroneamente i segni alla loro forma espressiva, dimenticando che sia i gesti sia le parole possono rientrare nei segni situati."
+    },
+    {
+      "domanda": "Un docente consegna a piccoli gruppi un quadernone chiedendo di misurare il banco, convinto che l'uso dell'oggetto farà emergere spontaneamente il concetto di misura standardizzata senza bisogno di discussione collettiva. Perché questa aspettativa è problematica secondo la teoria della mediazione semiotica?",
+      "opzioni": [
+        {
+          "testo": "Perché il lavoro di gruppo ostacola l'emergere di segni situati, i quali si sviluppano meglio durante il lavoro individuale silenzioso.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'artefatto non media il sapere in modo automatico, ma richiede l'orchestrazione del docente per far evolvere i significati personali verso quelli matematici.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché i significati personali degli studenti coincidono già con il sapere sapiente, rendendo superflua l'analisi a priori del potenziale semiotico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Come evidenziato nella teoria della mediazione semiotica, la funzione mediatrice dell'artefatto non si attiva da sola: richiede un insegnante consapevole del potenziale semiotico che progetti cicli didattici, analizzi le produzioni e guidi la discussione matematica. È attraverso questa regia che i significati personali degli studenti vengono armonizzati con il sapere sapiente senza creare conflitti. Il primo distrattore è falso perché il lavoro a coppie o in piccolo gruppo serve proprio a stimolare la comunicazione e quindi la produzione di segni."
+    },
+    {
+      "domanda": "Nell'attività sulla griglia dei numeri da 16 a 82 con frecce colorate, uno studente scrive '16 + 66 = 82'. Un altro studente, invece, osservando una freccia su una casella vuota, passa da '16 + 10' a 'x + 10'. Cosa mostrano rispettivamente questi due episodi?",
+      "opzioni": [
+        {
+          "testo": "Il primo episodio rappresenta una valida strategia di calcolo rapido, mentre il secondo segnala una confusione tra il registro geometrico e quello aritmetico.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo episodio viola la proprietà commutativa dell'addizione, mentre il secondo dimostra che le frecce si applicano ai numeri a due cifre.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo mostra un percorso invalido perché viola i vincoli geometrici della griglia, mentre il secondo illustra il passaggio da operazione specifica a operatore algebrico generale.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Per essere valido sulla griglia, un percorso non deve solo raggiungere 82 aritmeticamente, ma deve tradurre movimenti consentiti dalle frecce senza uscire dai confini della tavola: aggiungere 66 implicherebbe passi che fanno uscire dalla griglia. Nel secondo episodio, staccare la freccia dal numero 16 e applicarla a una casella vuota trasforma l'azione in un operatore generale (+10), favorendo la transizione naturale dall'aritmetica all'algebra (x + 10). Il primo distrattore è insidioso perché chi guarda solo al risultato aritmetico potrebbe credere corretta l'uguaglianza 16 + 66 = 82."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
