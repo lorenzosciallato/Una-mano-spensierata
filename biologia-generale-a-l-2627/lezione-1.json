@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Presentazione del corso",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Definizione di essere vivente, sistematica, chimica della vita e struttura della cellula procariotica ed eucariotica.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere gli esseri viventi dai non viventi e comprendere perché i virus sono esclusi.",
+      "Applicare la classificazione gerarchica dei viventi e la nomenclatura binomiale.",
+      "Riconoscere e correggere le principali misconcezioni biologiche diffuse nei testi scolastici.",
+      "Comprendere il ruolo delle quattro macromolecole biologiche e del codice genetico universale.",
+      "Descrivere le differenze tra cellula procariotica ed eucariotica e le funzioni dei principali organuli."
+    ],
+    "concetto_fondamentale": "Tutti gli organismi viventi sono costituiti da cellule che condividono un codice genetico universale e macromolecole comuni, evolvendosi e diversificandosi in un sistema gerarchico ordinato.",
+    "nota_extra": "Concentrati sulla logica e sul significato biologico dei processi (ad esempio perché avviene la sintesi proteica o come funziona la fagocitosi) piuttosto che sulla memorizzazione mnemonica di termini isolati, prestando attenzione alle definizioni esatte per evitare errori concettuali.",
+    "domande_autovalutazione": [
+      "Quali caratteristiche definiscono un essere vivente e perché i virus non rientrano pienamente in questa definizione?",
+      "Come funziona la nomenclatura binomiale di Linneo e qual è il criterio biologico per stabilire se due organismi appartengono alla stessa specie?",
+      "Quali sono le differenze principali tra animali, piante, funghi, protisti e monere, e perché alcune semplificazioni scolastiche generano misconcezioni?",
+      "In che modo un alfabeto di quattro basi azotate nel DNA riesce a codificare per venti diversi amminoacidi nelle proteine?",
+      "Quali sono le differenze strutturali fondamentali tra una cellula procariotica e una cellula eucariotica?",
+      "Come collaborano nucleo, ribosomi, reticolo endoplasmatico e apparato di Golgi all'interno della cellula, e qual è l'origine evolutiva dei mitocondri?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "essere-vivente-e-classificazione",
+      "titolo_breve": "1. Essere vivente e classificazione",
+      "sottotitolo": "Criteri della vita, sistematica gerarchica e nomenclatura binomiale.",
+      "titolo_esteso": "1. Essere vivente e classificazione",
+      "testo_modale": "<p>Un <strong>essere vivente</strong> è un organismo capace di nascere, crescere, riprodursi autonomamente, mutare e custodire al proprio interno il <strong>DNA</strong>, l'informazione necessaria per trasferire la vita. Per questo motivo i <strong>virus</strong> sono generalmente considerati non viventi: sono parassiti genetici obbligati che non possiedono cellule né un sistema autonomo di duplicazione.</p><p>La <strong>sistematica</strong> o <strong>tassonomia</strong> ordina i viventi in sette categorie gerarchiche (<strong>taxa</strong>), dalla più ampia alla più specifica:</p><ul><li><strong>Regno</strong>, <strong>Phylum</strong> (o tipo in botanica), <strong>Classe</strong>, <strong>Ordine</strong>, <strong>Famiglia</strong>, <strong>Genere</strong> e <strong>Specie</strong>.</li><li>Nella <strong>nomenclatura binomiale</strong> introdotta da Carlo Linneo, ogni specie è identificata da due nomi latini in corsivo: il genere (con iniziale maiuscola) e l'epiteto specifico (tutto minuscolo), come <em>Homo sapiens</em>.</li><li>Due organismi appartengono alla stessa <strong>specie</strong> se possono accoppiarsi generando prole fertile.</li></ul>"
+    },
+    {
+      "id": "misconcezioni-biologiche",
+      "titolo_breve": "2. Misconcezioni biologiche",
+      "sottotitolo": "Errori comuni su piante, animali, invertebrati e vertebrati.",
+      "titolo_esteso": "2. Misconcezioni biologiche",
+      "testo_modale": "<p>Semplificare i concetti biologici non deve mai trasformarsi in errore scientifico. Alcune idee molto diffuse nei testi scolastici risultano biologicamente infondate e vanno corrette con precisione.</p><ul><li><strong>Movimento e regni</strong>: non è vero che solo gli animali si muovono e le piante restano immobili (si pensi ai girasoli); inoltre, gli organismi unicellulari fotosintetici mobili come certi flagellati appartengono ai <strong>protisti</strong>, non alle piante.</li><li><strong>Polpo e polipo</strong>: il <strong>polpo</strong> è un mollusco, mentre il <strong>polipo</strong> è uno stadio vitale dei celenterati (come le meduse).</li><li><strong>Vermi e molluschi</strong>: i lombrichi sono <strong>anellidi</strong>, la tenia è un <strong>platelminta</strong> (verme piatto) e i vermi cilindrici sono <strong>nematodi</strong>; le stelle marine sono <strong>echinodermi</strong>, non molluschi.</li><li><strong>Insetti, aracnidi e chiocciole</strong>: gli <strong>insetti</strong> (esapodi) hanno sei zampe, mentre i ragni sono <strong>aracnidi</strong> con otto zampe; la <strong>chiocciola</strong> ha il guscio, la <strong>lumaca</strong> ne è priva.</li><li><strong>Vertebrati e invertebrati</strong>: la distinzione si basa esclusivamente sul possesso della <strong>colonna vertebrale</strong>, non dello scheletro interno (la seppia è un mollusco invertebrato pur avendo uno scheletro interno).</li></ul>"
+    },
+    {
+      "id": "chimica-della-vita",
+      "titolo_breve": "3. Chimica della vita",
+      "sottotitolo": "Macromolecole biologiche e universalità del codice genetico.",
+      "titolo_esteso": "3. Chimica della vita",
+      "testo_modale": "<p>La biochimica degli organismi rientra nella <strong>chimica organica</strong>, che studia i derivati del carbonio, pur avendo nell'<strong>acqua</strong> (H2O, molecola inorganica) un elemento essenziale. Le quattro grandi <strong>macromolecole biologiche</strong> sono polimeri formati dalla ripetizione di unità più piccole dette <strong>monomeri</strong>:</p><ul><li><strong>Carboidrati</strong>: formati da zuccheri monomerici (come il glucosio), forniscono energia immediata.</li><li><strong>Lipidi</strong>: costituiti da acidi grassi, fungono da riserva energetica a lungo termine.</li><li><strong>Proteine</strong>: lunghe catene di <strong>amminoacidi</strong> (venti tipi in natura) uniti da legami peptidici; svolgono funzioni strutturali, di trasporto, regolazione e movimento.</li><li><strong>Acidi nucleici</strong> (DNA e RNA): polimeri di <strong>nucleotidi</strong> che custodiscono e trasmettono l'informazione genetica.</li></ul><p>Il <strong>DNA</strong> usa quattro basi azotate (adenina, timina, guanina, citosina) lette a gruppi di tre (<strong>triplette</strong> o <strong>codoni</strong>). Le 64 combinazioni possibili codificano i 20 amminoacidi e i codoni di stop. Questo <strong>codice genetico</strong> è universale in tutti i viventi, a conferma della loro origine evolutiva comune.</p>"
+    },
+    {
+      "id": "cellula-e-organuli",
+      "titolo_breve": "4. Cellula e organuli",
+      "sottotitolo": "Teoria cellulare, procarioti, eucarioti e compartimenti interni.",
+      "titolo_esteso": "4. Cellula e organuli",
+      "testo_modale": "<p>Secondo la <strong>teoria cellulare</strong>, tutti i viventi sono formati da cellule, la cellula è l'unità strutturale e funzionale autonoma della vita e ogni cellula deriva da una cellula preesistente.</p><ul><li><strong>Cellula procariotica</strong> (1-10 micron): tipica di batteri e archei, è priva di un vero nucleo e di organuli membranosi, ma possiede i <strong>ribosomi</strong> per la sintesi proteica e una parete cellulare bersaglio degli <strong>antibiotici</strong> (inefficaci invece sui virus).</li><li><strong>Cellula eucariotica</strong>: possiede una doppia <strong>membrana fosfolipidica</strong> con proteine di scambio e un vero <strong>nucleo</strong> contenente il DNA (cromatina/cromosomi).</li><li><strong>Sintesi e digestione</strong>: l'<strong>RNA messaggero</strong> copia il DNA nel nucleo (trascrizione) e lo porta ai ribosomi, liberi o sul <strong>reticolo endoplasmatico rugoso</strong>, per la traduzione in proteine; il reticolo liscio sintetizza i lipidi. L'<strong>apparato di Golgi</strong> produce i <strong>lisosomi</strong>, vescicole con enzimi digestivi fondamentali nella <strong>fagocitosi</strong>.</li><li><strong>Mitocondri e citoscheletro</strong>: i mitocondri producono <strong>ATP</strong>, possiedono un proprio DNA di origine materna (teoria dell'<strong>endosimbiosi</strong>) e sono affiancati dal <strong>citoscheletro</strong>, che dà forma e movimento alla cellula.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "La biologia, il concetto di essere vivente e il metodo scientifico",
+      "testo": "La biologia, dal greco bios (vita) e logos (discorso), è la scienza che studia gli esseri viventi. Uno dei suoi primi e più complessi obiettivi è tracciare un confine chiaro tra ciò che è vivente e ciò che non lo è. Sebbene l'intuizione quotidiana permetta di distinguere immediatamente un animale da un sasso, dal punto di vista scientifico la definizione di essere vivente resta articolata e soggetta a limiti precisi. Oggi un organismo è definito vivente quando è in grado di nascere, crescere, riprodursi autonomamente, mutare nel tempo e custodire al proprio interno l'informazione necessaria per trasmettere la vita alle generazioni successive, ossia il DNA. Proprio l'applicazione rigorosa di questi criteri porta molti biologi a escludere i virus dal novero degli esseri viventi. A differenza dei parassiti animali obbligati, che pur vivendo all'interno di un ospite mantengono cellule proprie e un apparato autonomo di riproduzione, il virus è un parassita obbligato a livello genetico: non possiede cellule né un sistema proprio per duplicarsi, ma deve infettare le cellule dell'organismo ospite sfruttandone i meccanismi fisiologici per replicare il proprio materiale genetico. Per indagare i fenomeni della vita in modo rigoroso, la biologia si affida al metodo scientifico, ereditato dall'impostazione di Galileo Galilei e affinato dall'epistemologia moderna. Il processo si articola in quattro fasi fondamentali: l'osservazione attenta di un fenomeno naturale, la definizione chiara del problema da indagare, la formulazione di un'ipotesi esplicativa e infine la verifica o falsificazione sperimentale dell'ipotesi stessa. L'approccio sperimentale e l'osservazione diretta, anche attraverso strumenti ottici o semplici esperienze pratiche, permettono di trasformare l'intuizione iniziale in conoscenza scientifica verificabile.",
+      "check_points": [
+        {
+          "domanda": "Quali sono i criteri fondamentali che definiscono un essere vivente?",
+          "risposta": "Un essere vivente è un'entità capace di nascere, crescere e riprodursi in modo autonomo. Deve inoltre poter mutare e possedere al proprio interno un codice di informazioni, rappresentato dal DNA, attraverso cui trasmettere le istruzioni della vita. L'insieme di queste proprietà consente di distinguere la materia vivente da quella inanimata."
+        },
+        {
+          "domanda": "Perché i virus sono generalmente considerati entità non viventi?",
+          "risposta": "I virus sono considerati non viventi perché non sono costituiti da cellule e non possiedono un sistema proprio per duplicarsi autonomamente. Sono parassiti genetici obbligati che, per riprodursi, devono necessariamente entrare nelle cellule di un organismo ospite e sfruttarne l'apparato fisiologico. Questo li distingue dai parassiti cellulari o pluricellulari, che conservano comunque un proprio sistema riproduttivo."
+        },
+        {
+          "domanda": "Quali sono le fasi principali del metodo scientifico?",
+          "risposta": "Il metodo scientifico parte dall'osservazione di un fenomeno e prosegue con la definizione precisa del problema. Successivamente viene formulata un'ipotesi che possa spiegare quanto osservato. Infine, l'ipotesi viene sottoposta a verifica o falsificazione tramite esperimenti controllati."
+        }
+      ]
+    },
+    {
+      "titolo": "Sistematica, nomenclatura binomiale, specie e biodiversità",
+      "testo": "Per poter studiare l'immensa varietà degli organismi, la biologia necessita di un sistema logico di ordinamento chiamato sistematica o tassonomia, la disciplina che stabilisce i criteri di classificazione dei viventi. Dopo i primi tentativi non sistematici di Aristotele, fu Carlo Linneo con il Systema Naturae a fondare la classificazione moderna di piante e animali, introducendo la nomenclatura binomiale. Gli organismi sono ordinati in categorie sistematiche dette taxon (al plurale taxa), disposte secondo una gerarchia a sette livelli paragonabile a scatole cinesi, dal più grande al più piccolo: regno, phylum (chiamato tipo in botanica), classe, ordine, famiglia, genere e specie. Ad esempio, l'essere umano appartiene al regno degli animali, al phylum dei cordati (vertebrati), alla classe dei mammiferi (caratterizzati da parto e allattamento tramite ghiandole mammarie, diversamente dagli ovovivipari come la vipera o dall'ornitorinco), all'ordine dei primati, alla famiglia degli ominidi, al genere Homo e alla specie sapiens. Nella nomenclatura binomiale ogni specie riceve due nomi latini scritti in corsivo: il primo indica il genere e va sempre con la lettera iniziale maiuscola, il secondo è l'epiteto specifico o specie e va scritto interamente in minuscolo, come Homo sapiens, Felis catus, Canis lupus o Lactobacillus acidophilus. Sul piano biologico, due organismi appartengono alla stessa specie quando possono accoppiarsi generando una prole fertile; cane e lupo, per esempio, sono sottospecie della stessa specie (Canis lupus familiaris), mentre asino e cavallo sono specie distinte perché i loro incroci (mulo e bardotto) sono ibridi sterili. Nella classificazione classica di Whittaker si individuano cinque regni: le monere (batteri procarioti unicellulari), i protisti (eucarioti unicellulari da cui si sono evoluti gli altri eucarioti), le piante (autotrofe fotosintetiche), i funghi (più vicini agli animali che alle piante per struttura e fisiologia) e gli animali (eterotrofi). Oggi la filogenesi molecolare ha riorganizzato i quattro regni eucariotici in sei supergruppi, divisi in biconti e uniconti in base al numero di flagelli dei gameti maschili (gli animali e l'uomo sono uniconti perché lo spermatozoo ha un solo flagello). I numeri reali della biodiversità mostrano quanto la percezione umana sia distorta: quasi metà di tutte le specie viventi sono insetti, tutti i cordati (pesci, anfibi, rettili, uccelli e mammiferi) rappresentano appena il tre per cento, mentre i protisti raggiungono da soli circa il due per cento delle specie note.",
+      "check_points": [
+        {
+          "domanda": "Come si scrive correttamente un nome scientifico secondo la nomenclatura binomiale?",
+          "risposta": "La nomenclatura binomiale utilizza due termini latini scritti entrambi in corsivo. Il primo termine indica il genere e deve avere obbligatoriamente la lettera iniziale maiuscola, mentre il secondo termine è l'epiteto specifico e va scritto tutto in minuscolo. Esempi corretti sono Homo sapiens per l'uomo, Felis catus per il gatto e Canis lupus per il lupo."
+        },
+        {
+          "domanda": "Qual è il criterio biologico per stabilire se due organismi appartengono alla stessa specie?",
+          "risposta": "In assenza di un'analisi genetica diretta, due organismi sono considerati della stessa specie se possono accoppiarsi tra loro e dare origine a una prole fertile, capace cioè di riprodursi a sua volta. Se l'accoppiamento genera ibridi sterili, come avviene tra l'asino e il cavallo che producono muli o bardotti, i due genitori appartengono a specie diverse. Al contrario, il cane e il lupo possono incrociarsi generando figli fertili perché fanno parte della stessa specie."
+        },
+        {
+          "domanda": "Quali sono i cinque regni dei viventi e come si distribuisce la biodiversità?",
+          "risposta": "I cinque regni classici sono le monere (procarioti unicellulari), i protisti (eucarioti unicellulari), le piante (autotrofe), i funghi e gli animali (eterotrofi). Osservando i numeri della biodiversità, la nostra percezione centrata sui mammiferi è molto lontana dalla realtà: tutti i cordati insieme rappresentano solo il tre per cento delle specie. Gli insetti costituiscono quasi la metà di tutti gli organismi viventi, mentre i protisti arrivano da soli al due per cento."
+        }
+      ]
+    },
+    {
+      "titolo": "Errori concettuali e misconcezioni biologiche da evitare",
+      "testo": "Nell'insegnamento e nella divulgazione della biologia è necessario semplificare i concetti complessi senza mai tradire la verità scientifica. Molti testi scolastici diffondono invece vere e proprie misconcezioni che alterano la comprensione dei viventi. Un primo errore frequente consiste nell'affermare che gli animali si muovono mentre le piante stanno ferme: in realtà anche le piante compiono movimenti, come i girasoli che ruotano per seguire la luce solare. Ancora più grave è confondere i regni classificando come piante mobili organismi unicellulari fotosintetici dotati di flagelli, che sono invece protisti e non vegetali. Un'altra confusione molto comune riguarda il polpo e il polipo: il polpo è un mollusco cefalopode intelligente, mentre il polipo è uno stadio vitale, temporaneo o permanente, tipico dei celenterati come le meduse, la cui fase sessuale produce uova da cui si sviluppano appunto i polipi. Gravi inesattezze compaiono anche nella classificazione dei vermi e degli invertebrati marini: gli anellidi sono vermi dal corpo segmentato ad anelli come il lombrico, mentre la tenia è un parassita appartenente ai platelminti (vermi piatti) e non va confusa né con gli anellidi né con i nematodi (vermi cilindrici). Allo stesso modo, le stelle marine non sono molluschi, bensì echinodermi, e il rivestimento calcareo di chiocciole e bivalvi si chiama conchiglia, non guscio (termine riservato in zoologia alle uova). Anche la distinzione tra chiocciola e lumaca è netta: la chiocciola possiede la conchiglia, mentre la lumaca ne è priva. Nel campo degli artropodi, un errore ricorrente è definire il ragno come un insetto: gli insetti sono esapodi e possiedono sei zampe, mentre i ragni sono aracnidi e hanno otto zampe. Infine, è errato distinguere vertebrati e invertebrati in base alla presenza di uno scheletro interno o esterno: un organismo è vertebrato se possiede la colonna vertebrale, ed è invertebrato se ne è privo. La seppia dimostra chiaramente questa regola, poiché è un mollusco invertebrato dotato però di uno scheletro interno, noto comunemente come osso di seppia.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra polpo e polipo e tra chiocciola e lumaca?",
+          "risposta": "Il polpo e il polipo appartengono a gruppi animali completamente diversi: il polpo è un mollusco, mentre il polipo è uno stadio vitale dei celenterati, lo stesso gruppo delle meduse. Per quanto riguarda chiocciola e lumaca, la differenza visibile sta nella presenza della conchiglia: la chiocciola possiede la conchiglia a spirale, mentre la lumaca ne è del tutto priva. Entrambe le coppie di termini non devono mai essere usate come sinonimi."
+        },
+        {
+          "domanda": "Come si distingue rapidamente un insetto da un aracnide e un anellide da un platelminta?",
+          "risposta": "Per distinguere un insetto da un aracnide basta contare le zampe: gli insetti sono esapodi e hanno esattamente sei zampe, mentre gli aracnidi come i ragni ne possiedono otto. Per i vermi, gli anellidi come il lombrico hanno il corpo cilindrico suddiviso in tanti piccoli anelli. La tenia invece è un parassita intestinale appartenente ai platelminti, cioè ai vermi piatti, e si distingue sia dagli anellidi sia dai nematodi cilindrici."
+        },
+        {
+          "domanda": "Perché è sbagliato definire gli invertebrati come animali privi di scheletro interno?",
+          "risposta": "Il criterio che separa vertebrati e invertebrati non è la posizione dello scheletro, ma esclusivamente il possesso o meno della colonna vertebrale. I vertebrati possiedono vertebre, mentre gli invertebrati non le hanno, indipendentemente dal fatto che abbiano uno scheletro esterno o interno. L'esempio della seppia chiarisce l'errore: pur essendo un mollusco invertebrato, possiede al proprio interno una struttura scheletrica chiamata osso di seppia."
+        }
+      ]
+    },
+    {
+      "titolo": "La chimica della vita, le macromolecole e il codice genetico",
+      "testo": "I processi chimici e fisiologici degli esseri viventi sono oggetto della chimica organica, la branca che studia i composti basati sul carbonio, mentre la chimica inorganica si occupa degli altri composti, con l'eccezione fondamentale dell'acqua (H2O), indispensabile alla vita pur essendo priva di carbonio. La biochimica ruota attorno alle macromolecole biologiche, grandi strutture polimeriche costruite ripetendo unità più piccole chiamate monomeri. Proprio come le lettere di un alfabeto possono formare parole e frasi dal significato opposto a seconda dell'ordine in cui vengono disposte, così la diversa sequenza dei monomeri conferisce proprietà e funzioni differenti alle macromolecole. Le quattro classi fondamentali sono i carboidrati, i lipidi, le proteine e gli acidi nucleici. I carboidrati hanno come monomeri gli zuccheri semplici, come il glucosio, e rappresentano la fonte di energia immediata per l'organismo. Quando l'energia introdotta con i carboidrati è in eccesso, viene convertita e immagazzinata sotto forma di lipidi, formati da acidi grassi che costituiscono una riserva energetica a lungo termine. Le proteine, il cui nome deriva dal greco protos (principale), formano l'impalcatura essenziale del corpo e svolgono funzioni di struttura, supporto, trasporto metabolico, regolazione e movimento. Sono catene molto lunghe di amminoacidi, presenti in natura in venti tipi diversi: ogni amminoacido possiede un carbonio centrale legato a un gruppo amminico (NH2), a un gruppo carbossilico (COOH), a un atomo di idrogeno e a un gruppo radicale R variabile (nella glicina, l'amminoacido più semplice, R è un solo idrogeno). Gli amminoacidi si uniscono tra loro tramite il legame peptidico tra gruppo amminico e carbossilico. Gli acidi nucleici, infine, comprendono DNA e RNA e custodiscono l'informazione genetica. Il DNA è una doppia elica formata da due filamenti di nucleotidi, ciascuno dotato di una base azotata tra adenina (A), timina (T), guanina (G) e citosina (C): la timina si appaia sempre all'adenina con un doppio legame, mentre la guanina si appaia alla citosina con un triplo legame. Per tradurre un linguaggio a quattro lettere in uno a venti amminoacidi, la cellula legge i geni a gruppetti di tre basi chiamati triplette o codoni. Poiché le combinazioni possibili sono 64, il codice genetico è ridondante (più triplette indicano lo stesso amminoacido) e include codoni di stop che segnalano la fine della proteina. Questo codice è universale in tutti i viventi, dai batteri all'uomo, dimostrando l'origine evolutiva comune della vita sulla Terra.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza funzionale tra carboidrati, lipidi, proteine e acidi nucleici?",
+          "risposta": "I carboidrati, formati da zuccheri semplici come il glucosio, forniscono energia di pronto utilizzo all'organismo. I lipidi, costituiti da acidi grassi, fungono invece da energia di stoccaggio a lungo termine. Le proteine, polimeri di amminoacidi, garantiscono struttura, supporto, trasporto, regolazione e movimento, mentre gli acidi nucleici (DNA e RNA) conservano e trasmettono l'informazione genetica."
+        },
+        {
+          "domanda": "Com'è fatto un amminoacido e come si legano gli amminoacidi per formare una proteina?",
+          "risposta": "Ogni amminoacido possiede un atomo di carbonio centrale a cui sono legati un gruppo amminico (NH2), un gruppo carbossilico (COOH), un idrogeno e un radicale R che varia nei venti tipi esistenti in natura. Per costruire una proteina, gli amminoacidi si uniscono in lunghe catene attraverso il legame peptidico. Questo legame chimico si instaura proprio tra il gruppo amminico di un amminoacido e il gruppo carbossilico dell'amminoacido successivo."
+        },
+        {
+          "domanda": "Perché il codice genetico è letto a triplette e cosa dimostra la sua universalità?",
+          "risposta": "Il DNA dispone di sole quattro basi azotate ma deve specificare venti diversi amminoacidi: leggendo le basi a gruppi di tre (triplette o codoni) si ottengono 64 combinazioni possibili, più che sufficienti a coprire tutti gli amminoacidi e i segnali di stop. Questa ridondanza permette al linguaggio genetico di tradursi nel linguaggio proteico senza ambiguità. Il fatto che le stesse triplette codifichino gli stessi amminoacidi in ogni organismo, dai batteri all'uomo, è una delle prove più forti dell'evoluzione biologica da antenati comuni."
+        }
+      ]
+    },
+    {
+      "titolo": "La teoria cellulare, i procarioti, gli eucarioti e gli organuli",
+      "testo": "La teoria cellulare, nata dalle osservazioni del sughero al microscopio nel Seicento e consolidata nell'Ottocento su piante e animali, afferma tre principi cardine: tutti gli organismi viventi sono costituiti da cellule, la cellula è l'unità strutturale e funzionale autonoma dei viventi (gli organuli presi singolarmente non sopravvivono fuori dalla cellula) e ogni cellula deriva da una cellula preesistente. Poiché l'occhio umano distingue oggetti fino a circa 0,2 millimetri (200 micron), lo studio delle cellule richiede microscopi ottici (per l'ordine dei micron) ed elettronici o a forza atomica (per l'ordine dei nanometri e degli atomi). Esistono due modelli cellulari fondamentali: la cellula procariotica e la cellula eucariotica. La cellula procariotica, tipica di batteri e archei, misura tra 1 e 10 micron, è priva di un vero nucleo e di organuli delimitati da membrane, ma possiede un nucleoide con DNA (spesso accompagnato da un cromosoma circolare detto plasmide, scambiabile tra batteri), ribosomi per produrre proteine e una parete cellulare diversa da quella vegetale. Gli antibiotici uccidono i batteri proprio distruggendone la parete cellulare, ma sono del tutto inutili contro i virus e, se usati male o interrotti troppo presto, selezionano ceppi resistenti e danneggiano il microbiota intestinale; per questo i fermenti lattici vanno assunti al termine della terapia antibiotica. Per sterilizzare materiali uccidendo i batteri si usano invece l'autoclave (che supera i 100 gradi sotto pressione senza far bollire l'acqua) o la filtrazione a 0,2 micron quando il calore altererebbe i liquidi. La cellula eucariotica possiede invece un vero nucleo delimitato da una membrana nucleare con pori, che racchiude il DNA sotto forma di cromatina (che si condensa in cromosomi durante la divisione; nell'uomo sono 46, divisi in autosomi e cromosomi sessuali XX o XY) e i nucleoli, privi di membrana, che assemblano i ribosomi. La cellula è delimitata da una doppia membrana fosfolipidica attraversata da proteine di scambio e contiene il citoplasma con gli organuli. Il DNA non esce mai dal nucleo: viene trascritto in RNA messaggero (con uracile al posto della timina), che raggiunge i ribosomi, liberi o ancorati al reticolo endoplasmatico rugoso, per la traduzione in proteine, mentre il reticolo endoplasmatico liscio sintetizza i lipidi. L'apparato di Golgi (o dittiosoma nei testi botanici) rielabora le proteine e produce i lisosomi, vescicole ricche di enzimi digestivi che si fondono con le vescicole alimentari nella fagocitosi. I mitocondri sono le centrali energetiche cellulari: dotati di doppia membrana con creste interne, generano energia trasformando ADP in ATP. Sono organuli semiautonomi con un proprio DNA (mDNA), ereditato nell'uomo esclusivamente per via materna tramite la cellula uovo, residuo evolutivo di antichi batteri inglobati da cellule eucariotiche primordiali secondo la teoria endosimbiotica di Lynn Margulis. Infine, il citoscheletro di microtubuli e microfilamenti (come actina e miosina) conferisce forma alle cellule, come il profilo a bottoncino dei globuli rossi, e permette il movimento ameboide dei globuli bianchi o il battito di ciglia e flagelli, strutture conservate dall'evoluzione dai protisti ciliati fino alle cellule ciliate dell'orecchio umano.",
+      "check_points": [
+        {
+          "domanda": "Quali sono i tre principi della teoria cellulare e qual è la differenza principale tra procarioti ed eucarioti?",
+          "risposta": "La teoria cellulare stabilisce che tutti i viventi sono fatti di cellule, che la cellula è la più piccola unità strutturale e funzionale autonoma e che ogni cellula nasce da un'altra cellula preesistente. La differenza principale tra i due tipi cellulari risiede nel nucleo: la cellula procariotica (propria di batteri e archei) ne è priva e non ha organuli membranosi, eccetto i ribosomi. La cellula eucariotica possiede invece un vero nucleo delimitato da membrana e un sistema complesso di organuli interni."
+        },
+        {
+          "domanda": "Come agiscono gli antibiotici sui batteri e perché è importante completare la terapia prima di assumere fermenti lattici?",
+          "risposta": "Gli antibiotici distruggono la parete cellulare tipica dei batteri procarioti, provocandone la morte, mentre non hanno alcun effetto sui virus. Interrompere l'antibiotico prima del tempo lascia vivi i batteri più resistenti, che possono scambiarsi la resistenza genetica tramite plasmidi. Inoltre, i fermenti lattici vanno presi dopo il ciclo antibiotico sia per non essere uccisi dal farmaco stesso, sia per evitare che batteri probiotici eventualmente resistenti trasferiscano i propri geni di resistenza ai patogeni."
+        },
+        {
+          "domanda": "Qual è il ruolo dei mitocondri nella cellula e cosa afferma la teoria endosimbiotica?",
+          "risposta": "I mitocondri sono le centrali energetiche della cellula, dove sulla superficie delle creste della membrana interna viene prodotta energia chimica sotto forma di ATP. Secondo la teoria endosimbiotica di Lynn Margulis, essi derivano da antichi batteri inglobati circa un miliardo e mezzo di anni fa da cellule eucariotiche primitive ma non digeriti, stabilendo una simbiosi diventata poi inscindibile. Questa origine spiega perché i mitocondri possiedano un proprio DNA (ereditato solo dalla madre) distinto da quello nucleare."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Perché i virus non sono considerati esseri viventi dalla maggior parte dei biologi?",
+      "back": "La definizione biologica attuale qualifica come essere vivente un'entità capace di nascere, crescere, riprodursi autonomamente, mutare e custodire al proprio interno il DNA per trasmettere l'informazione della vita. Inoltre, secondo la teoria cellulare, tutti gli organismi viventi sono costituiti da cellule, che rappresentano l'unità strutturale e funzionale autonoma della vita. I virus non soddisfano questi requisiti perché sono privi di struttura cellulare e non dispongono di un apparato autonomo per duplicarsi. A differenza dei parassiti animali obbligati, che pur vivendo in un ospite conservano proprie cellule e un proprio sistema riproduttivo, il virus è un parassita genetico obbligato: per moltiplicarsi deve necessariamente invadere le cellule dell'ospite e sfruttarne i meccanismi fisiologici."
+    },
+    {
+      "front": "Come funziona la gerarchia della classificazione sistematica dei viventi?",
+      "back": "La sistematica o tassonomia ordina gli organismi viventi in categorie chiamate taxon (al plurale taxa), disposte su sette livelli gerarchici che procedono dal gruppo più ampio e inclusivo fino alla singola unità specifica, come in un sistema di scatole cinesi. Dall'alto verso il basso le sette categorie principali sono: regno, phylum (denominato tipo in botanica), classe, ordine, famiglia, genere e specie. Il regno raccoglie milioni di organismi molto diversi accomunati da caratteristiche di base, come gli animali eterotrofi con cellula animale; scendendo di livello, il numero di specie diminuisce progressivamente e aumentano le somiglianze anatomiche e fisiologiche, fino ad arrivare alla singola specie, definita dalla capacità di generare prole fertile."
+    },
+    {
+      "front": "Quali sono le regole della nomenclatura binomiale e il criterio biologico di specie?",
+      "back": "Introdotta da Carlo Linneo nel Systema Naturae, la nomenclatura binomiale assegna a ogni organismo un nome scientifico universale composto da due termini latini scritti in corsivo. Il primo termine indica il genere e deve iniziare sempre con la lettera maiuscola, mentre il secondo rappresenta l'epiteto specifico o specie e va scritto interamente in minuscolo, come nel caso di Homo sapiens o Canis lupus. Sul piano biologico, due organismi appartengono alla stessa specie quando possono accoppiarsi tra loro generando una prole fertile, capace cioè di riprodursi a sua volta. Se l'incrocio produce individui sterili, come accade tra asino e cavallo che generano muli o bardotti, si tratta di specie diverse."
+    },
+    {
+      "front": "Quali sono i cinque regni classici dei viventi e come si distribuisce la biodiversità?",
+      "back": "Nella classificazione classica di Whittaker gli esseri viventi sono suddivisi in cinque regni: le monere, che comprendono i batteri unicellulari procarioti; i protisti, organismi unicellulari eucarioti da cui si sono evoluti gli altri gruppi complessi; le piante, organismi autotrofi capaci di sopravvivere tramite fotosintesi; i funghi, più vicini agli animali che alle piante per struttura e fisiologia; e gli animali, organismi eterotrofi che devono procurarsi il cibo. Analizzando i numeri reali della biodiversità emerge che i mammiferi e tutti i cordati (pesci, anfibi, rettili, uccelli e mammiferi) rappresentano appena il tre per cento delle specie totali. Quasi la metà di tutti i viventi è costituita dagli insetti, mentre i protisti coprono circa il due per cento."
+    },
+    {
+      "front": "Qual è il criterio corretto per distinguere vertebrati e invertebrati, e cosa dimostra la seppia?",
+      "back": "Una delle misconcezioni più diffuse nei testi scolastici consiste nel definire vertebrati gli animali dotati di scheletro interno e invertebrati quelli con scheletro esterno o privi di scheletro. In realtà, la distinzione biologica si basa esclusivamente sul possesso o meno della colonna vertebrale: i vertebrati hanno le vertebre, mentre gli invertebrati ne sono privi, indipendentemente dal tipo di scheletro che possiedono. L'esempio della seppia chiarisce perfettamente questa regola: la seppia è un mollusco e quindi appartiene a pieno titolo agli invertebrati perché non ha la colonna vertebrale, ma al proprio interno presenta comunque una struttura scheletrica rigida, comunemente nota come osso di seppia."
+    },
+    {
+      "front": "Come si distinguono polpo e polipo, e perché non bisogna confondere anellidi, platelminti e nematodi?",
+      "back": "In biologia molte somiglianze linguistiche nascondono organismi appartenenti a gruppi del tutto differenti. Il polpo è un mollusco cefalopode molto intelligente, mentre il polipo è uno stadio vitale, temporaneo o permanente, tipico dei celenterati come le meduse, la cui forma sessuata produce uova da cui nascono appunto i polipi. Allo stesso modo, i vermi non formano un gruppo unico: gli anellidi, come il lombrico, hanno il corpo suddiviso in tanti piccoli anelli; i platelminti, come il parassita intestinale tenia, sono vermi piatti; i nematodi sono invece vermi cilindrici. Anche nel mare le stelle marine vanno distinte dai molluschi perché appartengono al phylum degli echinodermi."
+    },
+    {
+      "front": "Quali sono le quattro macromolecole biologiche e da quali monomeri sono formate?",
+      "back": "La chimica organica della vita si fonda su quattro grandi classi di macromolecole, ovvero polimeri molto lunghi formati dalla ripetizione di unità più piccole dette monomeri, la cui diversa disposizione determina funzioni specifiche. I carboidrati sono costituiti da zuccheri monomerici, come il glucosio, e forniscono energia immediata all'organismo. I lipidi sono formati da acidi grassi e rappresentano la riserva energetica di stoccaggio a lungo termine. Le proteine sono lunghe catene di amminoacidi (venti tipi in natura) uniti da legami peptidici e svolgono funzioni strutturali, di supporto, trasporto, regolazione e movimento. Infine, gli acidi nucleici (DNA e RNA) sono polimeri di nucleotidi che custodiscono e trasmettono l'informazione genetica."
+    },
+    {
+      "front": "Come funziona il codice genetico a triplette e perché prova l'evoluzione biologica?",
+      "back": "Il DNA custodisce le istruzioni per costruire le proteine utilizzando un alfabeto chimico composto da sole quattro basi azotate: adenina, timina, guanina e citosina, dove l'adenina si lega sempre alla timina con un doppio legame e la guanina alla citosina con un triplo legame. Poiché le proteine sono formate da venti amminoacidi diversi, la cellula legge la sequenza del DNA a gruppetti di tre basi chiamati triplette o codoni. Le 64 combinazioni possibili risultano più che sufficienti per codificare tutti i venti amminoacidi (con una ridondanza di più triplette per lo stesso amminoacido) e alcuni codoni di stop che interrompono la catena. Questo codice genetico è universale in tutti gli esseri viventi, dai batteri all'uomo, dimostrando la discendenza evolutiva da organismi primordiali comuni."
+    },
+    {
+      "front": "Quali sono le differenze tra cellula procariotica ed eucariotica e come agiscono gli antibiotici?",
+      "back": "La cellula procariotica, tipica di batteri e archei, ha dimensioni ridotte tra 1 e 10 micron ed è priva di un vero nucleo e di organuli delimitati da membrane, possedendo tuttavia un nucleoide con materiale genetico, i ribosomi per produrre proteine e una parete cellulare diversa per composizione da quella vegetale. La cellula eucariotica possiede invece un vero nucleo con membrana nucleare e numerosi organuli specializzati. Gli antibiotici eliminano i batteri distruggendone proprio la parete cellulare, ma risultano inefficaci contro i virus, che ne sono privi. Interrompere l'antibiotico prima della fine della terapia lascia vivi i batteri più resistenti, capaci di trasferire la resistenza ad altri ceppi tramite plasmidi; inoltre i fermenti lattici vanno assunti solo dopo la cura."
+    },
+    {
+      "front": "Come collaborano nucleo, ribosomi, apparato di Golgi e mitocondri nella cellula eucariotica?",
+      "back": "Nella cellula eucariotica il DNA è custodito nel nucleo e non ne esce mai: viene copiato tramite trascrizione in RNA messaggero, che attraversa i pori nucleari e raggiunge i ribosomi (liberi nel citoplasma o ancorati al reticolo endoplasmatico rugoso) per essere tradotto in proteine, mentre il reticolo liscio sintetizza i lipidi. L'apparato di Golgi riceve le proteine, le elabora e produce i lisosomi, vescicole piene di enzimi digestivi che nella fagocitosi si fondono con le particelle ingerite per digerirle. L'energia necessaria a tutte queste attività viene fornita dai mitocondri sotto forma di ATP. Secondo la teoria endosimbiotica di Lynn Margulis, i mitocondri derivano da antichi batteri incorporati in cellule primordiali, motivo per cui conservano un proprio DNA di origine esclusivamente materna."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In laboratorio un biologo confronta un parassita animale obbligato, che vive nell'intestino di un mammifero, con un virus che infetta le vie respiratorie umane. Per quale motivo il primo rientra tra gli esseri viventi mentre il secondo viene generalmente escluso?",
+      "opzioni": [
+        {
+          "testo": "Perché il parassita animale è formato da cellule eucariotiche dotate di nucleo, mentre il virus ha una struttura cellulare procariotica più semplice.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché il parassita animale possiede un proprio DNA e un sistema autonomo per riprodursi, mentre il virus dipende dall'apparato cellulare dell'ospite.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché il parassita animale si nutre in modo eterotrofo nell'ospite, mentre il virus rimane inattivo finché non muta il proprio patrimonio genetico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il parassita animale obbligato, pur vivendo all'interno di un ospite, è costituito da cellule proprie e dispone di un proprio DNA e di un apparato autonomo per duplicarsi. Il virus invece è un parassita genetico obbligato che non possiede cellule né un sistema proprio di replicazione, dovendo sfruttare i meccanismi fisiologici delle cellule infettate. Il distrattore sulla struttura procariotica è ingannevole perché porta a confondere i virus con i batteri, ma i virus non possiedono alcuna cellula, nemmeno procariotica."
+    },
+    {
+      "domanda": "Al supermercato leggi sull'etichetta di uno yogurt la dicitura «contiene Lactobacillus Acidophilus», con entrambe le parole scritte con l'iniziale maiuscola. Secondo le regole della nomenclatura binomiale, che cosa segnala questa anomalia grafica?",
+      "opzioni": [
+        {
+          "testo": "Indica che si tratta di un ibrido sterile ottenuto incrociando due ceppi batterici appartenenti a generi differenti.",
+          "corretta": false
+        },
+        {
+          "testo": "Segnala che l'alimento contiene cellule eucariotiche anziché batteri, i quali vanno invece indicati interamente in minuscolo.",
+          "corretta": false
+        },
+        {
+          "testo": "Rivela un errore formale nella scrittura dell'epiteto specifico, suggerendo l'assenza di un biologo nel controllo dell'etichetta.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nella nomenclatura binomiale introdotta da Carlo Linneo, il primo nome indica il genere e va scritto con l'iniziale maiuscola, mentre il secondo rappresenta l'epiteto specifico e va scritto interamente in minuscolo, quindi Lactobacillus acidophilus. Un'imprecisione di questo tipo rivela la probabile mancanza di un controllo scientifico rigoroso nella realizzazione dell'etichetta alimentare. L'opzione sull'ibrido sterile confonde invece le regole ortografiche del nome scientifico con il criterio biologico che distingue due specie diverse."
+    },
+    {
+      "domanda": "In un centro faunistico convivono asini, cavalli, lupi e cani. Quale coppia dimostra, attraverso le caratteristiche della propria discendenza, di appartenere alla medesima specie biologica?",
+      "opzioni": [
+        {
+          "testo": "Il cane e il lupo, poiché dal loro incrocio nascono individui che a loro volta possono accoppiarsi e generare figli.",
+          "corretta": true
+        },
+        {
+          "testo": "L'asino e il cavallo, poiché dalla loro unione nascono muli e bardotti che ereditano tratti di entrambi i genitori.",
+          "corretta": false
+        },
+        {
+          "testo": "L'asino e il cavallo, poiché condividono lo stesso regno animale e la medesima classe dei mammiferi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Due organismi appartengono alla stessa specie biologica quando possono accoppiarsi tra loro dando origine a una prole fertile, capace cioè di riprodursi a propria volta. Cane e lupo sono sottospecie della stessa specie (Canis lupus) e generano cuccioli fertili. Il distrattore su muli e bardotti è particolarmente insidioso perché asino e cavallo possono effettivamente accoppiarsi, ma i loro figli sono ibridi sterili e ciò dimostra che i genitori appartengono a specie distinte."
+    },
+    {
+      "domanda": "Un libro di testo scolastico definisce gli invertebrati come «animali privi di scheletro interno» e subito dopo riporta la seppia come esempio di invertebrato marino. Perché l'esempio scelto contraddice la definizione del libro?",
+      "opzioni": [
+        {
+          "testo": "Perché la seppia appartiene agli echinodermi come la stella marina, un gruppo dotato di rivestimento rigido esterno.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché la seppia è un mollusco che alterna una fase vitale dotata di conchiglia esterna a una fase priva di sostegno.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché la seppia è priva di colonna vertebrale, ma possiede comunque al proprio interno una struttura scheletrica rigida.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il criterio scientifico che separa vertebrati e invertebrati è esclusivamente il possesso o meno della colonna vertebrale, non la posizione dello scheletro. La seppia è un mollusco invertebrato perché non ha vertebre, ma possiede al proprio interno uno scheletro noto come osso di seppia, smentendo la definizione errata del testo. Il distrattore sul ciclo vitale con fasi diverse confonde invece i molluschi con i celenterati come le meduse e i polipi."
+    },
+    {
+      "domanda": "Confrontando il ruolo energetico dei carboidrati e dei lipidi nell'organismo umano, qual è la differenza funzionale che distingue queste due classi di macromolecole?",
+      "opzioni": [
+        {
+          "testo": "I carboidrati garantiscono energia disponibile nell'immediato, mentre i lipidi fungono da riserva energetica accumulata a lungo termine.",
+          "corretta": true
+        },
+        {
+          "testo": "I lipidi forniscono energia di pronto impiego durante lo sforzo, mentre i carboidrati servono soprattutto a costruire i tessuti muscolari.",
+          "corretta": false
+        },
+        {
+          "testo": "I carboidrati sono polimeri privi di atomi di carbonio, mentre i lipidi rientrano nella chimica organica perché contengono zuccheri.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I carboidrati, costituiti da zuccheri monomerici come il glucosio, rappresentano la fonte di energia immediata che il corpo utilizza sul momento. Quando l'energia introdotta supera il fabbisogno immediato, viene convertita in acidi grassi e immagazzinata sotto forma di lipidi come scorta a lungo termine. L'opzione che attribuisce ai carboidrati la costruzione dei tessuti è sbagliata perché confonde la funzione degli zuccheri con il ruolo strutturale proprio delle proteine."
+    },
+    {
+      "domanda": "Immagina una sequenza di DNA in cui, per un errore di copia, una tripletta centrale viene trasformata in un codone di stop a metà del gene. Quale conseguenza diretta si verifica durante la sintesi proteica?",
+      "opzioni": [
+        {
+          "testo": "L'RNA messaggero sostituisce le basi di timina con l'uracile, impedendo al filamento di uscire dai pori del nucleo.",
+          "corretta": false
+        },
+        {
+          "testo": "La traduzione si interrompe prematuramente, producendo una catena proteica più corta e incompleta rispetto al previsto.",
+          "corretta": true
+        },
+        {
+          "testo": "La cellula inserisce un amminoacido diverso grazie alla ridondanza del codice, lasciando invariata la lunghezza della proteina.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel codice genetico le triplette specificano i venti amminoacidi, tranne i codoni di stop che segnalano l'interruzione della catena. La comparsa anticipata di un codone di stop a metà del gene induce il ribosoma a tagliare la proteina prima che sia completata. Il distrattore sulla ridondanza del codice è ingannevole perché molte mutazioni vengono effettivamente compensate da triplette sinonime, ma ciò non accade quando la tripletta diventa un segnale di arresto."
+    },
+    {
+      "domanda": "Un tecnico di laboratorio deve sterilizzare una soluzione per lenti a contatto che, se sottoposta a temperature elevate, subirebbe alterazioni chimiche diventando inutilizzabile. Quale procedura deve scegliere?",
+      "opzioni": [
+        {
+          "testo": "La filtrazione su membrane da 0,2 micron, poiché trattiene i batteri nel filtro senza alterare chimicamente la soluzione.",
+          "corretta": true
+        },
+        {
+          "testo": "L'uso dell'autoclave sotto pressione, poiché impedisce all'acqua di bollire mantenendo intatta la composizione chimica del liquido.",
+          "corretta": false
+        },
+        {
+          "testo": "Una breve ebollizione a pressione atmosferica, poiché elimina i microrganismi patogeni evitando di raggiungere i 130 gradi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La filtrazione con membrane a pori da 0,2 micron blocca fisicamente i batteri lasciando passare il liquido, che mantiene così inalterate le proprie proprietà chimiche. L'autoclave rappresenta il distrattore più insidioso: pur evitando l'ebollizione grazie alla pressione, porta il liquido tra 130 e 150 gradi e ne compromette comunque la stabilità chimica. Anche la semplice ebollizione a pressione atmosferica modifica la soluzione e non assicura l'eliminazione completa dei batteri."
+    },
+    {
+      "domanda": "Dopo tre giorni di terapia antibiotica prescritta per un'infezione batterica, un paziente si sente meglio, sospende il farmaco e inizia subito ad assumere fermenti lattici. Quali rischi comporta questa doppia scelta?",
+      "opzioni": [
+        {
+          "testo": "I fermenti lattici possono eliminare i globuli bianchi dell'intestino, impedendo all'organismo di completare la fagocitosi.",
+          "corretta": false
+        },
+        {
+          "testo": "L'interruzione dell'antibiotico impedisce ai virus residui di essere eliminati, mentre i fermenti bloccano l'assorbimento delle proteine.",
+          "corretta": false
+        },
+        {
+          "testo": "Sopravvivono i batteri più resistenti che possono diffondere la resistenza, e i fermenti rischiano di morire o cedere plasmidi di resistenza.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Sospendere l'antibiotico prima del termine lascia vivi i batteri più resistenti, che possono trasferire la resistenza genetica ad altri ceppi rendendo inefficaci le cure successive. Inoltre, assumere fermenti lattici mentre l'antibiotico è ancora attivo può uccidere i probiotici stessi oppure favorire il passaggio di plasmidi di resistenza dai probiotici ai patogeni. Il distrattore sui virus è errato perché gli antibiotici colpiscono la parete cellulare batterica e non hanno effetto sulle infezioni virali."
+    },
+    {
+      "domanda": "Un globulo bianco individua un batterio nel circolo sanguigno e lo ingloba in una vescicola per distruggerlo tramite fagocitosi. Quale organulo cellulare fornisce gli strumenti chimici necessari a completare la digestione del patogeno?",
+      "opzioni": [
+        {
+          "testo": "Il reticolo endoplasmatico liscio, che sintetizza lipidi per sciogliere la membrana fosfolipidica del patogeno ingerito.",
+          "corretta": false
+        },
+        {
+          "testo": "L'apparato di Golgi, che produce lisosomi carichi di enzimi digestivi pronti a fondersi con la vescicola contenente il batterio.",
+          "corretta": true
+        },
+        {
+          "testo": "Il nucleolo, che trascrive direttamente l'RNA messaggero nel citoplasma per trasformarlo in proteine antibatteriche.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nella fagocitosi, la vescicola che racchiude il batterio si fonde con un lisosoma, una vescicola prodotta dall'apparato di Golgi e ricca di enzimi digestivi che demoliscono il microrganismo. Il reticolo endoplasmatico liscio è un distrattore credibile perché ha una struttura membranosa simile al Golgi e produce lipidi, ma non è coinvolto nella produzione dei lisosomi. Il nucleolo invece si trova dentro il nucleo e serve ad assemblare le componenti dei ribosomi."
+    },
+    {
+      "domanda": "Analizzando il DNA mitocondriale di un individuo, un ricercatore osserva che le sequenze corrispondono a quelle della madre ma non mostrano tracce del contributo paterno. Quale evento della fecondazione spiega questo risultato?",
+      "opzioni": [
+        {
+          "testo": "Il cromosoma sessuale Y dello spermatozoo non contiene geni per i mitocondri, che sono invece portati dal cromosoma X materno.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo spermatozoo perde il flagello e i propri mitocondri entrando nella cellula uovo, che fornisce così gli organuli allo zigote.",
+          "corretta": true
+        },
+        {
+          "testo": "I mitocondri paterni vengono digeriti dai lisosomi del nucleo perché derivano da antichi batteri simbionti incompatibili.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Al momento della fecondazione, lo spermatozoo utilizza i suoi due grossi mitocondri per muovere il flagello, ma li perde insieme alla coda quando si fonde con la membrana della cellula uovo, lasciando entrare solo il nucleo. Tutti gli organuli dello zigote, compresi i mitocondri con il proprio DNA mitocondriale, derivano quindi esclusivamente dalla cellula uovo materna. Il distrattore sui cromosomi X e Y confonde il DNA nucleare con il DNA contenuto all'interno dei mitocondri."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
