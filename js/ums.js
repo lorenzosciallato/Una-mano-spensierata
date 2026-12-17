@@ -1191,7 +1191,7 @@ if (!fileDaCaricare) {
             superQuizData = Array.isArray(quizArr) ? quizArr : []; // dati sporchi -> nota, non crash
 
             if (superQuizData.length === 0) {
-                container.innerHTML = '<p class="quiz-empty-note">Quiz non disponibile per questa lezione.</p>';
+                container.innerHTML = '<p class="quiz-empty-note">Quiz in arrivo.</p>';
                 return;
             }
 
