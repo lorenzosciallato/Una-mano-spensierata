@@ -88,8 +88,7 @@
 
   /* ---------------- neve all'ingresso ---------------- */
   function neve() {
-    // la neve cade ogni volta che si è sulla schermata iniziale della home;
-    // si ferma con «Inizia» e riparte quando si torna alla schermata iniziale
+    // la neve cade sempre sulla home: schermata iniziale ed elenco delle materie
     if (RIDUCI || !document.getElementById('brandStage')) return;
     var cv = null, ctx, dpr = Math.min(window.devicePixelRatio || 1, 2), W, H, f = [], vivo = false, raf;
     function misura() { if (!cv) return; W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
@@ -104,7 +103,7 @@
       raf = requestAnimationFrame(passo);
     }
     function parti() {
-      if (vivo || !root.classList.contains('natale') || document.body.classList.contains('app-mode')) return;
+      if (vivo || !root.classList.contains('natale')) return;
       if (cv) { cv.remove(); cv = null; }
       cv = document.createElement('canvas'); cv.id = 'xn-neve'; cv.className = 'xn-deco'; cv.setAttribute('aria-hidden', 'true');
       document.body.appendChild(cv); ctx = cv.getContext('2d'); misura();
@@ -117,7 +116,7 @@
       var c = cv; cv = null; c.classList.add('via');
       setTimeout(function () { cancelAnimationFrame(raf); c.remove(); }, 1500);
     }
-    function controlla() { if (document.body.classList.contains('app-mode')) ferma(); else parti(); }
+    function controlla() { parti(); }
     new MutationObserver(controlla).observe(document.body, { attributes: true, attributeFilter: ['class'] });
     window.addEventListener('resize', misura);
     window.addEventListener('pageshow', function () { setTimeout(controlla, 50); });
