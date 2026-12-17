@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "29 ottobre 2026 – Ostacoli didattici nella geometria scolastica",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla generalizzazione di problemi geometrici alla stima, ai solidi, al pensiero proporzionale e ai registri semiotici",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Riconoscere e prevenire gli ostacoli didattici nella geometria scolastica, dalla posizione non prototipica delle figure alla stima delle grandezze.",
+      "Confrontare strategie risolutive diverse (algebriche, aritmetiche, per tentativi) e guidare la generalizzazione e l'equivalenza tra espressioni.",
+      "Collegare la geometria tridimensionale alle figure piane mediante lo sviluppo piano dei solidi.",
+      "Distinguere la logica additiva dalla logica moltiplicativa nei problemi di proporzionalità diretta.",
+      "Padroneggiare i concetti di prodotto cartesiano, relazione, funzione e i passaggi tra registri semiotici (trattamenti e conversioni)."
+    ],
+    "concetto_fondamentale": "Gli oggetti matematici non sono accessibili direttamente tramite i sensi ma solo attraverso rappresentazioni semiotiche; il passaggio consapevole tra strategie risolutive, domini contestuali e diversi registri di rappresentazione consente di superare ostacoli didattici ricorrenti come l'uso improprio della logica additiva o l'applicazione meccanica delle formule.",
+    "nota_extra": "Durante lo studio, prova a riscrivere ogni problema affrontato (tavoli, bevanda di Gianluca, ricetta del gazpacho) in almeno tre registri diversi — verbale, tabulare, algebrico e grafico — verificando sempre quali vincoli impone il contesto reale sul dominio della funzione.",
+    "domande_autovalutazione": [
+      "Perché è didatticamente rilevante discutere in classe l'equivalenza tra espressioni algebriche diverse che risolvono lo stesso problema geometrico, invece di limitarsi a verificare che diano lo stesso risultato numerico?",
+      "In che modo l'attività di stima della tempera sulle foglie attribuisce un significato concreto alle formule geometriche?",
+      "Quali relazioni tra 3D e 2D emergono dall'apertura delle scatole e dal tentativo di sbucciare un'arancia su un piano?",
+      "Perché nel problema della bevanda di Gianluca l'aggiunta di una quantità fissa di un litro per ogni ingrediente altera il sapore, e qual è l'errore concettuale sottostante?",
+      "Qual è la differenza rigorosa tra una relazione e una funzione, e perché invertire una funzione non produce necessariamente un'altra funzione?",
+      "Che cosa distingue un trattamento da una conversione tra registri semiotici, e quando una conversione può dirsi trasparente oppure opaca?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "generalizzazione-equivalenza",
+      "titolo_breve": "1. Generalizzazione ed equivalenza",
+      "sottotitolo": "Dal problema geometrico dei tavoli alla costruzione e al confronto di espressioni algebriche",
+      "titolo_esteso": "1. Generalizzazione ed equivalenza",
+      "testo_modale": "<p>Un problema geometrico apparentemente semplice, come determinare la lunghezza di una fila di tavoli modulari composti da <strong>quadrati grigi</strong> e <strong>cornici laterali</strong>, può generare strategie risolutive molto diverse tra loro.</p><ul><li><strong>Approccio algebrico con sistema:</strong> efficace per gli adulti, ma inadatto alla scuola primaria perché nasconde il significato geometrico immediato.</li><li><strong>Tentativi ed errori:</strong> consente di testare valori numerici, ma non permette alcuna generalizzazione per <em>n</em> moduli.</li><li><strong>Strategie aritmetico-geometriche generalizzabili:</strong> partire dal primo modulo completo e aggiungere i moduli interni (<em>120 + 90(n - 1)</em>), oppure ripetere <em>n</em> volte il modulo completo sottraendo le giunture centrali (<em>120n - 30(n - 1)</em>), o ancora fissare i due estremi aggiungendo i moduli centrali (<em>210 + 90(n - 2)</em>).</li></ul><p>In classe è fondamentale dimostrare l'<strong>equivalenza</strong> tra queste scritture tramite le proprietà delle operazioni, associando ogni termine al suo referente geometrico e introducendo così il concetto di <strong>funzione</strong> tra il numero naturale <em>n</em> dei moduli e la lunghezza totale <em>y</em>.</p>"
+    },
+    {
+      "id": "stima-pensiero-laterale-solidi",
+      "titolo_breve": "2. Stima, pensiero laterale e solidi",
+      "sottotitolo": "Attività significative per dare senso alle formule e collegare spazio tridimensionale e piano",
+      "titolo_esteso": "2. Stima, pensiero laterale e solidi",
+      "testo_modale": "<p>Nella didattica curricolare vengono spesso trascurati aspetti cruciali per la comprensione geometrica e per le prove standardizzate:</p><ul><li><strong>La stima delle grandezze:</strong> gli studenti faticano spesso con gli ordini di grandezza. L'attività della pittura delle foglie mostra che, partendo da approssimazioni empiriche, l'uso delle formule di triangoli e trapezi tramite <strong>triangolazione</strong> rende la stima più accurata, evitando che le formule restino gusci vuoti.</li><li><strong>Pensiero laterale:</strong> nel confronto tra cifre su una griglia a quadretti (come il quesito del 2005 del Rally Matematico Transalpino), è più economico annullare reciprocamente le parti identiche e lavorare solo sulle differenze invece di contare ogni singolo quadretto.</li><li><strong>Dal 3D al 2D:</strong> poiché viviamo in uno spazio tridimensionale, aprire confezioni reali lungo gli spigoli permette di scoprire lo <strong>sviluppo piano</strong> dei solidi (ad esempio, un cilindro formato da un rettangolo e due cerchi) e di intuire perché la <strong>sfera</strong> (come la buccia di un'arancia) non sia sviluppabile sul piano.</li></ul>"
+    },
+    {
+      "id": "logica-additiva-moltiplicativa",
+      "titolo_breve": "3. Logica additiva e moltiplicativa",
+      "sottotitolo": "L'ostacolo della proporzionalità diretta nel problema della bevanda di Gianluca",
+      "titolo_esteso": "3. Logica additiva e moltiplicativa",
+      "testo_modale": "<p>Il nucleo tematico delle relazioni e delle funzioni mette in luce un conflitto cognitivo frequente: la confusione tra <strong>ragionamento additivo</strong> e <strong>ragionamento moltiplicativo</strong>.</p><p>Nel problema della bevanda (3 litri di ananas, 2 di arancia e 4 di Sprite il primo giorno; 4, 3 e 5 litri il secondo giorno), l'aumento costante di 1 litro per ciascun ingrediente induce molti studenti a pensare che il sapore resti invariato. In realtà, affinché il gusto non cambi, deve rimanere costante il <strong>rapporto</strong> tra le quantità, non la loro differenza:</p><ul><li>Gli aumenti percentuali dei singoli ingredienti risultano diversi (+33,3% ananas, +50% arancia, +25% Sprite).</li><li>Il rapporto tra ananas e arancia passa da <em>3/2</em> a <em>4/3</em>, alterando l'equilibrio della ricetta.</li></ul><p>Occorre quindi correggere una definizione imprecisa molto diffusa: due grandezze sono <strong>direttamente proporzionali</strong> (<em>y = kx</em>) non semplicemente quando all'aumentare dell'una aumenta anche l'altra, ma quando al raddoppiare o triplicare dell'una anche l'altra raddoppia o triplica secondo la stessa costante.</p>"
+    },
+    {
+      "id": "registri-semiotici-funzioni",
+      "titolo_breve": "4. Funzioni e registri semiotici",
+      "sottotitolo": "Dalla definizione insiemistica di funzione ai trattamenti e alle conversioni",
+      "titolo_esteso": "4. Funzioni e registri semiotici",
+      "testo_modale": "<p>Una <strong>relazione</strong> tra due insiemi <em>A</em> e <em>B</em> è un qualsiasi sottoinsieme del <strong>prodotto cartesiano</strong> <em>A × B</em> (insieme delle coppie ordinate, operazione non commutativa). Una <strong>funzione</strong> è una relazione particolare in cui a ogni elemento di <em>A</em> è associato <strong>uno e un solo</strong> elemento di <em>B</em> (come accade associando ogni provincia italiana alla propria regione, ma non nell'inverso).</p><p>Poiché gli oggetti matematici non sono percepibili direttamente, l'attività matematica si fonda sull'uso coordinato di più <strong>registri semiotici</strong> (verbale, tabulare, algebrico, grafico-cartesiano, sagittale) e sul controllo del <strong>dominio</strong> imposto dal contesto reale (numeri naturali per le persone, reali positivi per i liquidi).</p><ul><li><strong>Trattamento:</strong> trasformazione di una rappresentazione all'interno dello stesso registro semiotico (es. <em>(x+1)(x+2) = x² + 3x + 2</em>).</li><li><strong>Conversione:</strong> passaggio da un registro semiotico a un altro (es. da formula algebrica a descrizione verbale o figura geometrica), operazione complessa che può risultare <strong>trasparente</strong> oppure <strong>opaca</strong> a seconda dell'obiettivo.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Dal problema geometrico dei tavoli alla generalizzazione algebrica",
+      "testo": "Riprendendo la riflessione sugli ostacoli didattici in geometria, come la tendenza a presentare i poligoni solo in posizioni prototipiche, l'analisi di un quesito INVALSI sui tavoli modulari mostra come un problema geometrico possa trasformarsi in un ponte naturale verso l'algebra e le funzioni. La situazione problematica presenta una sequenza di tavoli formati da quadrati grigi accostati e racchiusi alle estremità da una cornice laterale: con un quadrato grigio e due semicornici la lunghezza totale è 120, mentre con due quadrati grigi accostati e le due semicornici agli estremi la lunghezza diventa 210; si chiede di determinare la lunghezza di un tavolo con tre moduli e, successivamente, di generalizzare il procedimento per un numero generico n di moduli. Di fronte a questo compito emergono approcci profondamente diversi. Una prima strategia spontanea per chi ha già competenze avanzate è l'impostazione di un sistema di equazioni lineari, ad esempio ponendo x uguale alla lunghezza del quadrato grigio e y alla doppia cornice, strategia matematicamente corretta ma impraticabile alla scuola primaria. Un secondo approccio è quello per tentativi ed errori, che consiste nell'assegnare valori plausibili alle parti fino a far tornare i totali; pur potendo condurre alla risposta numerica in un test a scelta multipla, questo metodo non permette di cogliere la struttura del problema né di generalizzare. Molto più fertili sul piano didattico sono invece le strategie aritmetiche ancorate al significato geometrico delle parti. Una prima via consiste nel calcolare la lunghezza del singolo quadrato grigio per differenza tra la seconda e la prima figura, ottenendo 210 meno 120 uguale a 90, e nel ricavare la doppia cornice sottraendo 90 da 120, cioè 30; in generale, per n moduli si somma alla configurazione iniziale di 120 la lunghezza di n meno 1 moduli grigi, ottenendo 120 più 90 per (n meno 1), che può essere riscritta separando la parte variabile da quella fissa come 90n più 30. Una seconda strategia immagina di affiancare n moduli completi da 120 e di sottrarre le giunture centrali superflue: poiché ciascuna doppia cornice mancante vale 2 per 120 meno 210, ossia 30, e tra n tavoli vi sono sempre n meno 1 giunture, si ottiene l'espressione 120n meno 30 per (n meno 1). Una terza strategia sfrutta la simmetria dividendo a metà la figura da due moduli per ottenere i due pezzi terminali fissi da 105 ciascuno, a cui aggiungere gli n meno 2 moduli centrali privi di cornice, arrivando a 210 più 90 per (n meno 2). In classe è essenziale non limitarsi a verificare che tali formule producano lo stesso risultato numerico, ma guidare gli studenti a dimostrare la loro equivalenza attraverso le proprietà delle operazioni, come la proprietà distributiva, collegando ogni passaggio al significato geometrico e facendo emergere come l'espressione finale definisca una vera e propria funzione che associa a ogni numero naturale n una precisa lunghezza y.",
+      "check_points": [
+        {
+          "domanda": "Perché il metodo per tentativi ed errori risulta limitato rispetto alle strategie aritmetiche strutturate nel problema dei tavoli?",
+          "risposta": "Il metodo per tentativi ed errori può aiutare a individuare il valore numerico corretto in un caso specifico o in un quesito a risposta multipla. Tuttavia, non chiarisce la struttura geometrica del problema né distingue tra le componenti fisse e quelle variabili. Di conseguenza, non consente di ricavare una regola o un'espressione algebrica valida per un numero generico n di moduli."
+        },
+        {
+          "domanda": "Come si costruisce la strategia basata sulla ripetizione del modulo completo e sulla sottrazione delle giunture?",
+          "risposta": "Si parte dall'idea di moltiplicare per n la lunghezza del singolo modulo completo dotato delle due semicornici laterali, ottenendo 120n. Poiché accostando n moduli si eliminano le doppie cornici interne nei punti di contatto, occorre sottrarre queste parti sovrapposte. Verificando induttivamente che per due tavoli si elimina una giuntura e per tre se ne eliminano due, si sottraggono n meno 1 volte la misura della doppia cornice, ottenendo 120n meno 30 per (n meno 1)."
+        },
+        {
+          "domanda": "Qual è il valore didattico del confronto tra espressioni equivalenti in classe?",
+          "risposta": "Discutere l'equivalenza tra espressioni diverse evita che gli alunni si limitino a controllare l'uguaglianza del risultato numerico finale, che potrebbe derivare anche da calcoli privi di senso geometrico. Lavorare sui passaggi algebrici tramite le proprietà delle operazioni permette di vedere come strategie cognitive differenti conducano alla medesima legge matematica. Inoltre, abituare gli studenti a collegare ogni termine dell'espressione a un elemento della figura prepara il terreno per il concetto di funzione."
+        }
+      ]
+    },
+    {
+      "titolo": "Stima delle grandezze, pensiero laterale e geometria dei solidi",
+      "testo": "Accanto alla generalizzazione algebrica, la didattica della geometria richiede di colmare alcune lacune tradizionali che emergono con forza nelle rilevazioni standardizzate come le prove INVALSI. Un primo nodo critico è la capacità di stima: gli studenti spesso non sanno valutare ordini di grandezza plausibili, come stimare quanti chicchi di riso possano entrare in un vasetto di yogurt, perché nella pratica scolastica raramente vengono allenati a stimare. Per rendere significativa questa competenza si può proporre un'attività incentrata sulla pittura di diverse foglie: conoscendo la quantità di tempera necessaria per colorare la prima foglia, si chiede di stimare quanta tempera occorra per le altre. La ricchezza didattica di questo compito risiede nella possibilità di affrontarlo a due livelli: senza conoscere le formule geometriche si procede per sovrapposizioni, confronti visivi o ritagli, mentre disponendo delle formule dell'area del triangolo e del trapezio è possibile triangolare le foglie, approssimandone le superfici con poligoni noti di cui si stimano i lati. In questo modo, richiamando la riflessione di Francesco Speranza, le formule cessano di essere enunciati vuoti e si rivelano strumenti concreti per ridurre l'errore di approssimazione. Un secondo filone fondamentale è lo sviluppo del pensiero laterale e non puramente algoritmico, esemplificato dal quesito del Rally Matematico Transalpino sulle cifre del 2005 dipinte su un muro a quadretti. Dovendo stabilire chi consumi più pittura tra chi colora le cifre 2 e 0 e chi colora le cifre 0 e 5, una strategia scolastica rigida porta a contare tutti i quadretti di ciascuna cifra per poi confrontare i totali. Un approccio più economico consiste invece nel trattare il confronto come un'equazione visiva, eliminando reciprocamente le parti identiche: i due zeri si annullano subito, la base del 2 equivale alla parte inferiore del 5 e così via, concentrando il conteggio solo sulle differenze residue. Infine, merita una revisione profonda l'insegnamento dei solidi alla scuola primaria, spesso relegato alla fine del percorso o saltato del tutto. Poiché i bambini vivono in un mondo tridimensionale, partire dagli oggetti 3D risulta più concreto che introdurre subito figure piane astratte. L'attività definita 'rompere le scatole' invita gli alunni a portare confezioni reali e a tagliarle lungo gli spigoli per osservarne lo sviluppo piano: si scopre così che un cilindro aperto si trasforma in un rettangolo e due cerchi, mentre provando a sbucciare un'arancia senza spezzarne la buccia e ad appiattirla sul tavolo ci si rende conto che la sfera si increspa e non ammette uno sviluppo piano. Il percorso può essere completato in senso inverso facendo incollare sul quaderno sviluppi piani dotati di forellini, come la croce latina del cubo, per chiudere concretamente il solido tirando un filo di lana.",
+      "check_points": [
+        {
+          "domanda": "In che modo l'attività delle foglie dà significato alle formule delle aree?",
+          "risposta": "Senza l'uso delle formule, gli studenti possono stimare la tempera necessaria solo in modo approssimativo tramite confronti visivi, ritagli o sovrapposizioni. Quando invece dispongono delle formule dell'area del triangolo e del trapezio, possono triangolare la sagoma irregolare della foglia e stimare soltanto le lunghezze dei lati dei poligoni inscritti o circoscritti. La formula viene così percepita come uno strumento potente che migliora l'accuratezza della stima, anziché come una regola astratta da memorizzare."
+        },
+        {
+          "domanda": "Qual è il vantaggio del pensiero laterale nel problema delle cifre del 2005?",
+          "risposta": "La strategia puramente algoritmica prevede di contare uno per uno tutti i mattoncini che compongono le cifre assegnate ai due bambini, risultando lunga e soggetta a errori di conteggio. Il pensiero laterale suggerisce invece di cancellare mentalmente le parti uguali presenti in entrambi i gruppi, a partire dai due zeri identici fino ai segmenti corrispondenti tra il 2 e il 5. Riducendo il confronto alle sole differenze residue, la soluzione diventa molto più rapida ed economica."
+        },
+        {
+          "domanda": "Cosa insegna l'attività di apertura delle confezioni e della sbucciatura dell'arancia rispetto ai solidi?",
+          "risposta": "Tagliare lungo gli spigoli scatole e contenitori reali permette di mettere in relazione diretta lo spazio tridimensionale con il suo sviluppo piano bidimensionale, mostrando ad esempio che il cilindro è composto da un rettangolo e due cerchi. Il tentativo di distendere sul piano la buccia integra di un'arancia fa invece sperimentare concretamente un problema geometrico avanzato. Gli alunni osservano che la superficie si increspa e comprendono intuitivamente che la sfera non è un solido sviluppabile sul piano."
+        }
+      ]
+    },
+    {
+      "titolo": "Il conflitto tra logica additiva e moltiplicativa nei problemi di proporzionalità",
+      "testo": "L'ingresso nel nucleo tematico delle relazioni e delle funzioni avviene attraverso un problema autentico pensato per evidenziare uno degli ostacoli cognitivi più resistenti: la confusione tra ragionamento additivo e ragionamento moltiplicativo. Nel quesito proposto, Gianluca prepara la sua bevanda speciale mescolando 3 litri di succo d'ananas, 2 litri di succo d'arancia e 4 litri di Sprite, per un totale di 9 litri. Il giorno seguente, dovendo accogliere più amici, decide di aumentare la dose aggiungendo esattamente 1 litro a ciascun ingrediente, mescolando quindi 4 litri di ananas, 3 di arancia e 5 di Sprite, per un totale di 12 litri. Mentre Gianluca è convinto che il sapore resti invariato, l'amico Stefano sostiene che la bevanda sia diversa. L'errore tipico commesso anche da studenti adulti consiste nel dare ragione a Gianluca, cadendo nella trappola della logica additiva: poiché la differenza tra prima e dopo è costante per ogni componente (+1 litro), si tende a credere che la miscela mantenga le stesse caratteristiche. In realtà, affinché il sapore di una ricetta resti identico, ciò che deve conservarsi costante non è la differenza assoluta tra le dosi, bensì il rapporto proporzionale tra gli ingredienti o tra ciascun ingrediente e il totale, secondo una logica moltiplicativa. Questa tesi può essere dimostrata attraverso diverse strategie matematiche corrette. Una prima strada calcola l'aumento percentuale di ogni liquido rispetto alla quantità iniziale: il succo d'ananas aumenta di 1 litro su 3, cioè del 33,3 periodico per cento; il succo d'arancia aumenta di 1 litro su 2, cioè del 50 per cento; la Sprite aumenta di 1 litro su 4, cioè del 25 per cento. Poiché gli incrementi percentuali sono differenti, l'equilibrio gustativo risulta inevitabilmente alterato. Una seconda strategia confronta i rapporti frazionari interni: se nella ricetta originale il rapporto tra ananas e arancia è pari a 3 mezzi, il giorno successivo diventa 4 terzi, e poiché 3 mezzi è diverso da 4 terzi il sapore cambia; analogamente, confrontando rispetto al totale, l'ananas resta un terzo (3 noni e 4 dodicesimi), ma l'arancia passa da 2 noni a 3 dodicesimi (un quarto). Un ragionamento analogo emerge nell'adattamento della ricetta del gazpacho da 4 a 10 persone, risolvibile dividendo per 4 e moltiplicando per 10 (riduzione all'unità), dividendo per 2 e moltiplicando per 5 (porzione doppia), oppure raddoppiando la dose originale per ottenere 8 porzioni e sommando la metà della dose originale per le restanti 2 porzioni. Tutto ciò impone di correggere una definizione imprecisa molto diffusa a scuola: due grandezze sono direttamente proporzionali (y uguale a k per x) non semplicemente quando all'aumentare dell'una aumenta anche l'altra — condizione che si verificava anche nell'errore di Gianluca — ma quando al raddoppiare della prima raddoppia la seconda, al triplicare triplica e così via.",
+      "check_points": [
+        {
+          "domanda": "Perché il ragionamento additivo induce in errore nel problema della bevanda di Gianluca?",
+          "risposta": "Il ragionamento additivo porta a concentrarsi sulla variazione assoluta, osservando che ogni ingrediente è stato aumentato della stessa quantità fissa di un litro. Tuttavia, aggiungere un litro a una quantità iniziale di due litri (arancia) produce un incremento relativo del 50%, mentre aggiungerlo a quattro litri (Sprite) produce solo un incremento del 25%. Per mantenere inalterato il sapore occorre invece applicare una logica moltiplicativa che conservi invariati i rapporti tra le dosi."
+        },
+        {
+          "domanda": "Quali strategie alternative permettono di dimostrare che la bevanda del secondo giorno ha un sapore diverso?",
+          "risposta": "Si può calcolare l'aumento percentuale di ciascun ingrediente rispetto al giorno precedente, verificando che ananas (+33,3%), arancia (+50%) e Sprite (+25%) crescono in proporzioni diverse. In alternativa, senza calcolare i totali, si può confrontare direttamente il rapporto tra due ingredienti, notando che il rapporto ananas su arancia passa da 3 mezzi a 4 terzi. Infine, si può rapportare ogni singolo ingrediente al volume totale della bevanda, osservando ad esempio che la frazione di arancia cambia da 2 noni a 1 quarto."
+        },
+        {
+          "domanda": "Perché è scorretto definire la proporzionalità diretta dicendo solo che 'all'aumentare di una grandezza aumenta anche l'altra'?",
+          "risposta": "Questa formulazione è insufficiente perché descrive qualsiasi relazione crescente, inclusa quella errata di Gianluca in cui tutti gli ingredienti aumentano di un litro senza rispettare le proporzioni. Due grandezze sono direttamente proporzionali solo se il loro rapporto è costante, ovvero se sono legate dalla legge y uguale a k per x. La definizione corretta da trasmettere agli studenti è che quando la prima grandezza raddoppia, triplica o dimezza, anche la seconda raddoppia, triplica o dimezza."
+        }
+      ]
+    },
+    {
+      "titolo": "Fondamenti teorici di prodotto cartesiano, relazioni, funzioni e vincoli di dominio",
+      "testo": "Per lavorare con rigore sul nucleo tematico di relazioni e funzioni è necessario richiamare le definizioni insiemistiche di base e comprendere come esse interagiscano con i contesti reali dei problemi scolastici. Dati due insiemi A e B, il prodotto cartesiano A per B è definito come l'insieme di tutte le coppie ordinate (a, b) in cui il primo elemento appartiene ad A e il secondo appartiene a B. La cardinalità del prodotto cartesiano è data dal prodotto del numero di elementi dei due insiemi: ad esempio, combinando i 12 mesi dell'anno con i 7 giorni della settimana si ottengono 84 coppie ordinate, da (Gennaio, Lunedì) fino a (Dicembre, Domenica). Poiché le coppie sono ordinate, il prodotto cartesiano non gode della proprietà commutativa: B per A ha sempre 84 elementi, ma questi sono distinti da quelli di A per B perché hanno come primo elemento un giorno e come secondo un mese. Una relazione tra A e B è definita semplicemente come un qualsiasi sottoinsieme del prodotto cartesiano A per B. Essa non richiede necessariamente un nesso logico o semantico: anche un sottoinsieme arbitrario come {(Gennaio, Venerdì), (Gennaio, Martedì), (Maggio, Giovedì)} costituisce una relazione, così come una relazione definita da una regola precisa, ad esempio associare un mese a un giorno della settimana con la stessa lettera iniziale, che produce coppie come (Gennaio, Giovedì), (Marzo, Martedì) e (Marzo, Mercoledì) lasciando escluso Febbraio. All'interno dell'insieme delle relazioni, una funzione si distingue per una condizione molto restrittiva: una relazione tra A e B è una funzione se e solo se ad ogni elemento del primo insieme A è associato uno e un solo elemento del secondo insieme B. Nei diagrammi sagittali di Eulero-Venn, ciò significa che da ciascun elemento di A deve partire esattamente una freccia. Un esempio chiaro è offerto dalle province e dalle regioni italiane: la relazione che associa a ogni provincia la propria regione è una funzione, poiché ogni città appartiene a una sola regione; al contrario, la relazione inversa che associa a una regione le sue province non è una funzione, perché da elementi come le Marche partono più frecce verso Ancona, Macerata, Pesaro, Ascoli Piceno e Fermo. Quando si modellizza un problema reale tramite una funzione, inoltre, occorre prestare grande attenzione sia al termine di riferimento scelto sia al dominio imposto dal contesto. Nella ricetta della bevanda, la quantità di succo d'ananas espressa rispetto al totale è y uguale a un terzo x, mentre espressa rispetto al succo d'arancia diventa y uguale a tre mezzi x; in entrambi i casi la variabile x può assumere valori reali positivi (dominio continuo, escludendo i numeri negativi privi di senso fisico). Nel problema del gazpacho o in quello dei tavoli, invece, la variabile indipendente rappresenta il numero di persone o il numero di moduli: il dominio si restringe pertanto ai soli numeri naturali, e il grafico cartesiano corrispondente non sarà una retta continua ma un insieme di punti isolati allineati.",
+      "check_points": [
+        {
+          "domanda": "Perché il prodotto cartesiano tra due insiemi non è commutativo?",
+          "risposta": "Il prodotto cartesiano A per B è formato da coppie ordinate in cui il primo elemento proviene sempre da A e il secondo da B. Se si inverte l'ordine considerando B per A, il numero totale di coppie resta identico, ma cambia la struttura di ogni singola coppia, poiché il primo elemento apparterrà ora a B e il secondo ad A. Ad esempio, la coppia (Gennaio, Lunedì) è diversa dalla coppia (Lunedì, Gennaio), rendendo i due insiemi differenti."
+        },
+        {
+          "domanda": "Come si riconosce se una relazione è anche una funzione usando l'esempio di province e regioni?",
+          "risposta": "Una relazione è una funzione quando a ogni elemento dell'insieme di partenza corrisponde uno e un solo elemento dell'insieme di arrivo, ossia quando da ogni elemento del primo insieme parte esattamente una freccia. Associando ogni provincia alla propria regione si ottiene una funzione perché ciascuna provincia appartiene a una sola regione. Invertendo il verso, invece, la relazione non è più una funzione perché a una regione come le Marche corrispondono più province contemporaneamente."
+        },
+        {
+          "domanda": "In che modo il contesto reale modifica il dominio e il grafico di una funzione proporzionale?",
+          "risposta": "In ambito puramente matematico una funzione lineare come y uguale a un terzo x ha come dominio l'intero insieme dei numeri reali e si rappresenta come una retta continua. Nel contesto della bevanda di Gianluca, poiché i litri non possono essere negativi ma possono essere frazionari, il dominio si restringe ai numeri reali positivi. Nel caso del gazpacho o dei tavoli modulari, dove la variabile indipendente indica il numero di persone o di moduli, il dominio è limitato ai numeri naturali e il grafico corretto è costituito da punti isolati anziché da una retta continua."
+        }
+      ]
+    },
+    {
+      "titolo": "Registri semiotici di rappresentazione: trattamenti, conversioni e cambio di punto di vista",
+      "testo": "Il cuore dell'attività matematica risiede nella rappresentazione. Etimologicamente, rappresentare significa 'porre di fronte', ossia oggettivare qualcosa collocandolo al di fuori di sé per poterlo osservare e manipolare. In matematica questo aspetto assume un'importanza decisiva perché gli oggetti matematici — come un quadrato, un numero o una funzione — non sono entità fisiche percepibili direttamente tramite i sensi: non è possibile toccare un quadrato astratto, ma si può soltanto rappresentarlo. Storicamente e cognitivamente, molti problemi matematici rimasti aperti per decenni vengono risolti proprio grazie a un cambio di rappresentazione, ad esempio trasferendo un problema geometrico sul piano analitico o delle equazioni differenziali. Questo fenomeno psicologico è illustrato dall'illusione ottica della papera e del coniglio: chi osserva il disegno vede inizialmente una delle due figure, e il passaggio alla seconda non avviene in modo graduale, bensì tramite un riorientamento repentino in cui gli stessi tratti grafici (il becco e le orecchie) cambiano funzione. Allo stesso modo, cambiare registro di rappresentazione in matematica permette di vedere relazioni prima invisibili. Nel lavoro sulle relazioni e sulle funzioni emergono naturalmente almeno cinque registri semiotici diversi: il registro verbale del linguaggio naturale (esprimere a parole che il succo d'ananas è un terzo della bevanda o una volta e mezza il succo d'arancia), il registro tabulare (organizzare i valori in tabelle), il registro algebrico o analitico (scrivere l'equazione y uguale a tre mezzi x), il registro grafico sul piano cartesiano e il registro sagittale tramite diagrammi di Eulero-Venn. Non tutte le rappresentazioni sono ugualmente efficaci rispetto a uno specifico obiettivo: ad esempio, esprimere a parole la costante di proporzionalità 1,5 fratto 4 nel problema del gazpacho risulta macchinoso nel registro verbale, mentre appare immediato in tabella o in forma algebrica. All'interno di questo quadro teorico si distinguono due operazioni fondamentali. Si parla di trattamento quando si passa da una rappresentazione a un'altra rimanendo all'interno dello stesso registro semiotico, come accade nel registro algebrico sviluppando il prodotto (x più 1) per (x più 2) in x alla seconda più 3x più 2. Si parla invece di conversione quando si passa da un registro semiotico a un altro diverso, ad esempio traducendo l'espressione algebrica del quadrato di un binomio nella sua formulazione verbale e poi nella sua rappresentazione geometrica tramite aree di quadrati e rettangoli. Poiché questi passaggi non sono mai automatici né banali per gli studenti, il docente deve favorirli esplicitamente, tenendo anche conto del fatto che esistono conversioni trasparenti e conversioni opache: una formulazione come y maggiore di 2x è trasparente rispetto alla traduzione verbale 'l'insieme dei punti la cui ordinata è maggiore del doppio dell'ascissa', mentre dire che 'x e y sono concordi' risulta più opaco rispetto alla scrittura x per y maggiore di zero, che traduce direttamente l'idea di prodotto positivo.",
+      "check_points": [
+        {
+          "domanda": "Perché la rappresentazione è considerata il cuore dell'attività matematica e cosa illustra l'esempio della papera e del coniglio?",
+          "risposta": "Gli oggetti matematici sono astratti e non possono essere toccati o percepiti direttamente, quindi esistono per il pensiero solo attraverso le loro rappresentazioni. L'immagine ambigua della papera e del coniglio mostra che cambiare modo di vedere uno stesso oggetto richiede un riorientamento repentino, non un passaggio graduale. In matematica, cambiare registro di rappresentazione produce proprio questo cambio di prospettiva, sbloccando la comprensione e la risoluzione di problemi altrimenti fermi."
+        },
+        {
+          "domanda": "Qual è la differenza tra trattamento e conversione tra registri semiotici?",
+          "risposta": "Il trattamento è una trasformazione che avviene interamente all'interno dello stesso sistema o registro semiotico, come riscrivere un polinomio svolgendo un prodotto notevole nel registro algebrico. La conversione implica invece il passaggio da un registro semiotico a un altro, ad esempio passando da una formula algebrica a una tabella, a un grafico cartesiano o a una descrizione geometrica. Le conversioni rappresentano uno dei passaggi più delicati per gli studenti e richiedono un supporto intenzionale da parte dell'insegnante."
+        },
+        {
+          "domanda": "Cosa si intende per conversioni trasparenti e conversioni opache?",
+          "risposta": "Una conversione è trasparente quando la struttura di una rappresentazione si rispecchia in modo diretto e immediato nell'altro registro, rendendo agevole la traduzione rispetto all'obiettivo. È il caso di y maggiore di 2x, che si legge quasi parola per parola come 'ordinata maggiore del doppio dell'ascissa'. Al contrario, una conversione è opaca quando il legame è indiretto o nascosto, come tradurre 'x e y sono concordi' invece di 'il prodotto di x e y è positivo' per l'espressione xy maggiore di 0."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come si confrontano le tre strategie risolutive generalizzate per il problema INVALSI dei tavoli modulari?",
+      "back": "Nel problema dei tavoli formati da quadrati grigi e semicornici laterali (dove 1 modulo misura 120 e 2 moduli accostati misurano 210), si possono costruire tre espressioni algebriche generali per n moduli, tutte equivalenti ma legate a strategie visive distinte. La prima strategia parte dal primo modulo completo (120) e aggiunge gli n meno 1 quadrati grigi successivi da 90 ciascuno, generando 120 più 90 per (n meno 1), riducibile a 90n più 30. La seconda strategia moltiplica il modulo completo per n e sottrae le n meno 1 doppie cornici centrali eliminate nelle giunture, ottenendo 120n meno 30 per (n meno 1). La terza sfrutta la simmetria dividendo per 2 la figura da due moduli per fissare i due estremi da 105 e aggiungendo gli n meno 2 moduli centrali, ottenendo 210 più 90 per (n meno 2). In classe, dimostrare algebricamente la loro equivalenza tramite le proprietà delle operazioni permette di collegare ogni termine al suo significato geometrico."
+    },
+    {
+      "front": "Qual è il ruolo didattico dell'attività di stima della tempera sulle foglie?",
+      "back": "L'attività di stima della tempera sulle foglie risponde a una grave lacuna della didattica tradizionale: gli studenti, soprattutto nelle prove INVALSI, commettono spesso errori enormi di ordine di grandezza perché non sono abituati a stimare. Partendo dalla quantità di tempera nota per colorare una prima foglia, si chiede di stimare quella necessaria per foglie di forme e dimensioni diverse. Il punto di forza del compito è che può essere affrontato a livelli differenti di competenza. Senza conoscere le formule geometriche, i bambini procedono per confronti visivi, sovrapposizioni o ritagli. Quando invece padroneggiano le formule dell'area del triangolo e del trapezio, possono triangolare le foglie approssimandole con poligoni noti e stimandone solo i lati. In tal modo le formule non restano nozioni astratte e prive di senso, come evidenziato da Francesco Speranza, ma diventano strumenti utili a migliorare la precisione della stima."
+    },
+    {
+      "front": "Come funziona il pensiero laterale nel quesito del Rally Matematico Transalpino sulle cifre del 2005?",
+      "back": "Nel quesito del Rally Matematico Transalpino, sul muro della scuola restano da dipingere le cifre del 2005 disegnate su una griglia a quadretti: Sofia dipinge il 2 e il primo 0, mentre Mauro dipinge il secondo 0 e il 5, e si chiede chi userà più pittura. Una strategia puramente algoritmica e scolastica consiste nel contare tutti i quadretti che formano il 2 e lo 0 e confrontarli con la somma di tutti i quadretti dello 0 e del 5. Sebbene funzioni, questo metodo è lungo e poco economico. L'approccio basato sul pensiero laterale consiste invece nel trattare il confronto come un'equazione visiva, annullando reciprocamente le parti uguali: i due zeri sono identici e si elidono subito, poi si sovrappongono e si eliminano le porzioni corrispondenti tra il 2 e il 5, come la base inferiore e i tratti equivalenti. Lavorando soltanto sulle differenze residue si giunge alla risposta in modo molto più rapido ed elegante."
+    },
+    {
+      "front": "Perché è utile introdurre i solidi partendo dal mondo 3D attraverso l'attività 'rompere le scatole'?",
+      "back": "Nella scuola primaria la geometria dei solidi viene spesso affrontata in modo frettoloso o rimandata, nonostante i bambini vivano in un mondo tridimensionale che risulta percettivamente più concreto del piano bidimensionale, come sottolineato anche da Francesco Speranza. L'attività chiamata 'rompere le scatole' propone di portare in classe confezioni reali di varie forme (cubi, prismi, piramidi, cilindri) e di tagliarle lungo gli spigoli per aprirle e osservarne lo sviluppo piano. In questo modo gli alunni scoprono concretamente il legame tra spazio 3D e figure 2D, vedendo ad esempio che un cilindro aperto si trasforma in un rettangolo e due cerchi. Inoltre, provando a sbucciare un'arancia senza spezzarne la buccia e ad appiattirla sul tavolo, si sperimenta un problema geometrico avanzato: la buccia si increspa, mostrando intuitivamente che la sfera non è un solido sviluppabile sul piano. Il percorso può essere completato al contrario chiudendo sviluppi piani di cartoncino con un filo di lana."
+    },
+    {
+      "front": "Qual è l'errore concettuale principale nel problema della bevanda di Gianluca?",
+      "back": "Nel problema della bevanda, Gianluca mescola il primo giorno 3 litri di ananas, 2 di arancia e 4 di Sprite (9 litri totali) e il secondo giorno aumenta ogni ingrediente di 1 litro fisso (4 litri di ananas, 3 di arancia e 5 di Sprite, 12 litri totali), sostenendo che il sapore non cambi. L'errore concettuale nasce dall'applicazione della logica additiva al posto della logica moltiplicativa. Chi cade in questo ostacolo didattico ritiene che aggiungere la stessa quantità fissa a tutte le dosi mantenga inalterata la miscela, confondendo la costanza della differenza con la costanza del rapporto. In realtà, aggiungere 1 litro a 2 litri d'arancia significa aumentare la dose del 50%, mentre aggiungerlo a 3 litri di ananas significa aumentarla del 33,3% e a 4 litri di Sprite solo del 25%. Anche il rapporto diretto tra ananas e arancia cambia da 3 mezzi a 4 terzi. Per conservare il sapore, tutti gli ingredienti devono crescere secondo lo stesso fattore moltiplicativo."
+    },
+    {
+      "front": "Qual è la definizione corretta di proporzionalità diretta e perché la formulazione scolastica comune è imprecisa?",
+      "back": "A scuola si sente spesso ripetere che due grandezze sono direttamente proporzionali se 'all'aumentare dell'una aumenta anche l'altra'. Questa definizione è didatticamente imprecisa e fuorviante perché descrive una qualunque relazione crescente, includendo anche situazioni di crescita additiva non proporzionale come quella che induce in errore nel problema della bevanda di Gianluca, dove tutte le quantità aumentavano di un litro ma il sapore cambiava. Due grandezze x e y sono invece direttamente proporzionali solo quando sono legate da una costante moltiplicativa k, espressa dalla legge y uguale a k per x, in cui il rapporto y fratto x rimane costante. Sul piano verbale e intuitivo, la definizione corretta da proporre agli studenti è che due grandezze sono direttamente proporzionali quando al raddoppiare della prima anche la seconda raddoppia, al triplicare triplica, al dimezzare dimezza e così via, evidenziando esplicitamente la natura moltiplicativa della relazione."
+    },
+    {
+      "front": "Che cos'è il prodotto cartesiano tra due insiemi e che differenza c'è tra una relazione e una funzione?",
+      "back": "Dati due insiemi A e B, il prodotto cartesiano A per B è l'insieme di tutte le coppie ordinate (a, b) tali che il primo elemento appartiene ad A e il secondo a B; la sua cardinalità è il prodotto del numero di elementi dei due insiemi, e l'operazione non è commutativa perché invertendo l'ordine cambia la posizione degli elementi nelle coppie. Una relazione tra A e B è semplicemente un qualsiasi sottoinsieme del prodotto cartesiano A per B, indipendentemente dal fatto che esista o meno un criterio semantico o una regola logica a giustificarla. Una funzione è invece una relazione molto più restrittiva, caratterizzata dalla condizione che a ogni elemento del primo insieme A sia associato uno e un solo elemento del secondo insieme B. Nei diagrammi di Eulero-Venn, ciò equivale a richiedere che da ogni elemento dell'insieme di partenza esca esattamente una freccia, come avviene associando ogni provincia italiana alla sua regione, ma non nell'associazione inversa."
+    },
+    {
+      "front": "Come cambiano le rappresentazioni e il dominio di una funzione in base al contesto del problema?",
+      "back": "Quando si traduce un problema reale in una funzione, sia l'espressione analitica sia il dominio dipendono strettamente dalle grandezze messe in relazione e dal loro significato fisico. Nel contesto della bevanda di Gianluca, se si mette in relazione la quantità di succo d'ananas (y) con il totale della bevanda (x) si ottiene la funzione y uguale a un terzo x; se invece si mette in relazione lo stesso succo d'ananas con il succo d'arancia, la legge diventa y uguale a tre mezzi x. In entrambi i casi, poiché i litri di liquido possono assumere valori frazionari ma non negativi, il dominio della funzione è l'insieme dei numeri reali positivi e il grafico è una semiretta. Diversamente, nella ricetta del gazpacho in funzione del numero di persone o nel problema dei tavoli in funzione del numero di moduli, la variabile indipendente può assumere solo valori interi positivi: il dominio si restringe ai numeri naturali e il grafico corretto è un insieme di punti isolati, non una linea continua."
+    },
+    {
+      "front": "Cosa si intende per registri semiotici di rappresentazione e qual è il loro ruolo nell'apprendimento matematico?",
+      "back": "In matematica la rappresentazione costituisce il cuore dell'attività cognitiva: etimologicamente rappresentare significa 'porre di fronte', cioè oggettivare un concetto per poterlo osservare. Poiché gli oggetti matematici sono astratti e non accessibili tramite la percezione diretta dei sensi, essi possono essere studiati soltanto attraverso diverse rappresentazioni semiotiche. Nel lavoro su relazioni e funzioni si utilizzano principalmente cinque registri: il registro verbale (frasi in linguaggio naturale), il registro tabulare (tabelle di corrispondenza), il registro algebrico o analitico (formule ed equazioni), il registro grafico (punti o rette sul piano cartesiano) e il registro sagittale (diagrammi di Eulero-Venn con frecce). Non tutte le rappresentazioni risultano ugualmente trasparenti rispetto a un determinato scopo: una legge difficile da esprimere a parole può diventare immediata in tabella o in forma algebrica. Coordinare più registri consente, come nell'illusione ottica della papera e del coniglio, un riorientamento del punto di vista che facilita la risoluzione dei problemi."
+    },
+    {
+      "front": "Qual è la differenza tra trattamento e conversione tra registri semiotici, e cosa significa che una conversione è trasparente o opaca?",
+      "back": "All'interno della teoria dei registri semiotici si distinguono due operazioni cognitive fondamentali: il trattamento e la conversione. Il trattamento è il passaggio da una rappresentazione a un'altra mantenendosi all'interno dello stesso registro semiotico, come avviene nel registro algebrico quando si trasforma il prodotto (x più 1) per (x più 2) nel polinomio x alla seconda più 3x più 2. La conversione è invece il passaggio da una rappresentazione in un registro semiotico a una rappresentazione in un registro diverso, ad esempio traducendo l'espressione algebrica del quadrato di un binomio nella corrispondente frase verbale e poi nella scomposizione geometrica di un quadrato in aree minori. Poiché le conversioni non sono mai banali per gli alunni, il docente deve guidarle esplicitamente, distinguendo tra conversioni trasparenti e opache: una conversione è trasparente quando la struttura dell'espressione rispecchia direttamente l'altro registro (come y maggiore di 2x per 'ordinata maggiore del doppio dell'ascissa'), mentre è opaca quando richiede un passaggio interpretativo meno diretto (come leggere xy maggiore di zero come 'x e y concordi' anziché 'prodotto positivo')."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In una classe di quinta primaria, due gruppi risolvono il problema dei tavoli modulari con le espressioni 120 + 90(n - 1) e 120n - 30(n - 1). Un compagno verifica che per n = 3 entrambe danno 300 e ritiene quindi valida anche la propria scrittura 100 × 3, poiché restituisce lo stesso valore. Che cosa dovrebbe chiarire l'insegnante?",
+      "opzioni": [
+        {
+          "testo": "La scrittura 100 × 3 è accettabile almeno per il caso particolare n = 3, quindi l'unico limite è non aver ancora introdotto la lettera n.",
+          "corretta": false
+        },
+        {
+          "testo": "Le prime due espressioni sono equivalenti tramite le proprietà delle operazioni e hanno significato geometrico, mentre 100 × 3 è una coincidenza numerica priva di senso strutturale.",
+          "corretta": true
+        },
+        {
+          "testo": "Le prime due espressioni non sono equivalenti sul piano didattico perché la prima adotta una logica additiva crescente e la seconda una logica sottrattiva.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La risposta corretta evidenzia che l'equivalenza matematica in classe non si riduce al controllo del risultato numerico finale, ma richiede che ogni termine corrisponda a una parte della figura geometrica e che le formule siano trasformabili l'una nell'altra tramite le proprietà delle operazioni. Il distrattore più insidioso è considerare valida 100 × 3 per il caso singolo: ottenere 300 con fattori arbitrari non descrive né i moduli da 90 né le cornici da 30, risultando dunque un calcolo privo di aderenza al problema."
+    },
+    {
+      "domanda": "Qual è la differenza principale tra stimare la tempera necessaria per colorare una foglia tramite sovrapposizioni empiriche e stimarla tramite triangolazione con le formule del triangolo e del trapezio?",
+      "opzioni": [
+        {
+          "testo": "La triangolazione sposta la stima dall'intera superficie irregolare ai soli lati di poligoni noti, riducendo l'errore atteso e dando senso concreto alle formule.",
+          "corretta": true
+        },
+        {
+          "testo": "La triangolazione elimina del tutto il bisogno di stimare le misure, poiché sostituisce l'approssimazione visiva con un calcolo esatto dell'area.",
+          "corretta": false
+        },
+        {
+          "testo": "La sovrapposizione empirica serve soltanto per confrontare figure piane prototipiche, mentre la triangolazione si applica unicamente allo sviluppo piano dei solidi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Triangolare una foglia significa approssimarla con poligoni di cui si conoscono le formule dell'area, così da dover stimare soltanto le lunghezze dei loro lati e ottenere una valutazione più accurata rispetto al confronto visivo globale. In questo modo, come richiamato da Francesco Speranza, le formule acquistano utilità pratica anziché restare regole vuote. Il distrattore più insidioso afferma che la triangolazione elimini la stima, ma in realtà si continua a stimare: cambia l'oggetto della stima, che passa dalla superficie irregolare alle misure lineari dei poligoni."
+    },
+    {
+      "domanda": "Nel quesito del Rally Matematico Transalpino sulle cifre del 2005 su una griglia a quadretti, uno studente conta uno per uno i quadretti di ciascuna cifra e poi confronta le due somme. Come va valutata didatticamente questa scelta?",
+      "opzioni": [
+        {
+          "testo": "È una procedura errata sul piano concettuale perché confonde l'estensione interna delle cifre con il loro contorno perimetrale sulla griglia.",
+          "corretta": false
+        },
+        {
+          "testo": "È la strategia più formativa da incoraggiare in classe perché il conteggio sistematico evita le imprecisioni tipiche delle stime visive.",
+          "corretta": false
+        },
+        {
+          "testo": "È una strategia corretta ma poco economica, perché rinuncia al pensiero laterale che consente di elidere le parti uguali e valutare solo le differenze.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Contare ogni singolo quadretto conduce comunque al confronto corretto, ma richiede un lavoro lungo ed esposto a sviste di conteggio. Il pensiero laterale permette invece di trattare le cifre come un'equazione visiva, eliminando reciprocamente i due zeri identici e le porzioni comuni tra il 2 e il 5 per concentrarsi soltanto sulle differenze residue. Il distrattore più insidioso premia il conteggio algoritmico come più rigoroso, ma nella didattica della matematica si cerca proprio di abituare gli studenti a strategie non metodiche e più intelligenti."
+    },
+    {
+      "domanda": "In un laboratorio di geometria alla primaria, gli alunni tagliano lungo gli spigoli alcune confezioni reali e poi provano a sbucciare un'arancia senza spezzarla per distenderne la buccia sul banco. Che cosa mette in luce questa seconda parte dell'attività?",
+      "opzioni": [
+        {
+          "testo": "Dimostra che le superfici curve non possiedono alcun collegamento con le figure piane, rendendo impossibile aprire sul piano anche un contenitore cilindrico.",
+          "corretta": false
+        },
+        {
+          "testo": "Fa sperimentare concretamente che la sfera si increspa e non è sviluppabile sul piano, a differenza di altri solidi come cubi, piramidi e cilindri.",
+          "corretta": true
+        },
+        {
+          "testo": "Aiuta a intuire che il volume della sfera è minore di quello di un prisma circoscritto perché la buccia non riesce a coprire l'intera superficie del foglio.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Aprire scatole reali lungo gli spigoli collega lo spazio tridimensionale vissuto dai bambini allo sviluppo piano bidimensionale, mostrando ad esempio che un cilindro è formato da un rettangolo e due cerchi. Con la buccia d'arancia gli alunni toccano con mano un problema geometrico avanzato, osservando che la sfera non ammette uno sviluppo piano senza deformarsi o incresparsi. Il distrattore più insidioso generalizza questo limite a qualsiasi superficie curva, dimenticando che il cilindro, pur essendo curvo, è perfettamente sviluppabile sul piano."
+    },
+    {
+      "domanda": "Nel problema della bevanda di Gianluca (3 litri di ananas, 2 di arancia e 4 di Sprite il primo giorno; 4, 3 e 5 il secondo), uno studente afferma che il sapore non cambia perché ogni ingrediente è aumentato della stessa quantità di un litro. Qual è l'errore di fondo?",
+      "opzioni": [
+        {
+          "testo": "Lo studente dimentica di calcolare il volume complessivo dei due giorni, che passa da 9 a 12 litri impedendo il confronto tra frazioni.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo studente inverte le variabili del problema, considerando il sapore finale come una grandezza numerica discreta anziché continua.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo studente applica una logica additiva basata sulla costanza della differenza, ignorando che per mantenere il sapore serve la costanza del rapporto.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Aggiungere un litro fisso a quantità iniziali diverse produce aumenti percentuali differenti (+33,3% per l'ananas, +50% per l'arancia e +25% per la Sprite) e altera il rapporto tra gli ingredienti, ad esempio portando il rapporto ananas su arancia da 3 mezzi a 4 terzi. L'errore nasce dal confondere la logica additiva, che mantiene costante lo scarto di 1 litro, con la logica moltiplicativa necessaria per conservare le proporzioni. Il distrattore più insidioso attribuisce l'errore al mancato calcolo del totale, ma il confronto fallisce anche senza usare i totali se si confrontano direttamente i rapporti tra coppie di ingredienti."
+    },
+    {
+      "domanda": "Perché in ambito didattico si considera imprecisa la definizione scolastica secondo cui due grandezze sono direttamente proporzionali quando all'aumentare dell'una aumenta anche l'altra?",
+      "opzioni": [
+        {
+          "testo": "Perché descrive una generica relazione crescente, includendo anche situazioni additive in cui i rapporti variano e non vale la legge y = kx.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché nella proporzionalità diretta al raddoppiare della prima grandezza la seconda si dimezza, mantenendo costante il loro prodotto.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché tale formulazione vale soltanto quando il dominio è costituito dai numeri naturali e il grafico è formato da punti isolati.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Dire che al crescere di una grandezza cresce anche l'altra non distingue la proporzionalità diretta da molte altre relazioni crescenti, inclusa quella errata di Gianluca in cui tutti gli ingredienti aumentano di un litro ma la ricetta cambia sapore. La definizione corretta richiede che al raddoppiare o triplicare della prima grandezza anche la seconda raddoppi o triplichi secondo una costante moltiplicativa k. Il distrattore più insidioso confonde la proporzionalità diretta con quella inversa, descrivendo invece il dimezzamento tipico di grandezze con prodotto costante."
+    },
+    {
+      "domanda": "Considerando l'insieme A delle regioni italiane e l'insieme B delle province italiane, perché la relazione che associa a ciascuna regione le sue province non costituisce una funzione?",
+      "opzioni": [
+        {
+          "testo": "Perché a un singolo elemento di partenza, come le Marche, risultano associati più elementi nell'insieme di arrivo, violando l'unicità dell'immagine.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché il prodotto cartesiano A × B non gode della proprietà commutativa, quindi invertendo gli insiemi si ottiene un insieme di coppie diverso.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'associazione tra una regione e le sue province risponde a un criterio geografico e non a una formula algebrica di proporzionalità diretta.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Una funzione è una particolare relazione in cui a ogni elemento del primo insieme è associato uno e un solo elemento del secondo, cioè da ciascun punto di partenza esce una sola freccia. Associando ogni provincia alla propria regione questa condizione è rispettata, mentre nell'associazione inversa da una regione come le Marche partono più frecce verso Ancona, Macerata, Pesaro, Ascoli Piceno e Fermo. Il distrattore più insidioso richiama la non commutatività del prodotto cartesiano, che è un concetto vero della lezione ma non spiega di per sé perché venga meno la condizione di funzione."
+    },
+    {
+      "domanda": "Modellizzando la ricetta del gazpacho per esprimere la quantità di pomodoro in funzione del numero di persone, una studentessa scrive correttamente la legge lineare ma traccia sul piano cartesiano una retta continua. Quale correzione serve?",
+      "opzioni": [
+        {
+          "testo": "La retta non può passare per l'origine degli assi perché la ricetta originale parte da un minimo di quattro porzioni.",
+          "corretta": false
+        },
+        {
+          "testo": "Poiché il peso dei pomodori è una grandezza continua, la retta va estesa anche al quadrante negativo per rappresentare l'intera legge matematica.",
+          "corretta": false
+        },
+        {
+          "testo": "Poiché il numero di persone assume solo valori naturali, il dominio è discreto e il grafico adeguato è costituito da punti isolati allineati.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Quando una funzione descrive un contesto reale, il significato delle grandezze in gioco vincola il dominio accettabile. Nel caso della ricetta del gazpacho in funzione del numero di invitati, la variabile indipendente può assumere solo valori interi positivi, quindi la rappresentazione corretta non è una linea continua ma un insieme discreto di punti isolati. Il distrattore più insidioso riguarda il peso dei pomodori e i numeri reali, confondendo il comportamento del codominio continuo della massa con i vincoli discreti imposti dalla variabile delle persone."
+    },
+    {
+      "domanda": "Quale differenza concettuale distingue il passaggio algebrico da (x + 1)(x + 2) a x² + 3x + 2 rispetto al passaggio dall'espressione (a + b)² al disegno geometrico di un quadrato suddiviso in aree?",
+      "opzioni": [
+        {
+          "testo": "Nel primo caso si esegue una conversione trasparente tra polinomi, mentre nel secondo si realizza un trattamento opaco perché cambia la forma.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel primo caso si resta nello stesso registro algebrico operando un trattamento, mentre nel secondo si cambia registro compiendo una conversione.",
+          "corretta": true
+        },
+        {
+          "testo": "Nel primo caso si opera con una funzione a dominio discreto, mentre nel secondo si applica la triangolazione per stimare una superficie.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Svolgere il prodotto (x + 1)(x + 2) per ottenere x² + 3x + 2 modifica la scrittura rimanendo interamente dentro il registro algebrico, operazione che prende il nome di trattamento. Passare invece dal quadrato di un binomio alla sua raffigurazione geometrica significa attraversare due registri semiotici diversi, algebrico e geometrico, compiendo una conversione. Il distrattore più insidioso scambia i due termini chiave della teoria dei registri semiotici, chiamando conversione ciò che avviene nello stesso registro e trattamento il cambio di sistema."
+    },
+    {
+      "domanda": "Due studenti traducono a parole la scrittura algebrica xy > 0: il primo dice 'il prodotto di x e y è positivo', mentre il secondo dice 'x e y sono concordi'. Che cosa distingue queste due traduzioni?",
+      "opzioni": [
+        {
+          "testo": "La prima traduzione è una conversione più trasparente perché rispecchia direttamente la scrittura simbolica, mentre la seconda risulta più opaca.",
+          "corretta": true
+        },
+        {
+          "testo": "La seconda traduzione è più trasparente perché evita di nominare le operazioni aritmetiche e anticipa il riorientamento del punto di vista.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambe le frasi costituiscono semplici trattamenti dentro il registro verbale, quindi possiedono un identico grado di trasparenza didattica.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Una conversione tra registri è trasparente quando la struttura dell'espressione di partenza si legge quasi parola per parola nel registro di arrivo, come accade traducendo xy > 0 con 'il prodotto di x e y è positivo'. Dire che 'x e y sono concordi' esprime una proprietà equivalente sul piano logico, ma risulta una conversione più opaca perché richiede un passaggio interpretativo sui segni non esplicitato nella formula. Il distrattore più insidioso sostiene che la seconda frase sia più trasparente proprio perché più sintetica, confondendo la sintesi concettuale con la trasparenza semiotica."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
