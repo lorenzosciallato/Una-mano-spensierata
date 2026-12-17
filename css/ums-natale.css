@@ -1,0 +1,241 @@
+/* ============================================================
+   UNA MANO SPENSIERATA — SKIN DI NATALE
+   Tutta qui dentro (più js/ums-natale.js). Vale solo quando su
+   <html> c'è la classe "natale": la mette lo script dall'8
+   dicembre al 6 gennaio, se la persona non l'ha spenta.
+   Per eliminarla per sempre basta togliere i due file.
+   Stile: notte blu, oro champagne, bordeaux, avorio.
+============================================================ */
+html.natale{
+  --xn-notte:#0B1426;
+  --xn-notte-2:#12213B;
+  --xn-oro:#D8BC85;
+  --xn-oro-lt:#F1E2BE;
+  --xn-oro-dk:#A8874B;
+  --xn-bordeaux:#7A1A2A;
+  --xn-bordeaux-lt:#94273A;
+  --xn-abete:#1D4434;
+  --xn-avorio:#F8F3EA;
+  --xn-filo:rgba(216,188,133,.32);
+}
+
+/* ---------- cielo ---------- */
+html.natale:not(.xn-semplice) body{
+  background:radial-gradient(120% 90% at 50% 0%, #1B3156 0%, var(--xn-notte-2) 38%, var(--xn-notte) 100%) fixed !important;
+  color:#D9D3C7;
+}
+html.natale:not(.xn-semplice) #watermark{opacity:0 !important;}
+html.natale.xn-semplice #xn-cielo{display:none;}
+html.natale:not(.xn-semplice) #xn-cielo{
+  position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(241,226,190,.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 9%,  rgba(255,255,255,.45) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 33% 72%, rgba(241,226,190,.35) 50%, transparent 51%),
+    radial-gradient(1px 1px at 62% 41%, rgba(255,255,255,.35) 50%, transparent 51%),
+    radial-gradient(1px 1px at 90% 66%, rgba(241,226,190,.45) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 5% 88%, rgba(255,255,255,.3) 50%, transparent 51%),
+    radial-gradient(1px 1px at 47% 93%, rgba(241,226,190,.4) 50%, transparent 51%);
+  background-size:420px 420px, 380px 380px, 520px 520px, 300px 300px, 460px 460px, 610px 610px, 350px 350px;
+}
+
+/* ---------- decori appesi (palline) ---------- */
+html.natale #xn-appesi{
+  position:fixed; top:0; left:0; right:0; height:260px; z-index:58; pointer-events:none;
+  transition:opacity .6s ease, transform .8s cubic-bezier(.16,.84,.44,1);
+}
+html.natale.xn-giu #xn-appesi{opacity:0; transform:translateY(-120px);}
+html.natale #xn-appesi .xn-p{position:absolute; top:0; transform-origin:50% 0; animation:xnOndeggia 6s ease-in-out infinite;}
+@keyframes xnOndeggia{0%,100%{transform:rotate(-1.6deg);}50%{transform:rotate(1.6deg);}}
+
+/* ---------- schermata iniziale ---------- */
+html.natale:not(.xn-semplice) #brand{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) #brand .brand-l2{
+  color:var(--xn-oro) !important;
+  background:linear-gradient(100deg, #B8945A 0%, #F4E3BB 38%, #D2B276 60%, #F1E2BE 80%, #B8945A 100%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+  padding:0 .06em .08em; /* il corsivo non si taglia */
+}
+html.natale #xn-stella{
+  display:block; width:clamp(26px,3.2vw,40px); height:auto; margin:0 auto .55rem;
+  filter:drop-shadow(0 0 10px rgba(241,226,190,.55));
+  animation:xnBrilla 3.2s ease-in-out infinite;
+}
+html.natale:not(.xn-semplice) body.app-mode #xn-stella{display:none;}
+@keyframes xnBrilla{0%,100%{opacity:.85; transform:scale(1);}50%{opacity:1; transform:scale(1.08);}}
+html.natale:not(.xn-semplice) .brand-tagline{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) .brand-tagline::before, html.natale:not(.xn-semplice) .brand-tagline::after{background:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) #xn-auguri{
+  display:block; margin:1.3rem auto 0; font-family:var(--font-display); font-style:italic; font-weight:600;
+  font-size:clamp(1rem,1.6vw,1.2rem); color:var(--xn-oro-lt); letter-spacing:.02em; opacity:0;
+  animation:fadeUp .8s 1.8s ease both;
+}
+html.natale:not(.xn-semplice) body.app-mode #xn-auguri{display:none;}
+html.natale:not(.xn-semplice) #xn-paesaggio{position:fixed; left:0; right:0; bottom:0; height:min(25vh,210px); z-index:1; pointer-events:none; transition:opacity .6s ease, transform .8s cubic-bezier(.16,.84,.44,1);}
+html.natale:not(.xn-semplice) #xn-paesaggio svg{display:block;}
+html.natale.xn-giu #xn-paesaggio{opacity:0; transform:translateY(60px);}
+@media (max-width:900px){html.natale:not(.xn-semplice) #xn-paesaggio{bottom:calc(64px + env(safe-area-inset-bottom,0px)); height:16vh;}}
+html.natale:not(.xn-semplice) #inizia{
+  background:linear-gradient(180deg, var(--xn-bordeaux-lt), var(--xn-bordeaux)) !important;
+  color:var(--xn-avorio) !important; border:1px solid rgba(241,226,190,.55) !important;
+  box-shadow:0 12px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.12) !important;
+}
+html.natale:not(.xn-semplice) #inizia:hover{background:linear-gradient(180deg, #A52E43, var(--xn-bordeaux-lt)) !important;}
+html.natale:not(.xn-semplice) #ums-sostieni{
+  background:transparent !important; color:var(--xn-oro-lt) !important;
+  border:1px solid rgba(216,188,133,.6) !important; box-shadow:none !important;
+}
+html.natale:not(.xn-semplice) #ums-sostieni:hover{background:rgba(216,188,133,.12) !important;}
+
+/* ---------- barra in alto e controlli ---------- */
+html.natale:not(.xn-semplice) #topbar{background:rgba(11,20,38,.82) !important; border-bottom:1px solid var(--xn-filo) !important;}
+html.natale:not(.xn-semplice) #night-toggle, html.natale:not(.xn-semplice) .top-wa, html.natale:not(.xn-semplice) #xn-interruttore{
+  background:rgba(18,33,59,.92) !important; border:1px solid rgba(216,188,133,.45) !important; color:var(--xn-oro-lt) !important;
+}
+html.natale:not(.xn-semplice) #ums-insta-nav{background:rgba(9,17,32,.94) !important; border-color:var(--xn-filo) !important;}
+html.natale:not(.xn-semplice) .ums-inav-item, html.natale:not(.xn-semplice) #ums-insta-nav #lang-toggle-btn, html.natale:not(.xn-semplice) #ums-insta-nav .ums-ic, html.natale:not(.xn-semplice) .ums-inav-placeholder{color:#E9E1CF !important; opacity:1 !important;}
+html.natale:not(.xn-semplice) .ums-inav-label, html.natale:not(.xn-semplice) #ums-insta-nav #lang-label{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) #ums-insta-nav svg, html.natale:not(.xn-semplice) #ums-insta-nav #lang-toggle-btn svg{stroke:#E9E1CF !important;}
+html.natale:not(.xn-semplice) .ums-inav-item:hover{background:rgba(216,188,133,.1) !important;}
+
+/* ---------- catalogo ---------- */
+html.natale:not(.xn-semplice) .app-kicker{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) .app-head h2{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) .app-head .count-chip{color:var(--xn-oro-lt) !important; background:rgba(216,188,133,.14) !important;}
+html.natale:not(.xn-semplice) .search-pill{background:rgba(14,26,50,.7) !important; border:1px solid rgba(216,188,133,.5) !important; box-shadow:inset 0 1px 0 rgba(241,226,190,.06) !important;}
+html.natale:not(.xn-semplice) .search-pill:focus-within{border-color:var(--xn-oro-lt) !important; box-shadow:0 0 0 4px rgba(216,188,133,.14) !important;}
+html.natale:not(.xn-semplice) .search-pill input{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) .search-pill input::placeholder{color:rgba(216,188,133,.65) !important;}
+html.natale:not(.xn-semplice) .search-pill svg{stroke:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) .bacheca-card{
+  background:linear-gradient(135deg, var(--xn-bordeaux-lt), var(--xn-bordeaux)) !important;
+  border:1px solid rgba(241,226,190,.35) !important;
+}
+html.natale:not(.xn-semplice) .bacheca-card.cal-card{background:linear-gradient(135deg, #285A45, var(--xn-abete)) !important;}
+html.natale:not(.xn-semplice) .bacheca-card .bacheca-glyph{background:rgba(241,226,190,.12) !important; color:var(--xn-oro-lt) !important;}
+html.natale:not(.xn-semplice) .bacheca-card .bacheca-kicker, html.natale:not(.xn-semplice) .bacheca-card .bacheca-chevron{color:var(--xn-oro-lt) !important;}
+html.natale:not(.xn-semplice) .ann-switch button{color:#E9E1CF !important; border-color:rgba(216,188,133,.4) !important; background:transparent !important;}
+html.natale:not(.xn-semplice) .ann-switch button.attiva{background:var(--xn-oro) !important; border-color:var(--xn-oro) !important; color:var(--xn-notte) !important;}
+
+html.natale:not(.xn-semplice) .year-head{border-bottom-color:var(--xn-filo) !important;}
+html.natale:not(.xn-semplice) .year-head .yh-num{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) .year-head .yh-title{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) .year-head .yh-sub, html.natale:not(.xn-semplice) .year-head .yh-count{color:rgba(216,188,133,.8) !important;}
+
+html.natale:not(.xn-semplice) .subj-card{
+  position:relative; overflow:visible;
+  background:linear-gradient(160deg, rgba(30,52,92,.72) 0%, rgba(14,26,50,.82) 100%) !important;
+  border:1px solid rgba(216,188,133,.38) !important;
+  box-shadow:0 10px 26px rgba(0,0,0,.28), inset 0 1px 0 rgba(241,226,190,.08) !important;
+  -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+}
+html.natale:not(.xn-semplice) .subj-card::before{
+  content:''; position:absolute; left:14px; right:14px; bottom:0; height:1px; pointer-events:none;
+  background:linear-gradient(90deg, transparent, rgba(216,188,133,.5), transparent);
+}
+html.natale:not(.xn-semplice) .subj-card::after{
+  content:''; position:absolute; left:-14px; top:-15px; width:44px; height:34px; pointer-events:none; z-index:2;
+  background:var(--xn-agrifoglio) no-repeat center / contain; transform:scaleX(-1); opacity:.95;
+}
+html.natale:not(.xn-semplice) .subj-card:hover{
+  border-color:rgba(232,213,170,.85) !important;
+  box-shadow:0 16px 36px rgba(0,0,0,.36), 0 0 0 3px rgba(216,188,133,.12) !important;
+}
+html.natale:not(.xn-semplice) .subj-name{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) .subj-meta{color:rgba(216,188,133,.85) !important;}
+html.natale:not(.xn-semplice) .subj-glyph{color:rgba(216,188,133,.7) !important;}
+html.natale:not(.xn-semplice) .subj-card:hover .subj-glyph{color:var(--xn-oro-lt) !important;}
+html.natale:not(.xn-semplice) .subj-chevron{color:rgba(216,188,133,.75) !important;}
+html.natale:not(.xn-semplice) .subj-card:hover .subj-chevron{color:var(--xn-oro-lt) !important;}
+
+html.natale:not(.xn-semplice) .disclaimer-card{background:rgba(18,33,59,.75) !important; border:1px solid var(--xn-filo) !important;}
+html.natale:not(.xn-semplice) .disclaimer-card h3{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) .disclaimer-card p{color:#B9B3A6 !important;}
+html.natale:not(.xn-semplice) .site-footer p{color:rgba(216,188,133,.75) !important;}
+html.natale:not(.xn-semplice) .site-footer strong{color:var(--xn-oro-lt) !important;}
+html.natale #xn-firma{text-transform:none; letter-spacing:0; display:block; margin:0 auto 1.2rem; text-align:center; line-height:0;}
+html.natale #xn-firma svg{width:min(340px,80vw); height:auto;}
+
+/* ---------- elenco lezioni di una materia ---------- */
+html.natale:not(.xn-semplice) #course-view{background:radial-gradient(120% 90% at 50% 0%, #1B3156 0%, var(--xn-notte-2) 40%, var(--xn-notte) 100%) !important;}
+html.natale:not(.xn-semplice) .cv-back{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) .cv-kicker, html.natale:not(.xn-semplice) .cv-progress b, html.natale:not(.xn-semplice) .cv-row-meta, html.natale:not(.xn-semplice) .cv-sezione-tit{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) .cv-progress, html.natale:not(.xn-semplice) .cv-sezione-nota{color:#A9A296 !important;}
+html.natale:not(.xn-semplice) .cv-title, html.natale:not(.xn-semplice) .cv-row-title{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) .cv-rule, html.natale:not(.xn-semplice) .cv-row, html.natale:not(.xn-semplice) .cv-sezione{border-color:var(--xn-filo) !important;}
+html.natale:not(.xn-semplice) .cv-num{color:rgba(216,188,133,.45) !important;}
+html.natale:not(.xn-semplice) .cv-row:hover .cv-num{color:var(--xn-oro) !important;}
+
+/* ---------- neve (solo all'ingresso) ---------- */
+#xn-neve{position:fixed; inset:0; z-index:57; pointer-events:none; transition:opacity 1.4s ease;}
+#xn-neve.via{opacity:0;}
+
+/* ---------- interruttore ---------- */
+#xn-interruttore{
+  position:fixed; right:24px; bottom:88px; z-index:9999; width:46px; height:46px; margin-right:3px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0;
+  background:#fff; border:1px solid var(--dust,#E8E4DC); color:#1A2F4F;
+  box-shadow:0 18px 46px rgba(15,17,23,.16); transition:transform .2s;
+}
+#xn-interruttore:hover{transform:scale(1.08);}
+#xn-interruttore svg{width:24px; height:24px;}
+#xn-interruttore:focus-visible{outline:2px solid #C8A96E; outline-offset:3px;}
+#xn-avviso{
+  position:fixed; right:86px; bottom:96px; z-index:9999; pointer-events:none;
+  background:#0B1426; color:#F1E2BE; border:1px solid rgba(216,188,133,.5);
+  font:600 12.5px/1.2 'DM Sans',system-ui,sans-serif; padding:9px 13px; border-radius:10px;
+  opacity:0; transform:translateX(8px); transition:opacity .3s, transform .3s;
+}
+#xn-avviso.on{opacity:1; transform:none;}
+@media (max-width:900px){
+  #xn-interruttore{bottom:calc(140px + env(safe-area-inset-bottom,0px)); right:24px;}
+  #xn-avviso{bottom:calc(148px + env(safe-area-inset-bottom,0px));}
+}
+
+@media (prefers-reduced-motion: reduce){
+  html.natale #xn-appesi .xn-p, html.natale #xn-stella{animation:none;}
+}
+@media print{
+  #xn-cielo, #xn-appesi, #xn-neve, #xn-interruttore, #xn-avviso, #xn-firma, #xn-stella, #xn-auguri{display:none !important;}
+}
+
+/* ============================================================
+   PAGINA DELLA LEZIONE
+   Il foglio della lezione resta chiaro (si studia lì sopra):
+   cambia la notte intorno, la testata e le cornici.
+============================================================ */
+html.natale:not(.xn-semplice) .giants-background{background:transparent !important;}
+html.natale:not(.xn-semplice) .giants-background .main-background-image, html.natale:not(.xn-semplice) .giants-background::after{opacity:0 !important;}
+html.natale:not(.xn-semplice) header .header-eyebrow{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) header .header-eyebrow::before, html.natale:not(.xn-semplice) header .header-eyebrow::after{background:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) #dyn-title, html.natale:not(.xn-semplice) #dyn-title .ums-title-l1{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) #dyn-title .ums-title-l2{
+  color:var(--xn-oro) !important;
+  background:linear-gradient(100deg, #B8945A 0%, #F4E3BB 38%, #D2B276 60%, #F1E2BE 80%, #B8945A 100%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; padding:0 .06em .08em;
+}
+html.natale:not(.xn-semplice) header .subtitle, html.natale:not(.xn-semplice) header .subtitle *{color:rgba(241,226,190,.85) !important;}
+html.natale:not(.xn-semplice) .content-card{
+  background:var(--xn-avorio) !important; border:1px solid rgba(216,188,133,.6) !important;
+  box-shadow:0 24px 60px rgba(0,0,0,.4), 0 0 0 6px rgba(216,188,133,.08) !important;
+}
+html.natale:not(.xn-semplice) .content-card::before{
+  content:''; position:absolute; left:-18px; top:-20px; width:78px; height:60px; pointer-events:none; z-index:3;
+  background:var(--xn-agrifoglio) no-repeat center / contain; transform:scaleX(-1);
+}
+html.natale:not(.xn-semplice) .master-header{
+  background:linear-gradient(180deg, var(--xn-bordeaux-lt), var(--xn-bordeaux)) !important;
+  border:1px solid rgba(241,226,190,.5) !important; color:var(--xn-avorio) !important;
+  box-shadow:0 10px 26px rgba(122,26,42,.35) !important;
+}
+html.natale:not(.xn-semplice) .master-header:hover{background:linear-gradient(180deg, #A52E43, var(--xn-bordeaux-lt)) !important;}
+html.natale:not(.xn-semplice) #ums-topbar{background:rgba(11,20,38,.86) !important; border-bottom:1px solid var(--xn-filo) !important;}
+html.natale:not(.xn-semplice) #ums-topbar .ums-brandmark, html.natale:not(.xn-semplice) #ums-topbar .ums-brandmark *{color:var(--xn-avorio) !important;}
+html.natale:not(.xn-semplice) #ums-rd-btn{background:rgba(18,33,59,.92) !important; border:1px solid rgba(216,188,133,.45) !important; color:var(--xn-oro-lt) !important;}
+html.natale:not(.xn-semplice) .ums-night-toggle, html.natale:not(.xn-semplice) #ums-night-toggle, html.natale:not(.xn-semplice) .night-toggle{background:rgba(18,33,59,.92) !important; border-color:rgba(216,188,133,.45) !important; color:var(--xn-oro-lt) !important;}
+html.natale:not(.xn-semplice) .site-footer, html.natale:not(.xn-semplice) .site-footer *{text-shadow:none;}
+html.natale:not(.xn-semplice) .site-footer a{color:var(--xn-oro) !important;}
+html.natale:not(.xn-semplice) body:not(.ums-master-open) .content-card{background:transparent !important; border-color:transparent !important; box-shadow:none !important;}
+html.natale:not(.xn-semplice) body:not(.ums-master-open) .content-card::before{display:none;}
+html.natale.xn-giu #xn-stella{opacity:0; transition:opacity .4s;}
+html.natale:not(.xn-semplice) body.ums-master-open #dyn-title .ums-title-l2{padding:0 !important;}
