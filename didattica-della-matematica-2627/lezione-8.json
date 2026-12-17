@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "28 ottobre 2026 – Criteri di valutazione della didattica laboratoriale",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla progettazione di situazioni problematiche al rinnovamento della geometria tra spazio fisico, sistemi di riferimento, disegno e misconcezioni",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Progettare situazioni didattiche coerenti collegando contesto, obiettivi, consegne, difficoltà previste e riferimenti teorici.",
+      "Superare l'insegnamento mnemonico della geometria integrando manipolazione, scoperta e diverse tradizioni storiche.",
+      "Distinguere lo spazio fisico dallo spazio geometrico accompagnando il passaggio da sistemi egocentrici ad allocentrici.",
+      "Riconoscere e prevenire gli ostacoli didattici legati a prototipi, indiscrezione del disegno e definizioni inclusive.",
+      "Analizzare quesiti e misconcezioni geometriche su parallelismo, stima di aree, relazione area-perimetro e concetto di altezza."
+    ],
+    "concetto_fondamentale": "L'insegnamento efficace della matematica, e in particolare della geometria, richiede di evitare ostacoli didattici radicati nella memorizzazione di formule vuote e figure prototipiche, guidando invece gli alunni attraverso esperienze corporee, manipolative e di scoperta verso l'astrazione dei concetti figurali.",
+    "nota_extra": "Quando analizzi un'attività o un quesito didattico, verifica sempre la coerenza tra l'obiettivo disciplinare che vuoi raggiungere, i vincoli della consegna scelta e i possibili errori o ostacoli cognitivi che la situazione stessa può generare negli studenti.",
+    "domande_autovalutazione": [
+      "In che modo i vincoli di una consegna situazionale (come il limite di budget o di prodotti nella spesa) modificano gli obiettivi matematici e le operazioni richieste agli alunni?",
+      "Quali sono le principali tradizioni della geometria individuate da Francesco Speranza e perché è dannoso concentrarsi esclusivamente su quella euclidea?",
+      "Qual è la differenza costitutiva tra spazio fisico e spazio geometrico, e attraverso quali categorie di spazi (del sé, microspazi, mesospazi, macrospazi) il bambino costruisce tale astrazione?",
+      "Come cambia il carico cognitivo nell'uso dell'Ape robot passando dal comando passo-passo alla programmazione di una sequenza completa, e cosa si intende per pensiero anticipatorio?",
+      "Perché il disegno in geometria ha una natura ambivalente ed è definito costitutivamente indiscreto rispetto alla definizione della figura?",
+      "Quali strategie didattiche permettono di contrastare il problema dei prototipi e le misconcezioni su area, perimetro e altezza nei poligoni?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "progettazione-coerente",
+      "titolo_breve": "1. Progettazione didattica e coerenza dei vincoli",
+      "sottotitolo": "Collegare contesto, obiettivi disciplinari o situazionali, consegna e difficoltà previste.",
+      "titolo_esteso": "1. Progettazione didattica e coerenza dei vincoli",
+      "testo_modale": "<p>La progettazione di un'attività matematica richiede una stretta <strong>coerenza interna</strong> tra cinque dimensioni fondamentali: il contesto di riferimento, gli obiettivi didattici, l'organizzazione della sessione, le difficoltà attese per i bambini e i riferimenti teorici espressi con linguaggio appropriato.</p><p>Un aspetto cruciale riguarda la formulazione della <strong>consegna e dei suoi vincoli</strong>. In una situazione problematica come la simulazione della spesa al supermercato, variare i vincoli trasforma radicalmente le competenze attivate:</p><ul><li>Imporre un <strong>massimo di prodotti</strong> orienta verso il confronto e la selezione.</li><li>Richiedere il <strong>confronto tra due importi</strong> o il calcolo del resto induce naturalmente l'operazione di sottrazione con i numeri decimali.</li><li>Fissare un <strong>budget massimo</strong> (ad esempio 100 euro) sposta l'attenzione su problemi di ottimizzazione, stima e plausibilità espressi da una relazione matematica (somma minore o uguale al budget).</li></ul><p>Anche il setting (individuale, a coppie o in piccoli gruppi con ruoli come il cassiere) determina il ruolo del docente, chiamato a predisporre la situazione e a guidare la successiva discussione di bilancio.</p>"
+    },
+    {
+      "id": "spazio-e-riferimenti",
+      "titolo_breve": "2. Spazio fisico, spazio geometrico e sistemi di riferimento",
+      "sottotitolo": "Dal corpo ai microspazi, mesospazi e macrospazi fino al decentramento allocentrico.",
+      "titolo_esteso": "2. Spazio fisico, spazio geometrico e sistemi di riferimento",
+      "testo_modale": "<p>Il bambino concettualizza lo spazio partendo dallo <strong>spazio del proprio corpo</strong> per poi estendersi agli spazi esterni specifici: i <strong>microspazi</strong> (osservati dall'esterno e manipolabili, come il foglio o una torre di costruzioni), i <strong>macrospazi</strong> (abitati dall'interno, come l'aula) e i <strong>mesospazi</strong> intermedi (come un cartellone sul pavimento o una vasca di palline).</p><p>Il passaggio allo <strong>spazio geometrico</strong> comporta un salto di astrazione profondo. Lo spazio fisico è tangibile ma non è realmente isotropo, poiché la forza di gravità impone due direzioni privilegiate: l'orizzontale e la verticale. Lo spazio geometrico è invece astratto, inattingibile per esperienza diretta e pienamente isotropo ed omogeneo.</p><ul><li><strong>Sistema egocentrico:</strong> i riferimenti (destra, sinistra, avanti, indietro) sono centrati sul soggetto stesso.</li><li><strong>Sistema allocentrico:</strong> richiede il decentramento per assumere il punto di vista di un altro soggetto o oggetto, come nei percorsi con l'<strong>Ape robot</strong> o nei quesiti con figure orientate diversamente.</li></ul>"
+    },
+    {
+      "id": "disegno-e-prototipi",
+      "titolo_breve": "3. Ambivalenza del disegno, concetti figurali e prototipi",
+      "sottotitolo": "L'indiscrezione grafica, le definizioni inclusive e il ruolo della geometria dinamica.",
+      "titolo_esteso": "3. Ambivalenza del disegno, concetti figurali e prototipi",
+      "testo_modale": "<p>In geometria il disegno possiede una natura ambivalente: supporta la visualizzazione e la scoperta di proprietà, ma può diventare un <strong>ostacolo didattico</strong>. Le figure geometriche sono <strong>concetti figurali</strong> che integrano proprietà grafiche e proprietà concettuali: nella mente dell'esperto il disegno rappresenta un'intera classe di figure, non il singolo tratto sul foglio.</p><p>Il disegno è tuttavia <strong>costitutivamente indiscreto</strong>, perché specifica sempre più di quanto faccia la definizione (disegnando un triangolo generico si è costretti a tracciarlo acutangolo, rettangolo o ottusangolo) e perché «il disegno non dimostra» ciò che si vede intuitivamente.</p><ul><li><strong>Definizioni inclusive:</strong> la geometria scolastica adotta convenzionalmente definizioni inclusive (un triangolo isoscele ha <em>almeno</em> due lati congruenti, quindi comprende l'equilatero; il quadrato è sia rombo, sia rettangolo, sia parallelogramma).</li><li><strong>Prototipi e antidoti:</strong> l'abitudine a vedere figure solo in posizioni standard (base orizzontale, rombo col vertice in basso) genera ostacoli didattici, superabili con figure non prototipiche, manipolazione di cartoncini e software di <strong>geometria dinamica</strong> (GeoGebra) per testare la robustezza delle costruzioni.</li></ul>"
+    },
+    {
+      "id": "misconcezioni-e-stima",
+      "titolo_breve": "4. Misconcezioni geometriche, stima e conflitti linguistici",
+      "sottotitolo": "Area e perimetro, direzione delle altezze, parallelismo e ragionamento senza formule.",
+      "titolo_esteso": "4. Misconcezioni geometriche, stima e conflitti linguistici",
+      "testo_modale": "<p>Un insegnamento basato sull'applicazione meccanica di formule genera crisi profonde di fronte a compiti che richiedono <strong>stima, buon senso geometrico</strong> o controllo concettuale. L'analisi di quesiti strutturati mette in luce quattro nodi ricorrenti:</p><ul><li><strong>Parallelismo non standard:</strong> gli studenti esitano a riconoscere lati paralleli quando questi non sono orientati orizzontalmente o verticalmente.</li><li><strong>Stima senza numeri:</strong> valutare aree o volumi senza misure date (come confrontare poligoni in un quadrato, stimare la tempera necessaria per dipingere foglie o prevedere il livello di un liquido in un tronco di cono capovolto) richiede scomposizioni e ragionamento qualitativo.</li><li><strong>Misconcezione area-perimetro:</strong> è diffusa l'idea errata che al diminuire dell'area diminuisca sempre anche il perimetro, mentre rimuovendo una parte da un poligono l'area cala ma il perimetro può aumentare.</li><li><strong>Conflitto sull'altezza:</strong> nel linguaggio comune l'altezza è verticale («a piombo»), creando difficoltà quando l'altezza matematica di un triangolo è disposta orizzontalmente.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Progettazione didattica, analisi di situazioni e coerenza dei vincoli",
+      "testo": "Progettare un'attività di didattica della matematica significa costruire un impianto rigorosamente coerente in tutte le sue componenti: la descrizione del contesto scolastico, la definizione degli obiettivi, l'organizzazione della sessione di lavoro, la previsione delle difficoltà specifiche degli alunni e l'ancoraggio a riferimenti teorici espressi con un linguaggio disciplinare preciso. Di fronte a una situazione problematica aperta, come il gioco di realtà della spesa al supermercato, la formulazione dell'obiettivo può assumere sfumature molto diverse: può essere espressa in termini strettamente disciplinari, puntando al consolidamento delle operazioni con i numeri decimali, oppure in termini situazionali, chiedendo di costruire una spesa rispettando un budget prefissato. Ciò che rende efficace la progettazione è la capacità di calibrare la consegna e i suoi vincoli in funzione dell'obiettivo scelto. Se si vuole indurre necessariamente l'uso della sottrazione, non basta far confrontare genericamente chi ha speso di più o di meno, ma occorre introdurre una richiesta mirata, come calcolare la differenza tra gli importi di due coppie o determinare il resto rispetto alle banconote disponibili. Allo stesso modo, imporre un limite massimo di tre prodotti orienta verso la selezione combinatoria, mentre fissare un tetto di spesa di 100 euro apre la strada a problemi di ottimizzazione e al controllo della plausibilità tramite una relazione matematica, verificando che la somma delle spese sia minore o uguale al budget. Persino lo stesso scenario può essere declinato per classi diverse: in seconda primaria può servire a riconoscere il valore del denaro e a esercitare calcolo orale e scritto attraverso il ruolo a turno del cassiere, mentre in quinta primaria può evolvere verso l'aritmetica in chiave algebrica, associando i prodotti acquistati per una macedonia a vere e proprie espressioni simil-polinomiali. Anche nell'analisi didattica di un quesito matematico, come la scommessa sul lancio di tre monete tra esiti diversi, il compito dell'insegnante non si esaurisce nella risoluzione tecnica, ma richiede di individuare le competenze messe in gioco, prevedere le argomentazioni spontanee e gli ostacoli degli studenti, e progettare un setting laboratoriale e una discussione di bilancio che conducano alla comprensione del problema.",
+      "check_points": [
+        {
+          "domanda": "Quali sono gli elementi fondamentali da curare nella progettazione di una sessione didattica?",
+          "risposta": "Una progettazione completa deve articolarsi in cinque elementi essenziali: la definizione del contesto scolare, l'esplicitazione degli obiettivi didattici, l'organizzazione dettagliata della sessione e del setting, l'individuazione delle difficoltà attese per i bambini e il collegamento a riferimenti teorici pertinenti. A questi si affianca trasversalmente la padronanza di un linguaggio italiano e disciplinare rigoroso. L'elemento decisivo è la coerenza interna tra l'obiettivo dichiarato e le consegne operative assegnate."
+        },
+        {
+          "domanda": "Come influiscono i vincoli della consegna sugli obiettivi matematici nel problema della spesa?",
+          "risposta": "I vincoli determinano direttamente le operazioni e le strategie cognitive che gli alunni sono spinti ad attivare. Ad esempio, un vincolo sul numero massimo di prodotti orienta verso scelte combinatorie, mentre il confronto tra gli importi di due gruppi o il calcolo del resto rendono necessaria la sottrazione con i decimali. Introdurre un budget massimo di 100 euro trasforma invece l'attività in un problema di ottimizzazione e di controllo della plausibilità matematica tramite una disuguaglianza."
+        },
+        {
+          "domanda": "Cosa comporta l'analisi didattica di un quesito matematico oltre alla sua risoluzione?",
+          "risposta": "Oltre a risolvere correttamente il task matematico, l'analisi didattica richiede di identificare con precisione le competenze e i nuclei di contenuto coinvolti nel quesito. È inoltre necessario anticipare gli ostacoli concettuali che gli studenti potrebbero incontrare e immaginare le possibili risposte o argomentazioni errate che essi potrebbero fornire. Sulla base di questa previsione, si progetta una sessione di lavoro mirata a far emergere e superare tali difficoltà."
+        }
+      ]
+    },
+    {
+      "titolo": "Rinnovare la geometria: il contributo di Francesco Speranza e le tradizioni storiche",
+      "testo": "Nell'insegnamento della geometria alla scuola primaria persiste spesso una tradizione riduttiva che limita la disciplina alla memorizzazione della nomenclatura di poligoni e solidi e all'applicazione meccanica di formule per calcolare perimetri, aree e volumi. Già nel 1988, il didatta ed epistemologo della matematica Francesco Speranza denunciava la necessità di salvare la geometria da queste abitudini deleterie, proponendo un'attività geometrica ricca e variegata fondata sulla manipolazione concreta degli oggetti e sull'osservazione delle loro trasformazioni e posizioni reciproche. Per comprendere come uscire da un approccio sterile, occorre riconoscere che la geometria non coincide con un blocco monolitico, ma raccoglie almeno sei tradizioni storiche distinte. Accanto alla tradizione euclidea, sistematizzata negli Elementi attraverso il metodo ipotetico-deduttivo — che parte da enti primitivi non definiti come punto, retta e piano e da assiomi o postulati assunti per buoni per poi dedurre e dimostrare nuovi risultati — esistono molte altre radici. Vi è la tradizione artigiana del saper fare, presente nel lavoro di falegnami, fabbri e nelle botteghe rinascimentali; la tradizione egizio-babilonese legata ai problemi pratici di agrimensura dopo le inondazioni del Nilo; la tradizione critica, che evidenzia i momenti di crisi e avanzamento della conoscenza, dalla scoperta pitagorica dell'incommensurabilità tra lato e diagonale del quadrato fino alle sfide poste oggi dall'intelligenza artificiale sui problemi di Hilbert; la tradizione cartesiana, che fonde numero e spazio attraverso gli assi e le coordinate; e infine la tradizione fisico-astronomica, che interroga la conformità tra spazio geometrico e struttura dell'universo. Limitarsi acriticamente alla sola tradizione euclidea o assemblare tradizioni diverse senza un filo conduttore genera distorsioni didattiche. La proposta costruttiva richiede invece di evitare di partire da nozioni astratte e definizioni vuote, impedendo errori dimensionali concettuali come calcolare un'area sommando i lati. Bisogna privilegiare il contesto della scoperta rispetto a quello della giustificazione, integrando didattica, storia ed epistemologia in un circolo virtuoso, in piena sintonia con le Indicazioni Nazionali che promuovono un atteggiamento positivo verso una matematica utile per operare nella realtà.",
+      "check_points": [
+        {
+          "domanda": "Come funziona il metodo ipotetico-deduttivo della tradizione euclidea?",
+          "risposta": "Il metodo ipotetico-deduttivo prende le mosse da due tipi di assunti iniziali posti alla base della teoria: gli enti primitivi, cioè oggetti come punto, retta e piano che non vengono definiti per evitare un regresso infinito, e gli assiomi o postulati, ovvero proposizioni prese per vere senza dimostrazione. A partire da questi punti fermi si avvia l'attività deduttiva per dimostrare nuove proprietà e teoremi. Ogni risultato dimostrato diventa a sua volta un punto fermo su cui costruire ulteriori sviluppi teorici."
+        },
+        {
+          "domanda": "Perché, secondo Francesco Speranza, è dannoso iniziare l'insegnamento della geometria da definizioni e formule astratte?",
+          "risposta": "Iniziare da assunti astratti e formule vuote priva gli alunni della comprensione del significato delle grandezze e delle misure, riducendo la geometria a un esercizio mnemonico destinato a essere dimenticato. Questo approccio favorisce errori concettuali gravi di natura dimensionale, come sommare lunghezze per ottenere un'area. Privilegiare invece la manipolazione e il contesto della scoperta permette agli studenti di ricostruire il senso delle formule e di consolidare l'apprendimento."
+        },
+        {
+          "domanda": "Quali altre tradizioni geometriche, oltre a quella euclidea, andrebbero valorizzate a scuola?",
+          "risposta": "Vanno integrate la tradizione artigiana del saper fare e quella egizio-babilonese dell'agrimensura, che legano la geometria a problemi pratici e costruttivi. È inoltre preziosa la tradizione critica, che mostra come le crisi dei fondamenti — dall'incommensurabilità pitagorica alle sfide attuali — stimolino il progresso matematico. Infine, la tradizione cartesiana collega l'ambito geometrico a quello numerico, mentre la tradizione fisico-astronomica mette in dialogo la geometria con lo spazio reale dell'universo."
+        }
+      ]
+    },
+    {
+      "titolo": "Spazio fisico vs spazio geometrico, sistemi di riferimento e robotica educativa",
+      "testo": "Tra le difficoltà più profonde nell'apprendimento della geometria vi è il fatto che gli ostacoli sperimentati dagli alunni possono essere epistemologici, cognitivi oppure didattici, cioè indotti involontariamente dalle scelte dell'insegnante. Un primo nodo spesso dato per scontato riguarda la differenza costitutiva tra lo spazio fisico e lo spazio geometrico. Sin dalla scuola dell'infanzia, il bambino concettualizza lo spazio partendo dallo spazio del proprio corpo, lo spazio del sé, per poi aprirsi progressivamente agli spazi esterni specifici: i microspazi, che osserva dall'esterno e manipola direttamente come un foglio da disegno o una torre di costruzioni; i macrospazi, nei quali è immerso e che vive dall'interno come l'aula scolastica; e i mesospazi intermedi, che può contemporaneamente abitare e manipolare, come un grande cartellone steso a terra o una vasca di palline. Per approdare allo spazio geometrico occorre compiere un salto di astrazione decisivo. Mentre lo spazio fisico è tangibile ed esplorabile direttamente, lo spazio geometrico è puramente concettuale. Inoltre, sebbene si tenda a pensarlo omogeneo, lo spazio fisico non è realmente isotropo: la forza di gravità impone due direzioni privilegiate, l'orizzontale e la verticale, che orientano la nostra postura, gli arredi e la percezione dell'equilibrio, come accade quando una stanza inclinata altera i nostri riferimenti. Lo spazio geometrico è invece autenticamente isotropo ed omogeneo in ogni direzione, almeno fino all'introduzione convenzionale degli assi cartesiani. Su questa base si innesta il lavoro didattico sui sistemi di riferimento. Spontaneamente il bambino usa un sistema egocentrico, riferendo destra, sinistra, avanti e indietro alla propria posizione. L'obiettivo educativo, richiamato anche dalle Indicazioni Nazionali e verificato in quesiti come quello del pagliaccio al luna park, è guidare il decentramento verso sistemi allocentrici, riferiti a un altro soggetto o oggetto. L'uso di artefatti fisici come l'Ape robot — dotata di passi fissi da 15 centimetri e rotazioni pure di 90 gradi, programmabile fino a 40 passi — consente di graduare questo passaggio. Se il bambino segue l'ape passo dopo passo, il sistema resta egocentrico e mobile; se la comanda da fermo, diventa progressivamente allocentrico; se programma in anticipo l'intera sequenza di passi su una griglia o verso un compagno come Ada e Lia poste una di fronte all'altra, attiva la stima delle distanze, la divisione come continenza, il coordinamento di rappresentazioni multiple e soprattutto il pensiero anticipatorio teorizzato da Paolo Boero.",
+      "check_points": [
+        {
+          "domanda": "Come si classificano gli spazi nella progressiva esperienza spaziale del bambino?",
+          "risposta": "Il percorso parte dallo spazio del corpo o spazio del sé, per estendersi agli spazi esterni prossimi suddivisi in tre categorie. I microspazi sono ambiti osservati dall'esterno e manipolabili, come il foglio; i macrospazi sono ambienti in cui il soggetto è fisicamente immerso, come una stanza; i mesospazi rappresentano una categoria intermedia in cui si può sia operare sia entrare, come un cartellone sul pavimento. Da queste esperienze concrete occorre poi guidare un salto di astrazione verso lo spazio geometrico."
+        },
+        {
+          "domanda": "Perché lo spazio fisico non è realmente isotropo a differenza dello spazio geometrico?",
+          "risposta": "Nello spazio fisico in cui viviamo agisce costantemente la forza di gravità, che orienta l'attrazione verso il centro della Terra e stabilisce di fatto due direzioni privilegiate e speciali: la verticale e l'orizzontale ad essa perpendicolare. Per questo motivo costruiamo pavimenti orizzontali e pareti verticali e perdiamo l'equilibrio in ambienti inclinati. Al contrario, lo spazio geometrico euclideo è un'astrazione puramente mentale in cui tutte le direzioni sono equivalenti e indifferenti."
+        },
+        {
+          "domanda": "Quale differenza didattica esiste tra comandare l'Ape robot passo-passo e programmarne la sequenza?",
+          "risposta": "Comandare l'ape un singolo passo alla volta permette una verifica immediata per tentativi ed errori, mantenendo spesso il bambino ancorato a un controllo locale del percorso. Programmare in anticipo l'intera sequenza di comandi obbliga invece l'alunno a prefigurare mentalmente lo spostamento complessivo, attivando il pensiero anticipatorio descritto da Paolo Boero. Inoltre, la programmazione richiede di stimare la distanza totale e di calcolare implicitamente il numero di passi necessari tramite una divisione come continenza."
+        }
+      ]
+    },
+    {
+      "titolo": "L'ambivalenza del disegno, i concetti figurali, i prototipi e la geometria dinamica",
+      "testo": "Il disegno costituisce uno strumento centrale nella pratica geometrica scolastica, ma presenta una natura profondamente ambivalente. Da un lato funge da indispensabile supporto alla visualizzazione e all'intuizione di proprietà; dall'altro può trasformarsi in un potente ostacolo alla comprensione. In sede di ricerca didattica, le figure geometriche vengono definite concetti figurali, un ossimoro che sottolinea la compresenza di due nature: le proprietà figurali proprie del tracciato grafico e le proprietà concettuali proprie della definizione matematica. Quando si affronta un teorema su un triangolo, la mente esperta sa che le dimensioni particolari dei lati tracciati sul foglio sono ininfluenti e che quel disegno non rappresenta se stesso, bensì un'intera classe di figure. Gli studenti più giovani faticano invece a compiere questa generalizzazione, arrivando a stupirsi se un problema indica una base di 38 centimetri che non entra sul quaderno. A complicare il quadro interviene quella che può essere definita l'indiscrezione del disegno: ogni rappresentazione grafica specifica inevitabilmente più dettagli di quanto faccia la definizione verbale. Se si chiede di disegnare un triangolo qualsiasi, chi disegna è costretto a sceglierlo acutangolo, ottusangolo o rettangolo; inoltre, disegnarlo involontariamente isoscele o equilatero induce l'occhio ad attribuire alla figura generale proprietà che appartengono solo al caso particolare. A ciò si aggiunge la necessità di chiarire che il disegno non dimostra: l'evidenza percettiva del «si vede» non sostituisce l'argomentazione deduttiva. Un ulteriore ostacolo didattico diffusissimo nasce dal conflitto tra definizioni inclusive e prototipi mentali. In geometria si adottano convenzionalmente definizioni inclusive: il triangolo isoscele è definito come un triangolo con almeno due lati congruenti, sicché ogni triangolo equilatero è anche isoscele; analogamente, il parallelogramma ha due coppie di lati paralleli, il che include rombi, rettangoli e quadrati. Tuttavia, essendo esposti quasi sempre a rappresentazioni standard con la base orizzontale o con il rombo orientato col vertice in basso, gli studenti si affidano a prototipi visivi anziché alle definizioni, faticando a riconoscere un quadrato ruotato o un triangolo isoscele rovesciato. Per scardinare questi automatismi, l'insegnante deve introdurre conflitti cognitivi efficaci: proporre disegni in posizioni non prototipiche, far ritagliare poligoni di cartoncino e gettarli a caso sul pavimento, oppure utilizzare software di geometria dinamica come GeoGebra per verificare, attraverso il trascinamento dei vertici, se una costruzione sia davvero robusta rispetto alla definizione geometrica imposta.",
+      "check_points": [
+        {
+          "domanda": "Cosa significa che una figura geometrica è un concetto figurale e perché il disegno è indiscreto?",
+          "risposta": "Definire la figura un concetto figurale significa riconoscere che essa unisce aspetti grafici e percepibili (figurali) con proprietà astratte e logiche (concettuali). Il disegno risulta costitutivamente indiscreto perché per essere tracciato sul foglio deve assumere caratteristiche specifiche che la definizione generale non richiede. Ad esempio, un triangolo disegnato deve necessariamente avere angoli e lati di misure precise, rischiando di suggerire all'occhio proprietà valide solo per quel caso particolare."
+        },
+        {
+          "domanda": "Che differenza c'è tra definizioni inclusive ed esclusive in geometria?",
+          "risposta": "Le definizioni sono scelte convenzionali, ma la geometria scolastica adotta tipicamente definizioni inclusive, nelle quali una categoria più ampia comprende i casi particolari che ne soddisfano i requisiti aggiungendo ulteriori proprietà. In questa ottica, il triangolo isoscele possiede almeno due lati congruenti e include quindi l'equilatero, così come il quadrato rientra contemporaneamente nelle definizioni di parallelogramma, rombo e rettangolo. Una definizione esclusiva di triangolo isoscele richiederebbe invece esattamente due lati congruenti, escludendo l'equilatero."
+        },
+        {
+          "domanda": "In che modo un software di geometria dinamica aiuta a superare gli ostacoli legati al disegno?",
+          "risposta": "Un software di geometria dinamica come GeoGebra permette di costruire le figure partendo rigorosamente dalle loro definizioni e relazioni geometriche anziché dall'apparenza visiva su una griglia. Utilizzando il test del trascinamento, se si sposta un punto mobile di una costruzione fatta solo a occhio, la figura si deforma perdendo le sue proprietà. Al contrario, una costruzione robusta mantiene intatte le caratteristiche della definizione in qualsiasi posizione, aiutando gli studenti a distinguere la figura concettuale dal singolo disegno."
+        }
+      ]
+    },
+    {
+      "titolo": "Misconcezioni ricorrenti, stima senza formule e analisi di quesiti geometrici",
+      "testo": "Quando la didattica della geometria si riduce all'esecuzione ripetitiva di calcoli su figure standard, gli studenti entrano in crisi di fronte a problemi che non forniscono dati numerici diretti o che modificano l'orientamento abituale degli elementi. L'osservazione di diversi quesiti strutturati consente di mettere a fuoco quattro aree critiche su cui l'intervento docente deve vigilare. La prima riguarda l'individuazione di relazioni geometriche come il parallelismo in poligoni irregolari o ruotati: l'assenza di lati orizzontali o verticali genera immediata indecisione perché viene meno il riferimento privilegiato dello spazio fisico a cui l'occhio è abituato. La seconda area critica concerne la capacità di stimare aree e volumi ricorrendo al ragionamento geometrico piuttosto che alle formule. Nei quesiti in cui si chiede di confrontare l'area di sette poligoni contenuti in un quadrato senza fornire misure, oppure nel problema delle foglie raccolte nel bosco da colorare con tubetti di tempera fucsia, gli alunni abituati a cercare numeri da moltiplicare restano spiazzati. Proposto prima delle formule, il problema delle foglie stimola strategie creative di stima e confronto visivo; proposto dopo, permette di applicare la scomposizione in poligoni noti come triangoli e trapezi rettangoli. Analogamente, prevedere come varia il livello di un liquido quando un contenitore a tronco di cono viene capovolto dalla base minore alla base maggiore richiede di integrare la conservazione del volume con la variazione dell'area di appoggio. Una terza misconcezione estremamente radicata lega in modo errato area e perimetro, portando a credere che se aumenta o diminuisce l'area di una figura, anche il suo perimetro debba variare nello stesso senso, così come nei solidi composti si pensa che aumentando il volume aumenti sempre la superficie totale. In realtà, togliendo un rettangolo dal bordo di una figura piana, l'area diminuisce certamente, ma il perimetro può aumentare sensibilmente perché al contributo di due lati se ne sostituisce uno maggiore lungo il nuovo rientro. Infine, un quarto ostacolo deriva dal conflitto linguistico-concettuale attorno alla parola altezza: nel quesito in cui quattro triangoli isosceli di altezze raddoppiate sono ritagliati in fila orizzontale da un cartoncino, gli studenti faticano a riconoscere l'altezza perché nel linguaggio quotidiano essa indica una dimensione verticale legata al filo a piombo, anziché il segmento condotto da un vertice perpendicolarmente alla retta del lato opposto.",
+      "check_points": [
+        {
+          "domanda": "Perché il problema delle foglie da dipingere assume significati didattici diversi prima e dopo lo studio delle formule?",
+          "risposta": "Senza conoscere ancora le formule dell'area, gli studenti sono costretti a inventare strategie autonome di stima qualitativa e di confronto diretto per capire quanti tubetti di tempera servano per le altre foglie rispetto alla prima. Dopo aver appreso le formule, il problema si trasforma in un'occasione per applicare in modo significativo la scomposizione geometrica, approssimando le forme naturali delle foglie mediante poligoni noti come triangoli o trapezi rettangoli. In entrambi i casi si evita l'applicazione meccanica di numeri astratti."
+        },
+        {
+          "domanda": "Come si dimostra l'erroneità della misconcezione secondo cui area e perimetro variano sempre insieme?",
+          "risposta": "È sufficiente considerare un poligono regolare o una figura quadrata da cui venga ritagliato e rimosso un rettangolo lungo uno dei bordi. L'area della figura risultante diminuisce indubbiamente, poiché manca una porzione di superficie rispetto all'intero iniziale. Tuttavia, il perimetro della figura aumenta, in quanto i due segmenti che prima chiudevano il rettangolo sul bordo vengono sostituiti dal contorno interno più lungo creato dall'incavo."
+        },
+        {
+          "domanda": "Qual è l'origine della difficoltà degli studenti nell'individuare le altezze di un triangolo ruotato?",
+          "risposta": "La difficoltà nasce da un conflitto tra il significato quotidiano e la definizione matematica del termine altezza. Nel linguaggio di tutti i giorni, l'altezza di una persona o di un edificio coincide sempre con una misura verticale lungo la direzione del filo a piombo. Quando un triangolo viene disposto in modo tale che l'altezza relativa a una base risulti orizzontale o obliqua, molti studenti non la riconoscono perché non associano l'altezza alla perpendicolare tracciata dal vertice alla retta del lato opposto."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Quali sono i cinque criteri principali nella progettazione di una sessione didattica?",
+      "back": "La progettazione di una sessione didattica in matematica si fonda su cinque elementi chiave interconnessi, a cui si aggiunge trasversalmente la padronanza linguistica e teorica. Il primo elemento è la descrizione accurata del contesto scolastico in cui si opera, comprensivo della classe e del setting. Il secondo riguarda l'esplicitazione degli obiettivi didattici, che possono essere formulati in chiave disciplinare o situazionale. Il terzo concerne l'organizzazione della sessione, includendo le modalità di lavoro (individuale, a coppie, in piccoli gruppi), i materiali e le consegne operative. Il quarto elemento consiste nella previsione delle difficoltà specifiche e degli ostacoli che i bambini potranno incontrare rispetto al contenuto matematico. Infine, il quinto elemento richiede di collegare le scelte operative a riferimenti teorici pertinenti e a un linguaggio disciplinare corretto, garantendo la piena coerenza tra tutte le parti."
+    },
+    {
+      "front": "In che modo i vincoli di una consegna situazionale orientano gli obiettivi matematici?",
+      "back": "I vincoli inseriti in una consegna trasformano profondamente la natura matematica del compito proposto agli studenti, determinando quali operazioni e competenze vengano effettivamente attivate. Prendendo ad esempio l'attività simulata della spesa al supermercato, lasciare libera scelta sui prodotti porta a semplici addizioni di importi decimali. Se si vuole invece indurre necessariamente l'uso della sottrazione, occorre introdurre vincoli specifici come il confronto tra la spesa di due coppie o il calcolo del resto ricevuto dal cassiere. Imporre un limite massimo di tre prodotti orienta l'attenzione sulla selezione e sulle scelte combinatorie, mentre fissare un tetto massimo di budget, ad esempio 100 euro, sposta il lavoro verso problemi di ottimizzazione e verso il controllo della plausibilità, traducibile nella relazione matematica per cui la somma delle spese deve restare minore o uguale al limite stabilito."
+    },
+    {
+      "front": "Cosa critica Francesco Speranza nell'insegnamento tradizionale della geometria?",
+      "back": "Nel suo contributo del 1988 sulla necessità di salvare la geometria, il didatta ed epistemologo Francesco Speranza critica la pratica scolastica diffusa alla scuola primaria che riduce la geometria alla pura memorizzazione della nomenclatura di poligoni e solidi e all'apprendimento meccanico di formule per il calcolo di perimetri, aree e volumi. Secondo Speranza, proporre nozioni astratte e definizioni vuote fin dall'inizio produce un apprendimento fragile e favorisce gravi errori concettuali, come gli errori dimensionali in cui si sommano misure lineari per determinare un'area. Al contrario, occorre promuovere un'attività geometrica ricca e variegata che parta dalla manipolazione concreta degli oggetti, dall'osservazione delle loro trasformazioni e posizioni reciproche, privilegiando il contesto della scoperta rispetto a quello della giustificazione e integrando in un circolo virtuoso didattica, storia ed epistemologia della matematica."
+    },
+    {
+      "front": "Come è strutturato il metodo ipotetico-deduttivo della tradizione euclidea?",
+      "back": "Il metodo ipotetico-deduttivo, sistematizzato per la prima volta negli Elementi di Euclide e divenuto il cardine della tradizione matematica occidentale, organizza la conoscenza geometrica come un sistema assiomatico rigoroso. Alla base della struttura vengono posti due tipi di assunti iniziali non dimostrati, ossia ciò che viene messo sotto ipotesi: gli enti primitivi, come punto, retta e piano, che non vengono definiti per evitare di dover spiegare ogni termine all'infinito, e gli assiomi o postulati, cioè proposizioni prese per buone senza dimostrazione, come il fatto che per due punti passi una e una sola retta. A partire da questi punti fermi si sviluppa l'attività deduttiva vera e propria, dimostrando teoremi e nuove proprietà come conseguenze logiche degli assunti iniziali. Ogni affermazione dimostrata entra poi a far parte dei punti fermi utilizzabili per le deduzioni successive."
+    },
+    {
+      "front": "Quali sono le categorie di spazi attraverso cui il bambino costruisce l'astrazione geometrica?",
+      "back": "La concettualizzazione dello spazio inizia sin dalla scuola dell'infanzia a partire dall'esperienza diretta dello spazio del proprio corpo, definito spazio del sé, per poi estendersi progressivamente agli spazi esterni specifici e prossimi al soggetto. Tali spazi si articolano in tre categorie principali: i microspazi, ovvero ambiti contenuti che il bambino osserva dall'esterno e sui quali può intervenire manipolandoli direttamente, come il foglio di carta o una costruzione con i mattoncini; i macrospazi, cioè gli ambienti ampi nei quali il soggetto è fisicamente immerso e che vive dall'interno, come la stanza dell'asilo o l'aula; e i mesospazi, una categoria intermedia caratterizzata da spazi in cui il bambino può sia immergersi sia operare attivamente, come un grande cartellone steso sul pavimento o una vasca di palline. Da queste esperienze corporee e fisiche occorre poi guidare il salto di astrazione verso lo spazio geometrico."
+    },
+    {
+      "front": "Qual è la differenza costitutiva tra lo spazio fisico e lo spazio geometrico?",
+      "back": "Sebbene si tenda spesso a sovrapporli, lo spazio fisico e lo spazio geometrico presentano differenze strutturali profonde. Lo spazio fisico è lo spazio reale che possiamo toccare ed esplorare direttamente attraverso il corpo e i sensi; inoltre, contrariamente a quanto si afferma in astratto, non è realmente isotropo, poiché la presenza costante della forza di gravità impone due direzioni privilegiate e non equivalenti: la verticale verso il centro della Terra e l'orizzontale ad essa perpendicolare, sulle quali costruiamo pavimenti, pareti ed equilibrio. Lo spazio geometrico è invece un costrutto mentale astratto, inattingibile tramite esperienza fisica diretta, nel quale ciò che tocchiamo sul foglio è solo un segno grafico. Esso è autenticamente isotropo ed omogeneo, poiché ogni punto e ogni direzione hanno identico valore, almeno finché non si introducono convenzionalmente gli assi cartesiani."
+    },
+    {
+      "front": "Come si sviluppa il passaggio dal sistema egocentrico a quello allocentrico con l'Ape robot?",
+      "back": "Spontaneamente i bambini utilizzano un sistema di riferimento egocentrico, interpretando indicazioni come destra, sinistra, avanti e indietro esclusivamente rispetto alla propria posizione corporea. Un obiettivo fondamentale della scuola primaria è favorire il decentramento verso sistemi allocentrici, riferiti ad altri soggetti o oggetti. L'Ape robot, capace di passi fissi da 15 centimetri e rotazioni pure di 90 gradi, permette di graduare questo percorso: se il bambino cammina dietro l'ape seguendola passo dopo passo, il sistema di riferimento rimane egocentrico e solidale al proprio movimento. Se invece l'alunno resta fermo e comanda l'ape a distanza, il sistema si decentra progressivamente sull'artefatto. Infine, chiedendo al bambino fermo di programmare l'intera sequenza di passi che l'ape deve compiere per andare da un compagno a un altro posto di fronte, il sistema diventa pienamente allocentrico e attiva il pensiero anticipatorio."
+    },
+    {
+      "front": "Perché il disegno in geometria è considerato ambivalente e costitutivamente indiscreto?",
+      "back": "Il disegno geometrico ha una natura ambivalente perché, se da un lato rappresenta un supporto essenziale per visualizzare situazioni e intuire proprietà, dall'altro può trasformarsi in un ostacolo didattico al ragionamento generale. Le figure geometriche sono infatti concetti figurali che uniscono aspetti grafici ed entità concettuali astratte: mentre l'esperto vede nel disegno il rappresentante di un'intera classe di figure, lo studente tende a legarsi alle proprietà specifiche di quel singolo tracciato. In questo senso il disegno è costitutivamente indiscreto, poiché specifica sempre più informazioni di quanto faccia la definizione verbale: disegnando un triangolo qualsiasi si è costretti a tracciarlo acutangolo, rettangolo o ottusangolo, o magari isoscele, inducendo proprietà che non appartengono al caso generale. Inoltre, occorre ricordare che il disegno non dimostra: l'evidenza visiva non può mai sostituire un'argomentazione deduttiva."
+    },
+    {
+      "front": "Cosa sono i prototipi in geometria e come contrastarli didatticamente?",
+      "back": "I prototipi sono rappresentazioni grafiche standardizzate e ricorrenti di una figura geometrica che gli studenti interiorizzano al punto da sostituire la definizione matematica della figura stessa. Questo fenomeno costituisce uno degli ostacoli didattici più diffusi: abituati a vedere il triangolo isoscele sempre appoggiato sulla base orizzontale o il rombo disegnato con il vertice rivolto verso il basso, gli alunni faticano a riconoscere le stesse figure quando sono ruotate, oppure scambiano un quadrato ruotato di 45 gradi per un semplice rombo, ignorando le definizioni inclusive. Per contrastare questo ostacolo è necessario esporre gli studenti a conflitti cognitivi mirati: proporre frequentemente figure in orientamenti non prototipici, far ritagliare poligoni di cartoncino e lasciarli cadere casualmente sul pavimento per osservarli in posizioni diverse, e utilizzare software di geometria dinamica come GeoGebra per verificare col trascinamento la robustezza delle definizioni."
+    },
+    {
+      "front": "Quali misconcezioni emergono rispetto ad area, perimetro e concetto di altezza?",
+      "back": "L'insegnamento basato su formule mnemoniche genera diverse misconcezioni ricorrenti nei quesiti geometrici. Una delle più resistenti è la convinzione errata che area e perimetro varino sempre nella stessa direzione: in realtà, rimuovendo una porzione rettangolare dal bordo di un poligono, l'area diminuisce certamente, ma il perimetro può aumentare perché ai due lati originali del bordo si sostituisce un contorno interno più esteso; lo stesso errore si ripropone nei solidi composti confondendo aumento di volume e aumento di superficie. Un altro ostacolo significativo riguarda il concetto di altezza, causato da un conflitto tra linguaggio comune e definizione matematica: poiché nella vita quotidiana l'altezza è sempre associata alla direzione verticale del filo a piombo, gli studenti faticano a individuare l'altezza di un triangolo quando questa risulta disposta orizzontalmente rispetto alla base, dimenticando che essa è definita dalla perpendicolarità al lato opposto."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In un'attività sulla simulazione della spesa al supermercato, un'insegnante vuole essere certa che gli alunni di quarta primaria pratichino la sottrazione con i numeri decimali. Quale vincolo nella consegna è più efficace per raggiungere questo scopo?",
+      "opzioni": [
+        {
+          "testo": "Chiedere a ciascuna coppia di scegliere liberamente fino a tre prodotti dal volantino e calcolare la spesa complessiva sostenuta.",
+          "corretta": false
+        },
+        {
+          "testo": "Assegnare due liste di acquisti a coppie diverse e chiedere di determinare esattamente di quanto una spesa superi l'altra.",
+          "corretta": true
+        },
+        {
+          "testo": "Imporre un limite massimo di cento euro e verificare che la somma degli articoli scelti resti inferiore o uguale al budget.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Chiedere di determinare di quanto una spesa superi l'altra obbliga gli studenti a eseguire una sottrazione tra due importi decimali per trovare la differenza. L'opzione sul budget di cento euro è il distrattore più insidioso perché, pur essendo un'ottima consegna, orienta verso il controllo della plausibilità tramite una disuguaglianza e verso l'ottimizzazione della somma, senza rendere indispensabile il calcolo di una differenza esatta. Anche il vincolo dei tre prodotti può essere risolto con la sola addizione."
+    },
+    {
+      "domanda": "Qual è la differenza fondamentale tra impostare l'insegnamento della geometria primaria sul contesto della giustificazione rispetto al contesto della scoperta, secondo la prospettiva di Francesco Speranza?",
+      "opzioni": [
+        {
+          "testo": "Il primo presenta regole e formule già sistematizzate da applicare, mentre il secondo porta gli alunni a ricavare proprietà manipolando oggetti.",
+          "corretta": true
+        },
+        {
+          "testo": "Il primo si basa esclusivamente sulla tradizione cartesiana con gli assi, mentre il secondo utilizza soltanto la tradizione artigiana.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo prevede l'uso di definizioni inclusive per i poligoni, mentre il secondo adotta definizioni esclusive basate sui modelli fisici.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Privilegiare il contesto della scoperta significa mettere i bambini nelle condizioni di esplorare, manipolare oggetti e intuire il senso delle grandezze prima di formalizzare una regola, evitando la memorizzazione di formule vuote. Il secondo distrattore è fuorviante perché confonde il metodo didattico con le diverse tradizioni storiche della geometria, che invece Speranza invita a integrare in modo critico. Il terzo distrattore sposta erroneamente il confronto sul piano della classificazione inclusiva o esclusiva delle figure."
+    },
+    {
+      "domanda": "Un bambino della scuola dell'infanzia gioca dentro un grande cartellone steso sul pavimento dell'aula, sul quale può sia camminare sia disegnare e spostare oggetti. In quale categoria spaziale sta operando e quale passaggio manca per arrivare allo spazio geometrico?",
+      "opzioni": [
+        {
+          "testo": "Sta operando in un microspazio manipolabile dall'esterno e deve passare direttamente a un sistema di riferimento egocentrico.",
+          "corretta": false
+        },
+        {
+          "testo": "Sta operando in un macrospazio vissuto dall'interno e deve ancora imparare a riconoscere le direzioni imposte dalla gravità.",
+          "corretta": false
+        },
+        {
+          "testo": "Sta operando in un mesospazio intermedio tra azione e immersione e deve compiere un salto di astrazione concettuale.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il cartellone steso a terra è l'esempio tipico di mesospazio, poiché combina caratteristiche dei microspazi (manipolabilità) e dei macrospazi (possibilità di esservi fisicamente immersi), mentre lo spazio geometrico richiede un successivo salto di astrazione mentale. Il primo distrattore è insidioso perché confonde il cartellone con un foglio sul banco (microspazio) e scambia l'astrazione geometrica con il sistema egocentrico, che appartiene ancora all'esperienza corporea. Il secondo distrattore confonde invece il mesospazio con l'intera aula (macrospazio)."
+    },
+    {
+      "domanda": "Quale vantaggio cognitivo specifico offre la programmazione anticipata di un'intera sequenza di passi sull'Ape robot rispetto al farle eseguire un singolo comando alla volta?",
+      "opzioni": [
+        {
+          "testo": "Consente al bambino di restare dietro all'ape passo dopo passo, mantenendo un sistema di riferimento mobile centrato sul proprio corpo.",
+          "corretta": false
+        },
+        {
+          "testo": "Attiva il pensiero anticipatorio, costringendo a prefigurare il percorso e a stimare le distanze tramite una divisione implicita.",
+          "corretta": true
+        },
+        {
+          "testo": "Elimina la necessità di verbalizzare l'esperienza svolta, poiché i tasti direzionali sostituiscono direttamente il linguaggio matematico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Programmare l'intera sequenza prima di premere il tasto di avvio obbliga l'alunno a prevedere e controllare mentalmente lo spostamento futuro, attivando il pensiero anticipatorio teorizzato da Paolo Boero e richiedendo una stima del numero di passi da quindici centimetri (divisione come continenza). Il primo distrattore descrive invece una modalità di utilizzo immediato e corporeo in cui il sistema resta egocentrico. Il terzo distrattore è errato perché la verbalizzazione e il confronto tra rappresentazioni restano centrali anche dopo la programmazione."
+    },
+    {
+      "domanda": "In un'attività su una griglia a pavimento, Ada e Lia sono in piedi una di fronte all'altra e un alunno seduto fuori dal tabellone deve scrivere le istruzioni perché Lia raggiunga un oggetto usando la prospettiva di Lia. Che tipo di sfida cognitiva affronta l'alunno?",
+      "opzioni": [
+        {
+          "testo": "Deve applicare un sistema di riferimento egocentrico, poiché resta seduto fermo e osserva la scena dal proprio punto di vista.",
+          "corretta": false
+        },
+        {
+          "testo": "Deve coordinare un sistema assoluto basato sui punti cardinali per evitare che le due bambine confondano avanti e indietro.",
+          "corretta": false
+        },
+        {
+          "testo": "Deve assumere un sistema allocentrico decentrato su un altro soggetto, invertendo la propria destra rispetto a quella di Lia.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Immedesimarsi in Lia mentre si è seduti all'esterno richiede un decentramento allocentrico centrato su un'altra persona, tenendo conto che quando due soggetti si fronteggiano la destra dell'uno corrisponde alla sinistra dell'altro. Il primo distrattore confonde la posizione fisica dell'alunno (seduto e fermo) con il sistema di riferimento richiesto dalla consegna, che invece lo obbliga a uscire dal proprio punto di vista egocentrico. Il secondo distrattore propone un sistema assoluto (punti cardinali) che non viene richiesto quando il riferimento è centrato su Lia."
+    },
+    {
+      "domanda": "Una studentessa legge un problema che inizia con «In un triangolo qualsiasi» e rimane perplessa perché il disegno che realizza sul quaderno ha comunque un angolo ottuso e due lati diversi. Quale caratteristica del disegno geometrico spiega questa situazione?",
+      "opzioni": [
+        {
+          "testo": "Il disegno è costitutivamente indiscreto, perché per essere tracciato deve specificare attributi particolari non presenti nella definizione.",
+          "corretta": true
+        },
+        {
+          "testo": "Il disegno è un prototipo visivo errato, perché un triangolo qualsiasi dovrebbe essere tracciato con i tre lati congruenti.",
+          "corretta": false
+        },
+        {
+          "testo": "Il disegno manca di proprietà figurali, quindi non può rappresentare l'intera classe concettuale dei triangoli possibili.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il disegno è definito costitutivamente indiscreto proprio perché non è possibile disegnare un triangolo generico senza sceglierlo acutangolo, rettangolo o ottusangolo, aggiungendo dettagli specifici che la definizione non impone. Il secondo distrattore è insidioso ma sbagliato: disegnare un triangolo equilatero renderebbe ancora più grave l'indiscrezione, introducendo proprietà particolari non valide in generale. Il terzo distrattore inverte il concetto di figura come concetto figurale, poiché il disegno possiede proprio proprietà figurali che vanno distinte da quelle concettuali."
+    },
+    {
+      "domanda": "Un insegnante mostra alla lavagna un quadrato ruotato con un vertice rivolto verso il basso e diversi alunni lo classificano soltanto come rombo, negando che sia un quadrato o un rettangolo. Quale intervento didattico mira alla radice di questo ostacolo?",
+      "opzioni": [
+        {
+          "testo": "Far ritagliare poligoni di cartoncino e lasciarli cadere a caso sul pavimento, discutendo le proprietà incluse nelle definizioni.",
+          "corretta": true
+        },
+        {
+          "testo": "Adottare definizioni esclusive per i quadrilateri, distinguendo nettamente i poligoni con angoli retti da quelli con lati congruenti.",
+          "corretta": false
+        },
+        {
+          "testo": "Ripetere la nomenclatura corretta dei quadrilateri e far ricopiare la figura sul quaderno a quadretti con la base orizzontale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'errore nasce dalla dipendenza dai prototipi visivi (il rombo con la punta in basso, il quadrato appoggiato sul lato orizzontale), per cui far manipolare figure ritagliate in orientamenti casuali genera un conflitto cognitivo che riporta l'attenzione sulle definizioni inclusive. Il secondo distrattore è insidioso perché richiama le definizioni esclusive, ma queste aumenterebbero la separazione rigida tra categorie anziché aiutare a riconoscere il quadrato come caso particolare di rombo, rettangolo e parallelogramma. Il terzo distrattore rafforza proprio l'abitudine prototipica."
+    },
+    {
+      "domanda": "In un laboratorio con un software di geometria dinamica, uno studente disegna un rettangolo aiutandosi a occhio con la griglia sullo sfondo. Quando il docente gli chiede di trascinare uno dei vertici, la figura si trasforma in un quadrilatero generico. Cosa dimostra questo test?",
+      "opzioni": [
+        {
+          "testo": "Che il software non consente di rappresentare figure geometriche robuste se si mantiene nascosta la griglia cartesiana.",
+          "corretta": false
+        },
+        {
+          "testo": "Che il rettangolo è un concetto figurale privo di proprietà invarianti quando vengono modificati i lati sul piano.",
+          "corretta": false
+        },
+        {
+          "testo": "Che la costruzione si basava sull'apparenza visiva di una posizione fissa anziché sulle relazioni geometriche della definizione.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il test del trascinamento in geometria dinamica serve proprio a verificare la robustezza di una costruzione: se la figura perde le proprietà di rettangolo quando viene mossa, significa che angoli retti e parallelismo erano solo apparenti e legati a una posizione fissa sulla griglia. Il primo distrattore inverte causa ed effetto, poiché le costruzioni robuste in geometria classica si realizzano proprio senza dipendere da assi o griglie. Il secondo distrattore è falso perché le proprietà invarianti esistono se imposte tramite rette perpendicolari e circonferenze."
+    },
+    {
+      "domanda": "Da un grande quadrato di cartoncino viene ritagliato e rimosso un piccolo rettangolo lungo uno dei lati, creando un rientro verso l'interno. Uno studente prevede che, essendo diminuita la superficie, anche il contorno debba essere più corto. Cosa accade in realtà?",
+      "opzioni": [
+        {
+          "testo": "Sia l'area sia il perimetro diminuiscono in proporzione, perché viene asportata una porzione di figura completa dei suoi lati.",
+          "corretta": false
+        },
+        {
+          "testo": "L'area diminuisce per la parte mancante, mentre il perimetro aumenta perché il bordo interno sostitutivo è più lungo di quello tolto.",
+          "corretta": true
+        },
+        {
+          "testo": "L'area resta invariata mentre il perimetro aumenta, poiché il contorno del rettangolo asportato si somma al quadrato iniziale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Togliendo un rettangolo dal bordo si riduce sicuramente l'area disponibile, ma il perimetro aumenta perché il tratto rettilineo che chiudeva il lato viene sostituito dai tre lati del rientro interno. Il primo distrattore riflette esattamente la misconcezione più comune tra gli studenti, i quali associano meccanicamente una diminuzione dell'area a una diminuzione del perimetro. Il terzo distrattore riconosce l'aumento del perimetro ma sbaglia nel ritenere invariata l'area della figura."
+    },
+    {
+      "domanda": "In un quesito strutturato, quattro triangoli isosceli sono disegnati in fila orizzontale con la base disposta verticalmente, e viene chiesto di calcolare la lunghezza totale conoscendo le loro altezze. Perché molti alunni trovano difficoltà in un esercizio così semplice?",
+      "opzioni": [
+        {
+          "testo": "Perché i triangoli isosceli hanno per definizione una sola altezza utilizzabile, che coincide con il lato verticale di appoggio.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'assenza di formule esplicite per l'area impedisce di ricavare la misura della base a partire dal perimetro.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché nel linguaggio comune l'altezza indica una direzione verticale, entrando in conflitto con il segmento orizzontale del disegno.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il termine altezza evoca nell'esperienza quotidiana la direzione verticale del filo a piombo (come l'altezza di una persona o di un palazzo), generando un conflitto cognitivo quando l'altezza geometrica di un triangolo ruotato è orientata orizzontalmente. Il primo distrattore è insidioso perché riprende un'idea errata diffusa tra gli alunni, ma in realtà ogni triangolo ha tre altezze definite dalla perpendicolarità rispetto alle rette dei lati opposti. Il secondo distrattore non è pertinente al calcolo della lunghezza richiesta dal quesito."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
