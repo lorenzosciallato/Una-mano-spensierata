@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Sistemi escretori",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla diffusione cellulare e dai vacuoli contrattili dei protisti fino al nefrone umano e alle patologie renali.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere la relazione tra metabolismo energetico, accumulo di cataboliti e necessità dell'osmoregolazione.",
+      "Confrontare le strategie escretorie dai poriferi e protisti fino ai vertebrati.",
+      "Descrivere l'anatomia del sistema escretore umano e la struttura funzionale del nefrone.",
+      "Spiegare i tre meccanismi di formazione dell'urina: filtrazione, riassorbimento e secrezione.",
+      "Riconoscere le principali disfunzioni renali e i principi della dialisi."
+    ],
+    "concetto_fondamentale": "Ogni organismo che produce energia genera scorie metaboliche che alterano i gradienti osmotici cellulari e vanno eliminate. L'evoluzione ha sviluppato sistemi sempre più specializzati per rimuovere i rifiuti azotati mantenendo al contempo l'equilibrio idrosalino e il pH dell'ambiente interno.",
+    "nota_extra": "Per memorizzare il funzionamento del nefrone, segui il percorso del filtrato dalla capsula al dotto collettore associando a ogni tratto il processo dominante: filtrazione iniziale, riassorbimento di acqua e nutrienti nell'ansa di Henle e secrezione finale nel tubulo distale.",
+    "domande_autovalutazione": [
+      "Perché la produzione di energia cellulare rende indispensabile un sistema escretore e cosa si intende per osmoregolazione?",
+      "Qual è la differenza strutturale e funzionale tra i protonefridi dei vermi piatti, i metanefridi degli anellidi e i tubuli di Malpighi degli insetti?",
+      "Quali organi compongono il sistema escretore umano e quali funzioni svolgono i reni oltre all'eliminazione dell'urea?",
+      "Come si svolgono filtrazione, riassorbimento e secrezione lungo le diverse porzioni del nefrone?",
+      "In che modo il rene regola il pH del sangue attraverso gli ioni idrogeno e gli ioni bicarbonato?",
+      "Come funziona il vacuolo contrattile nei protisti di acqua dolce rispetto a quelli marini?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "osmoregolazione-protisti",
+      "titolo_breve": "1. Osmoregolazione ed escrezione cellulare",
+      "sottotitolo": "Eliminazione dei cataboliti per diffusione e ruolo dei vacuoli contrattili nei protisti.",
+      "titolo_esteso": "1. Osmoregolazione ed escrezione cellulare",
+      "testo_modale": "<p>Il metabolismo cellulare produce scorie come anidride carbonica, acqua e composti azotati, oltre a richiedere la rimozione di azoto, zolfo e fosforo. L'accumulo di queste sostanze nel citoplasma altera la concentrazione salina interna rispetto all'esterno, rendendo necessaria l'<strong>osmoregolazione</strong>.</p><ul><li><strong>Diffusione semplice</strong>: negli organismi unicellulari e nei pluricellulari privi di organi escretori (spugne e cnidari), ogni cellula è bagnata dall'acqua esterna o della cavità gastrovascolare e lascia uscire le scorie azotate secondo gradiente.</li><li><strong>Vacuoli contrattili</strong>: presenti nei protisti flagellati e nei ciliati di acqua dolce (come il paramecio), espellono continuamente l'acqua che entra per osmosi insieme a urea e ammoniaca.</li><li><strong>Ciclo del vacuolo</strong>: comprende il riempimento dai dotti collettori (diastole), la contrazione (sistole) e l'espulsione attraverso un poro escretore preformato.</li></ul>"
+    },
+    {
+      "id": "evoluzione-invertebrati-pesci",
+      "titolo_breve": "2. Evoluzione dei sistemi escretori negli animali",
+      "sottotitolo": "Dai protonefridi dei platelminti ai metanefridi, tubuli di Malpighi, ghiandole verdi e reni dei pesci.",
+      "titolo_esteso": "2. Evoluzione dei sistemi escretori negli animali",
+      "testo_modale": "<p>Con l'aumento della complessità corporea, gli animali hanno evoluto strutture tubulari dedicate alla raccolta e all'espulsione delle scorie azotate e al recupero dell'acqua.</p><ul><li><strong>Protonefridi</strong>: tipici dei vermi piatti, sono reti di tubicini con <strong>cellule a fiamma</strong> dotate di ciglia mobili; presenti anche in rotiferi e nematodi (cellule a renetta).</li><li><strong>Metanefridi</strong>: negli anellidi (celomati), ogni segmento ospita una coppia di tubuli che scaricano le scorie all'esterno.</li><li><strong>Tubuli di Malpighi</strong>: estroflessioni dell'intestino di insetti e ragni immerse nell'emolinfa; accumulano acido urico e recuperano acqua, producendo scorie semisolide (come accade anche negli uccelli).</li><li><strong>Ghiandola verde e branchie</strong>: nei crostacei i rifiuti si raccolgono nella ghiandola verde apicale, mentre le branchie partecipano all'osmoregolazione. Nei pesci, un sistema circolatorio chiuso rende più efficiente lo scambio branchiale di sali e acqua, affiancato da reni che producono poca urina molto concentrata.</li></ul>"
+    },
+    {
+      "id": "anatomia-reni-nefrone",
+      "titolo_breve": "3. Anatomia e funzioni del sistema escretore umano",
+      "sottotitolo": "Organizzazione di reni, vie urinarie e struttura microscopica del nefrone.",
+      "titolo_esteso": "3. Anatomia e funzioni del sistema escretore umano",
+      "testo_modale": "<p>Nell'uomo il sistema escretore comprende <strong>reni</strong>, <strong>ureteri</strong>, <strong>vescica</strong> e <strong>uretra</strong>. I reni, rossastri e a forma di fagiolo grandi circa un pugno, si trovano sotto il diaframma e sotto le ghiandole surrenali. L'urina scende lungo gli ureteri fino alla vescica ed esce dall'uretra, che nella donna è separata dall'apparato riproduttore mentre nell'uomo ne condivide l'ultimo tratto.</p><ul><li><strong>Funzioni renali</strong>: escrezione dei rifiuti azotati (urea e acido urico), regolazione dell'equilibrio idrosalino e mantenimento costante del pH ematico.</li><li><strong>Anatomia interna</strong>: si distinguono una <strong>corteccia renale</strong> esterna, una <strong>regione midollare</strong> interna con le piramidi renali a forma di cono e la <strong>pelvi renale</strong>, cavità che raccoglie l'urina.</li><li><strong>Nefrone</strong>: unità funzionale del rene (circa un milione per organo), formata da capsula connessa al circolo sanguigno, tubulo contorto prossimale, ansa di Henle, tubulo contorto distale e dotto collettore.</li></ul>"
+    },
+    {
+      "id": "formazione-urina-patologie",
+      "titolo_breve": "4. Formazione dell'urina e patologie renali",
+      "sottotitolo": "Filtrazione, riassorbimento, secrezione, regolazione ormonale e terapie sostitutive.",
+      "titolo_esteso": "4. Formazione dell'urina e patologie renali",
+      "testo_modale": "<p>I nefroni lavorano in modo continuo attraverso tre fasi sequenziali che trasformano il filtrato sanguigno in urina, poi accumulata nella vescica per evitare uno stillicidio costante.</p><ul><li><strong>Filtrazione</strong>: nella capsula passano acqua, sali, nutrienti, zuccheri e scorie azotate; restano nel sangue le proteine plasmatiche e i globuli rossi.</li><li><strong>Riassorbimento</strong>: recupera zuccheri, nutrienti e acqua nel tubulo prossimale e soprattutto nell'<strong>ansa di Henle</strong> (molto allungata nei mammiferi del deserto come il ratto canguro).</li><li><strong>Secrezione e pH</strong>: nel tubulo distale vengono aggiunti acido urico, ammoniaca, farmaci, antibiotici e ioni H+; il bilancio tra H+ e ioni bicarbonato regola il pH del sangue.</li><li><strong>Patologie e dialisi</strong>: zuccheri nelle urine indicano possibile diabete mellito; i calcoli ostruiscono la pelvi aumentando la pressione sui nefroni; la ritenzione di fluidi causa edema. In caso di danno irreversibile si ricorre a trapianto, <strong>emodialisi</strong> o dialisi peritoneale.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Metabolismo, scorie e osmoregolazione negli organismi semplici",
+      "testo": "Il sistema escretore opera in stretta integrazione con i sistemi respiratorio e circolatorio. Il sangue trasporta ossigeno e nutrienti a tutte le cellule e raccoglie i cataboliti prodotti dall'attività metabolica: mentre l'anidride carbonica derivante dalla respirazione cellulare e dal ciclo di Krebs viene ricatturata ed espulsa attraverso l'espirazione, l'acqua in eccesso e i composti azotati come l'urea e l'acido urico devono essere eliminati dai reni. Ogni processo cellulare che trasforma zuccheri, grassi e proteine per ricavare energia genera infatti rifiuti chimici; in particolare, elementi come azoto, zolfo e fosforo devono essere staccati dalle grandi molecole biologiche a cui sono legati ed espulsi come scorie. L'accumulo continuo di questi soluti all'interno del citoplasma modifica il gradiente di concentrazione attraverso la membrana plasmatica, aumentando la salinità interna rispetto all'ambiente circostante. Per evitare alterazioni fatali dell'equilibrio chimico e osmotico, gli organismi devono attuare l'osmoregolazione, cioè il controllo congiunto del contenuto di acqua e dell'espulsione dei rifiuti metabolici. Negli organismi multicellulari più semplici questo processo avviene senza organi dedicati: nelle spugne, che hanno una struttura a sacco, le cellule esterne sono a diretto contatto con l'acqua di mare e quelle interne con lo spongocele, anch'esso bagnato dall'acqua marina, permettendo a ciascuna cellula di espellere i rifiuti per semplice diffusione. Lo stesso accade negli cnidari come polipi e meduse, dove la cavità gastrovascolare bagna le cellule interne e l'ambiente esterno quelle periferiche: aprendo i canali di membrana, le sostanze azotate molto più concentrate all'interno diffondono spontaneamente verso l'esterno seguendo il gradiente di concentrazione.",
+      "check_points": [
+        {
+          "domanda": "Perché il metabolismo energetico rende necessario un sistema di escrezione?",
+          "risposta": "Durante l'utilizzo di zuccheri, grassi e proteine per produrre energia si generano sottoprodotti come acqua, anidride carbonica e scorie contenenti azoto, zolfo e fosforo. Se queste sostanze si accumulassero nel citoplasma, aumenterebbero la concentrazione interna di sali e molecole alterando il gradiente attraverso la membrana plasmatica. Diventa quindi indispensabile un meccanismo efficiente per rimuovere costantemente i cataboliti dal citoplasma."
+        },
+        {
+          "domanda": "Come collaborano apparato circolatorio, respiratorio ed escretore nell'eliminazione dei rifiuti?",
+          "risposta": "Il sangue svolge il ruolo di collegamento portando ossigeno e nutrienti alle cellule e raccogliendo tutti i cataboliti prodotti dal metabolismo. L'anidride carbonica viene convogliata ai polmoni ed eliminata tramite l'espirazione. Gli altri rifiuti metabolici, in particolare i composti azotati come urea e acido urico, vengono invece trasportati al sistema escretore affinché i reni provvedano alla loro espulsione."
+        },
+        {
+          "domanda": "Come avviene l'escrezione nelle spugne e negli cnidari?",
+          "risposta": "Questi organismi sono privi di tubuli o organi escretori specializzati e affidano l'eliminazione dei rifiuti alla diffusione diretta a livello di ogni singola cellula. Nelle spugne le cellule sono a contatto con l'acqua di mare esternamente o attraverso lo spongocele, mentre negli cnidari il liquido della cavità gastrovascolare bagna le cellule interne. Poiché le sostanze azotate sono più concentrate dentro le cellule, escono spontaneamente attraverso i canali di membrana."
+        }
+      ]
+    },
+    {
+      "titolo": "Evoluzione dei sistemi escretori negli invertebrati e nei pesci",
+      "testo": "Con l'aumento della complessità anatomica, gli animali non possono più affidarsi alla sola diffusione cellulare e sviluppano reti di tubuli specializzati. I primi esempi compaiono nei vermi piatti, dove l'escrezione e la regolazione osmotica sono gestite dai protonefridi, letteralmente reni primitivi. Si tratta di una rete ramificata di canali collegati a cellule a fiamma, così chiamate perché il battito continuo delle loro ciglia ricorda una fiammella in movimento; queste cellule raccolgono i rifiuti nel proprio lume e li spingono lungo dotti escretori che sfociano all'esterno attraverso numerosi tubicini. Strutture protonefridiali si riscontrano anche nei rotiferi e nei nematodi, dove prendono il nome di cellule a renetta e vengono talvolta assimilate a metanefridi in organismi pseudocelomati. Negli anellidi, che possiedono un vero celoma, l'organizzazione diventa metamerica: ogni segmento del corpo contiene una coppia di metanefridi che scaricano le scorie azotate in eccesso all'esterno attraverso due aperture per anello. Negli artropodi terrestri come insetti e ragni compaiono invece i tubuli di Malpighi, sottili estroflessioni dell'intestino immerse nell'emolinfa che accumulano acido urico e lo riversano nel tratto digerente per eliminarlo con le feci. I tubuli di Malpighi recuperano anche l'acqua in eccesso, rendendo le scorie azotate solide o semisolide, una strategia di risparmio idrico condivisa da molti uccelli, le cui deiezioni distinguono feci nere e urine bianche semisolide ricche di acido urico concentrato. Nei crostacei i rifiuti si raccolgono nella ghiandola verde situata nella regione apicale, mentre le branchie svolgono sia la respirazione sia l'osmoregolazione. Anche nei pesci le branchie scambiano gas, acqua e sali con l'ambiente insieme all'apparato digerente, ma con maggiore efficienza perché il sangue scorre in un sistema circolatorio chiuso anziché aperto; inoltre i pesci possiedono veri reni, che nelle specie marine producono piccole quantità di urina molto concentrata per trattenere l'acqua corporea.",
+      "check_points": [
+        {
+          "domanda": "Come funzionano i protonefridi dei vermi piatti rispetto ai metanefridi degli anellidi?",
+          "risposta": "I protonefridi dei vermi piatti sono reti di tubicini dotati di cellule a fiamma, le cui ciglia mobili convogliano le scorie dal lume cellulare verso molteplici dotti escretori esterni. Gli anellidi, essendo veri celomati più complessi, presentano invece una coppia di metanefridi in ogni singolo segmento corporeo. Ciascun anello dispone quindi di due aperture dedicate all'eliminazione delle sostanze azotate in eccesso."
+        },
+        {
+          "domanda": "Qual è il vantaggio adattativo dei tubuli di Malpighi negli insetti e nei ragni?",
+          "risposta": "I tubuli di Malpighi sono sottili estroflessioni intestinali immerse nell'emolinfa che estraggono acido urico e lo convogliano nelle feci. Oltre a rimuovere le scorie azotate, svolgono una funzione fondamentale di recupero dell'acqua in eccesso. Grazie a questo meccanismo, gli insetti eliminano rifiuti solidi o semisolidi limitando al massimo la perdita idrica."
+        },
+        {
+          "domanda": "Che differenza c'è nell'osmoregolazione branchiale tra crostacei e pesci?",
+          "risposta": "In entrambi i gruppi le branchie non servono solo agli scambi gassosi, ma partecipano attivamente all'osmoregolazione scambiando acqua e sali con l'ambiente. Tuttavia nei crostacei, come in tutti gli artropodi, l'emolinfa circola in un sistema circolatorio aperto, mentre nei pesci il sangue scorre in un sistema circolatorio chiuso e semplice, che rende il processo più efficiente. Nei pesci, inoltre, veri reni affiancano le branchie concentrando l'urina soprattutto in acqua salata."
+        }
+      ]
+    },
+    {
+      "titolo": "Anatomia e funzioni del sistema escretore umano",
+      "testo": "Nell'essere umano il sistema escretore è costituito da due reni, due ureteri, la vescica e l'uretra. I reni sono organi pari di colore rossastro, a forma di fagiolo e delle dimensioni approssimative di un pugno, situati sotto il diaframma e immediatamente al di sotto delle ghiandole surrenali, che appartengono invece al sistema endocrino e producono ormoni. Dai reni partono due canali, gli ureteri, che convogliano l'urina verso la vescica, un serbatoio muscolare da cui si diparte un'unica uretra per l'espulsione finale all'esterno. Esiste una precisa differenza anatomica tra i due sessi: nella donna l'uretra sbocca al di sopra della vagina, mantenendo il sistema escretore nettamente separato da quello riproduttore, mentre nell'uomo l'ultimo tratto dell'uretra è condiviso con le vie riproduttive. I reni assolvono tre compiti essenziali per l'omeostasi dell'organismo. La funzione principale è l'escrezione dei rifiuti azotati, in particolare urea e acido urico. La seconda funzione è il mantenimento dell'equilibrio idrosalino nel sangue: quando la concentrazione di sali è elevata, i reni diluiscono il sangue trattenendo o modulando l'acqua, mentre in caso di carenza salina riassorbono acqua per mantenere costante l'osmolarità. La terza funzione è la regolazione dell'equilibrio acido-base del sangue, che rende infondate le diete pseudoscientifiche volte ad acidificare o alcalinizzare il sangue, poiché anche ingerendo grandi quantità di ioni bicarbonato i reni ristabiliscono automaticamente il pH fisiologico. Osservando un rene in sezione si distinguono una zona esterna chiamata corteccia renale, una zona interna detta regione midollare organizzata in strutture coniche denominate piramidi renali, e una cavità interna detta pelvi renale che raccoglie l'urina prima dell'ingresso negli ureteri. Al microscopio, le piramidi rivelano l'unità funzionale del rene: il nefrone, presente in circa un milione di unità per ciascun rene e composto da una capsula cieca collegata ai vasi sanguigni, dal tubulo contorto prossimale, dall'ansa di Henle con tratto discendente e curva ascendente, dal tubulo contorto distale e dal dotto collettore.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le tre funzioni principali svolte dai reni umani?",
+          "risposta": "La funzione primaria dei reni è l'escrezione dei cataboliti azotati come l'urea e l'acido urico. In secondo luogo, regolano l'equilibrio idrosalino del sangue modulando il riassorbimento o l'eliminazione dell'acqua in base alla concentrazione dei sali. Infine, mantengono costante l'equilibrio acido-base del sangue, impedendo che l'alimentazione possa alterarne sensibilmente il pH."
+        },
+        {
+          "domanda": "Come è organizzato internamente il rene umano?",
+          "risposta": "All'interno del rene si riconoscono una fascia periferica esterna chiamata corteccia renale e una porzione interna detta regione midollare. Quest'ultima ospita strutture a forma di cono chiamate piramidi renali, costituite da numerosissimi nefroni. Al centro si trova infine una cavità vuota, la pelvi renale, che raccoglie l'urina prodotta e la convoglia negli ureteri."
+        },
+        {
+          "domanda": "Quali tratti compongono il nefrone dall'inizio alla fine?",
+          "risposta": "Il nefrone inizia con una struttura a fondo cieco chiamata capsula, direttamente connessa al sistema circolatorio per lo scambio con il sangue. Prosegue poi nel tubulo contorto prossimale, si piega nell'ansa di Henle formata da un tratto discendente e una curva ascendente, continua nel tubulo contorto distale e termina infine nel dotto collettore, condiviso con altri nefroni."
+        }
+      ]
+    },
+    {
+      "titolo": "Formazione dell'urina, regolazione del pH e patologie renali",
+      "testo": "La produzione dell'urina nei nefroni avviene ininterrottamente attraverso tre fasi coordinate: filtrazione, riassorbimento e secrezione. Durante la filtrazione, a livello della capsula, il sangue attraversa una barriera che agisce come un setaccio molecolare: passano nel nefrone le piccole molecole come acqua, sali minerali, nutrienti, zuccheri e scorie azotate, mentre le grandi molecole come le proteine plasmatiche e le cellule come i globuli rossi vengono trattenute nel circolo sanguigno. Se il processo si fermasse qui, l'organismo morirebbe rapidamente di fame e di sete perdendo tutti i nutrienti e l'acqua filtrati. Interviene dunque il riassorbimento: già nel tubulo contorto prossimale una quota di acqua e la totalità degli zuccheri e dei nutrienti utili ritornano al sangue, mentre la maggior parte dell'acqua residua viene recuperata lungo l'ansa di Henle. L'importanza di questo tratto è evidente nei mammiferi del deserto come il ratto canguro, che riesce a bere anche una sola volta al mese grazie a un'ansa di Henle lunga due volte e mezza quella umana, producendo un'urina quasi solida. Nella terza fase, la secrezione, alcune sostanze rimaste nel sangue che non avevano superato la filtrazione vengono aggiunte attivamente al tubulo contorto distale: è il caso di acido urico, ammoniaca, protoni, penicillina, antibiotici e altri farmaci potenzialmente nocivi. Parallelamente, i reni regolano il pH ematico controllando il bilancio tra ioni idrogeno e ioni bicarbonato: se il sangue è troppo basico trattengono gli ioni H+ ed espellono bicarbonato, mentre se è troppo acido eliminano gli ioni H+ e trattengono bicarbonato. L'urina completa confluisce nei dotti collettori, negli ureteri e nella vescica, la cui presenza evita uno stillicidio continuo permettendo uno svuotamento periodico regolato da almeno tre ormoni; il caffè interferisce con uno di essi stimolando la diuresi. Diverse condizioni possono però compromettere i reni, come diabete, ipertensione, infezioni o malattie ereditarie: la presenza di zuccheri nelle urine segnala un possibile diabete mellito da carenza di insulina, i calcoli nella pelvi renale bloccano il deflusso aumentando la pressione fino a danneggiare i nefroni, e l'eccessiva ritenzione idrosalina provoca edema. Nei casi di danno irreversibile si ricorre al trapianto, all'emodialisi con rene artificiale semipermeabile per tre-sei ore almeno due volte a settimana, oppure alla dialisi peritoneale che sfrutta il peritoneo come membrana filtrante.",
+      "check_points": [
+        {
+          "domanda": "Cosa accade durante le fasi di filtrazione, riassorbimento e secrezione nel nefrone?",
+          "risposta": "Nella filtrazione passano dalla capsula al nefrone solo le piccole molecole come acqua, sali, zuccheri, nutrienti e scorie, mentre proteine plasmatiche e globuli rossi restano nel sangue. Nel riassorbimento il tubulo prossimale e soprattutto l'ansa di Henle recuperano verso il sangue nutrienti, zuccheri e gran parte dell'acqua. Infine, nella secrezione il tubulo distale aggiunge attivamente all'urina sostanze di scarto come acido urico, ammoniaca, protoni e farmaci."
+        },
+        {
+          "domanda": "Come intervengono i reni nella regolazione del pH del sangue e quali patologie ne alterano il funzionamento?",
+          "risposta": "I reni regolano il pH trattenendo gli ioni H+ ed espellendo bicarbonato se il sangue è troppo basico, oppure eliminando H+ e trattenendo bicarbonato se è troppo acido. La funzionalità renale può essere danneggiata da diabete, ipertensione, infezioni o malattie ereditarie, oltre che da calcoli renali che ostruiscono la pelvi aumentando pericolosamente la pressione interna. La comparsa di zuccheri nelle urine è invece un segnale tipico di diabete mellito, mentre la ritenzione di acqua e sali genera edema."
+        },
+        {
+          "domanda": "In cosa consistono l'emodialisi e la dialisi peritoneale?",
+          "risposta": "Quando il rene subisce un danno irreversibile e non è disponibile un trapianto, si ricorre a terapie sostitutive basate sull'osmosi attraverso membrane semipermeabili. L'emodialisi collega il circolo sanguigno a un rene artificiale che filtra il sangue in sedute di tre-sei ore da ripetere almeno due volte a settimana. La dialisi peritoneale sfrutta invece il peritoneo, la membrana naturale che riveste gli organi nella cavità celomatica, per depurare il flusso sanguigno."
+        }
+      ]
+    },
+    {
+      "titolo": "Osmoregolazione nei protisti e osservazione al microscopio",
+      "testo": "I protisti offrono un modello chiaro per comprendere come l'escrezione e il bilancio idrico avvengano all'interno di una singola cellula completa. Dal catabolismo dei protisti derivano rifiuti come anidride carbonica, ammoniaca e urea disciolti in acqua, che possono uscire per semplice diffusione attraverso la membrana plasmatica oppure mediante organuli specializzati chiamati vacuoli contrattili o pulsanti. La presenza di questi organuli dipende strettamente dall'ambiente in cui il protista vive. Nei protisti marini, infatti, il mezzo esterno ha una concentrazione di sali equivalente a quella del citoplasma, risultando isotonico rispetto all'ambiente interno; poiché la pressione osmotica è già in equilibrio, non entra acqua in eccesso e il vacuolo contrattile tende a ridursi o a scomparire. Al contrario, nei protisti flagellati e nei ciliati di acqua dolce, come il paramecio, il citoplasma è molto più concentrato rispetto all'acqua dolce esterna. Di conseguenza l'acqua penetra continuamente nella cellula per osmosi e deve essere pompata fuori senza sosta per evitare il rigonfiamento e la rottura cellulare. In questi organismi il vacuolo contrattile funziona come un vero e proprio piccolo rene, poiché espelle contemporaneamente l'acqua in eccesso e i cataboliti azotati disciolti al suo interno, come l'urea. Strutturalmente il vacuolo contrattile raggiunge la massima complessità nei ciliati, dove appare come una grossa cisterna a forma di stella circondata da ampolle e dotti collettori radiali che raccolgono l'acqua dal citoplasma. Il suo ciclo operativo si articola in tre fasi: una fase di riempimento definita diastole, una fase di contrazione detta sistole e l'espulsione improvvisa del contenuto all'esterno attraverso un poro escretore preformato. Questo meccanismo può essere verificato sperimentalmente al microscopio ottico utilizzando una coltura di paramecio, vetrini, cronometro, acqua distillata o minerale e soluzioni di cloruro di sodio a concentrazione crescente, eventualmente aggiungendo metilcellulosa non tossica per aumentare la viscosità del mezzo e rallentare il nuoto dei protisti. Contando le contrazioni in un minuto si osserva che più l'acqua è diluita, più il vacuolo pulsa rapidamente; all'aumentare della salinità le contrazioni rallentano progressivamente fino alla morte dell'organismo in pochi minuti.",
+      "check_points": [
+        {
+          "domanda": "Perché i protisti di acqua dolce possiedono il vacuolo contrattile mentre quelli marini spesso ne sono privi?",
+          "risposta": "I protisti marini vivono in un ambiente isotonico rispetto al proprio citoplasma, quindi mantengono naturalmente l'equilibrio osmotico e non accumulano acqua in eccesso, portando alla riduzione o scomparsa del vacuolo. Nei protisti di acqua dolce, invece, l'interno cellulare è molto più concentrato dell'ambiente esterno e l'acqua entra continuamente per osmosi. Il vacuolo contrattile è quindi indispensabile per espellere sia l'acqua in eccesso sia le scorie azotate."
+        },
+        {
+          "domanda": "Quali sono le fasi del ciclo di attività del vacuolo contrattile nel paramecio?",
+          "risposta": "Nel paramecio il vacuolo contrattile ha una caratteristica forma a stella i cui raggi sono dotti collettori che prelevano l'acqua dal citoplasma. Il ciclo si divide in tre stadi: prima il vacuolo si riempie progressivamente di fluido in una fase chiamata diastole, poi si contrae rapidamente nella fase di sistole, e infine espelle di colpo il contenuto attraverso un poro escretore preformato. Questo movimento ritmico ricorda l'azione di pompaggio del cuore."
+        },
+        {
+          "domanda": "Come varia la frequenza delle contrazioni del vacuolo al variare della salinità dell'acqua?",
+          "risposta": "Esponendo i ciliati di acqua dolce a soluzioni con concentrazioni crescenti di cloruro di sodio, la frequenza di contrazione cambia in modo inversamente proporzionale alla salinità. Più l'acqua è diluita e vicina all'acqua distillata, più l'ingresso osmotico è rapido e più le contrazioni al minuto aumentano di velocità. Al contrario, più la soluzione è salata, più il ritmo rallenta, fino a causare la morte dei protisti dopo pochi minuti."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Che cos'è l'osmoregolazione e perché è legata all'escrezione?",
+      "back": "L'osmoregolazione è il meccanismo fisiologico attraverso cui gli organismi mantengono costante l'equilibrio tra acqua e sali nell'ambiente interno, gestendo al contempo l'eliminazione dei rifiuti metabolici. Le cellule, producendo energia a partire da zuccheri, grassi e proteine, generano scorie come anidride carbonica, acqua e composti azotati, oltre a dover rimuovere elementi chimici come azoto, zolfo e fosforo. L'accumulo di queste sostanze nel citoplasma aumenta la concentrazione di soluti interni, creando un gradiente di concentrazione attraverso la membrana plasmatica rispetto all'ambiente esterno. Negli organismi unicellulari di acqua dolce, ad esempio, l'interno è molto più salino dell'esterno diluito, per cui l'acqua entra continuamente e deve essere espulsa insieme ai cataboliti azotati. Senza un sistema efficiente di osmoregolazione ed escrezione, la cellula o l'organismo subirebbero squilibri osmotici e tossici incompatibili con la sopravvivenza."
+    },
+    {
+      "front": "Come avviene l'escrezione nelle spugne e negli cnidari?",
+      "back": "Le spugne e gli cnidari, come polipi e meduse, rappresentano organismi multicellulari semplici privi di un sistema escretore dedicato e sprovvisti di reti di tubuli o organi specializzati. La loro anatomia consente tuttavia a ogni singola cellula di provvedere autonomamente all'eliminazione delle scorie metaboliche per semplice diffusione. Nelle spugne, che hanno una conformazione a sacco, lo strato cellulare esterno è direttamente bagnato dall'acqua di mare, mentre le cellule interne sono a contatto con lo spongocele, anch'esso riempito di acqua marina. Negli cnidari un meccanismo analogo è garantito dall'ambiente acquatico esterno e dal liquido contenuto nella cavità gastrovascolare, che raggiunge le cellule più profonde. Poiché le sostanze azotate di rifiuto risultano molto più concentrate all'interno del citoplasma rispetto all'acqua circostante, le cellule aprono i propri canali di membrana lasciandole uscire spontaneamente secondo gradiente di concentrazione."
+    },
+    {
+      "front": "Cosa sono i protonefridi e le cellule a fiamma?",
+      "back": "I protonefridi sono strutture escretorie primitive, il cui nome deriva dal greco e significa letteralmente rene primordiale, caratteristiche dei vermi piatti, dei rotiferi e, con alcune varianti, dei nematodi. Nei vermi piatti il sistema è formato da una fitta rete di canali collegati a organi escretori chiamati cellule a fiamma. Questa denominazione nasce dall'osservazione microscopica delle ciglia presenti all'interno della cellula, il cui movimento continuo per sospingere i fluidi ricorda visivamente una fiammella tremolante. Nel lume delle cellule a fiamma vengono accumulate le sostanze di rifiuto raccolte dai tessuti, che vengono poi incanalate lungo i tubicini del dotto escretore ed espulse all'esterno dell'organismo attraverso numerose aperture. A differenza dei mammiferi, che concentrano l'eliminazione dell'urina in un unico dotto terminale, questi organismi scaricano quindi i cataboliti tramite molti tubicini distribuiti nel corpo."
+    },
+    {
+      "front": "Come sono strutturati i sistemi escretori di anellidi e insetti?",
+      "back": "Gli anellidi e gli insetti adottano strategie escretorie profondamente diverse, legate alla rispettiva organizzazione corporea e all'ambiente di vita. Negli anellidi, che sono organismi veri celomati più complessi dei nematodi, il sistema escretore riflette la segmentazione del corpo: in ogni singolo anello è presente una coppia di metanefridi che raccolgono le sostanze azotate in eccesso e le scaricano direttamente all'esterno attraverso due aperture per segmento. Negli insetti e nei ragni compaiono invece i tubuli di Malpighi, descritti per la prima volta dall'omonimo zoologo italiano. Si tratta di sottili estroflessioni tubuliformi dell'intestino che restano immerse nell'emolinfa, da cui prelevano l'acido urico per riversarlo nel canale digerente ed eliminarlo con le feci. Inoltre, i tubuli di Malpighi recuperano attivamente l'acqua in eccesso, producendo scorie azotate solide o semisolide che riducono la disidratazione."
+    },
+    {
+      "front": "Quali sono i componenti anatomici del sistema escretore umano e del rene?",
+      "back": "Il sistema escretore umano è formato da quattro elementi principali: i due reni, i due ureteri, la vescica e l'uretra. I reni sono organi rossastri a forma di fagiolo, grandi circa come un pugno, posizionati sotto il diaframma e al di sotto delle ghiandole surrenali endocrine. Da essi scendono gli ureteri, che convogliano l'urina nella vescica fino all'espulsione attraverso l'uretra, separata dall'apparato riproduttore nella donna ma condivisa nell'ultimo tratto nell'uomo. Internamente, ogni rene presenta una corteccia renale periferica e una regione midollare più interna, dove sono alloggiate strutture coniche dette piramidi renali, oltre a una cavità centrale chiamata pelvi renale che raccoglie l'urina. A livello microscopico, le piramidi sono costituite da circa un milione di nefroni per rene, ciascuno formato da capsula, tubulo contorto prossimale, ansa di Henle, tubulo contorto distale e dotto collettore."
+    },
+    {
+      "front": "Quali funzioni svolgono i reni oltre all'eliminazione dei rifiuti azotati?",
+      "back": "Oltre al compito principale di espellere i rifiuti azotati come l'urea e l'acido urico, i reni svolgono due funzioni omeostatiche fondamentali per l'equilibrio del sangue: il controllo idrosalino e la regolazione del pH. Per mantenere l'equilibrio idrosalino, i reni modulano la quantità di acqua trattenuta o eliminata in base alla concentrazione dei sali ematici: se i sali sono elevati tendono a diluire il sangue con acqua, mentre se i sali scarseggiano riassorbono acqua per preservare la corretta concentrazione. Per quanto riguarda l'equilibrio acido-base, i reni regolano costantemente l'acidità del sangue gestendo l'assorbimento e l'eliminazione di ioni idrogeno e ioni bicarbonato. Quando il sangue è troppo basico trattengono gli ioni H+ ed espellono bicarbonato, mentre quando è troppo acido eliminano H+ e trattengono bicarbonato, rendendo inutili le diete che promettono di modificare il pH del sangue."
+    },
+    {
+      "front": "Come avviene la filtrazione nel nefrone e quali molecole attraversano la capsula?",
+      "back": "La filtrazione rappresenta la prima delle tre tappe attraverso cui il nefrone forma l'urina e si verifica a livello della capsula, la porzione cieca del nefrone strettamente connessa al sistema circolatorio sanguigno. Questo processo funziona fisicamente come un filtro o un setaccio molecolare selettivo basato sulle dimensioni delle particelle disciolte nel sangue. Durante il passaggio, le molecole di piccole dimensioni riescono ad attraversare la barriera entrando nel lume del nefrone: tra queste vi sono l'acqua, i sali minerali, i nutrienti, gli zuccheri e le scorie azotate da eliminare. Al contrario, le componenti di grandi dimensioni non possono superare il filtro e rimangono all'interno dei vasi sanguigni; in particolare restano nel circolo le proteine plasmatiche del sangue e le cellule ematiche stesse, come i globuli rossi. Il filtrato iniziale così ottenuto dovrà poi essere necessariamente modificato dal riassorbimento."
+    },
+    {
+      "front": "Perché il riassorbimento è vitale e qual è il ruolo dell'ansa di Henle?",
+      "back": "Il riassorbimento è un processo indispensabile per la sopravvivenza perché durante la filtrazione iniziale passano nel nefrone non solo le scorie, ma anche tutta l'acqua, gli zuccheri, i sali e i nutrienti essenziali. Se queste sostanze non venissero recuperate, l'organismo perderebbe rapidamente risorse vitali attraverso l'urina e morirebbe in breve tempo sia di fame sia di sete. Il recupero inizia nel tubulo contorto prossimale, dove gli zuccheri vengono riassorbiti completamente insieme ai nutrienti e a una prima quota di acqua, che rientrano nel circolo sanguigno. Tuttavia, la maggior parte del recupero idrico avviene successivamente nell'ansa di Henle, la struttura a forma di U con un tratto discendente e una curva ascendente. Un chiaro esempio evolutivo è dato dal ratto canguro del deserto, che può bere una sola volta al mese grazie a un'ansa di Henle lunga due volte e mezza quella umana, producendo un'urina quasi solida."
+    },
+    {
+      "front": "Cos'è la secrezione tubulare e quali sostanze aggiunge all'urina?",
+      "back": "La secrezione è il terzo e ultimo processo della formazione dell'urina, dopo filtrazione e riassorbimento, e ha luogo principalmente a livello del tubulo contorto distale. Mentre la filtrazione si basa sul passaggio passivo delle piccole molecole nella capsula, la secrezione permette al rene di trasferire attivamente dal sangue al lume del nefrone alcune sostanze di scarto o composti potenzialmente nocivi che non erano passati durante la filtrazione iniziale. Attraverso questo meccanismo vengono aggiunti direttamente al filtrato ormai concentrato l'acido urico residuo, l'ammoniaca, i protoni (ioni H+), nonché molecole esogene come la penicillina, altri antibiotici e numerosi farmaci assunti dall'organismo. La secrezione contribuisce inoltre alla regolazione fine del pH sanguigno mediante il rilascio di ioni idrogeno. Completata questa fase, l'urina definitiva confluisce nel dotto collettore e poi negli ureteri verso la vescica."
+    },
+    {
+      "front": "Come funziona il vacuolo contrattile nei protisti e cosa dimostra l'esperimento con il sale?",
+      "back": "Il vacuolo contrattile, o pulsante, è un organulo caratteristico dei protisti flagellati e dei ciliati di acqua dolce come il paramecio, dove agisce come un piccolo rene espellendo l'acqua che entra continuamente per osmosi insieme ai cataboliti disciolti come urea e ammoniaca. Nei ciliati appare come una grossa cisterna a stella circondata da ampolle e dotti collettori radiali, e segue un ciclo in tre fasi: riempimento (diastole), contrazione (sistole) ed espulsione attraverso un poro escretore preformato. Nei protisti marini, immersi in un ambiente isotonico, questo organulo invece si riduce o scompare. Osservando i parameci al microscopio in soluzioni a diversa concentrazione di cloruro di sodio, eventualmente rallentati con metilcellulosa non tossica, si dimostra che più l'acqua è diluita e vicina all'acqua distillata, più le contrazioni al minuto sono rapide; aumentando la salinità le pulsazioni rallentano fino alla morte del protista."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Durante un'osservazione al microscopio, uno studente sposta dei parameci da acqua minerale a una soluzione progressivamente più ricca di cloruro di sodio. Quale comportamento del vacuolo contrattile osserverà prima che gli organismi muoiano?",
+      "opzioni": [
+        {
+          "testo": "Il ritmo delle contrazioni rallenta progressivamente perché entra meno acqua per osmosi.",
+          "corretta": true
+        },
+        {
+          "testo": "Il vacuolo accelera le pulsazioni per espellere più rapidamente i sali assorbiti dal mezzo.",
+          "corretta": false
+        },
+        {
+          "testo": "Il vacuolo si trasforma subito in un poro escretore fisso per favorire la diffusione passiva.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Aumentando la concentrazione salina esterna si riduce il gradiente osmotico tra citoplasma e ambiente, quindi entra meno acqua nella cellula e il vacuolo contrattile pulsa più lentamente. Il distrattore sull'accelerazione è insidioso perché porta a pensare che il vacuolo reagisca allo stress aumentando il lavoro, mentre in realtà l'organulo pompa acqua in eccesso e non sali. Quando l'acqua è quasi distillata, invece, le contrazioni sono molto rapide proprio perché l'ingresso osmotico è massimo."
+    },
+    {
+      "domanda": "Quale differenza strutturale distingue il sistema escretore degli anellidi da quello dei vermi piatti?",
+      "opzioni": [
+        {
+          "testo": "Gli anellidi accumulano acido urico solido nell'emolinfa, mentre i vermi piatti lo disciolgono nel celoma.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli anellidi possiedono una coppia di metanefridi per ogni segmento corporeo, mentre i vermi piatti hanno una rete di protonefridi con cellule a fiamma.",
+          "corretta": true
+        },
+        {
+          "testo": "I vermi piatti espellono l'urina attraverso un unico dotto terminale, mentre gli anellidi diffondono i rifiuti dalla cavità gastrovascolare.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Gli anellidi sono veri celomati organizzati in segmenti, ciascuno dei quali ospita una coppia di metanefridi che scaricano le scorie azotate all'esterno tramite due aperture per anello. I vermi piatti, invece, dispongono di protonefridi, una rete di tubicini collegati a cellule a fiamma ciliate. La prima opzione sbagliata confonde gli anellidi con gli artropodi terrestri, che usano i tubuli di Malpighi immersi nell'emolinfa per raccogliere acido urico."
+    },
+    {
+      "domanda": "In un ambiente arido, un insetto riesce a limitare la perdita di acqua durante l'eliminazione delle scorie azotate. Quale meccanismo spiega questo adattamento?",
+      "opzioni": [
+        {
+          "testo": "Le branchie recuperano i sali dall'emolinfa prima che l'urina raggiunga la ghiandola verde apicale.",
+          "corretta": false
+        },
+        {
+          "testo": "L'ansa di Henle, molto sviluppata rispetto a quella dei mammiferi, riassorbe l'acqua prima della secrezione.",
+          "corretta": false
+        },
+        {
+          "testo": "I tubuli di Malpighi estraggono acido urico dall'emolinfa e recuperano l'acqua in eccesso, producendo scorie semisolide.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Negli insetti e nei ragni, i tubuli di Malpighi sono estroflessioni dell'intestino immerse nell'emolinfa che raccolgono acido urico e lo convogliano nelle feci recuperando contemporaneamente l'acqua in eccesso. Questo produce scorie solide o semisolide che evitano la disidratazione, in modo simile a quanto avviene negli uccelli. Il distrattore sull'ansa di Henle è fuorviante perché attribuisce agli insetti una struttura tipica invece del nefrone dei mammiferi."
+    },
+    {
+      "domanda": "Confrontando l'osmoregolazione branchiale dei crostacei con quella dei pesci, quale fattore rende più efficiente il sistema dei pesci?",
+      "opzioni": [
+        {
+          "testo": "I crostacei usano le branchie soltanto per la respirazione e affidano il bilancio salino unicamente alle feci.",
+          "corretta": false
+        },
+        {
+          "testo": "Nei pesci di acqua salata l'urina viene diluita continuamente dalle branchie per evitare l'accumulo di sali.",
+          "corretta": false
+        },
+        {
+          "testo": "Nei pesci le branchie scambiano acqua e sali con un sangue che scorre in un sistema circolatorio chiuso, anziché aperto.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Sia nei crostacei sia nei pesci le branchie partecipano all'osmoregolazione oltre che agli scambi gassosi, ma nei pesci il sangue scorre in un sistema circolatorio chiuso e semplice anziché in un sistema aperto come negli artropodi, rendendo gli scambi più efficienti. Il secondo distrattore inverte il meccanismo dei pesci marini, i quali si trovano in un ambiente osmoticamente sfavorevole e devono concentrare l'urina per trattenere l'acqua corporea. Inoltre, nei pesci l'osmoregolazione è supportata anche da veri reni e dall'apparato digerente."
+    },
+    {
+      "domanda": "Una persona segue una dieta ricca di ioni bicarbonato convinta di poter rendere il proprio sangue più basico per prevenire malattie. Perché questo obiettivo non è fisiologicamente raggiungibile?",
+      "opzioni": [
+        {
+          "testo": "Perché i reni mantengono costante l'equilibrio acido-base espellendo il bicarbonato in eccesso e trattenendo ioni H+.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché gli ioni bicarbonato vengono bloccati dalla filtrazione nella capsula del nefrone insieme alle proteine plasmatiche.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'acidità del sangue viene regolata soltanto dal tubulo contorto prossimale tramite il riassorbimento degli zuccheri.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Una delle funzioni fondamentali dei reni è mantenere costante l'equilibrio acido-base del sangue regolando l'eliminazione o il trattenimento degli ioni H+ e degli ioni bicarbonato. Se si ingeriscono grandi quantità di bicarbonato rendendo potenzialmente il sangue più basico, i reni espellono il bicarbonato e trattengono ioni H+ per riportare il pH ai valori fisiologici. Il primo distrattore è sbagliato perché nella capsula vengono trattenute solo le grandi molecole come le proteine plasmatiche e i globuli rossi, non i piccoli ioni."
+    },
+    {
+      "domanda": "Se una patologia danneggiasse il riassorbimento lungo il tubulo contorto prossimale e l'ansa di Henle, lasciando intatta la filtrazione nella capsula, quale conseguenza immediata si verificherebbe?",
+      "opzioni": [
+        {
+          "testo": "I globuli rossi e le proteine plasmatiche passerebbero nell'urina provocando un blocco della pelvi renale.",
+          "corretta": false
+        },
+        {
+          "testo": "L'organismo perderebbe rapidamente acqua, sali e nutrienti filtrati, rischiando di morire di fame e di sete.",
+          "corretta": true
+        },
+        {
+          "testo": "Le scorie azotate e i farmaci come la penicillina resterebbero bloccati nel circolo sanguigno senza essere secreti.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Durante la filtrazione passano nella capsula acqua, sali, zuccheri e nutrienti insieme alle scorie, perciò senza riassorbimento queste risorse vitali verrebbero espulse con l'urina portando rapidamente alla morte per fame e sete. Il primo distrattore confonde il riassorbimento con la filtrazione selettiva, che trattiene proteine e cellule nel sangue, e con i calcoli nella pelvi. Il terzo distrattore riguarda invece la secrezione, che avviene successivamente nel tubulo contorto distale."
+    },
+    {
+      "domanda": "Dalle analisi delle urine di un paziente emerge la presenza significativa di zuccheri. Quale fase del funzionamento del nefrone risulta compromessa o superata, e quale condizione potrebbe indicare?",
+      "opzioni": [
+        {
+          "testo": "Indica un eccesso di secrezione attiva di glucosio nel tubulo contorto distale, tipico dei calcoli renali.",
+          "corretta": false
+        },
+        {
+          "testo": "Indica un difetto del riassorbimento completo degli zuccheri filtrati, possibile segnale di diabete mellito.",
+          "corretta": true
+        },
+        {
+          "testo": "Indica che gli zuccheri hanno attraversato la capsula solo perché le proteine plasmatiche erano carenti.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In condizioni normali gli zuccheri passano liberamente durante la filtrazione ma vengono riassorbiti completamente dal nefrone, risultando assenti nelle urine. La loro presenza nelle analisi segnala quindi un mancato recupero e può indicare il diabete mellito, talvolta legato a una carenza di insulina. Il terzo distrattore è insidioso perché suggerisce un passaggio anomalo attraverso la capsula, quando in realtà gli zuccheri sono piccole molecole che attraversano fisiologicamente il filtro."
+    },
+    {
+      "domanda": "Perché il ratto canguro del deserto riesce a sopravvivere bevendo pochissimo rispetto all'essere umano, producendo un'urina quasi solida?",
+      "opzioni": [
+        {
+          "testo": "Perché è privo di vescica urinaria e concentra l'acido urico direttamente nelle feci tramite i tubuli intestinali.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché blocca temporaneamente la filtrazione nella capsula renale durante i periodi di siccità prolungata.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché possiede un'ansa di Henle lunga due volte e mezza quella umana, che massimizza il riassorbimento d'acqua.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nel nefrone la maggior parte dell'acqua residua viene recuperata lungo l'ansa di Henle; nel ratto canguro questa struttura è due volte e mezza più lunga rispetto a quella umana, consentendo un riassorbimento quasi totale dell'acqua e una sopravvivenza con pochissime bevute mensili. Il primo distrattore attribuisce a un mammifero il meccanismo dei tubuli di Malpighi tipico degli insetti. Il secondo distrattore è errato perché i nefroni attuano filtrazione, riassorbimento e secrezione in modo continuo."
+    },
+    {
+      "domanda": "Un paziente avverte un forte dolore dovuto a un calcolo formatosi nella pelvi renale che ostruisce il deflusso dell'urina. Quale effetto diretto produce questa ostruzione sul rene?",
+      "opzioni": [
+        {
+          "testo": "Fa aumentare la pressione interna dell'urina, rischiando di far esplodere e danneggiare i nefroni.",
+          "corretta": true
+        },
+        {
+          "testo": "Impedisce alla vescica di accumulare urina, causando uno stillicidio continuo regolato dagli ormoni.",
+          "corretta": false
+        },
+        {
+          "testo": "Riduce il riassorbimento nell'ansa di Henle trasformando la corteccia renale in una membrana semipermeabile.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I calcoli renali si formano nella pelvi renale, la cavità che raccoglie l'urina prima degli ureteri; bloccandone il deflusso mentre i nefroni continuano a produrre urina, la pressione interna sale fino a poter distruggere i nefroni stessi. Il secondo distrattore confonde l'ostruzione a monte con l'assenza della vescica, che invece serve proprio a evitare uno stillicidio continuo di gocce verso l'esterno. Per evitare danni permanenti alla funzionalità renale il calcolo va quindi rimosso."
+    },
+    {
+      "domanda": "Quale differenza caratterizza la dialisi peritoneale rispetto all'emodialisi tradizionale in caso di danno renale irreversibile?",
+      "opzioni": [
+        {
+          "testo": "L'emodialisi utilizza il peritoneo per filtrare l'urina nella vescica, mentre la dialisi peritoneale sostituisce solo gli ureteri ostruiti.",
+          "corretta": false
+        },
+        {
+          "testo": "L'emodialisi collega il sangue a un rene artificiale con membrana semipermeabile, mentre la dialisi peritoneale sfrutta il peritoneo come membrana filtrante.",
+          "corretta": true
+        },
+        {
+          "testo": "La dialisi peritoneale richiede sedute esterne di almeno tre ore due volte a settimana, mentre l'emodialisi avviene per diffusione semplice.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Entrambe le metodiche sostituiscono la funzione filtrante del rene sfruttando il principio dell'osmosi attraverso una membrana semipermeabile, ma l'emodialisi utilizza un rene artificiale collegato al circolo sanguigno, mentre la dialisi peritoneale impiega il peritoneo, la membrana che lega gli organi alla cavità celomatica. Il terzo distrattore è ingannevole perché riprende la durata reale di tre-sei ore almeno due volte a settimana, ma la attribuisce alla dialisi peritoneale anziché all'emodialisi. Il primo distrattore inverte invece le due procedure e ne altera il bersaglio anatomico."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
