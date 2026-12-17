@@ -52,6 +52,7 @@ def main():
     nuove = []
     for l in leggi(args[0]):
         nome, tipo, doc, date_ = l.split('|')
+        nome = conf.get('unisci', {}).get(nome, nome)  # nomi scritti male sul sito -> nome giusto
         if any(nome.startswith(x) for x in conf['ignora']):
             continue
         if nome not in appelli:

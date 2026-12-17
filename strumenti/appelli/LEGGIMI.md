@@ -17,3 +17,5 @@ L'aggiornamento settimanale può cambiare SOLO `appelli.json`. Nessun altro file
 
 `materie.json` contiene l'elenco delle materie per anno. Una materia mai vista finisce in "Altro":
 per spostarla nel suo anno va aggiunta lì (lo decide Lorenzo).
+Se è solo un nome scritto male sul sito (doppione di una materia che c'è già), va in `unisci`
+di `materie.json`: "nome sbagliato": "nome giusto".
