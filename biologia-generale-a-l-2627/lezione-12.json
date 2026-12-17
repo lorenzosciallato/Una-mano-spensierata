@@ -1,25 +1,372 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Sistemi respiratori",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dagli scambi gassosi negli organismi acquatici e terrestri fino alla meccanica e alla regolazione della respirazione nell'uomo.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere l'evoluzione degli scambi gassosi dalla membrana cellulare alle branchie e ai polmoni.",
+      "Analizzare i meccanismi respiratori nei diversi gruppi animali, inclusi pesci, anfibi, uccelli e invertebrati.",
+      "Descrivere l'anatomia delle vie aeree e dei polmoni umani, incluse le strutture di protezione come epiglottide, ciglia e pleura.",
+      "Spiegare il trasporto di ossigeno e anidride carbonica nel sangue e la regolazione della ventilazione."
+    ],
+    "concetto_fondamentale": "I sistemi respiratori si sono evoluti in stretta connessione con l'apparato circolatorio per garantire un efficiente scambio di ossigeno e anidride carbonica attraverso superfici sempre umide, adattandosi agli ambienti acquatici e terrestri.",
+    "nota_extra": "Per fissare i concetti, segui la progressione evolutiva dai sistemi più semplici a quelli più complessi e presta particolare attenzione alla meccanica del diaframma: è l'abbassamento del diaframma a espandere i polmoni e richiamare aria, non viceversa.",
+    "domande_autovalutazione": [
+      "In che modo il flusso controcorrente rende efficiente la respirazione branchiale dei pesci nonostante la circolazione semplice?",
+      "Quali sono le differenze principali tra la respirazione degli anfibi e quella degli uccelli con sacche aeree?",
+      "Quale vantaggio e quale svantaggio evolutivo comporta la condivisione di un tratto tra apparato respiratorio e digerente nell'uomo?",
+      "Che ruolo svolgono l'epitelio ciliato bronchiale e il muco, e quali effetti ha il fumo su queste strutture?",
+      "Come vengono trasportati rispettivamente l'ossigeno e l'anidride carbonica nel sangue fino al ritorno ai polmoni?",
+      "Perché è errato pensare che durante l'inspirazione sia l'aria a gonfiare i polmoni spingendoli dall'interno?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "scambi-acquatici-branchie",
+      "titolo_breve": "1. Dalle membrane alle branchie",
+      "sottotitolo": "L'efficienza del flusso controcorrente nei pesci e negli organismi acquatici.",
+      "titolo_esteso": "1. Dalle membrane alle branchie",
+      "testo_modale": "<p>Negli organismi unicellulari lo scambio gassoso avviene direttamente attraverso la <strong>membrana cellulare</strong> in ambiente acquatico o umido. Con l'aumento della complessità corporea si sono evoluti sistemi di tubuli e canali collegati all'apparato circolatorio.</p><ul><li><strong>Circolazione dei pesci:</strong> hanno un sistema circolatorio chiuso e semplice, con un cuore formato da un solo atrio e un solo ventricolo, privo di distinzione tra piccola e grande circolazione.</li><li><strong>Flusso controcorrente:</strong> nelle lamelle branchiali l'acqua scorre in una direzione e il sangue nella direzione opposta. In questo modo l'acqua ricca di ossigeno incontra sempre sangue relativamente più povero di ossigeno, massimizzando la diffusione e mantenendo il sangue ben ossigenato.</li></ul>"
+    },
+    {
+      "id": "evoluzione-polmoni-animali",
+      "titolo_breve": "2. L'evoluzione dei polmoni",
+      "sottotitolo": "Adattamenti alla respirazione aerea in invertebrati, anfibi e uccelli.",
+      "titolo_esteso": "2. L'evoluzione dei polmoni",
+      "testo_modale": "<p>I <strong>polmoni</strong> sono sacche interne che mantengono umide le superfici respiratorie negli organismi terrestri. Si sono evoluti probabilmente circa 400 milioni di anni fa, forse da modificazioni della <strong>vescica natatoria</strong> di alcuni pesci, come mostrano i pesci polmonari capaci di brevi spostamenti sulla terraferma.</p><ul><li><strong>Invertebrati:</strong> i polmoni non sono esclusivi dei vertebrati; esistono nei ragni (polmoni a libro), nelle chiocciole polmonate terrestri e in rari artropodi come i porcellini di Sant'Antonio.</li><li><strong>Anfibi:</strong> possiedono polmoni a sacco piccoli e poco efficienti, quindi integrano la respirazione attraverso la pelle, che deve restare sempre umida per evitare l'asfissia.</li><li><strong>Uccelli:</strong> grazie a un sistema di <strong>sacche aeree</strong> addominali e toraciche, mantengono un flusso d'aria rettilineo e continuo nei polmoni, evitando il rimescolamento tra aria ricca e povera di ossigeno e resistendo a tratti in apnea durante il volo veloce.</li></ul>"
+    },
+    {
+      "id": "anatomia-difesa-vie-aeree",
+      "titolo_breve": "3. Vie aeree e difese umane",
+      "sottotitolo": "Doppio ingresso dell'aria, epiglottide ed epitelio ciliato bronchiale.",
+      "titolo_esteso": "3. Vie aeree e difese umane",
+      "testo_modale": "<p>L'apparato respiratorio umano comprende le <strong>vie aeree</strong> (superiori e inferiori) e i <strong>polmoni</strong>. L'ingresso e l'uscita dell'aria costituiscono la <strong>ventilazione</strong> (inspirazione ed espirazione).</p><ul><li><strong>Doppio ingresso e faringe:</strong> l'aria entra da cavità nasali e bocca; il naso è l'unico tratto esclusivo del sistema respiratorio, mentre la faringe è condivisa con l'apparato digerente. L'<strong>epiglottide</strong> chiude la glottide durante la deglutizione per evitare il soffocamento, mentre il doppio ingresso permette di respirare con la bocca se il naso è chiuso.</li><li><strong>Albero bronchiale e ciglia:</strong> dalla laringe l'aria passa nella trachea, che alla quarta-quinta vertebra cervicale si biforca nei bronchi e poi negli alveoli. Le cellule dei bronchi producono muco per intrappolare polveri, pollini e batteri, spinti verso la faringe da ciglia identiche a quelle dei protozoi ciliati. Il <strong>fumo</strong> accorcia queste ciglia favorendo tracheiti e infezioni, ma smettendo di fumare la struttura può rigenerarsi se non è già compromessa la pleura.</li></ul>"
+    },
+    {
+      "id": "alveoli-sangue-ventilazione",
+      "titolo_breve": "4. Alveoli, sangue e diaframma",
+      "sottotitolo": "Scambi gassosi alveolari, trasporto ematico e meccanica respiratoria.",
+      "titolo_esteso": "4. Alveoli, sangue e diaframma",
+      "testo_modale": "<p>I polmoni sono organi spugnosi protetti dalla gabbia toracica, poggiati sul <strong>diaframma</strong> e rivestiti dalla <strong>pleura</strong>, una membrana a due foglietti separati dal liquido pleurico. Gli scambi gassosi avvengono negli <strong>alveoli polmonari</strong>, dove l'aria è separata dal sangue solo dalla sottile parete dei capillari.</p><ul><li><strong>Trasporto dei gas:</strong> l'ossigeno si lega al gruppo eme dell'<strong>emoglobina</strong> (quattro catene amminoacidiche) nei globuli rossi, ciascuno capace di trasportare circa 250.000 molecole di ossigeno. L'anidride carbonica viaggia invece principalmente disciolta nel plasma sotto forma di protoni H+ e <strong>ioni bicarbonato</strong>, che nei polmoni formano acido carbonico poi scisso in acqua ed CO2 espirata.</li><li><strong>Meccanica e controllo:</strong> durante l'inspirazione il diaframma si abbassa e i polmoni si allargano, richiamando l'aria dall'esterno. Il <strong>centro respiratorio del cervello</strong> aumenta la frequenza del respiro quando cresce il fabbisogno di ossigeno o la concentrazione di anidride carbonica.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Dagli scambi cellulari alle branchie e al flusso controcorrente",
+      "testo": "Negli organismi viventi lo scambio dei gas respiratori ha seguito una precisa traiettoria evolutiva legata alla crescente complessità strutturale dei corpi. Negli organismi unicellulari, che vivono immersi in un ambiente liquido come acqua dolce, acqua salata o terreno umido, il passaggio di ossigeno e anidride carbonica avviene direttamente attraverso la membrana cellulare per semplice diffusione. Quando gli organismi sono diventati pluricellulari e più grandi, la sola superficie esterna non è più bastata a raggiungere le cellule interne; si è quindi sviluppato un sistema di tubuli e canali, evolutosi in stretta connessione con l'apparato circolatorio per trasportare i gas in ogni distretto dell'organismo. Negli ambienti acquatici, diversi gruppi animali tra cui molluschi, artropodi e pesci utilizzano le branchie come superfici respiratorie specializzate. Il caso dei pesci è particolarmente significativo per comprendere come l'evoluzione possa ottimizzare strutture apparentemente semplici. I pesci possiedono infatti un sistema circolatorio chiuso e semplice: il loro cuore è composto da un solo atrio e un solo ventricolo, e la circolazione non è suddivisa in una piccola circolazione polmonare e in una grande circolazione sistemica. Nonostante questa configurazione basale, i pesci riescono a mantenere il sangue sempre molto ossigenato grazie al meccanismo del flusso controcorrente a livello delle lamelle branchiali. In questo sistema, l'acqua ricca di ossigeno scorre costantemente in una direzione, mentre il sangue all'interno dei capillari delle lamelle branchiali scorre esattamente nella direzione opposta. Questa disposizione fa sì che l'acqua appena entrata, con la massima concentrazione di ossigeno, venga a contatto con il sangue che ha già raccolto ossigeno ma ne è ancora relativamente più povero rispetto all'acqua circostante, mantenendo lungo tutta la superficie di scambio un gradiente favorevole al passaggio del gas dall'acqua al sangue.",
+      "check_points": [
+        {
+          "domanda": "Come avvengono gli scambi gassosi negli organismi unicellulari?",
+          "risposta": "Negli organismi unicellulari lo scambio gassoso avviene direttamente attraverso la membrana cellulare senza bisogno di organi dedicati. Questi organismi vivono generalmente in ambienti liquidi come acqua dolce, acqua salata o terreni umidi. Con l'aumento delle dimensioni e della complessità, gli organismi hanno invece dovuto sviluppare tubuli, canali e un apparato circolatorio per raggiungere tutte le cellule."
+        },
+        {
+          "domanda": "Com'è organizzato il sistema circolatorio dei pesci?",
+          "risposta": "I pesci possiedono un sistema circolatorio chiuso e semplice. Il loro cuore è formato da un solo atrio e un solo ventricolo, pertanto il sangue compie un unico percorso continuo. A differenza di altri vertebrati, non esiste una separazione tra piccola circolazione e grande circolazione."
+        },
+        {
+          "domanda": "Perché il flusso controcorrente è così efficace nelle branchie dei pesci?",
+          "risposta": "Nelle lamelle branchiali l'acqua scorre in una direzione e il sangue nella direzione opposta. In questo modo l'acqua ricca di ossigeno si trova sempre a contatto con sangue relativamente più povero di ossigeno rispetto a quella zona. Questo ottimizza lo scambio gassoso e permette ai pesci di avere sangue molto ossigenato nonostante la circolazione semplice."
+        }
+      ]
+    },
+    {
+      "titolo": "L'evoluzione dei polmoni e le strategie respiratorie negli animali",
+      "testo": "Il passaggio alla vita subaerea ha richiesto strutture capaci di estrarre ossigeno dall'aria anziché dall'acqua: i polmoni. Poiché gli organismi terrestri non sono immersi in un fluido, i polmoni sono strutturati come sacchi interni che proteggono le superfici respiratorie e le mantengono costantemente umide, condizione indispensabile affinché i gas possano diffondere tra l'ambiente interno e il sangue. La respirazione polmonare si è probabilmente evoluta circa 400 milioni di anni fa e una delle ipotesi principali collega l'origine dei polmoni a modificazioni della vescica natatoria di alcuni pesci. La vescica natatoria è un organo che i pesci possono riempire o svuotare d'aria per regolare la profondità e che, insieme alla linea laterale, contribuisce alla localizzazione nell'ambiente. Nei pesci polmonari, come i dipnoi, quando il livello dell'acqua si abbassa molto, le pinne vengono usate quasi come zampe per spostarsi brevemente sulla terraferma e la vescica natatoria funge da polmone rudimentale, sebbene le teorie evolutive dibattano se ciò rappresenti una linea comune o una derivazione secondaria. Durante lo sviluppo embrionale degli organismi polmonati, queste strutture derivano da invaginazioni della parte più interna dell'embrione e restano collegate all'esterno tramite condotti e piccole aperture chiamate trachee. I polmoni non sono esclusivi dei vertebrati: tra gli invertebrati si ritrovano i polmoni a libro dei ragni (aracnidi), i veri e propri polmoni delle chiocciole terrestri (dette polmonate, a differenza dei molluschi acquatici dotati di branchie) e quelli di pochissimi artropodi terrestri come i porcellini di Sant'Antonio, mentre la maggior parte degli artropodi usa branchie o trachee. Tra i vertebrati, gli anfibi possiedono polmoni a sacco con una superficie interna relativamente piccola e poco efficiente; per sopravvivere devono integrare la respirazione attraverso la pelle, che va mantenuta sempre umida per evitare la morte per asfissia. Al contrario, gli uccelli hanno sviluppato un sistema altamente efficiente a flusso rettilineo: l'aria entra nella trachea, attraversa il polmone, raggiunge le sacche aeree addominali, ritorna nel polmone, passa alle sacche aeree toraciche ed esce dalla trachea. A differenza dei mammiferi, dove aria ossigenata e aria povera di ossigeno si rimescolano perché il polmone non si svuota mai del tutto, il polmone degli uccelli resta sempre rifornito di aria ricca di ossigeno, consentendo loro di sostenere tratti in apnea durante il volo ad alta velocità.",
+      "check_points": [
+        {
+          "domanda": "Qual è il legame evolutivo tra vescica natatoria e polmoni?",
+          "risposta": "La respirazione polmonare si è probabilmente evoluta circa 400 milioni di anni fa a partire da modificazioni della vescica natatoria di alcuni pesci. Normalmente la vescica natatoria serve ai pesci per regolare la profondità riempiendosi e svuotandosi d'aria, ma nei pesci polmonari si è trasformata in un polmone rudimentale utile quando l'acqua si abbassa. Le teorie sono tuttavia ancora contrastanti sul fatto che sia una linea evolutiva comune o una derivazione secondaria."
+        },
+        {
+          "domanda": "Perché gli anfibi non possono allontanarsi a lungo dall'acqua?",
+          "risposta": "Gli anfibi possiedono polmoni a sacco piccoli e con una superficie interna di scambio relativamente ridotta. Poiché i soli polmoni non bastano a garantire una respirazione efficace, devono respirare anche attraverso la pelle. Se la pelle di una rana o di una salamandra si secca dopo molte ore fuori dall'ambiente acquatico, l'animale può morire per asfissia."
+        },
+        {
+          "domanda": "In che modo le sacche aeree rendono unico il sistema respiratorio degli uccelli?",
+          "risposta": "Negli uccelli l'aria segue un flusso rettilineo e continuo passando dalla trachea al polmone, poi alle sacche aeree addominali, di nuovo al polmone e infine alle sacche aeree toraciche prima di uscire. Questo impedisce il rimescolamento tra aria ricca e povera di ossigeno che avviene invece nei polmoni dei mammiferi. Di conseguenza il polmone resta sempre ricco di ossigeno, aiutando gli uccelli a gestire i tratti in apnea durante il volo veloce."
+        }
+      ]
+    },
+    {
+      "titolo": "Anatomia dell'apparato respiratorio umano e meccanismi di difesa",
+      "testo": "L'apparato respiratorio umano è organizzato in due componenti principali: le vie aeree, suddivise in superiori e inferiori, e i polmoni, dove avviene lo scambio effettivo dei gas. Il movimento complessivo di ingresso e uscita dell'aria prende il nome di ventilazione ed è costituito dalla somma di inspirazione ed espirazione. L'aria può entrare attraverso un doppio ingresso: le cavità nasali e la bocca. Il naso rappresenta l'unico tratto anatomico esclusivo dell'apparato respiratorio; al suo interno si trovano il setto nasale, formato da osso e cartilagine, e i seni paranasali, mentre il palato (osseo nella prima parte e molle nella seconda) separa la cavità nasale da quella orale. Successivamente, l'aria converge nella faringe, un condotto condiviso con l'apparato digerente, per poi passare nella laringe e nella trachea. Questa condivisione anatomica comporta uno svantaggio, ovvero il rischio che cibo o liquidi imbocchino la via respiratoria causando soffocamento; per prevenire tale eventualità interviene l'epiglottide, una piccola struttura che si ripiega all'indietro chiudendo la glottide durante la deglutizione. Tuttavia, la condivisione e il doppio ingresso offrono un fondamentale vantaggio evolutivo: se il naso è ostruito, ad esempio durante un raffreddore, l'organismo può continuare a respirare attraverso la bocca. Scendendo lungo la trachea, all'altezza della quarta o quinta vertebra cervicale il condotto si biforca dando origine ai bronchi, i quali si ramificano ulteriormente all'interno dei polmoni fino agli alveoli polmonari. Le pareti dei bronchi e del primo tratto respiratorio sono rivestite da un epitelio ciliato ricco di cellule specializzate che secernono muco. Il muco intrappola pollini, pulviscolo, polveri e batteri impedendo loro di scendere in profondità, mentre le ciglia — strutture microscopiche praticamente identiche a quelle osservabili al microscopio elettronico nei protozoi ciliati come il paramecio — spingono costantemente il muco verso la faringe affinché venga deglutito ed eliminato. Nei soggetti fumatori, il fumo danneggia proprio queste ciglia rendendole più corte e meno efficienti: ciò facilita l'insediamento dei batteri e rende più frequenti disturbi come raffreddori e tracheiti. Smettendo di fumare, anche dopo molti anni, le ciglia riescono a ripristinare abbastanza rapidamente la loro struttura originaria, a meno che il danno non abbia ormai coinvolto la pleura aprendo la strada a patologie gravi come il tumore al polmone.",
+      "check_points": [
+        {
+          "domanda": "Quali sono il vantaggio e lo svantaggio del collegamento tra vie respiratorie e digerenti?",
+          "risposta": "Lo svantaggio è che la faringe è comune a entrambi gli apparati, quindi cibo o liquidi possono occasionalmente sbagliare strada e bloccare la trachea provocando soffocamento, nonostante la protezione offerta dall'epiglottide che chiude la glottide durante la deglutizione. Il vantaggio evolutivo consiste invece nel doppio ingresso dell'aria: se il naso è tappato per un raffreddore, è comunque possibile respirare con la bocca senza soffocare."
+        },
+        {
+          "domanda": "Come funziona il sistema di pulizia dei bronchi?",
+          "risposta": "I bronchi sono rivestiti da un epitelio ciliato con cellule specializzate che producono muco. Il muco trattiene pollini, polveri, pulviscolo e batteri per evitare che raggiungano le zone profonde del polmone. Le ciglia si muovono in modo coordinato per spingere questo muco verso la faringe, dove viene deglutito ed eliminato dall'apparato respiratorio."
+        },
+        {
+          "domanda": "Che effetto ha il fumo sull'epitelio ciliato e cosa succede se si smette?",
+          "risposta": "Il fumo riduce la dimensione delle ciglia bronchiali e le rende meno efficienti nella rimozione delle impurità. Di conseguenza i batteri si insediano più facilmente, esponendo i fumatori a un maggior rischio di raffreddori e tracheiti. Se la persona smette di fumare, anche dopo anni, le ciglia tornano abbastanza velocemente alla struttura originale, purché la patologia non abbia già raggiunto la pleura."
+        }
+      ]
+    },
+    {
+      "titolo": "I polmoni, gli alveoli e il trasporto dei gas nel sangue",
+      "testo": "I polmoni sono contenuti e protetti all'interno della gabbia toracica e poggiano inferiormente sul diaframma. Ciascun polmone è avvolto dalla pleura, una membrana sierosa costituita da due foglietti separati dal liquido pleurico, che facilita lo scorrimento durante i movimenti respiratori e mantiene costantemente umida la superficie dell'organo. Osservati al microscopio, i polmoni appaiono come organi spugnosi percorsi da innumerevoli forellini e costituiti da milioni di minuscole sacche piene d'aria disposte a grappolo, chiamate alveoli polmonari. Gli alveoli rappresentano la sede effettiva degli scambi gassosi: l'aria alveolare è separata dal sangue dei capillari soltanto dalla sottilissima parete del capillare e dalle cellule epiteliali, permettendo all'ossigeno di diffondere dall'alveolo al sangue e all'anidride carbonica di compiere il percorso inverso. Il trasporto dell'ossigeno è affidato ai globuli rossi, che contengono l'emoglobina, una proteina dalla struttura quaternaria formata da quattro catene amminoacidiche associate tridimensionalmente, ciascuna dotata di un gruppo eme contenente ferro capace di legare una molecola di ossigeno. L'efficienza di questo sistema è straordinaria: un singolo globulo rosso può catturare circa 250.000 molecole di ossigeno, arrivando a trasportarne circa un miliardo per ogni atto respiratorio; senza i globuli rossi, una molecola di ossigeno affidata alla sola diffusione impiegherebbe circa tre anni per raggiungere una cellula del piede partendo dai polmoni. L'anidride carbonica prodotta dalla respirazione cellulare segue invece un destino chimico diverso: entra per diffusione nel sangue (o nella linfa negli organismi come gli artropodi che non possiedono emoglobina) e solo in minima parte si lega ai globuli rossi, poiché si scioglie soprattutto nel plasma sanguigno dissociandosi in protoni H+ e ioni bicarbonato (HCO3-). Quando il sangue giunge ai polmoni, i protoni si ricombinano con gli ioni bicarbonato formando acido carbonico, che si scinde rapidamente in acqua e anidride carbonica: l'acqua viene riassorbita, mentre l'anidride carbonica viene espulsa con l'espirazione. Questo flusso continuo integra l'apparato respiratorio con quello circolatorio, digerente ed escretore attraverso il liquido tissutale in cui sono immerse le cellule: da esso i tessuti prelevano ossigeno e nutrienti e vi riversano anidride carbonica, eliminata dai polmoni, e rifiuti azotati, espulsi dai reni.",
+      "check_points": [
+        {
+          "domanda": "Qual è la funzione della pleura e come sono fatti gli alveoli polmonari?",
+          "risposta": "La pleura è una membrana sierosa a due foglietti separati dal liquido pleurico che riveste i polmoni, mantenendoli umidi e facilitandone lo scorrimento durante la respirazione. I polmoni hanno un aspetto spugnoso perché formati da milioni di alveoli disposti a grappolo. Negli alveoli l'aria è separata dal sangue solo da uno strato sottilissimo di cellule epiteliali e parete capillare, consentendo lo scambio dei gas."
+        },
+        {
+          "domanda": "Perché i globuli rossi e l'emoglobina sono indispensabili per il trasporto dell'ossigeno?",
+          "risposta": "L'emoglobina contenuta nei globuli rossi è formata da quattro catene amminoacidiche legate a un gruppo eme con ferro, che trattiene le molecole di ossigeno. Un solo globulo rosso può catturare circa 250.000 molecole di ossigeno, rendendo il trasporto rapidissimo ed efficiente. Senza i globuli rossi, la sola diffusione di una molecola di ossigeno dai polmoni al piede richiederebbe circa tre anni."
+        },
+        {
+          "domanda": "Come viene trasportata ed eliminata l'anidride carbonica?",
+          "risposta": "L'anidride carbonica prodotta dalle cellule diffonde nel sangue e si scioglie prevalentemente nel plasma sotto forma di protoni H+ e ioni bicarbonato, legandosi solo in minima parte ai globuli rossi. Giunta nei polmoni, i protoni e gli ioni bicarbonato si uniscono formando acido carbonico. Quest'ultimo si scinde poi in acqua, che viene riassorbita, e anidride carbonica, che viene espulsa con l'espirazione."
+        }
+      ]
+    },
+    {
+      "titolo": "Meccanica della ventilazione e regolazione nervosa del respiro",
+      "testo": "La comprensione della meccanica respiratoria nell'uomo richiede di chiarire con precisione il rapporto di causa ed effetto tra il movimento dei muscoli respiratori e l'ingresso dell'aria nei polmoni. Esiste infatti una diffusa concezione errata secondo cui, durante l'inspirazione, sarebbe l'aria che entra dall'esterno a spingere e allargare le pareti polmonari. In realtà avviene esattamente il contrario: la forza motrice dell'inspirazione risiede nella contrazione e nell'abbassamento del diaframma, accompagnati dall'azione dei muscoli della gabbia toracica. Quando il diaframma si abbassa, la cavità toracica si amplia e i polmoni si allargano; è proprio questa espansione polmonare a creare una depressione che richiama l'aria dall'esterno verso l'interno delle vie aeree e degli alveoli. Questo principio fisico e fisiologico può essere visualizzato in modo molto chiaro attraverso un semplice modello con una bottiglia, un imbuto e dei palloncini: fissando un palloncino alla base della bottiglia per simulare il diaframma e un palloncino all'interno per rappresentare il polmone, si osserva che tirando verso il basso il palloncino inferiore si genera il vuoto nella bottiglia, facendo gonfiare automaticamente il palloncino interno senza che nessuno soffi dall'alto. La frequenza e l'intensità di questi atti respiratori non sono lasciate al caso, ma vengono costantemente modulate dal centro respiratorio situato nel cervello, il quale controlla il ritmo delle contrazioni dei muscoli della gabbia toracica e del diaframma. Il sistema nervoso adatta la ventilazione alle esigenze metaboliche dell'organismo in base a due segnali principali. In primo luogo, quando si affronta uno sforzo fisico prolungato, come una corsa, le cellule richiedono una quantità maggiore di ossigeno per produrre l'energia necessaria al lavoro muscolare; il cervello risponde accelerando il ciclo di contrazione e rilassamento polmonare. In secondo luogo, l'anidride carbonica è una sostanza tossica se si accumula nei tessuti e nel sangue: non appena la sua concentrazione aumenta, il centro respiratorio incrementa la frequenza del respiro per favorire una più rapida espulsione dell'anidride carbonica in eccesso e garantire un maggiore introito di ossigeno.",
+      "check_points": [
+        {
+          "domanda": "Qual è il vero meccanismo dell'inspirazione e quale errore comune bisogna evitare?",
+          "risposta": "Un errore molto comune è pensare che sia l'aria in ingresso a gonfiare e allargare i polmoni. In realtà durante l'inspirazione è il diaframma ad abbassarsi, facendo allargare i polmoni. Creandosi così spazio e depressione al loro interno, l'aria viene richiamata dall'esterno e può entrare."
+        },
+        {
+          "domanda": "Come funziona il modello didattico della bottiglia e dei palloncini per spiegare la respirazione?",
+          "risposta": "Il modello utilizza una bottiglia chiusa alla base da un palloncino che simula il diaframma e collegata internamente a un altro palloncino che simula il polmone. Tirando verso il basso il palloncino del diaframma si crea un vuoto all'interno della bottiglia. Di conseguenza il palloncino del polmone si riempie d'aria e si gonfia senza che nessuno soffi dall'alto."
+        },
+        {
+          "domanda": "Come regola il cervello la frequenza del respiro durante lo sforzo o l'accumulo di CO2?",
+          "risposta": "Il centro respiratorio del cervello controlla le contrazioni del diaframma e dei muscoli della gabbia toracica. Durante uno sforzo come una corsa, le cellule hanno bisogno di più ossigeno per produrre energia e il cervello accelera il ritmo respiratorio. Lo stesso aumento di frequenza avviene quando sale la concentrazione di anidride carbonica, che è tossica e va espulsa rapidamente."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come funziona il meccanismo del flusso controcorrente nelle branchie dei pesci?",
+      "back": "I pesci possiedono un sistema circolatorio chiuso e semplice, in cui il cuore è formato da un solo atrio e un solo ventricolo e non vi è distinzione tra piccola e grande circolazione. Per rendere comunque altamente efficiente l'assorbimento dell'ossigeno dall'acqua, nelle lamelle branchiali agisce il meccanismo del flusso controcorrente. L'acqua ricca di ossigeno scorre sempre in una direzione, mentre il sangue all'interno dei capillari branchiali scorre nella direzione esattamente opposta. In questo modo l'acqua con una concentrazione maggiore di ossigeno incontra lungo tutto il percorso sangue che ne è relativamente più povero rispetto a quella zona. Questo garantisce un passaggio continuo del gas per diffusione e permette ai pesci di mantenere il sangue sempre molto ossigenato."
+    },
+    {
+      "front": "Quali sono le origini evolutive ipotizzate per i polmoni e in quali invertebrati si trovano?",
+      "back": "La respirazione polmonare si è probabilmente evoluta circa 400 milioni di anni fa per consentire agli organismi di respirare ossigeno dall'aria mantenendo umide le membrane di scambio all'interno di sacche protette. Una teoria evolutiva collega i polmoni a modificazioni della vescica natatoria di alcuni pesci, organo normalmente usato per regolare la profondità e che nei pesci polmonari funge da polmone rudimentale, sebbene resti aperto il dibattito se sia una linea comune o una derivazione secondaria. Negli embrioni dei polmonati queste strutture derivano da invaginazioni della parte interna embrionale collegate all'esterno da condotti. I polmoni non sono esclusivi dei vertebrati: si trovano come polmoni a libro nei ragni, come veri polmoni nelle chiocciole polmonate terrestri e in rari artropodi terrestri come i porcellini di Sant'Antonio."
+    },
+    {
+      "front": "Come si differenzia la respirazione degli uccelli rispetto a quella dei mammiferi e degli anfibi?",
+      "back": "Gli anfibi possiedono polmoni a sacco con una superficie interna ridotta e poco efficiente, motivo per cui devono integrare gli scambi gassosi attraverso la pelle, che va tenuta costantemente umida per evitare la morte per asfissia. Nei mammiferi l'aria entra ed esce dai polmoni lungo le stesse vie, perciò il polmone non si svuota mai completamente e si verifica sempre un rimescolamento tra aria ricca e aria povera di ossigeno. Gli uccelli hanno invece evoluto un sistema a flusso rettilineo e continuo grazie a diverse sacche aeree: l'aria passa dalla trachea al polmone, poi alle sacche aeree addominali, torna al polmone, va alle sacche aeree toraciche ed esce dalla trachea. Così il polmone resta sempre ricco di ossigeno anche durante tratti in apnea nel volo ad alta velocità."
+    },
+    {
+      "front": "Qual è il percorso dell'aria nell'apparato respiratorio umano e qual è il ruolo dell'epiglottide?",
+      "back": "Nell'uomo l'apparato respiratorio è suddiviso in vie aeree (superiori e inferiori) e polmoni. L'aria entra attraverso un doppio ingresso, le cavità nasali e la bocca; il naso è l'unico tratto esclusivo del sistema respiratorio, separato dalla bocca dal palato osseo e molle. L'aria passa poi nella faringe, tratto condiviso con l'apparato digerente, scende nella laringe e nella trachea, che all'altezza della quarta o quinta vertebra cervicale si biforca nei bronchi e poi negli alveoli. Poiché la faringe è in comune con il digerente esiste il rischio di soffocamento, ma l'epiglottide si piega all'indietro chiudendo la glottide durante la deglutizione. Il doppio ingresso offre invece il vantaggio evolutivo di poter respirare con la bocca quando il naso è ostruito."
+    },
+    {
+      "front": "Qual è la funzione dell'epitelio ciliato bronchiale e come viene danneggiato dal fumo?",
+      "back": "I bronchi e il primo tratto delle vie aeree sono rivestiti da un epitelio ciliato ricco di cellule specializzate che secernono muco. Il muco svolge una funzione protettiva fondamentale perché trattiene pollini, polveri, pulviscolo e batteri, impedendo loro di penetrare nelle regioni più profonde dei polmoni. Le ciglia, strutture microscopiche praticamente identiche a quelle dei protozoi ciliati come il paramecio, si muovono in modo coordinato per spingere il muco verso la faringe, dove viene deglutito ed eliminato. Nei fumatori il fumo accorcia le ciglia e ne riduce l'efficienza, favorendo l'insediamento dei batteri e aumentando il rischio di raffreddori e tracheiti. Smettendo di fumare, anche dopo molti anni, le ciglia possono tornare abbastanza rapidamente alla struttura originaria, purché il danno non abbia già raggiunto la pleura provocando un tumore al polmone."
+    },
+    {
+      "front": "Che cos'è la pleura e qual è la struttura degli alveoli polmonari?",
+      "back": "I polmoni sono protetti dalla gabbia toracica e poggiano sul diaframma; esternamente sono rivestiti dalla pleura, una membrana sierosa costituita da due foglietti separati dal liquido pleurico, il quale facilita lo scorrimento polmonare durante la respirazione e mantiene umida la parte. Dal punto di vista strutturale i polmoni sono organi spugnosi formati da milioni di piccole sacche piene d'aria disposte a grappolo, chiamate alveoli polmonari. Gli alveoli costituiscono la sede degli scambi gassosi tra l'ambiente interno del polmone e il sangue. L'aria alveolare è separata dal sangue dei capillari soltanto dalla sottilissima parete capillare e da uno strato di cellule epiteliali, permettendo così all'ossigeno di diffondere nel sangue e all'anidride carbonica di seguire il percorso inverso."
+    },
+    {
+      "front": "Come avviene il trasporto dell'ossigeno nel sangue umano?",
+      "back": "Una volta diffuso dagli alveoli polmonari ai capillari, l'ossigeno viene catturato dai globuli rossi grazie alla presenza dell'emoglobina. L'emoglobina umana è una proteina dalla struttura quaternaria composta da quattro catene amminoacidiche associate tridimensionalmente, ciascuna delle quali possiede una molecola di ferro chiamata gruppo eme, capace di legare una molecola di ossigeno. Questo meccanismo consente di trasportare circa un miliardo di molecole di ossigeno per ogni atto respiratorio, e un singolo globulo rosso può legarne circa 250.000. L'efficienza di questo trasporto biologico è vitale: è stato calcolato che senza i globuli rossi, affidandosi alla sola diffusione nel fluido, una molecola di ossigeno impiegherebbe circa tre anni per arrivare dai polmoni a una cellula del piede."
+    },
+    {
+      "front": "Come viene trasportata ed eliminata l'anidride carbonica prodotta dalle cellule?",
+      "back": "L'anidride carbonica prodotta dalla respirazione cellulare passa dai tessuti al liquido tissutale e diffonde nel sangue (o nella linfa negli organismi privi di emoglobina come gli artropodi). A differenza dell'ossigeno, l'anidride carbonica si lega solo in piccola quantità ai globuli rossi e si scioglie invece prevalentemente nel plasma sanguigno sotto forma di protoni H+ e ioni bicarbonato. Quando il sangue raggiunge i polmoni, i protoni si ricombinano con gli ioni bicarbonato formando acido carbonico. Quest'ultimo si scinde rapidamente in acqua, che viene riassorbita dall'organismo, e anidride carbonica, che diffonde negli alveoli e viene espulsa all'esterno tramite l'espirazione, integrando così l'attività respiratoria con quella circolatoria ed escretoria."
+    },
+    {
+      "front": "Perché è sbagliato dire che durante l'inspirazione l'aria entrando allarga i polmoni?",
+      "back": "Affermare che l'aria spinga e dilati i polmoni durante l'inspirazione rappresenta una concezione errata piuttosto diffusa, poiché il rapporto di causa ed effetto è esattamente opposto. Quando inspiriamo, è il muscolo diaframma a contrarsi e ad abbassarsi insieme al movimento della gabbia toracica; questo abbassamento provoca l'espansione dei polmoni. Allargandosi, i polmoni creano una riduzione di pressione al loro interno che richiama l'aria dall'esterno attraverso le vie aeree. Questo principio si può dimostrare con un modello costituito da una bottiglia, un imbuto e due palloncini: tirando verso il basso il palloncino alla base che simula il diaframma, si genera un vuoto nella bottiglia che fa gonfiare spontaneamente il palloncino interno che simula il polmone."
+    },
+    {
+      "front": "Come regola il centro respiratorio del cervello la frequenza del respiro?",
+      "back": "La frequenza respiratoria è regolata dal centro respiratorio situato nel cervello, che coordina le contrazioni e i rilasciamenti dei muscoli della gabbia toracica e del diaframma. Il controllo nervoso adatta continuamente la ventilazione alle necessità metaboliche dell'organismo. Quando siamo sottoposti a un carico fisico maggiorato, come durante una corsa, le cellule hanno bisogno di più ossigeno per generare l'energia richiesta dallo sforzo prolungato, perciò il cervello accelera il ritmo di contrazione e decontrazione polmonare. Inoltre, poiché l'anidride carbonica è tossica se si accumula, ogni aumento della sua concentrazione nel sangue stimola il centro respiratorio ad aumentare la frequenza del respiro, favorendo una maggiore espulsione di CO2 e un maggior apporto di ossigeno."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un ricercatore immagina un pesce in cui, a livello delle lamelle branchiali, il sangue scorresse esattamente nella stessa direzione dell'acqua anziché in direzione opposta. Quale conseguenza si verificherebbe sullo scambio gassoso?",
+      "opzioni": [
+        {
+          "testo": "Il cuore del pesce dovrebbe suddividersi in due atri e due ventricoli per separare la piccola circolazione dalla grande circolazione.",
+          "corretta": false
+        },
+        {
+          "testo": "Il sangue non incontrerebbe lungo il percorso acqua progressivamente più ricca di ossigeno, riducendo l'efficienza con cui il gas passa dall'acqua al sangue.",
+          "corretta": true
+        },
+        {
+          "testo": "L'ossigeno non riuscirebbe a diffondere nel sangue perché verrebbe trasportato via come ione bicarbonato prima di raggiungere le lamelle.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel flusso controcorrente, l'acqua e il sangue scorrono in direzioni opposte così che l'acqua ricca di ossigeno incontri sangue relativamente più povero di ossigeno, ottimizzando lo scambio. Se scorressero nella stessa direzione, questo gradiente favorevole si ridurrebbe drasticamente e il sangue risulterebbe molto meno ossigenato. L'opzione sul cuore a due atri e due ventricoli è fuorviante perché richiama la distinzione tra circolazione semplice e doppia, che è una caratteristica anatomica distinta dal meccanismo di scambio locale nelle lamelle."
+    },
+    {
+      "domanda": "Confrontando il sistema respiratorio degli anfibi con quello degli uccelli, quale differenza spiega perché i primi dipendano dalla pelle umida mentre i secondi riescano a sostenere tratti in apnea durante il volo veloce?",
+      "opzioni": [
+        {
+          "testo": "Gli anfibi utilizzano sacche aeree addominali poco sviluppate, mentre gli uccelli possiedono una vescica natatoria modificata che accumula aria di riserva.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli anfibi respirano solo attraverso l'epitelio bronchiale ciliato, mentre gli uccelli scambiano i gas direttamente attraverso la pleura toracica.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli anfibi hanno polmoni a sacco con una superficie interna ridotta che richiede l'aiuto della cute, mentre gli uccelli mantengono un flusso d'aria rettilineo attraverso polmoni e sacche aeree.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Gli anfibi possiedono polmoni a sacco piccoli e poco sviluppati, insufficienti da soli, e perciò integrano gli scambi gassosi attraverso la pelle che deve restare umida per evitare l'asfissia. Gli uccelli, invece, grazie alle sacche aeree addominali e toraciche fanno scorrere l'aria in modo rettilineo mantenendo il polmone ricco di ossigeno anche in apnea. Il primo distrattore è insidioso perché mescola strutture reali della lezione, attribuendo però agli anfibi le sacche aeree e agli uccelli la vescica natatoria dei pesci."
+    },
+    {
+      "domanda": "Rispetto ai mammiferi, qual è il vantaggio funzionale principale del percorso dell'aria nel sistema respiratorio degli uccelli?",
+      "opzioni": [
+        {
+          "testo": "L'aria attraversa il polmone con un flusso continuo e rettilineo, evitando il rimescolamento tra aria ricca e aria povera di ossigeno che avviene nei polmoni a fondo cieco.",
+          "corretta": true
+        },
+        {
+          "testo": "L'aria entra ed esce attraverso un doppio ingresso tra cavità nasali e bocca, garantendo la ventilazione anche quando le vie superiori sono ostruite.",
+          "corretta": false
+        },
+        {
+          "testo": "Il polmone degli uccelli si svuota completamente a ogni espirazione grazie al diaframma, eliminando ogni residuo di anidride carbonica prima dell'atto successivo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nei mammiferi il polmone non si svuota del tutto durante l'espirazione, quindi l'aria inspirata ricca di ossigeno si rimescola con quella povera di ossigeno rimasta all'interno. Negli uccelli il passaggio tra trachea, polmone e sacche aeree crea un flusso rettilineo che impedisce questo rimescolamento e mantiene alta la concentrazione di ossigeno. Il secondo distrattore descrive una caratteristica vera dell'apparato respiratorio umano, ma non pertinente al confronto con la ventilazione aviaria."
+    },
+    {
+      "domanda": "Durante un forte raffreddore con le cavità nasali completamente ostruite, una persona riesce comunque a respirare senza soffocare. Quale caratteristica anatomica rende possibile questa compensazione, pur comportando un rischio durante la deglutizione?",
+      "opzioni": [
+        {
+          "testo": "La presenza di due foglietti pleurici separati dal liquido pleurico, che permettono ai polmoni di scorrere e aspirare aria attraverso i seni paranasali.",
+          "corretta": false
+        },
+        {
+          "testo": "La condivisione della faringe con l'apparato digerente e il doppio ingresso attraverso naso e bocca, che richiede l'azione protettiva dell'epiglottide sulla glottide.",
+          "corretta": true
+        },
+        {
+          "testo": "La biforcazione della trachea all'altezza della quarta vertebra cervicale, che devia il cibo verso i bronchi principali grazie al movimento delle ciglia.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'apparato respiratorio umano ha un doppio ingresso (naso e bocca) collegato alla faringe, un tratto condiviso con l'apparato digerente. Questo comporta il rischio di soffocamento se il cibo sbaglia strada, motivo per cui l'epiglottide chiude la glottide durante la deglutizione, ma offre il vantaggio evolutivo di poter respirare con la bocca quando il naso è tappato. Il primo distrattore cita correttamente la pleura e i seni paranasali, ma attribuisce loro una funzione di passaggio dell'aria che non possiedono."
+    },
+    {
+      "domanda": "Uno studente osserva che un fumatore abituale sviluppa tracheiti e raffreddori con maggiore frequenza rispetto a un non fumatore. Quale alterazione spiegata nella lezione è direttamente responsabile di questa vulnerabilità?",
+      "opzioni": [
+        {
+          "testo": "Le ciglia dell'epitelio bronchiale si accorciano e perdono efficienza, riducendo la rimozione del muco carico di batteri e polveri verso la faringe.",
+          "corretta": true
+        },
+        {
+          "testo": "I globuli rossi riducono il numero di catene amminoacidiche dell'emoglobina, impedendo al gruppo eme di legare correttamente l'ossigeno negli alveoli.",
+          "corretta": false
+        },
+        {
+          "testo": "La pleura smette di produrre il liquido pleurico e secca le pareti bronchiali, rendendo impossibile la reversione del danno anche dopo aver smesso di fumare.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il fumo riduce la lunghezza e l'efficienza delle ciglia presenti nei bronchi e nel primo tratto delle vie aeree, impedendo loro di spingere efficacemente verso la faringe il muco che intrappola batteri, polveri e pollini. Questo facilita l'insediamento dei batteri e aumenta il rischio di tracheiti e raffreddori. Il terzo distrattore è sbagliato sia perché confonde l'epitelio ciliato con la pleura, sia perché il danno alle ciglia è reversibile se si smette di fumare prima che la patologia raggiunga la pleura."
+    },
+    {
+      "domanda": "In un caso ipotetico in cui il sangue fosse privo di globuli rossi e l'ossigeno potesse muoversi dai polmoni ai tessuti periferici solo per diffusione nel fluido, cosa accadrebbe all'organismo?",
+      "opzioni": [
+        {
+          "testo": "L'ossigeno si scioglierebbe rapidamente nel plasma sotto forma di ioni bicarbonato, raggiungendo le cellule del piede in pochi secondi.",
+          "corretta": false
+        },
+        {
+          "testo": "L'ossigeno verrebbe trasportato dalla linfa con la stessa efficienza dell'emoglobina, legandosi direttamente ai protoni presenti nel liquido tissutale.",
+          "corretta": false
+        },
+        {
+          "testo": "Il trasporto sarebbe estremamente lento, tanto che una molecola di ossigeno impiegherebbe circa tre anni per raggiungere una cellula del piede dai polmoni.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "I globuli rossi contengono emoglobina con il gruppo eme, grazie al quale una singola cellula può catturare circa 250.000 molecole di ossigeno. Senza globuli rossi, affidandosi esclusivamente alla diffusione nel fluido, una molecola di ossigeno impiegherebbe circa tre anni per arrivare dai polmoni fino a una cellula del piede. Il primo distrattore è ingannevole perché applica all'ossigeno il meccanismo di trasporto sotto forma di ione bicarbonato, che in realtà riguarda l'anidride carbonica."
+    },
+    {
+      "domanda": "Nel sangue umano, qual è la differenza fondamentale tra il modo in cui viene trasportato l'ossigeno e il modo in cui viaggia la maggior parte dell'anidride carbonica?",
+      "opzioni": [
+        {
+          "testo": "L'ossigeno si scioglie soprattutto nel plasma come acido carbonico, mentre l'anidride carbonica si lega stabilmente al ferro del gruppo eme nei globuli rossi.",
+          "corretta": false
+        },
+        {
+          "testo": "L'ossigeno si lega al gruppo eme dell'emoglobina nei globuli rossi, mentre l'anidride carbonica si scioglie principalmente nel plasma come protoni e ioni bicarbonato.",
+          "corretta": true
+        },
+        {
+          "testo": "Entrambi i gas viaggiano legati alle quattro catene amminoacidiche dell'emoglobina, ma l'anidride carbonica viene filtrata ed espulsa dai reni anziché dai polmoni.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'ossigeno viene catturato dai globuli rossi legandosi al gruppo eme contenente ferro nelle quattro catene dell'emoglobina. L'anidride carbonica, invece, si lega solo in piccola parte ai globuli rossi e si scioglie soprattutto nel plasma come protoni H+ e ioni bicarbonato, per poi ricombinarsi nei polmoni in acido carbonico ed essere espirata come CO2. Il primo distrattore inverte esattamente i due meccanismi di trasporto tra ossigeno e anidride carbonica."
+    },
+    {
+      "domanda": "Uno studente costruisce il modello con bottiglia e palloncini per spiegare l'inspirazione e tira verso il basso il palloncino fissato sul fondo. Perché il palloncino interno si gonfia senza che qualcuno soffi dall'alto?",
+      "opzioni": [
+        {
+          "testo": "Perché l'aria esterna spinge con forza sulle pareti del palloncino interno, costringendo il fondo della bottiglia a espandersi verso il basso.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché il movimento verso il basso aumenta la pressione interna della bottiglia, comprimendo il liquido pleurico attorno al palloncino superiore.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché tirando il fondo si simula l'abbassamento del diaframma, creando una depressione nella bottiglia che fa espandere il polmone e richiama aria dall'esterno.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il modello dimostra che durante l'inspirazione non è l'aria a spingere e allargare i polmoni, ma è il diaframma che abbassandosi fa espandere i polmoni creando un vuoto o depressione che richiama l'aria all'interno. Il primo distrattore riproduce esattamente la concezione errata più comune, invertendo causa ed effetto tra ingresso dell'aria ed espansione polmonare. Anche il secondo distrattore inverte il principio fisico, parlando di un aumento di pressione anziché di una depressione."
+    },
+    {
+      "domanda": "Durante una corsa intensa, un atleta inizia a respirare con frequenza molto più elevata rispetto a quando è a riposo. Quale meccanismo fisiologico spiega questo aumento del ritmo ventilatorio?",
+      "opzioni": [
+        {
+          "testo": "Il centro respiratorio del cervello accelera le contrazioni di diaframma e gabbia toracica per fornire più ossigeno alle cellule ed espellere l'anidride carbonica accumulata.",
+          "corretta": true
+        },
+        {
+          "testo": "I polmoni rilevano direttamente l'aumento dei rifiuti azotati nel liquido tissutale e si dilatano autonomamente per inviare più sangue ai reni.",
+          "corretta": false
+        },
+        {
+          "testo": "L'epiglottide si apre maggiormente per aumentare il volume dei bronchi, mentre il cervello rallenta il diaframma per trattenere più ossigeno negli alveoli.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il centro respiratorio del cervello regola la frequenza del respiro controllando le contrazioni del diaframma e dei muscoli della gabbia toracica. Durante uno sforzo prolungato come una corsa, le cellule consumano più ossigeno per produrre energia e accumulano anidride carbonica, sostanza tossica che stimola il cervello ad accelerare il ritmo respiratorio. Il secondo distrattore confonde il ruolo dell'anidride carbonica con quello dei rifiuti azotati eliminati dai reni."
+    },
+    {
+      "domanda": "Osservando una chiocciola terrestre e un pesce polmonare, quale affermazione coglie correttamente il significato evolutivo dei loro sistemi respiratori rispetto all'ambiente?",
+      "opzioni": [
+        {
+          "testo": "Entrambi possiedono branchie interne protette dalla pleura, ma il pesce polmonare le usa solo per regolare la profondità tramite la linea laterale.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambi mostrano soluzioni per respirare ossigeno dall'aria mantenendo umide le superfici: la chiocciola ha un vero polmone, mentre il pesce polmonare usa una vescica natatoria modificata.",
+          "corretta": true
+        },
+        {
+          "testo": "La chiocciola terrestre respira tramite polmoni a libro tipici dei molluschi acquatici, mentre il pesce polmonare usa trachee derivate dall'epitelio ciliato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le chiocciole terrestri sono molluschi chiamati polmonati proprio perché possiedono un vero polmone per respirare ossigeno dall'aria, a differenza dei molluschi acquatici dotati di branchie. Nei pesci polmonari, invece, la vescica natatoria si è trasformata in un polmone rudimentale che permette di respirare aria quando il livello dell'acqua si abbassa. Il terzo distrattore è insidioso perché attribuisce alle chiocciole i polmoni a libro, che nella lezione appartengono invece ai ragni."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
