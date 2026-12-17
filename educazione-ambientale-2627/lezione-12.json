@@ -1,25 +1,372 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "12 ottobre 2026 – Batteri - caratteristiche e malattie infettive",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla biologia batterica ai cicli di trasmissione di plasmodi, arbovirus ed elminti attraverso vettori e catena alimentare.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere i batteri dai virus per natura biologica, morfologia e presidi medici efficaci.",
+      "Comprendere il ciclo completo del plasmodio della malaria tra uomo e zanzara Anopheles e i meccanismi di evasione immunitaria.",
+      "Riconoscere i principali vettori artropodi e le caratteristiche cliniche delle virosi trasmesse come Chikungunya, Dengue e West Nile.",
+      "Analizzare i cicli vitali, le vie di contagio e i metodi di prevenzione o cura delle principali parassitosi da vermi."
+    ],
+    "concetto_fondamentale": "I rischi biologici derivanti da batteri, protozoi parassiti ed elminti dipendono strettamente dall'ecologia dei vettori, dalle condizioni climatiche e dalle abitudini umane, richiedendo strategie mirate che spaziano dagli antibiotici alla lotta biologica fino alla sicurezza alimentare.",
+    "nota_extra": "Per memorizzare le diverse malattie, costruisci uno schema che colleghi ogni agente patogeno al suo vettore o veicolo di trasmissione, al tessuto bersaglio nell'ospite e all'eventuale cura o misura preventiva disponibile.",
+    "domande_autovalutazione": [
+      "Perché gli antibiotici sono efficaci contro i batteri ma non contro i virus, e quali forme cellulari possono assumere i batteri?",
+      "Quali due funzioni svolge la saliva iniettata dalla zanzara prima di succhiare il sangue e come sfugge il plasmodio al sistema immunitario umano?",
+      "In che modo la zanzara si difende dall'infezione malarica e perché i trattamenti insetticidi notturni non risolvono da soli il problema delle zanzare?",
+      "Quali sintomi permettono di distinguere la Dengue da una comune influenza o dalla Chikungunya, e perché è difficile sviluppare un vaccino contro la Dengue?",
+      "Come avvengono il contagio e l'estrazione del verme trasmesso dai crostacei d'acqua dolce rispetto al trattamento degli ossiuri nei bambini?",
+      "Perché il consumo di carne di maiale cruda espone al rischio di trichinellosi e quali controlli vengono eseguiti alla macellazione?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "batteri-caratteristiche-terapie",
+      "titolo_breve": "1. Batteri: biologia, forme e terapie",
+      "sottotitolo": "Organismi viventi unicellulari combattibili con antibiotici e vaccini preventivi.",
+      "titolo_esteso": "1. Batteri: biologia, forme e terapie",
+      "testo_modale": "<p>A differenza dei virus, che non sono organismi viventi e possono essere contrastati soltanto con vaccini preventivi, i <strong>batteri</strong> sono organismi viventi formati da cellule semplici che si riproducono per <strong>scissione binaria</strong>, formando una strozzatura centrale fino alla separazione in due cellule figlie.</p><p>Dal punto di vista terapeutico disponiamo di un'arma chimica molto potente rappresentata da diversi tipi di <strong>antibiotici</strong>, oltre che di vaccini preventivi per specifiche infezioni. La maggior parte dei batteri presenta una forma a <strong>bastoncello</strong>, ma esistono anche forme ramificate, a goccia o virgola, a spirale e sferoidali.</p><ul><li><strong>Streptococchi e stafilococchi</strong>: di forma sferoidale, colpiscono soprattutto le vie respiratorie causando scarlattina, tonsillite, faringite, polmonite, meningite e infiammazioni di pericardio e pleura.</li><li><strong>Pneumococco e Salmonella</strong>: responsabili rispettivamente di otiti, bronchiti, congiuntiviti o polmoniti e di salmonellosi, controllabili con antibiotici e vaccini.</li><li><strong>Listeria</strong>: presente in derrate alimentari mal conservate, può causare meningiti gravissime e mortali se non trattate subito.</li></ul>"
+    },
+    {
+      "id": "malaria-ciclo-evasione",
+      "titolo_breve": "2. Il ciclo della malaria e l'evasione immunitaria",
+      "sottotitolo": "La dinamica del plasmodio tra fegato, globuli rossi e ghiandole salivari della zanzara.",
+      "titolo_esteso": "2. Il ciclo della malaria e l'evasione immunitaria",
+      "testo_modale": "<p>La <strong>malaria</strong> è una malattia parassitaria provocata da protozoi del genere <strong>Plasmodium</strong>, trasmessi all'uomo e ad altri vertebrati dalle zanzare del genere <strong>Anopheles</strong>, diffuse in tutto il mondo inclusa l'Italia. Prima di aspirare il sangue, la zanzara infetta inietta saliva contenente un <strong>anestetico</strong>, per non far avvertire la puntura, e un <strong>anticoagulante</strong>, per mantenere fluido il flusso sanguigno.</p><p>I plasmodi restano nel sangue il minor tempo possibile per evitare gli anticorpi: raggiungono rapidamente il <strong>fegato</strong>, penetrano negli epatociti senza ucciderli e restano silenti per giorni o anni. Successivamente si moltiplicano fino a far esplodere le cellule epatiche, invadono i <strong>globuli rossi</strong> nutrendosi di emoglobina e li rompono tornando in circolo per essere aspirati da una nuova zanzara.</p><ul><li><strong>Cambio di superficie cellulare</strong>: sia nel fegato sia nei globuli rossi, il parassita attiva geni che modificano la propria membrana esterna rendendosi irriconoscibile al sistema immunitario.</li><li><strong>Difese della zanzara</strong>: l'insetto possiede lamelle taglienti nel tubo aspirante per spezzettare i parassiti e produce anticorpi propri, ma il plasmodio muta superficie anche al suo interno.</li></ul>"
+    },
+    {
+      "id": "vettori-artropodi-virosi",
+      "titolo_breve": "3. Vettori artropodi e virosi emergenti",
+      "sottotitolo": "Zanzare, moscerini e zecche come trasmettitori di virus e protozoi.",
+      "titolo_esteso": "3. Vettori artropodi e virosi emergenti",
+      "testo_modale": "<p>Oltre ad <strong>Anopheles</strong> e a <strong>Culex</strong> (attiva dal tramonto al mattino), in Europa si è diffusa la zanzara tigre del genere <strong>Aedes</strong>, importata dall'Africa e attiva ventiquattro ore su ventiquattro. Accanto alle zanzare operano altri vettori pericolosi come i piccoli <strong>moscerini</strong> delle stalle e delle zone costiere, capaci di trasmettere protozoi del genere <strong>Leishmania</strong> o virus meningitici, e le <strong>zecche</strong>, artropodi longevi favoriti dal riscaldamento globale.</p><p>Le zanzare tigre veicolano virosi rilevanti prive di vaccini risolutivi:</p><ul><li><strong>Chikungunya</strong>: esordisce come un'influenza con febbre alta e dolori articolari, ma aggiunge rash cutanei pruriginosi e disturbi gastrointestinali.</li><li><strong>Dengue</strong>: causata da quattro virus distinti che ostacolano la creazione di un vaccino unico; provoca febbre alta, dolori muscolari persistenti per mesi, prurito intenso e caratteristico arrossamento doloroso della <strong>sclera oculare</strong>.</li><li><strong>West Nile</strong>: più lieve nell'uomo, ma condivisa con cavalli e altri animali, risultando difficile da eradicare.</li></ul><p>Poiché gli insetticidi notturni eliminano solo gli adulti risparmiando le larve acquatiche, risulta prezioso favorire nemici naturali come i <strong>pipistrelli</strong>.</p>"
+    },
+    {
+      "id": "parassitosi-da-vermi",
+      "titolo_breve": "4. Parassitosi da vermi e catena alimentare",
+      "sottotitolo": "Dalle filarie e vermi oculari tropicali fino a ossiuri e trichinella.",
+      "titolo_esteso": "4. Parassitosi da vermi e catena alimentare",
+      "testo_modale": "<p>Numerosi <strong>elminti</strong> (vermi parassiti) sfruttano vettori acquatici, insetti ematofagi o alimenti contaminati per completare il proprio ciclo vitale nell'uomo o negli animali domestici.</p><ul><li><strong>Verme trasmesso da Cyclops</strong>: ingerito bevendo acqua con piccoli crostacei infetti, migra nel tessuto sottocutaneo degli arti inferiori e fuoriesce a contatto con l'acqua per deporre le uova; non esistendo farmaci sicuri, si estrae meccanicamente avvolgendolo lentamente su una matita.</li><li><strong>Filariosi ed elefantiasi</strong>: microfilarie trasmesse da zanzare si accumulano nei tessuti molli generando edemi imponenti; un tafano africano trasmette invece un verme che migra nella <strong>sclera dell'occhio</strong>, estraibile chirurgicamente con pinzette.</li><li><strong>Dirofilaria</strong>: trasmessa da Culex al cane, cresce fino a venti centimetri in cuore e polmoni; nell'uomo non completa il ciclo e si risolve in pochi mesi.</li><li><strong>Ossiuri e Trichinella</strong>: gli ossiuri causano prurito perianale nei bambini (diagnosi con nastro adesivo e cura con sciroppo in tre giorni); la <strong>trichinella</strong> forma cisti nei muscoli del maiale e si contrae mangiando carne cruda o salumi non controllati.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Batteri: natura biologica, morfologia, principali patogeni e presidi medici",
+      "testo": "I batteri rappresentano una categoria fondamentale di agenti biologici patogeni che si distingue nettamente dai virus per una caratteristica essenziale: mentre i virus non sono organismi viventi, i batteri sono veri e propri organismi viventi costituiti da cellule molto semplici. Questa differenza strutturale e biologica determina in maniera diretta le armi terapeutiche a disposizione della medicina. Contro i virus non è possibile utilizzare gli antibiotici e l'unica difesa specifica risiede nei vaccini preventivi; al contrario, contro i batteri disponiamo sia di vaccini preventivi per specifiche patologie sia di un'arma chimica estremamente potente ed efficace costituita dalle diverse classi di antibiotici. Dal punto di vista riproduttivo, le cellule batteriche vive si dividono per scissione binaria, un processo in cui la cellula sviluppa progressivamente una strozzatura più o meno al centro fino a separarsi in due cellule figlie indipendenti. La morfologia batterica presenta varianti semplici riconducibili ad alcune forme principali. La stragrande maggioranza dei batteri possiede una forma a bastoncello, che può mostrare leggere modificazioni alle estremità, ma esistono anche batteri di forma ramificata, a goccia o a virgola, a spirale e infine di forma sferoidale. Proprio la morfologia sferoidale caratterizza due gruppi batterici di enorme rilevanza clinica, ovvero gli streptococchi e gli stafilococchi, responsabili soprattutto di infezioni che colpiscono massicciamente le vie respiratorie. In particolare, gli streptococchi principali, appartenenti ai gruppi A, G e B, scatenano numerose malattie infettive molto note come la scarlattina, la tonsillite, la faringite, la polmonite e la meningite, oltre a infiammazioni a carico del pericardio e della pleura. Un altro agente patogeno batterico rilevante è lo pneumococco, capace di provocare otiti, bronchiti, congiuntiviti e polmoniti. Sul fronte alimentare e sistemico si collocano la salmonella, responsabile della salmonellosi e contrastabile anch'essa sia con antibiotici sia con vaccini preventivi, e la listeria. Quest'ultima merita particolare attenzione perché è un batterio diffusamente presente soprattutto in alcune derrate alimentari mal conservate e può risultare addirittura mortale, in quanto è in grado di scatenare forme di meningite molto gravi che, se non vengono trattate immediatamente con la terapia adeguata, conducono al decesso della persona contagiata.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza terapeutica fondamentale tra infezioni virali e infezioni batteriche?",
+          "risposta": "I batteri sono organismi viventi, mentre i virus non lo sono, e questa distinzione si riflette direttamente sui presidi medici utilizzabili. Contro i virus gli antibiotici sono inefficaci e ci si può affidare soltanto ai vaccini preventivi. Contro i batteri, invece, oltre ai vaccini preventivi disponibili per alcune specie, è possibile impiegare diversi tipi di antibiotici che rappresentano un'arma chimica molto potente."
+        },
+        {
+          "domanda": "Come si riproducono i batteri e quali forme cellulari possono assumere?",
+          "risposta": "I batteri si dividono per scissione binaria, formando una strozzatura nella parte centrale della cellula fino a generare due cellule figlie. La maggioranza assoluta dei batteri ha una forma a bastoncello, talvolta con varianti alle estremità. Altre morfologie possibili comprendono la forma ramificata, a goccia o virgola, a spirale e sferoidale, tipica di streptococchi e stafilococchi."
+        },
+        {
+          "domanda": "Perché la listeria rappresenta un pericolo particolarmente serio rispetto ad altri patogeni alimentari?",
+          "risposta": "La listeria è un batterio molto diffuso che si riscontra soprattutto in derrate alimentari conservate in modo inadeguato. La sua pericolosità risiede nella capacità di provocare meningiti estremamente gravi. Se l'infezione non viene diagnosticata e trattata con tempestività immediata, può evolvere rapidamente fino a causare la morte del paziente contagiato."
+        }
+      ]
+    },
+    {
+      "titolo": "La malaria: ciclo del plasmodio, evasione immunitaria e difese del vettore",
+      "testo": "Salendo di livello nella classificazione biologica dei patogeni si incontra il regno dei protisti, che include i protozoi parassiti responsabili di patologie gravi come la malaria. La malaria è una malattia parassitaria che colpisce l'uomo e numerosi altri vertebrati a sangue caldo e freddo, causata da protozoi del genere Plasmodium e trasmessa da insetti vettori appartenenti esclusivamente alle zanzare del genere Anopheles. Poiché queste zanzare sono diffuse in tutti i paesi del mondo, inclusa l'Italia, circa il quarantacinque per cento della popolazione mondiale vive in aree endemiche esposte quotidianamente al rischio di contagio e un ulteriore venticinque per cento affronta comunque un rischio serio. Anche nel territorio italiano si registrano ogni anno tra i trenta e i cinquanta casi, talvolta mortali a seconda della specie di plasmodio coinvolta, come dimostrato dal caso avvenuto a Trento di un bambino di cinque anni ricoverato per bronchite e deceduto per una superinfezione malarica contratta da una zanzara che aveva punto un paziente proveniente dal Gambia nel vicino reparto di malattie infettive. Il meccanismo di infezione inizia quando la zanzara infetta, che ospita decine di plasmodi nelle ghiandole salivari, punge l'ospite iniettando prima la propria saliva. Questa operazione apparentemente superflua è vitale per il vettore perché la saliva contiene un anestetico, che impedisce di avvertire dolore, e un anticoagulante, che mantiene fluido il sangue durante la suzione. Una volta nel torrente circolatorio, i plasmodi devono sfuggire agli anticorpi umani e quindi restano nel sangue il minor tempo possibile, raggiungendo in pochi minuti il fegato. Penetrano nelle cellule epatiche senza ucciderle e vi rimangono silenti per giorni o addirittura anni, finché iniziano a moltiplicarsi rapidamente fino a far esplodere gli epatociti, liberando centinaia di parassiti nel sangue. A questo punto invadono i globuli rossi, si nutrono di emoglobina e si replicano fino a romperli, tornando in circolo per essere aspirati da un'altra zanzara. La straordinaria efficacia del plasmodio deriva dalla sua capacità di eludere il sistema immunitario: sia all'interno delle cellule epatiche sia nei globuli rossi attiva specifici geni che modificano le proteine della propria superficie cellulare, rendendo ciechi gli anticorpi prodotti contro la forma precedente. Anche la zanzara soffre di malaria e si difende sia meccanicamente, grazie a lamelle acuminate simili a bisturi nel canale alimentare che tagliano cellule e parassiti durante la suzione, sia producendo anticorpi nei propri liquidi corporei, ma il plasmodio muta superficie anche nell'insetto raggiungendo infine intestino, tessuti e ghiandole salivari.",
+      "check_points": [
+        {
+          "domanda": "Quali due funzioni svolge la saliva iniettata dalla zanzara prima di succhiare il sangue?",
+          "risposta": "La saliva della zanzara svolge due compiti essenziali per il successo della puntura. Innanzitutto contiene una sostanza anestetica che evita alla vittima di percepire dolore, consentendo all'insetto di agire indisturbato. In secondo luogo contiene un anticoagulante che impedisce al sangue di coagularsi, assicurando alla zanzara una suzione continua e fluida."
+        },
+        {
+          "domanda": "In che modo il plasmodio riesce a eludere ripetutamente il sistema immunitario umano?",
+          "risposta": "Il parassita limita al minimo la permanenza nel sangue libero nascondendosi rapidamente prima nelle cellule del fegato e poi nei globuli rossi, dove gli anticorpi non possono raggiungerlo. Inoltre, mentre si trova all'interno sia degli epatociti sia dei globuli rossi, attiva geni che trasformano la sua superficie cellulare. Quando esce nuovamente nel torrente circolatorio presenta un rivestimento completamente diverso, risultando invisibile agli anticorpi appena attivati."
+        },
+        {
+          "domanda": "Come si difende la zanzara dall'infezione malarica?",
+          "risposta": "La zanzara dispone di una difesa meccanica e di una difesa immunitaria. Dal punto di vista meccanico, nel suo apparato aspirante si sono evolute lamelle estremamente taglienti che lacerano le cellule e uccidono parte dei parassiti durante il pasto di sangue. Dal punto di vista immunitario produce anticorpi nei propri liquidi corporei, sebbene il plasmodio riesca spesso a eluderli modificando la propria superficie anche dentro l'insetto."
+        }
+      ]
+    },
+    {
+      "titolo": "Vettori artropodi, virosi trasmesse e strategie di controllo ecologico",
+      "testo": "Il panorama dei rischi biologici legati ai vettori non si esaurisce con la malaria, poiché diversi artropodi trasmettono virus, batteri e altri protozoi in aree geografiche sempre più ampie. Accanto alle zanzare autoctone europee e italiane, ovvero Anopheles e Culex, quest'ultima attiva prevalentemente dal tramonto al mattino e capace di veicolare diversi virus e parassiti, si è ormai stabilmente insediata anche la zanzara tigre appartenente al genere Aedes, importata dall'Africa e caratterizzata dall'abitudine di pungere ventiquattro ore su ventiquattro. Oltre alle zanzare esistono piccolissimi moscerini grandi un terzo o un quarto di una zanzara, molto abbondanti nelle stalle di suini e bovini e lungo tutte le coste italiane, che trasmettono protozoi del genere Leishmania, appartenenti allo stesso gruppo del parassita della malattia del sonno veicolato in Africa dalla mosca tse-tse, nonché virus responsabili di meningiti gravi. Un ruolo crescente spetta inoltre alle zecche, artropodi estremamente longevi capaci di sopravvivere per decenni anche in stato di vita sospesa e favoriti dall'aumento delle temperature, i quali fungono da serbatoi di numerosi batteri e virus. Tra le virosi trasmesse dalla zanzara tigre in Europa, inclusi Francia e Italia, spicca la Chikungunya, che all'esordio imita una forte influenza con febbre alta, dolori articolari, nausea e mal di testa, ma se ne distingue per la comparsa di rash cutanei fortemente pruriginosi e dolori gastrointestinali. Ancora più temibile è la Dengue, ormai cosmopolita, per la quale non esistono né farmaci antivirali né un vaccino efficace a causa dell'esistenza di quattro diversi virus scatenanti. Dopo un'incubazione massima di una settimana, la Dengue provoca febbre alta, cefalea, dolori ossei e muscolari che possono persistere per mesi dopo la guarigione, intenso prurito cutaneo e un segno clinico distintivo rappresentato da dolore oculare con forte arrossamento della sclera. Esiste poi il virus West Nile, che induce una virosi più lieve nell'uomo ma è condiviso con cavalli e altri animali allevati, rendendo molto arduo il contenimento e lo sviluppo vaccinale. La prevenzione contro la zanzara tigre richiede repellenti applicati sui tessuti e non direttamente sulla pelle, oltre all'abbattimento delle popolazioni. Tuttavia i trattamenti insetticidi notturni effettuati tra giugno e settembre colpiscono solo gli adulti e lasciano intatte le larve acquatiche, che in due settimane ripristinano la popolazione. Per questo motivo risulta prezioso il contributo dei pipistrelli, predatori naturali notturni capaci di consumare migliaia di insetti a notte senza alcuna tossicità ambientale.",
+      "check_points": [
+        {
+          "domanda": "Quali caratteristiche distinguono le zanzare Aedes (zanzara tigre) dalle zanzare Culex?",
+          "risposta": "Le zanzare Culex sono specie autoctone europee che preferiscono pungere nelle ore notturne, dal tramonto fino al mattino. Al contrario, la zanzara tigre del genere Aedes è una specie importata dall'Africa che punge indistintamente ventiquattro ore su ventiquattro, sia di giorno sia di notte. Questa attività continua la rende un vettore particolarmente difficile da evitare per virus come Chikungunya e Dengue."
+        },
+        {
+          "domanda": "Quali sintomi aiutano a riconoscere la Dengue rispetto a un'influenza comune?",
+          "risposta": "Sebbene inizi con febbre alta, mal di testa e forti dolori muscolari e ossei simili a quelli influenzali, la Dengue presenta manifestazioni caratteristiche. Tra queste spiccano un intenso prurito associato a rash cutaneo e dolori articolari e muscolari che possono protrarsi per mesi dopo la risoluzione dell'infezione. Un segnale clinico quasi inconfondibile è infine il dolore agli occhi accompagnato da un marcato arrossamento della sclera."
+        },
+        {
+          "domanda": "Perché le disinfestazioni chimiche notturne non bastano a eliminare le zanzare e quale alternativa naturale esiste?",
+          "risposta": "I trattamenti insetticidi eseguiti di notte nelle strade tra giugno e settembre abbattono esclusivamente gli insetti adulti. Le larve che vivono in acqua restano invece immuni al trattamento e nel giro di un paio di settimane si trasformano in nuovi adulti pronti a ripopolare l'area. Un valido supporto ecologico e non tossico consiste nel favorire la proliferazione dei pipistrelli, mammiferi notturni capaci di divorare migliaia di zanzare ogni notte."
+        }
+      ]
+    },
+    {
+      "titolo": "Parassitosi da vermi trasmesse da vettori acquatici e insetti ematofagi",
+      "testo": "Un ulteriore gruppo di rischi biologici comprende le parassitosi causate da elminti, piccoli vermi il cui ciclo vitale sfrutta spesso crostacei d'acqua dolce o insetti ematofagi e la cui distribuzione geografica si sta ampliando a causa dei cambiamenti climatici e della globalizzazione. Un esempio emblematico è il parassita trasmesso da microscopici crostacei d'acqua dolce come il Cyclops o la Daphnia, diffuso in origine tra i tropici in Africa e Arabia ma oggi favorito dall'innalzamento delle temperature ben oltre i confini tropicali. Il verme adulto vive nel tessuto sottocutaneo degli arti inferiori umani; quando la persona infetta immerge le gambe in acqua, il parassita percepisce il calo termico, perfora la cute ed emerge parzialmente per deporre le uova nello stagno, restando ancorato ai tessuti. Le uova vengono ingerite dai crostacei e schiudono nel loro intestino trasformandosi in larve: chi beve quell'acqua contaminata ingerisce accidentalmente i crostacei e le larve migrano dall'apparato digerente fino al sottocute delle gambe per accrescersi. Poiché qualsiasi veleno chimico capace di uccidere il verme risulterebbe letale anche per l'uomo e gli antibiotici sono inutili, l'unica cura efficace rimane una tecnica meccanica antichissima: immergere l'arto in acqua, attendere l'emersione del verme e avvolgerlo con estrema delicatezza attorno a una matita o a un bastoncino fino alla completa estrazione. Un'altra grave patologia è la filariosi, detta anche elefantiasi, provocata da vermi microscopici chiamati microfilarie abbastanza sottili da attraversare l'apparato buccale delle zanzare insieme alla saliva. Giunte nel sangue, queste larve cercano tessuti molli quali mammelle, scroto e arti inferiori, dove si moltiplicano scatenando reazioni infiammatorie ed edemi imponenti che deformano l'organismo. In Africa esiste inoltre una parassitosi trasmessa dal tafano, il quale dopo il pasto di sangue defeca nella ferita introducendo un piccolo verme che migra fino al tessuto sottocutaneo della sclera oculare; dopo mesi di crescita il verme diventa visibile a occhio nudo impedendo il movimento palpebrale e causando cecità temporanea, ma può essere rimosso definitivamente con un anestetico locale e delle pinzette. Infine, nelle nostre zone le zanzare Culex trasmettono ai cani il nematode Dirofilaria, che nel primo anno non dà sintomi mentre raggiunge arterie polmonari e camere cardiache crescendo fino a venti centimetri e causando collasso o asfissia se non diagnosticato con ecografia o radiografia e rimosso chirurgicamente, sebbene prevenibile con vaccinazioni ripetute; nell'uomo lo stesso parassita non trova un ospite adatto e si risolve spontaneamente in due o tre mesi con soli arrossamenti cutanei.",
+      "check_points": [
+        {
+          "domanda": "Come avviene il contagio del verme trasmesso dai crostacei Cyclops e come lo si elimina?",
+          "risposta": "Il contagio avviene bevendo acqua dolce contenente piccoli crostacei che hanno ingerito le uova deposte dal verme quando un soggetto infetto ha immerso le gambe nell'acqua. Dall'apparato digerente umano le larve migrano poi nel tessuto sottocutaneo degli arti inferiori. Non esistendo cure farmacologiche sicure, si estrae il verme meccanicamente facendolo emergere in acqua e avvolgendolo pian piano attorno a una matita."
+        },
+        {
+          "domanda": "Quali effetti provoca la filariosi e in cosa differisce dal parassita trasmesso dal tafano africano?",
+          "risposta": "Nella filariosi, le microfilarie iniettate dalle zanzare si insediano nei tessuti molli come mammelle, scroto e arti inferiori, moltiplicandosi e generando edemi e infiammazioni gravissime note come elefantiasi. Il verme trasmesso dalle feci del tafano africano migra invece esclusivamente verso il bulbo oculare, insediandosi sotto la sclera. Quest'ultimo provoca disturbi visivi crescenti fino a poter essere facilmente estratto dal medico con pomata anestetica e pinzette."
+        },
+        {
+          "domanda": "Perché la dirofilariosi è molto pericolosa per il cane ma non provoca gravi danni nell'uomo?",
+          "risposta": "Nel cane le larve trasmesse dalle zanzare Culex migrano nelle arterie polmonari e nel cuore, dove crescono fino a venti centimetri rischiando di provocare asfissia o collasso cardiocircolatorio e richiedendo talvolta interventi chirurgici complessi. Nell'uomo, invece, il parassita ci riconosce come ospite estraneo incapace di sostenerne lo sviluppo adulto in cuore e polmoni. Di conseguenza, l'infezione umana si esaurisce spontaneamente in due o tre mesi causando soltanto arrossamenti cutanei."
+        }
+      ]
+    },
+    {
+      "titolo": "Parassitosi comuni dell'infanzia e rischi alimentari nella carne suina",
+      "testo": "Accanto alle parassitosi legate a insetti e acque tropicali esistono infezioni da vermi estremamente diffuse anche nella vita quotidiana e nelle nostre regioni, legate rispettivamente alla socialità infantile e alle abitudini alimentari. La prima riguarda gli ossiuri, piccolissimi vermi biancastri comunissimi nei bambini che frequentano il nido o la scuola dell'infanzia. A differenza di altri parassiti interni, questi vermi non si insediano in profondità negli organi ma vivono all'esterno, precisamente attorno alla zona perianale allo sbocco dell'intestino. Pur essendo sostanzialmente innocui per l'integrità dei tessuti, provocano un prurito intenso e continuo che rende il bambino agitato, incapace di stare fermo sulla sedia e portato a grattarsi costantemente. Il pediatra verifica l'eventuale presenza del parassita attraverso una procedura diagnostica semplice ed efficace: applica allo sbocco anale una bacchetta rivestita al contrario con un pezzetto di nastro adesivo trasparente per raccogliere le uova o gli adulti e osserva poi il nastro su un vetrino al microscopio. Una volta confermata l'infestazione, il trattamento risulta rapido e risolutivo e consiste nella somministrazione di uno sciroppo in ragione di tre cucchiaini distribuiti in tre giorni. Questo farmaco svolge una doppia azione, agendo contemporaneamente come anestetico e come veleno per il verme: già dopo tre ore dal primo cucchiaino il bambino smette di grattarsi perché i parassiti vengono addormentati, e nei tre giorni successivi vengono eliminati completamente. Di natura ben diversa ma di grande rilevanza sanitaria è la trichinellosi, causata da un verme a forma di spirale lungo tre o cinque millimetri, visibile anche a occhio nudo sotto forma di cisti dormienti nei tessuti muscolari. Questa parassitosi interessa chiunque consumi carne di maiale non cotta, come ad esempio i salumi e in particolare il prosciutto crudo, mentre la cottura distrugge le eventuali larve rendendo l'alimento sicuro. Quando si ingerisce carne cruda infetta, le larve si liberano nello stomaco, maturano, si accoppiano per alcune settimane e producono continuamente nuove larve che perforano le pareti intestinali, entrano nel sistema circolatorio e raggiungono i muscoli striati di braccia, gambe e cosce, dove formano cisti silenti in attesa che l'ospite venga predato da un carnivoro. La trasmissione avviene infatti tra carnivori e coinvolge i maiali quando, sia in allevamenti familiari non isolati sia in allevamenti intensivi con scarsa barriera contro i roditori, i suini ingeriscono topi infetti; per prevenire il contagio umano, alla macellazione vengono eseguiti controlli a campione su un animale ogni venti o trenta.",
+      "check_points": [
+        {
+          "domanda": "Come si diagnostica e si cura l'infestazione da ossiuri nei bambini?",
+          "risposta": "Il pediatra effettua la diagnosi appoggiando allo sbocco anale una bacchetta con un pezzetto di nastro adesivo trasparente rivolto verso l'esterno, per poi esaminare al microscopio su un vetrino le eventuali uova o gli adulti raccolti. La cura prevede tre cucchiaini di uno specifico sciroppo nell'arco di tre giorni. Il farmaco anestetizza e avvelena i vermi, eliminando il prurito già dopo tre ore ed eradicando l'infestazione in tre giorni."
+        },
+        {
+          "domanda": "Quali alimenti espongono al rischio di trichinellosi e perché la cottura protegge dal contagio?",
+          "risposta": "Il rischio riguarda esclusivamente il consumo di carne di maiale cruda, come avviene nel caso dei salumi e in particolare del prosciutto crudo non controllati. In questi alimenti il parassita può sopravvivere sotto forma di cisti dormienti lunghe tre o cinque millimetri all'interno del tessuto muscolare. La cottura uccide invece le larve presenti nella carne, rendendone il consumo completamente sicuro."
+        },
+        {
+          "domanda": "In che modo i maiali contraggono la trichinellosi e quali controlli tutelano i consumatori?",
+          "risposta": "La trichinellosi è una parassitosi che si trasmette tra carnivori quando uno si nutre dei muscoli dell'altro. I maiali possono infettarsi mangiando topi o roditori contaminati che riescono a introdursi nelle porcilaie familiari o negli allevamenti intensivi non perfettamente isolati. Per ridurre il rischio per l'uomo, al momento della macellazione le carni suine vengono sottoposte a controlli a campione su un suino ogni venti o trenta."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Quali sono le differenze principali tra batteri e virus riguardo a natura biologica e terapie disponibili?",
+      "back": "La distinzione fondamentale tra batteri e virus risiede nella loro stessa natura biologica: i virus non sono organismi viventi, mentre i batteri sono organismi viventi completi formati da cellule molto semplici. Questa differenza ha conseguenze dirette e decisive sulle strategie mediche utilizzabili per combattere le rispettive infezioni. Contro le infezioni virali gli antibiotici non hanno alcuna efficacia e l'unico presidio preventivo specifico è rappresentato dai vaccini, laddove disponibili. Al contrario, nei confronti dei batteri la medicina dispone non soltanto di vaccini preventivi per determinate malattie, come nel caso della salmonella o dello pneumococco, ma soprattutto di un'arma chimica potentissima costituita dalle diverse classi di antibiotici. Inoltre, le cellule batteriche vive si riproducono autonomamente attraverso un meccanismo chiamato scissione binaria, formando una strozzatura centrale fino a dividersi."
+    },
+    {
+      "front": "Quali forme possono assumere i batteri e quali malattie provocano streptococchi, pneumococco e listeria?",
+      "back": "La stragrande maggioranza dei batteri presenta una morfologia a bastoncello, talvolta con leggere variazioni alle estremità, ma esistono anche batteri con forma ramificata, a goccia o virgola, a spirale e sferoidale. La forma sferoidale è tipica degli streptococchi e degli stafilococchi, che causano soprattutto patologie a carico delle vie respiratorie. In particolare, gli streptococchi dei gruppi A, G e B scatenano malattie note quali scarlattina, tonsillite, faringite, polmonite, meningite, pericardite e pleurite. Lo pneumococco è invece responsabile di otiti, bronchiti, congiuntiviti e polmoniti. Un'attenzione particolare merita infine la listeria, un batterio molto diffuso in derrate alimentari mal conservate che può rivelarsi mortale, poiché provoca meningiti gravissime capaci di condurre al decesso se non vengono trattate immediatamente."
+    },
+    {
+      "front": "Come si sviluppa il ciclo del plasmodio della malaria all'interno dell'organismo umano?",
+      "back": "L'infezione inizia quando una zanzara femmina infetta del genere Anopheles punge l'uomo e inietta saliva contenente i plasmodi presenti nelle sue ghiandole salivari. Attraverso il sistema circolatorio, i protozoi raggiungono in pochi minuti il fegato e penetrano nelle cellule epatiche senza ucciderle, restando silenti per giorni o addirittura anni. Successivamente iniziano a moltiplicarsi molto rapidamente fino a riempire e far esplodere gli epatociti, liberando centinaia di parassiti nel sangue. A questo punto i plasmodi cercano e invadono i globuli rossi, nutrendosi della loro emoglobina e moltiplicandosi al loro interno fino a esaurire le risorse nutritive e provocare la rottura della cellula. I parassiti tornano così nel torrente circolatorio, pronti per essere aspirati da una nuova zanzara durante una successiva puntura."
+    },
+    {
+      "front": "Perché la zanzara inietta saliva prima di succhiare il sangue e come sfugge il plasmodio agli anticorpi?",
+      "back": "L'iniezione preliminare di saliva da parte della zanzara non è una perdita di tempo, ma assolve due funzioni essenziali per il successo del pasto di sangue: contiene infatti un anestetico, che impedisce alla vittima di avvertire il dolore della puntura, e un anticoagulante, che mantiene fluido il sangue evitando la formazione di coaguli nell'apparato aspirante. Una volta entrato nel sangue umano, il plasmodio cerca di restarvi il minor tempo possibile per non essere attaccato dagli anticorpi, nascondendosi rapidamente prima nel fegato e poi nei globuli rossi. In entrambe le sedi cellulari il parassita attiva specifici geni che modificano la propria superficie esterna, cambiando aspetto e rendendo completamente inefficaci gli anticorpi già prodotti dal sistema immunitario contro la forma precedente."
+    },
+    {
+      "front": "In che modo la zanzara si difende dalla malaria e quale situazione epidemiologica esiste in Italia?",
+      "back": "Anche la zanzara soffre di malaria e nel corso dell'evoluzione ha sviluppato due meccanismi difensivi contro il plasmodio. Il primo è meccanico e consiste nella presenza di lamelle estremamente taglienti, simili a piccoli bisturi, all'interno del canale alimentare, che lacerano cellule e parassiti durante la suzione del sangue. Il secondo è immunitario, poiché nei liquidi corporei dell'insetto vengono prodotti anticorpi contro il protozoo, sebbene il plasmodio muti superficie anche nella zanzara prima di raggiungere le ghiandole salivari. In Italia le zanzare del genere Anopheles sono presenti su tutto il territorio nazionale e si registrano ogni anno tra i trenta e i cinquanta casi di malaria, talvolta mortali in base al ceppo coinvolto, con rischio legato alla presenza di portatori asintomatici punti da zanzare locali."
+    },
+    {
+      "front": "Quali caratteristiche cliniche distinguono la Chikungunya, la Dengue e la West Nile?",
+      "back": "Queste tre malattie virali sono trasmesse da zanzare, ma presentano quadri clinici e problematiche differenti. La Chikungunya, veicolata dalla zanzara tigre del genere Aedes e diffusa anche nel Nord Italia, esordisce come un'influenza con febbre alta e dolori articolari, aggiungendo però rash cutanei pruriginosi e disturbi gastrointestinali. La Dengue, anch'essa trasmessa dalla zanzara tigre, è causata da quattro virus distinti che impediscono la creazione di un vaccino unico e non dispone di farmaci antivirali; provoca febbre alta, dolori ossei e muscolari persistenti per mesi, forte prurito e un caratteristico arrossamento doloroso della sclera oculare. La West Nile è una virosi più lieve nell'uomo, ma poiché infetta anche cavalli e altri animali allevati risulta estremamente resistente ai tentativi di contenimento."
+    },
+    {
+      "front": "Perché le disinfestazioni chimiche non eliminano le zanzare e quali misure preventive risultano efficaci?",
+      "back": "I trattamenti insetticidi eseguiti di notte nelle strade cittadine tra giugno e settembre, con cadenza settimanale o quindicinale, agiscono esclusivamente contro gli insetti adulti. Le larve delle zanzare vivono invece nell'acqua per circa due settimane e restano completamente illese dopo il passaggio degli insetticidi, trasformandosi presto in nuovi adulti che sostituiscono quelli abbattuti. Per ridurre il rischio di punture, specialmente contro la zanzara tigre attiva ventiquattro ore su ventiquattro, si possono spruzzare repellenti sui tessuti e sugli abiti anziché direttamente sulla pelle. Sul piano ecologico è molto utile favorire la presenza dei pipistrelli vicino alle abitazioni: essendo mammiferi insettivori notturni capaci di divorare migliaia di insetti per notte, agiscono come potenti insetticidi naturali privi di tossicità."
+    },
+    {
+      "front": "Come si contrae il verme trasmesso dai crostacei d'acqua dolce e perché si estrae con una matita?",
+      "back": "Questa parassitosi colpisce in particolare zone dell'Africa e dell'Arabia, ma i cambiamenti climatici ne stanno ampliando l'areale oltre i tropici. Il verme adulto vive nel tessuto sottocutaneo degli arti inferiori umani e, quando l'ospite immerge le gambe in acqua, percepisce l'abbassamento di temperatura, perfora la cute ed emerge parzialmente per deporre le uova nello stagno. Le uova vengono mangiate da piccoli crostacei d'acqua dolce come Cyclops o Daphnia, schiudendosi nel loro intestino in forma larvale; bevendo quell'acqua si ingeriscono accidentalmente i crostacei infetti e le larve migrano dall'apparato digerente al sottocute delle gambe. Non esistendo antibiotici o chemioterapici sicuri, poiché ucciderebbero anche l'ospite, si immerge l'arto in acqua e si avvolge lentamente il verme attorno a una matita."
+    },
+    {
+      "front": "In cosa differiscono la filariosi linfatica, il verme oculare da tafano e la dirofilariosi?",
+      "back": "La filariosi, o elefantiasi, è causata da microscopiche microfilarie iniettate dalle zanzare con la saliva, che si accumulano nei tessuti molli di mammelle, scroto e arti inferiori provocando infiammazioni ed edemi imponenti. Il verme oculare africano è invece trasmesso dal tafano, che dopo aver punto per nutrirsi di sangue defeca nella ferita; il piccolo verme migra fino al tessuto sottocutaneo della sclera oculare diventando visibile dopo mesi e causando cecità temporanea, finché non viene estratto con anestetico locale e pinzette. La dirofilariosi, trasmessa dalle zanzare Culex, colpisce gravemente i cani crescendo fino a venti centimetri in cuore e polmoni con rischio di morte, mentre nell'uomo non completa il ciclo e si risolve spontaneamente in pochi mesi con arrossamenti cutanei."
+    },
+    {
+      "front": "Come si manifestano e si trattano gli ossiuri nei bambini e la trichinellosi nell'adulto?",
+      "back": "Gli ossiuri sono piccolissimi vermi biancastri molto frequenti nei bambini dell'asilo nido e della scuola dell'infanzia; vivono allo sbocco dell'intestino nella regione perianale e, pur essendo innocui, causano un intenso prurito che rende il bambino agitato. Il pediatra li diagnostica applicando nastro adesivo trasparente sulla zona anale per osservare uova o adulti al microscopio, prescrivendo poi uno sciroppo anestetico e tossico per il verme in tre cucchiaini per tre giorni, che blocca il prurito in tre ore. La trichinellosi è invece causata da un verme a spirale lungo tre o cinque millimetri che forma cisti dormienti nei muscoli del maiale; si contrae mangiando carne suina cruda come il prosciutto crudo, mentre cottura e controlli a campione alla macellazione proteggono dal contagio."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un paziente manifesta febbre alta e mal di gola e chiede al medico di prescrivergli subito un antibiotico per accelerare la guarigione, ma il medico sospetta un'infezione virale. Quale ragionamento biologico giustifica la scelta di non somministrare l'antibiotico?",
+      "opzioni": [
+        {
+          "testo": "Gli antibiotici agiscono alterando la scissione binaria dei patogeni respiratori, quindi risultano efficaci solo se il paziente presenta contemporaneamente una reazione immunitaria attiva.",
+          "corretta": false
+        },
+        {
+          "testo": "I virus non sono organismi viventi e non possono essere colpiti da armi chimiche come gli antibiotici, ma soltanto prevenuti tramite vaccinazione.",
+          "corretta": true
+        },
+        {
+          "testo": "Gli antibiotici sono riservati alle infezioni trasmesse da vettori artropodi o alimenti contaminati, mentre le infezioni respiratorie si curano esclusivamente con i vaccini.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La distinzione biologica di base è che i batteri sono organismi viventi costituiti da cellule semplici, contro i quali funzionano sia gli antibiotici sia specifici vaccini, mentre i virus non sono organismi viventi e sono insensibili agli antibiotici. Il primo distrattore è insidioso perché richiama correttamente la scissione binaria, che però è il modo in cui si dividono i batteri e non spiega l'inefficacia sui virus. Anche l'ultimo distrattore è errato perché molti batteri a forma sferoidale, come streptococchi e stafilococchi, colpiscono proprio le vie respiratorie e si trattano con antibiotici."
+    },
+    {
+      "domanda": "Un ricercatore osserva che il sistema immunitario di una persona infettata dalla malaria produce anticorpi contro i plasmodi, ma questi ultimi riescono comunque a sopravvivere e a completare il ciclo nel sangue. Quale meccanismo spiega questo fallimento immunitario?",
+      "opzioni": [
+        {
+          "testo": "La saliva iniettata dalla zanzara contiene un anticoagulante che impedisce agli anticorpi circolanti di raggiungere il fegato e i globuli rossi.",
+          "corretta": false
+        },
+        {
+          "testo": "I plasmodi distruggono immediatamente i globuli bianchi nel torrente circolatorio prima di nascondersi in modo permanente all'interno delle cellule epatiche.",
+          "corretta": false
+        },
+        {
+          "testo": "Il parassita si rifugia rapidamente nel fegato e nei globuli rossi, dove attiva geni che modificano la propria superficie cellulare rendendosi irriconoscibile.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il plasmodio limita al minimo la permanenza nel sangue libero per sfuggire agli anticorpi, nascondendosi prima negli epatociti e poi nei globuli rossi, dove cambia letteralmente rivestimento esterno attivando geni specifici che modificano la sua superficie cellulare. Il primo distrattore confonde la funzione della saliva della zanzara, il cui anticoagulante serve solo a mantenere fluido il sangue durante la suzione. Il secondo distrattore inverte i fatti, perché il parassita non rimane in modo permanente nel fegato né distrugge i globuli bianchi, ma fa esplodere prima le cellule epatiche e poi i globuli rossi dopo averne consumato l'emoglobina."
+    },
+    {
+      "domanda": "Quale differenza clinica e preventiva conta di più per distinguere la Dengue dalla Chikungunya in un paziente che presenta febbre alta e forti dolori dopo la puntura di una zanzara tigre?",
+      "opzioni": [
+        {
+          "testo": "La Dengue provoca dolore e marcato arrossamento della sclera oculare ed è causata da quattro virus distinti, rendendo enormemente difficile ottenere un vaccino unico.",
+          "corretta": true
+        },
+        {
+          "testo": "La Dengue si trasmette esclusivamente nelle ore notturne tramite zanzare Culex, mentre la Chikungunya colpisce anche di giorno tramite la zanzara tigre.",
+          "corretta": false
+        },
+        {
+          "testo": "La Chikungunya non dispone di farmaci antivirali né di vaccini preventivi, mentre contro la Dengue esistono terapie antivirali specifiche somministrabili dopo l'incubazione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Entrambe le virosi esordiscono in modo simile a una forte influenza con febbre alta e dolori articolari, ma la Dengue si distingue clinicamente per il dolore agli occhi con arrossamento della sclera e, sul piano preventivo, per l'esistenza di quattro diversi virus che rendono un vaccino unico un'impresa enorme. Il secondo distrattore confonde i vettori della lezione, poiché sia Chikungunya sia Dengue sono trasmesse dalla zanzara tigre del genere Aedes, attiva ventiquattro ore su ventiquattro. Il terzo distrattore è ingannevole perché ribalta la disponibilità delle cure, dato che per la Dengue non esistono né vaccino né farmaci antivirali."
+    },
+    {
+      "domanda": "Un'amministrazione comunale effettua trattamenti insetticidi notturni nelle strade ogni quindici giorni tra giugno e settembre, ma nota che dopo circa due settimane la popolazione di zanzare torna abbondante. Qual è la spiegazione di questo fenomeno?",
+      "opzioni": [
+        {
+          "testo": "Gli insetticidi spruzzati di notte perdono efficacia con il calore estivo e favoriscono la migrazione di zanzare adulte dalle aree costiere limitrofe.",
+          "corretta": false
+        },
+        {
+          "testo": "I pipistrelli presenti nelle aree urbane consumano gli insetti solo in assenza di trattamenti chimici, interrompendo il controllo biologico dopo le disinfestazioni.",
+          "corretta": false
+        },
+        {
+          "testo": "I trattamenti notturni eliminano soltanto gli esemplari adulti, lasciando illese le larve che vivono in acqua e che in due settimane diventano nuovi adulti.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "I trattamenti insetticidi eseguiti nelle strade cittadine durante la notte colpiscono esclusivamente le zanzare adulte, ma risultano inefficaci contro le larve acquatiche, che completano il proprio sviluppo in circa due settimane rimpiazzando gli adulti abbattuti. Il primo distrattore introduce una spiegazione plausibile in apparenza ma estranea al meccanismo descritto, spostando l'attenzione sulla migrazione anziché sul ciclo larvale in acqua. Il secondo distrattore distorce il ruolo dei pipistrelli, che sono invece alleati naturali non tossici capaci di divorare migliaia di insetti a notte."
+    },
+    {
+      "domanda": "Un medico si trova di fronte a un paziente con un verme sottocutaneo contratto bevendo acqua dolce contenente piccoli crostacei Cyclops. Perché decide di estrarre lentamente il parassita avvolgendolo su una matita anziché prescrivere un farmaco?",
+      "opzioni": [
+        {
+          "testo": "I veleni chimici capaci di uccidere questo parassita sarebbero letali anche per la persona infetta e gli antibiotici risultano inefficaci contro tale organismo.",
+          "corretta": true
+        },
+        {
+          "testo": "La somministrazione di farmaci per bocca ucciderebbe il verme direttamente nell'apparato digerente prima che possa migrare verso gli arti inferiori.",
+          "corretta": false
+        },
+        {
+          "testo": "Il parassita cambia continuamente la propria superficie cellulare nel tessuto sottocutaneo, impedendo a qualsiasi principio attivo chimico di riconoscerlo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Trattandosi di un organismo animale parassita, le sostanze chimiche o i veleni in grado di eliminarlo danneggerebbero gravemente o ucciderebbero anche l'ospite umano, e gli antibiotici non agiscono su questa specie; per questo si attende che il verme fuoriesca al contatto con l'acqua fresca e lo si estrae meccanicamente con delicatezza. Il terzo distrattore è particolarmente insidioso perché applica a un verme un meccanismo di evasione tipico invece del plasmodio della malaria. Il secondo distrattore è errato perché quando si osserva il verme nell'arto inferiore la migrazione dall'apparato digerente è già avvenuta."
+    },
+    {
+      "domanda": "Confrontando la filariosi linfatica (elefantiasi) e la parassitosi trasmessa dal tafano africano, qual è la differenza decisiva per il paziente?",
+      "opzioni": [
+        {
+          "testo": "La filariosi si sviluppa solo in ambienti d'acqua dolce tramite crostacei, mentre il verme del tafano si trasmette attraverso le vie respiratorie.",
+          "corretta": false
+        },
+        {
+          "testo": "Nella filariosi le microfilarie invadono i tessuti molli causando edemi imponenti, mentre il verme del tafano migra nella sclera dell'occhio e si rimuove con pinzette.",
+          "corretta": true
+        },
+        {
+          "testo": "Il verme del tafano provoca cecità permanente e richiede interventi chirurgici complessi a cuore aperto, mentre la filariosi si risolve spontaneamente in pochi mesi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le microfilarie della filariosi vengono iniettate dalle zanzare con la saliva e si accumulano in tessuti molli come mammelle, scroto e arti inferiori generando infiammazioni ed edemi gravissimi, laddove il verme introdotto dalle feci del tafano raggiunge la sclera oculare causando una cecità temporanea risolvibile estraendolo con anestetico locale e pinzette. Il terzo distrattore mescola erroneamente le conseguenze della dirofilariosi canina e umana con quelle del tafano, invertendo la gravità delle due condizioni. Il primo distrattore confonde invece il ciclo acquatico di Cyclops con quello di insetti ematofagi."
+    },
+    {
+      "domanda": "In una famiglia che vive in una zona ricca di zanzare Culex, sia il cane sia il proprietario vengono punti dallo stesso insetto infetto da Dirofilaria. Quale evoluzione clinica ci si deve attendere nei due ospiti?",
+      "opzioni": [
+        {
+          "testo": "Il cane rischia un danno grave a cuore e polmoni fino alla morte se non curato, mentre nell'uomo il parassita non si sviluppa e guarisce in due o tre mesi.",
+          "corretta": true
+        },
+        {
+          "testo": "L'uomo sviluppa edemi gravi agli arti inferiori come nell'elefantiasi, mentre il cane elimina spontaneamente le larve grazie a una rapida risposta anticorpale.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambi gli ospiti sviluppano vermi adulti fino a venti centimetri nelle arterie polmonari, ma solo nel cane è possibile intervenire chirurgicamente.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel cane la Dirofilaria raggiunge le arterie polmonari e le camere cardiache crescendo fino a venti centimetri e mettendo a rischio la vita dell'animale per collasso cardiocircolatorio o asfissia; nell'uomo, invece, il parassita riconosce un ospite estraneo inadatto allo sviluppo degli adulti e l'infezione si esaurisce in due o tre mesi con soli arrossamenti cutanei. Il secondo distrattore confonde la Dirofilaria con le microfilarie responsabili dell'elefantiasi e ribalta la vulnerabilità del cane. Il terzo distrattore ignora che nell'uomo il ciclo biologico del verme si arresta allo stadio larvale."
+    },
+    {
+      "domanda": "Un bambino della scuola dell'infanzia appare molto agitato, non riesce a stare fermo sulla sedia e si gratta continuamente il sederino. Come procede il pediatra per confermare il sospetto e risolvere rapidamente il fastidio?",
+      "opzioni": [
+        {
+          "testo": "Prescrive subito un ciclo di antibiotici mirati contro i parassiti intestinali interni e richiede un'ecografia addominale per localizzare i vermi adulti.",
+          "corretta": false
+        },
+        {
+          "testo": "Raccoglie uova o adulti allo sbocco anale con nastro adesivo trasparente per l'esame al microscopio e somministra uno sciroppo in tre giorni.",
+          "corretta": true
+        },
+        {
+          "testo": "Applica una pomata anestetica sulla zona perianale per estrarre meccanicamente gli adulti visibili con delle pinzette in ambulatorio.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Gli ossiuri vivono allo sbocco dell'intestino nella regione perianale e il pediatra li individua appoggiando una bacchetta con nastro adesivo trasparente rivolto verso l'esterno per poi osservarlo su vetrino al microscopio; la cura consiste in tre cucchiaini di sciroppo in tre giorni, che anestetizzano i vermi togliendo il prurito già dopo tre ore e avvelenandoli fino alla completa eliminazione. Il terzo distrattore confonde il trattamento degli ossiuri con la rimozione con pinzette usata per il verme oculare del tafano. Il primo distrattore sbaglia sia la sede dei vermi, che non vivono in profondità negli organi, sia la terapia con antibiotici ed ecografia."
+    },
+    {
+      "domanda": "Due persone consumano carne di maiale proveniente dallo stesso allevamento familiare in cui entrano occasionalmente dei topi: la prima mangia prosciutto crudo stagionato, la seconda mangia braciole ben cotte. Chi corre il rischio di contrarre la trichinellosi e perché?",
+      "opzioni": [
+        {
+          "testo": "Entrambe le persone corrono lo stesso rischio, perché le cisti dormienti della trichinella resistono alle alte temperature e si attivano nello stomaco.",
+          "corretta": false
+        },
+        {
+          "testo": "Solo chi mangia le braciole cotte si infetta, poiché il calore rompe le pareti muscolari del maiale liberando le larve pronte a perforare l'intestino.",
+          "corretta": false
+        },
+        {
+          "testo": "Solo chi mangia il prosciutto crudo è esposto al contagio, poiché la cottura distrugge le larve mentre i salumi non cotti possono ospitare cisti vitali.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La trichinellosi si trasmette tra carnivori attraverso il consumo di carne cruda contenente cisti dormienti nei muscoli striati, come avviene per salumi e prosciutto crudo provenienti da suini che hanno ingerito topi infetti; al contrario, la cottura distrugge le larve rendendo la carne cotta sicura. Il primo distrattore è insidioso perché confonde la resistenza delle cisti dormienti nell'animale vivo o crudo con una presunta resistenza al calore. Il secondo distrattore inverte esattamente l'effetto della cottura, trasformando una misura protettiva in una causa di attivazione del parassita."
+    },
+    {
+      "domanda": "Dovendo proteggersi in un'area urbana italiana dove è presente la zanzara tigre (Aedes), quale accorgimento pratico risulta coerente con le caratteristiche di questo insetto?",
+      "opzioni": [
+        {
+          "testo": "Limitare le precauzioni alle sole ore dopo il tramonto, poiché come la zanzara Culex questo insetto rimane inattivo durante le ore diurne.",
+          "corretta": false
+        },
+        {
+          "testo": "Spruzzare prodotti repellenti sui tessuti e sulle maniche degli abiti vicino alle zone esposte, evitando l'applicazione diretta sulla pelle.",
+          "corretta": true
+        },
+        {
+          "testo": "Effettuare una vaccinazione preventiva specifica contro la zanzara tigre prima dell'estate per bloccare la trasmissione di Dengue e Chikungunya.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La zanzara tigre del genere Aedes punge ventiquattro ore su ventiquattro e non esiste un vaccino disponibile per prevenirne le principali virosi come la Dengue; pertanto una misura pratica corretta è applicare repellenti sui tessuti vicino alle aree scoperte anziché direttamente sulla pelle. Il primo distrattore confonde le abitudini di Aedes con quelle di Culex, che punge dal tramonto al mattino. Il terzo distrattore è errato perché attribuisce alle persone una vaccinazione preventiva inesistente contro queste virosi o contro il vettore stesso, confondendola con le vaccinazioni usate nei cani per la dirofilariosi."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
