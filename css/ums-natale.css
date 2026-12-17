@@ -221,6 +221,11 @@ html.natale:not(.xn-semplice) #dyn-title .ums-title-l2{
 }
 html.natale:not(.xn-semplice) header .subtitle, html.natale:not(.xn-semplice) header .subtitle *{color:rgba(241,226,190,.85) !important;}
 html.natale:not(.xn-semplice) .content-card{
+  background:var(--xn-avorio) !important; border:1px solid rgba(216,188,133,.6) !important;
+  box-shadow:0 24px 60px rgba(0,0,0,.4), 0 0 0 6px rgba(216,188,133,.08) !important;
+}
+/* versione notte: il foglio diventa blu notte, i testi restano quelli chiari della notte */
+html.natale:not(.xn-semplice) body.night-mode .content-card{
   background:linear-gradient(170deg, rgba(27,48,88,.82) 0%, rgba(12,22,42,.9) 100%) !important;
   border:1px solid rgba(216,188,133,.42) !important;
   box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(241,226,190,.08) !important;
@@ -245,5 +250,3 @@ html.natale:not(.xn-semplice) body:not(.ums-master-open) .content-card{backgroun
 html.natale:not(.xn-semplice) body:not(.ums-master-open) .content-card::before{display:none;}
 html.natale.xn-giu #xn-stella{opacity:0; transition:opacity .4s;}
 html.natale:not(.xn-semplice) body.ums-master-open #dyn-title .ums-title-l2{padding:0 !important;}
-/* nella lezione la skin usa sempre la grafica notturna del sito (testi chiari): il pulsante luna non serve */
-html.natale:not(.xn-semplice) body.xn-lezione #night-toggle{display:none !important;}
