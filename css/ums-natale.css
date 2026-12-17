@@ -87,11 +87,17 @@ html.natale:not(.xn-semplice) #inizia{
 }
 html.natale:not(.xn-semplice) #inizia:hover{background:linear-gradient(180deg, #A52E43, var(--xn-bordeaux-lt)) !important;}
 html.natale:not(.xn-semplice) #ums-sostieni{
+  background:transparent !important; color:var(--xn-oro-lt) !important;
+  border:1px solid rgba(216,188,133,.6) !important; box-shadow:none !important;
+}
+html.natale:not(.xn-semplice) #ums-sostieni:hover{background:rgba(216,188,133,.12) !important;}
+/* nella lezione il pulsante sta sul foglio chiaro: dorato pieno, sennò non si vede */
+html.natale:not(.xn-semplice) body.ums-master-open .content-card #ums-sostieni{
   background:linear-gradient(180deg, #F1E2BE 0%, #D8BC85 100%) !important;
   color:#1A2440 !important; border:1px solid #B8945A !important;
   box-shadow:0 12px 30px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.5) !important;
 }
-html.natale:not(.xn-semplice) #ums-sostieni:hover{background:linear-gradient(180deg, #F8EDD2 0%, #E2C894 100%) !important;}
+html.natale:not(.xn-semplice) body.ums-master-open .content-card #ums-sostieni:hover{background:linear-gradient(180deg, #F8EDD2 0%, #E2C894 100%) !important;}
 
 /* ---------- barra in alto e controlli ---------- */
 html.natale:not(.xn-semplice) #topbar{background:rgba(11,20,38,.82) !important; border-bottom:1px solid var(--xn-filo) !important;}
