@@ -164,13 +164,6 @@
 
     var bs = document.getElementById('brandStage');
     var lez = !bs && document.getElementById('dyn-title');
-    if (lez) {
-      // lezione sempre in versione notturna: sfondo blu e testi chiari ovunque
-      document.body.classList.add('xn-lezione');
-      var notte = function () { if (!document.body.classList.contains('night-mode')) document.body.classList.add('night-mode'); };
-      notte();
-      new MutationObserver(notte).observe(document.body, { attributes: true, attributeFilter: ['class'] });
-    }
     var semplice = root.classList.contains('xn-semplice');
     if (bs || lez) {
       // decori appesi in alto, solo nella schermata iniziale
