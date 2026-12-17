@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "11 novembre 2026 – Probabilità negli eventi composti e estrazioni",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dal calcolo delle probabilità con e senza reimmissione all'indagine statistica, agli indici di sintesi e all'analisi didattica dei quesiti.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere l'approccio a priori della probabilità dall'approccio a posteriori della statistica nel nucleo Dati e previsioni.",
+      "Calcolare la probabilità di eventi composti utilizzando unione, intersezione ed evento complementare nelle estrazioni con e senza reimmissione.",
+      "Comprendere le valenze didattiche ed etiche della probabilità nella scuola primaria e il concetto di modello matematico.",
+      "Impostare un'indagine statistica dalla raccolta dei dati alla costruzione della tabella di frequenza assoluta, relativa e percentuale.",
+      "Calcolare e interpretare grafici e indici di sintesi (moda, media e mediana) in relazione al tipo di caratteristica studiata."
+    ],
+    "concetto_fondamentale": "Probabilità e statistica condividono l'obiettivo di valutare il grado di fiducia nel verificarsi di un evento, ma la probabilità opera a priori attraverso modelli teorici dell'incertezza mentre la statistica opera a posteriori raccogliendo, organizzando ed elaborando dati empirici.",
+    "nota_extra": "Esercitati a tradurre le espressioni del linguaggio comune (come 'almeno uno' o 'una testa e una croce') in operazioni tra insiemi ed esiti elementari, verificando sempre se la situazione prevede eventi indipendenti o dipendenti.",
+    "domande_autovalutazione": [
+      "Qual è la differenza fondamentale tra estrazioni con reimmissione ed estrazioni senza reimmissione rispetto all'indipendenza degli eventi?",
+      "Perché nella formula della probabilità dell'unione di due eventi si deve sottrarre la probabilità della loro intersezione?",
+      "Quali argomenti rendono l'insegnamento della probabilità rilevante sul piano etico, linguistico e modellistico nella scuola primaria?",
+      "Che relazione lega la frequenza assoluta, la frequenza relativa e la frequenza percentuale in una tabella statistica?",
+      "In quali casi è possibile calcolare moda, media e mediana, e come cambia il calcolo della mediana tra un numero pari e un numero dispari di dati?",
+      "Perché nel lancio di due monete l'evento 'una testa e una croce' ha probabilità doppia rispetto a 'due teste'?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "eventi-composti-reimmissione",
+      "titolo_breve": "1. Eventi composti ed estrazioni",
+      "sottotitolo": "Unione, intersezione, complementare e differenza tra reimmissione e non reimmissione.",
+      "titolo_esteso": "1. Eventi composti ed estrazioni",
+      "testo_modale": "<p>Gli eventi composti si costruiscono tramite operazioni insiemistiche legate ai connettivi logici: <strong>intersezione</strong> (connettivo e), <strong>unione</strong> (connettivo o inclusivo) ed <strong>evento complementare</strong> (connettivo non). Due formule valgono sempre: la probabilità del complementare è 1 meno la probabilità dell'evento di partenza, mentre la probabilità dell'unione è la somma delle singole probabilità meno la probabilità dell'intersezione, per evitare di contare due volte l'area comune.</p><ul><li><strong>Estrazioni con reimmissione</strong>: l'oggetto estratto viene osservato e reinserito nell'urna; la composizione resta invariata e gli eventi sono <strong>indipendenti</strong>, quindi la probabilità dell'intersezione è il prodotto delle singole probabilità.</li><li><strong>Estrazioni senza reimmissione</strong>: l'oggetto resta fuori dall'urna; cambiano sia il numero totale di elementi (il denominatore passa ad esempio da 10 a 9) sia la composizione interna, rendendo gli eventi dipendenti e impedendo di applicare il prodotto diretto delle probabilità iniziali.</li></ul>"
+    },
+    {
+      "id": "valenze-didattiche-probabilita",
+      "titolo_breve": "2. Valenze didattiche della probabilità",
+      "sottotitolo": "Lavorare sull'incertezza tra linguaggio quotidiano, etica e modellizzazione.",
+      "titolo_esteso": "2. Valenze didattiche della probabilità",
+      "testo_modale": "<p>La probabilità rappresenta un'occasione didattica unica perché è l'unico ambito della matematica, disciplina della certezza per antonomasia, in cui si lavora sull'<strong>incertezza</strong>, mostrando agli alunni come un evento molto probabile possa comunque non verificarsi in una singola prova.</p><ul><li><strong>Ancoraggio al quotidiano</strong>: partire dalle espressioni usate dai bambini (certo, probabile, possibile, forse) permette di far emergere il concetto spontaneamente e di collegarlo alla vita reale.</li><li><strong>Valore etico e cittadinanza</strong>: l'analisi razionale smonta false credenze come il numero ritardatario al lotto e rende evidente che i giochi d'azzardo (roulette, gratta e vinci) sono strutturalmente sfavorevoli al giocatore.</li><li><strong>Valore di modello</strong>: urne, monete e dadi non sono fini a se stessi, ma costituiscono situazioni paradigmatiche che modellizzano problemi reali, come l'estrazione casuale di un alunno all'interno di una classe.</li></ul>"
+    },
+    {
+      "id": "indagine-statistica-tabelle",
+      "titolo_breve": "3. L'indagine statistica e le frequenze",
+      "sottotitolo": "Dalla definizione di popolazione e campione alla tabella di frequenza.",
+      "titolo_esteso": "3. L'indagine statistica e le frequenze",
+      "testo_modale": "<p>Un'indagine statistica studia una <strong>caratteristica</strong> (quantitativa se misurabile numericamente, qualitativa se non numerica) su una <strong>popolazione</strong>. Quando esaminare l'intera popolazione è troppo dispendioso, si seleziona un <strong>campione</strong> rappresentativo, eterogeneo e casuale.</p><ul><li><strong>Fasi dell'indagine</strong>: raccolta dei dati grezzi, organizzazione in tabella di frequenza, elaborazione tramite grafici e indici di sintesi, e infine inferenza statistica.</li><li><strong>Frequenza assoluta</strong>: numero di occorrenze di ciascun dato; la somma di tutte le frequenze assolute coincide con la numerosità del campione.</li><li><strong>Frequenza relativa e percentuale</strong>: la frequenza relativa si ottiene dividendo la frequenza assoluta per la numerosità del campione (la somma vale sempre 1); moltiplicandola per 100 si ottiene la frequenza percentuale (la somma vale sempre 100%).</li></ul>"
+    },
+    {
+      "id": "grafici-e-indici-di-sintesi",
+      "titolo_breve": "4. Grafici e indici di sintesi",
+      "sottotitolo": "Rappresentazione visiva dei dati e calcolo di moda, media e mediana.",
+      "titolo_esteso": "4. Grafici e indici di sintesi",
+      "testo_modale": "<p>Per rendere leggibili i dati organizzati e comunicarne i risultati si utilizzano rappresentazioni grafiche (come l'<strong>istogramma</strong> o il grafico a torta, realizzabili anche con un foglio di calcolo) e tre principali <strong>indici di sintesi</strong>.</p><ul><li><strong>Moda</strong>: il dato con la frequenza massima; vale sia per caratteristiche qualitative sia quantitative. Se più dati condividono la frequenza massima si parla di valori modali.</li><li><strong>Media</strong>: definita solo per caratteristiche quantitative, è il valore più rappresentativo dell'indagine; con la tabella di frequenza si calcola come media ponderata sommando i prodotti di ogni dato per la sua frequenza assoluta e dividendo per la numerosità del campione (oppure sommando i prodotti di ogni dato per la rispettiva frequenza relativa).</li><li><strong>Mediana</strong>: definita solo per caratteristiche quantitative, è il valore centrale della sequenza ordinata dei dati ripetuti secondo le loro occorrenze; con un numero dispari di dati è l'elemento centrale, con un numero pari è la media dei due valori centrali.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Calcolo delle probabilità negli eventi composti: reimmissione e dipendenza",
+      "testo": "All'interno del nucleo tematico Dati e previsioni delle Indicazioni nazionali, la probabilità e la statistica condividono lo stesso obiettivo di fondo: riuscire a individuare e fornire un grado di fiducia rispetto al verificarsi di un determinato evento. Ciò che le distingue è l'approccio metodologico, poiché la probabilità procede a priori attraverso valutazioni teoriche, mentre la statistica opera a posteriori partendo da dati raccolti, osservazioni e sperimentazioni. Per calcolare la probabilità di eventi composti si traducono i connettivi logici del linguaggio in operazioni fra insiemi: l'intersezione corrisponde al connettivo e, l'unione al connettivo o inclusivo e l'evento complementare al connettivo non. Due relazioni hanno validità generale e valgono sempre: la probabilità dell'evento complementare è pari a uno meno la probabilità dell'evento di partenza, e la probabilità dell'unione di due eventi è uguale alla somma delle probabilità dei due singoli eventi meno la probabilità della loro intersezione. Quest'ultima sottrazione ha una giustificazione geometrica intuitiva basata sulle aree: sommando l'area del primo insieme e quella del secondo, la zona comune dell'intersezione viene conteggiata due volte e deve quindi essere tolta una volta. Quando si eseguono estrazioni successive da un'urna, come nel caso di una scatola con dieci gettoni di cui cinque rossi, tre blu e due gialli, è essenziale distinguere tra estrazioni con reimmissione ed estrazioni senza reimmissione. Nel caso con reimmissione, dopo aver estratto il gettone e osservato il colore, lo si reinserisce nella scatola prima dell'estrazione successiva: la composizione dell'urna non cambia mai e gli eventi sono indipendenti, cioè il verificarsi dell'uno non influenza l'altro. Solo in questa condizione di indipendenza la probabilità dell'intersezione equivale al prodotto delle singole probabilità. Applicando questo modello alla richiesta di estrarre almeno un gettone giallo in due estrazioni, l'espressione almeno uno si traduce nell'unione inclusiva tra l'uscita del giallo alla prima estrazione e alla seconda estrazione. Ciascuna delle due probabilità vale due decimi e la probabilità della loro intersezione è il prodotto due decimi per due decimi, cioè un venticinquesimo; sottraendolo alla somma quattro decimi si ottiene nove venticinquesimi. Se invece le estrazioni avvengono senza reimmissione, il primo gettone resta fuori dalla scatola: resta valida la formula generale dell'unione e resta due decimi la probabilità alla prima estrazione, ma cambia la probabilità alla seconda estrazione sia perché il totale scende a nove gettoni, sia perché il numero di gettoni gialli rimasti dipende dall'esito della prima estrazione. Di conseguenza gli eventi non sono più indipendenti e non è lecito calcolare l'intersezione moltiplicando semplicemente le probabilità iniziali, rendendo necessario ragionare in termini di probabilità condizionata.",
+      "check_points": [
+        {
+          "domanda": "Come si traduce l'espressione 'almeno un gettone giallo' in due estrazioni successive?",
+          "risposta": "L'espressione 'almeno uno' indica che l'evento è favorevole se il gettone giallo esce alla prima estrazione, oppure alla seconda, oppure in entrambe. In termini insiemistici si traduce quindi nell'unione inclusiva tra l'evento giallo alla prima estrazione e l'evento giallo alla seconda estrazione. Per calcolarne la probabilità si sommano le due probabilità individuali e si sottrae la probabilità della loro intersezione."
+        },
+        {
+          "domanda": "Perché nelle estrazioni con reimmissione si può moltiplicare direttamente la probabilità dei due eventi per trovare l'intersezione?",
+          "risposta": "Nelle estrazioni con reimmissione il gettone estratto viene rimesso nell'urna prima della prova successiva, mantenendo identica la composizione della scatola. Questo fa sì che il risultato della prima estrazione non influenzi in alcun modo quello della seconda, rendendo gli eventi indipendenti. La regola del prodotto diretto delle singole probabilità per l'intersezione è valida proprio perché sussiste questa indipendenza."
+        },
+        {
+          "domanda": "Cosa cambia nel calcolo se le estrazioni avvengono senza reimmissione?",
+          "risposta": "Senza reimmissione il primo gettone estratto rimane fuori dall'urna, quindi alla seconda estrazione il numero totale di gettoni scende da dieci a nove. Inoltre, il numero di casi favorevoli rimasti per il secondo evento dipende da quale colore è stato pescato al primo turno. Gli eventi diventano quindi dipendenti, la probabilità del secondo evento non è più immediata senza distinguere i casi e non si può usare il prodotto delle probabilità iniziali."
+        }
+      ]
+    },
+    {
+      "titolo": "Valenze didattiche ed etiche della probabilità nel primo ciclo",
+      "testo": "Progettare percorsi sulla probabilità nella scuola primaria richiede di interrogarsi non solo sul valore del contenuto all'interno del curricolo matematico, ma anche sul suo significato formativo più ampio. Sebbene la probabilità sia spesso trascurata o affrontata con insicurezza nella pratica scolastica, essa costituisce un'occasione didattica imperdibile per almeno quattro ragioni fondamentali. In primo luogo, la probabilità è l'unico ambito della matematica — considerata per antonomasia la disciplina della certezza — in cui si lavora sistematicamente sull'incertezza. Porre a un bambino la domanda sulla probabilità di ottenere un numero minore di sei lanciando un dado porta a riconoscere una probabilità molto elevata, ma lanciando concretamente il dado può comunque uscire il sei: far comprendere la possibile coesistenza tra un'alta probabilità teorica e il verificarsi dell'evento contrario nella singola prova è un passaggio concettuale potentissimo. In secondo luogo, la didattica della probabilità può e deve ancorarsi al vissuto e al linguaggio quotidiano degli studenti. I bambini usano già spontaneamente espressioni come di sicuro, è probabile, forse o è certo, ma raramente collegano queste parole a un concetto matematico strutturato. Compito dell'insegnante è guidare questo allineamento chiedendo agli alunni di distinguere tra ciò che è probabile e ciò che è possibile, portandoli a scoprire il concetto dall'interno senza imporre definizioni astratte dall'alto e rendendoli consapevoli che la probabilità permea la realtà quotidiana al di fuori della scuola. In terzo luogo, la probabilità possiede un profondo valore etico come strumento di cittadinanza per prendere decisioni consapevoli e razionali. Affrontare il tema del gioco d'azzardo consente di smontare convinzioni illusorie molto diffuse, come il cosiddetto tunnel della mente del numero ritardatario al Lotto o al Superenalotto, chiarendo che un numero ha oggi esattamente la stessa probabilità di uscire che aveva undici settimane fa. Inoltre, calcolando le probabilità, gli studenti comprendono che ogni gioco d'azzardo come la roulette o il gratta e vinci è strutturalmente sfavorevole per chi gioca, poiché deve garantire un margine a chi lo organizza, pur potendo confrontare razionalmente giochi con svantaggi diversi. Infine, alla tipica domanda degli alunni sull'utilità pratica di lanciare monete, dadi o pescare da un'urna, si risponde introducendo l'idea di modello matematico: urne e monete sono situazioni paradigmatiche che rappresentano molteplici contesti reali, come l'estrazione a sorte di un alunno in una classe, mostrando che la matematica è l'arte di dire cose diverse con le stesse parole.",
+      "check_points": [
+        {
+          "domanda": "Qual è il paradosso didattico che rende unica la probabilità rispetto agli altri ambiti della matematica?",
+          "risposta": "La matematica è percepita per antonomasia come la disciplina della certezza, mentre la probabilità è l'unico suo ambito in cui si lavora sull'incertezza. Questo permette di far capire agli alunni che un evento altamente probabile, come ottenere meno di sei al lancio di un dado, può comunque non verificarsi in un singolo lancio. Comprendere la coesistenza tra previsione teorica ed esito concreto è un traguardo formativo molto potente."
+        },
+        {
+          "domanda": "Come si collega il concetto di probabilità al linguaggio quotidiano dei bambini?",
+          "risposta": "Gli alunni utilizzano già abitualmente espressioni come 'forse', 'è probabile', 'è certo' o 'di sicuro', pur non associandole alla matematica. L'insegnante può partire proprio da queste parole, invitando i bambini a spiegare la differenza tra ciò che è probabile e ciò che è possibile. In questo modo il concetto emerge direttamente dalle loro intuizioni e si allinea con la vita di tutti i giorni."
+        },
+        {
+          "domanda": "In che modo la probabilità esercita un valore etico e introduce il concetto di modello?",
+          "risposta": "Sul piano etico, fornisce strumenti razionali per prendere decisioni consapevoli, smontando false credenze come quella del numero ritardatario al Lotto e dimostrando matematicamente che i giochi d'azzardo sono sempre sfavorevoli al giocatore. Sul piano epistemologico, chiarisce che urne, monete e dadi non sono esercizi astratti fini a se stessi, ma modelli paradigmatici applicabili a situazioni reali come sorteggi o scelte casuali."
+        }
+      ]
+    },
+    {
+      "titolo": "L'indagine statistica: concetti fondamentali e costruzione della tabella di frequenza",
+      "testo": "La statistica condivide con la probabilità l'obiettivo di valutare il grado di fiducia nell'accadere di un evento, ma per farlo necessita di dati empirici, osservazioni e sperimentazioni attraverso una procedura chiamata indagine statistica. Ogni indagine si propone di studiare una caratteristica, ossia una proprietà di interesse, riferita a una determinata popolazione, ovvero l'insieme complessivo delle persone, degli oggetti o degli elementi che si vogliono analizzare. La caratteristica indagata può essere quantitativa, quando è misurabile mediante numeri come l'altezza o il numero di ore di sonno, oppure qualitativa, quando descrive qualità non numeriche come il colore dei capelli, il colore della copertina di un quaderno o la materia scolastica preferita; queste due tipologie richiedono trattamenti analitici differenti. Poiché condurre una rilevazione sull'intera popolazione sarebbe nella maggior parte dei casi troppo dispendioso o addirittura proibitivo — si pensi allo studio dell'altezza di tutte le donne italiane tra i venticinque e i trent'anni — si ricorre all'analisi di un campione. Il campione è un sottoinsieme della popolazione che deve essere rappresentativo, scelto in modo casuale ed eterogeneo, evitando distorsioni evidenti come selezionare esclusivamente atlete di una squadra di pallacanestro per stimare l'altezza media femminile. Un'indagine statistica completa si articola in quattro fasi successive: la raccolta dei dati, la loro organizzazione, l'elaborazione dei dati e infine l'inferenza statistica, che consiste nel dedurre informazioni e previsioni generali a partire da quanto osservato. Nella fase iniziale di raccolta si ottengono dati grezzi e disaggregati, dai quali non è immediato trarre conclusioni, come l'elenco delle ore dormite ogni notte da venti studenti di una classe. Per rendere leggibili queste informazioni si passa alla fase di organizzazione costruendo una tabella di frequenza, ordinando i valori osservati dal minimo al massimo, ossia sei, sette, otto e nove ore. Per ciascun valore si calcola innanzitutto la frequenza assoluta, definita come il numero di occorrenze di quel dato nel campione: cinque studenti dormono sei ore, sette dormono sette ore, sei dormono otto ore e due dormono nove ore. La somma delle frequenze assolute deve restituire esattamente la numerosità del campione, indicata con la lettera n e pari a venti. Poiché una frequenza assoluta di cinque assume significati molto diversi in un campione di venti rispetto a uno di un milione, si introduce la frequenza relativa, calcolata dividendo ciascuna frequenza assoluta per la numerosità totale del campione. Nell'esempio si ottengono così zero virgola venticinque, zero virgola trentacinque, zero virgola trenta e zero virgola dieci, la cui somma è sempre esattamente uguale a uno. Aggiungendo un'ultima colonna si ricava la frequenza percentuale moltiplicando per cento ogni frequenza relativa, ottenendo il venticinque, il trentacinque, il trenta e il dieci per cento, la cui somma deve sempre chiudere al cento per cento offrendo un utile strumento di verifica dei calcoli.",
+      "check_points": [
+        {
+          "domanda": "Quali caratteristiche deve avere un campione statistico e perché si utilizza?",
+          "risposta": "Un campione è un sottoinsieme della popolazione utilizzato quando rilevare i dati sull'intera popolazione sarebbe troppo dispendioso o impossibile. Per essere valido deve essere rappresentativo, cioè scelto in modo casuale ed eterogeneo. Se il campione fosse distorto, ad esempio scegliendo solo giocatrici di pallacanestro per studiare l'altezza media delle donne, i risultati non rispecchierebbero la popolazione."
+        },
+        {
+          "domanda": "Qual è la differenza tra caratteristica quantitativa e qualitativa in un'indagine statistica?",
+          "risposta": "Una caratteristica è quantitativa quando è misurabile con dei numeri, come l'altezza di una persona o il numero di ore di sonno per notte. È invece qualitativa quando riguarda attributi non numerici, come il colore dei capelli, il colore della copertina di un quaderno o la materia scolastica preferita. Questa distinzione è cruciale perché determina quali grafici e quali indici di sintesi possono essere applicati."
+        },
+        {
+          "domanda": "Come si controlla la correttezza dei calcoli in una tabella di frequenza?",
+          "risposta": "La tabella di frequenza offre tre controlli immediati basati sulle somme delle colonne. La somma di tutte le frequenze assolute deve coincidere con la numerosità complessiva del campione. La somma delle frequenze relative deve sempre dare come risultato uno, mentre la somma delle frequenze percentuali deve sempre totalizzare il cento per cento."
+        }
+      ]
+    },
+    {
+      "titolo": "Elaborazione dei dati: grafici e indici di sintesi (moda, media e mediana)",
+      "testo": "Una volta organizzati i dati nella tabella di frequenza, la terza fase dell'indagine statistica consiste nella loro elaborazione, finalizzata a rendere leggibili le informazioni raccolte per poter valutare la fiducia nel verificarsi di un evento. Questa elaborazione avviene principalmente attraverso due strumenti complementari: la costruzione di grafici e l'individuazione degli indici di sintesi. I grafici permettono di visualizzare immediatamente l'andamento dei dati e di comunicarlo efficacemente, e possono essere realizzati anche in laboratorio scolastico utilizzando un foglio di calcolo come Excel. Selezionando le colonne dei dati e delle frequenze assolute o relative si possono generare diversi tipi di rappresentazione, ma occorre scegliere quella più coerente con la natura dei dati: nel caso delle ore di sonno, l'istogramma a colonne è molto adatto per mostrare la distribuzione delle frequenze, mentre un grafico a linee risulterebbe poco sensato perché suggerirebbe una continuità inesistente tra valori discreti; in alternativa si può ricorrere anche al grafico a torta. Accanto ai grafici, si individuano tre indici di sintesi fondamentali nella scuola primaria: moda, media e mediana. La moda è definita come il dato che presenta la maggiore frequenza, sia essa assoluta, relativa o percentuale, ed è l'unico tra i tre indici applicabile sia alle caratteristiche qualitative sia a quelle quantitative. L'errore più frequente consiste nell'indicare la frequenza stessa anziché il dato corrispondente: nell'esempio delle ore di sonno la moda è sette ore, perché è il valore associato alla frequenza massima di sette studenti, e ciò risulta immediatamente visibile anche sull'asse orizzontale dell'istogramma. La moda non è tuttavia sempre univoca: se più dati condividono la frequenza massima si parla di valori modali. La media aritmetica è invece definibile esclusivamente per caratteristiche quantitative ed esprime il valore più rappresentativo dell'indagine, ossia quello a cui un qualsiasi dato del campione ha la maggiore probabilità di avvicinarsi. Partendo dalla tabella di frequenza, la media si calcola come media ponderata moltiplicando ciascun valore per la rispettiva frequenza assoluta, sommando tutti i prodotti e dividendo per la numerosità del campione; in modo del tutto equivalente, si può sommare il prodotto di ciascun dato per la rispettiva frequenza relativa. Nel caso delle ore di sonno, il calcolo restituisce sette virgola venticinque ore, un valore rappresentativo anche se nessuno studente dorme esattamente sette ore e un quarto. Infine, la mediana, anch'essa valida solo per caratteristiche quantitative, rappresenta il valore centrale della raccolta dati. Per trovarla occorre disporre tutti i dati in ordine crescente ripetendo ciascuno tante volte quante sono le sue occorrenze. Se il numero totale di dati è dispari, esiste un unico valore centrale che occupa la posizione data da n più uno diviso due. Se invece la numerosità è pari, come nel campione di venti studenti, non esiste un singolo elemento centrale e la mediana si ottiene calcolando la media dei due valori centrali alle posizioni n mezzi e n mezzi più uno, cioè il decimo e l'undicesimo valore, entrambi pari a sette.",
+      "check_points": [
+        {
+          "domanda": "Qual è l'errore più comune nel determinare la moda e cosa succede se ci sono più valori con la frequenza massima?",
+          "risposta": "L'errore più tipico consiste nel confondere il dato con la sua frequenza, indicando cioè quante volte appare il valore più frequente invece del valore stesso. La moda è infatti la modalità o il numero che si presenta più spesso, leggibile sull'asse delle ascisse di un istogramma. Se due o più dati raggiungono entrambi la frequenza massima, non esiste una sola moda ma si parla di valori modali."
+        },
+        {
+          "domanda": "Come si calcola la media a partire dalla tabella di frequenza e perché è necessario ponderarla?",
+          "risposta": "Partendo dalla tabella di frequenza non si possono sommare semplicemente i diversi valori osservati dividendoli per il numero di righe, perché ciascun valore compare con un peso diverso. Occorre quindi moltiplicare ogni dato per la sua frequenza assoluta, sommare i risultati e dividere per la numerosità del campione, oppure sommare i prodotti di ciascun dato per la propria frequenza relativa. Questo procedimento restituisce il valore atteso più rappresentativo dell'indagine."
+        },
+        {
+          "domanda": "Come cambia la regola di calcolo della mediana tra un campione di numerosità pari e uno di numerosità dispari?",
+          "risposta": "Dopo aver ordinato tutti i dati ripetendoli secondo le rispettive frequenze, se il numero totale dei dati è dispari esiste un unico elemento centrale che corrisponde alla posizione data da n più uno diviso due. Se invece il campione ha numerosità pari, non c'è un singolo valore al centro della sequenza. In questo caso la mediana si calcola come media aritmetica dei due valori centrali situati alle posizioni n mezzi e n mezzi più uno."
+        }
+      ]
+    },
+    {
+      "titolo": "Analisi didattica dei quesiti e gestione della discussione in classe",
+      "testo": "L'applicazione dei concetti di probabilità e statistica nella didattica passa attraverso l'analisi attenta di quesiti scolastici, prove standardizzate e strategie risolutive degli alunni. Un esempio significativo nell'ambito statistico riguarda i quesiti che confrontano dati omogenei attraverso rappresentazioni differenti, come nel caso dell'andamento degli stipendi annui di due aziende forniti per una tramite tabella e per l'altra tramite grafico. L'analisi didattica di una simile prova mette in luce l'importanza del coordinamento tra registri di rappresentazione diversi e coinvolge sia il nucleo Dati e previsioni sia il nucleo Relazioni e funzioni, poiché stabilisce una relazione funzionale tra l'anno e lo stipendio. In ambito probabilistico, un classico quesito sul lancio di due monete chiede se tre ragazzi abbiano la stessa probabilità di lavare i piatti sapendo che il primo li lava con due croci, il secondo con due teste e il terzo con una testa e una croce. Sebbene i bambini tendano istintivamente a rispondere di sì, lo spazio degli eventi è composto da quattro esiti equiprobabili: testa-testa, testa-croce, croce-testa e croce-croce. Chi vince o perde con una testa e una croce possiede quindi il doppio della probabilità rispetto agli altri due. Questo problema rivela un ostacolo legato alla lingua italiana: le formulazioni appaiono simmetriche, ma dire due croci o due teste vincola implicitamente l'ordine di uscita di entrambe le monete, mentre dire una testa e una croce lascia libero l'ordine delle sequenze. Nella pratica scolastica della statistica, inoltre, risultano molto efficaci attività interdisciplinari come la lettura e verbalizzazione di tabelle reali tratte da fonti pubbliche come l'Istat o la progettazione di un questionario in classe, ad esempio sulla frequenza settimanale con cui si pratica sport o sulla materia scolastica preferita. Quest'ultimo caso consente di far riflettere gli studenti sul fatto che su una caratteristica qualitativa non si può calcolare la media, ma si possono ricercare la moda o i valori modali; nel caso dello sport, invece, la presenza di risposte aperte come più di tre volte stimola la riflessione su come organizzare e codificare i dati in tabella in base allo scopo dell'indagine. Infine, la capacità di analizzare le produzioni degli studenti è centrale anche nei problemi aritmetico-algebrici, come nel quesito che chiede di esaminare due numeri A e B tali che il triplo di A sia uguale al doppio di B. Nella discussione di classe è fondamentale valorizzare il passaggio dalle prove empiriche alla generalizzazione: alcuni gruppi possono arrivare da pochi esempi a conclusioni affrettate e false sul fatto che uno dei due numeri sia sempre dispari, mentre altri riconoscono correttamente che verificare molti esempi non basta a garantire la certezza per tutti gli infiniti casi possibili, offrendo all'insegnante il gancio ideale per guidare la classe verso la giustificazione strutturale basata su multipli e divisori.",
+      "check_points": [
+        {
+          "domanda": "Perché nel quesito del lancio di due monete la formulazione linguistica può trarre in inganno gli alunni?",
+          "risposta": "Nel linguaggio comune le espressioni 'due teste', 'due croci' e 'una testa e una croce' sembrano descrivere tre situazioni perfettamente equivalenti. Tuttavia, 'due teste' e 'due croci' fissano un solo esito possibile ciascuna nello spazio campionario di quattro combinazioni. Al contrario, 'una testa e una croce' non specifica l'ordine e comprende sia testa-croce sia croce-testa, raddoppiando la probabilità di quell'evento."
+        },
+        {
+          "domanda": "Quali nuclei tematici e competenze emergono dal confronto tra una tabella e un grafico sugli stipendi?",
+          "risposta": "Questo tipo di quesito richiede agli studenti di leggere, interpretare e coordinare tra loro due diverse rappresentazioni di una stessa grandezza omogenea. Sul piano disciplinare coinvolge non soltanto il nucleo Dati e previsioni per la lettura statistica, ma anche il nucleo Relazioni e funzioni, poiché mette in corrispondenza l'anno considerato con l'ammontare dello stipendio."
+        },
+        {
+          "domanda": "Come deve gestire l'insegnante nella discussione di classe la differenza tra esempi empirici e dimostrazione?",
+          "risposta": "Partire da esempi numerici è una strategia naturale e utile per esplorare un problema, ma non può sostituire una giustificazione generale. L'insegnante deve mettere in luce la differenza tra chi generalizza indebitamente da pochi casi e chi si accorge che i singoli esempi non esauriscono gli infiniti casi possibili. Da questa consapevolezza può guidare la classe a individuare la proprietà strutturale che spiega il fenomeno, come le relazioni tra multipli e divisori."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Che differenza c'è tra l'approccio della probabilità e quello della statistica?",
+      "back": "La probabilità e la statistica appartengono entrambe al nucleo tematico Dati e previsioni e condividono il medesimo obiettivo di fondo: riuscire a individuare e fornire un grado di fiducia rispetto al verificarsi di un determinato evento. Ciò che le differenzia radicalmente è l'approccio metodologico con cui perseguono questo traguardo. La probabilità adotta un approccio di tipo a priori, basato cioè su valutazioni puramente teoriche condotte prima di eseguire l'esperimento, analizzando la struttura del modello e i casi possibili e favorevoli. La statistica, invece, utilizza un approccio a posteriori: per poter stimare la fiducia nell'accadere di un evento ha necessariamente bisogno di raccogliere dati empirici, effettuare osservazioni sul campo e condurre sperimentazioni reali attraverso un'indagine statistica strutturata in fasi successive."
+    },
+    {
+      "front": "Quali sono le formule fondamentali per calcolare la probabilità degli eventi composti?",
+      "back": "Per determinare la probabilità di eventi composti si traducono i connettivi logici in operazioni tra insiemi: l'intersezione corrisponde al connettivo e, l'unione al connettivo o inclusivo e il complementare al connettivo non. Due formule valgono sempre, in qualsiasi contesto: la probabilità dell'evento complementare si ottiene sottraendo da uno la probabilità dell'insieme di partenza, mentre la probabilità dell'unione di due eventi è uguale alla somma delle probabilità dei singoli eventi meno la probabilità della loro intersezione, poiché sommando i due insiemi la parte comune viene contata due volte. Una terza formula riguarda l'intersezione ma vale solo se gli eventi sono indipendenti: in tal caso la probabilità dell'intersezione coincide con il prodotto delle probabilità dei due singoli eventi."
+    },
+    {
+      "front": "Come cambia la probabilità nelle estrazioni successive senza reimmissione rispetto a quelle con reimmissione?",
+      "back": "Nelle estrazioni con reimmissione l'oggetto estratto viene osservato e poi reinserito nell'urna prima dell'estrazione successiva: la composizione dell'urna resta quindi identica a ogni prova e gli eventi sono indipendenti, permettendo di calcolare l'intersezione come prodotto delle singole probabilità. Nelle estrazioni senza reimmissione, invece, l'oggetto estratto rimane fuori dalla scatola prima della seconda estrazione. Questo produce due effetti decisivi: cambia il numero totale degli oggetti nell'urna (ad esempio il denominatore scende da dieci a nove) e cambia la composizione interna in base al colore uscito al primo turno. Gli eventi diventano dipendenti e non si può più usare il prodotto diretto delle probabilità iniziali, dovendo invece valutare i casi condizionati."
+    },
+    {
+      "front": "Come si calcola la probabilità di estrarre almeno un gettone giallo in due estrazioni con reimmissione da un'urna con 10 gettoni (di cui 2 gialli)?",
+      "back": "La locuzione almeno un gettone giallo significa che il gettone giallo può uscire alla prima estrazione, oppure alla seconda, oppure in entrambe, e si traduce quindi nell'unione inclusiva tra l'evento giallo alla prima estrazione e giallo alla seconda estrazione. Applicando la formula generale dell'unione, si somma la probabilità del primo evento alla probabilità del secondo e si sottrae la probabilità della loro intersezione. Poiché vi sono due gettoni gialli su dieci e l'estrazione avviene con reimmissione, entrambe le probabilità individuali valgono due decimi. Essendo gli eventi indipendenti, l'intersezione è il prodotto due decimi per due decimi, cioè un venticinquesimo. Calcolando due decimi più due decimi meno un venticinquesimo, ovvero due quinti meno un venticinquesimo, si ottiene nove venticinquesimi."
+    },
+    {
+      "front": "Perché l'insegnamento della probabilità ha un forte valore etico e di cittadinanza?",
+      "back": "La probabilità possiede un rilevante valore etico perché fornisce agli studenti strumenti razionali per prendere decisioni consapevoli e critiche nella vita quotidiana, trasformando la matematica in uno strumento autentico di cittadinanza. Attraverso il calcolo probabilistico è possibile smontare convinzioni irrazionali molto diffuse legate al gioco d'azzardo, come il tunnel della mente del numero ritardatario al Lotto o al Superenalotto, mostrando che un numero ha oggi esattamente la stessa probabilità di uscire che aveva undici settimane prima. Inoltre, consente di dimostrare matematicamente che qualsiasi gioco d'azzardo, dalla roulette al gratta e vinci, è strutturalmente sfavorevole per il giocatore perché progettato per risultare conveniente a chi lo crea, pur permettendo di valutare razionalmente l'entità dello svantaggio tra giochi diversi."
+    },
+    {
+      "front": "Cosa sono popolazione, campione e caratteristica in un'indagine statistica?",
+      "back": "In un'indagine statistica la caratteristica è la proprietà di interesse che si intende studiare; essa può essere quantitativa se misurabile attraverso numeri, come l'altezza o le ore di sonno, oppure qualitativa se espressa da attributi non numerici, come il colore dei capelli o la materia scolastica preferita. La popolazione rappresenta l'insieme completo delle persone, delle cose o degli oggetti su cui si vuole condurre lo studio. Poiché esaminare l'intera popolazione è spesso troppo dispendioso o impossibile, si analizza un campione, ossia un sottoinsieme della popolazione stessa. Affinché l'indagine sia valida, il campione non deve essere scelto in modo distorto ma deve risultare rappresentativo della popolazione, ovvero sufficientemente casuale ed eterogeneo rispetto alla caratteristica esaminata."
+    },
+    {
+      "front": "Quali sono la definizione e le proprietà di frequenza assoluta, relativa e percentuale?",
+      "back": "Dopo la raccolta dei dati grezzi, la costruzione della tabella di frequenza organizza le osservazioni elencando i valori dal minimo al massimo. La frequenza assoluta indica semplicemente il numero di occorrenze di ciascun dato nel campione, e la somma di tutte le frequenze assolute coincide esattamente con la numerosità complessiva del campione. Poiché un conteggio assoluto dipende dalla grandezza del gruppo osservato, si calcola la frequenza relativa dividendo la frequenza assoluta per la numerosità del campione; la somma di tutte le frequenze relative è sempre uguale a uno. Infine, moltiplicando ciascuna frequenza relativa per cento si ottiene la frequenza percentuale, la cui somma totale deve sempre risultare pari al cento per cento, fornendo un controllo immediato sui calcoli."
+    },
+    {
+      "front": "Cos'è la moda e quali errori bisogna evitare nel determinarla?",
+      "back": "La moda è un indice di sintesi statistica definito come il dato che presenta la maggiore frequenza all'interno della raccolta, sia che si osservi la frequenza assoluta, sia quella relativa o percentuale. A differenza di media e mediana, la moda ha il vantaggio di poter essere individuata sia per caratteristiche quantitative sia per caratteristiche qualitative, e risulta facilmente leggibile anche sull'asse orizzontale di un istogramma. L'errore più tipico che si commette nel calcolarla consiste nel confondere il dato con la sua frequenza, indicando cioè il numero massimo di occorrenze invece del valore a cui tale frequenza si riferisce. Inoltre, la moda non è sempre unica: qualora esistano due o più dati con la medesima frequenza massima, si parla propriamente di valori modali."
+    },
+    {
+      "front": "Come si calcola la media aritmetica a partire da una tabella di frequenza?",
+      "back": "La media aritmetica è un indice di sintesi definibile esclusivamente per caratteristiche quantitative e rappresenta il valore più significativo dell'indagine, ossia quello a cui un dato estratto dal campione ha la maggiore probabilità di avvicinarsi, anche se non coincide necessariamente con un valore effettivamente osservato. Quando si parte da una tabella di frequenza non bisogna sommare i valori distinti dividendo per il numero di righe, ma occorre calcolare una media ponderata. Si moltiplica ciascun dato per la rispettiva frequenza assoluta, si sommano tutti i prodotti ottenuti e si divide il totale per la numerosità complessiva del campione. In alternativa del tutto equivalente, si può moltiplicare ciascun dato per la sua frequenza relativa e sommare direttamente tutti i prodotti ottenuti."
+    },
+    {
+      "front": "Come si determina la mediana nel caso di un campione con numero pari o dispari di dati?",
+      "back": "La mediana è un indice di sintesi applicabile solo alle caratteristiche quantitative ed è definita come il valore centrale della raccolta dati. Per individuarla è necessario ordinare in successione crescente tutti i dati raccolti, scrivendo ciascun valore tante volte quante sono le sue occorrenze. Se la numerosità del campione è dispari, esiste esattamente un unico elemento centrale che occupa la posizione data da n più uno diviso due, e tale valore costituisce la mediana. Se invece la numerosità del campione è pari, non esiste un singolo dato al centro della sequenza ordinata: in questa situazione la mediana si determina calcolando la media aritmetica dei due valori centrali che si trovano rispettivamente alle posizioni n mezzi e n mezzi più uno."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente deve calcolare la probabilità di estrarre almeno un gettone giallo in due estrazioni successive con reimmissione da un'urna che contiene 2 gettoni gialli su 10, ma si limita a sommare 2/10 + 2/10. Qual è la conseguenza di questo errore?",
+      "opzioni": [
+        {
+          "testo": "Ottiene un risultato inferiore a quello corretto perché trascura la possibilità che escano due gettoni gialli consecutivi.",
+          "corretta": false
+        },
+        {
+          "testo": "Sovrastima la probabilità reale perché conteggia due volte l'evento in cui il gettone giallo esce in entrambe le estrazioni.",
+          "corretta": true
+        },
+        {
+          "testo": "Applica correttamente la regola dell'unione ma dimentica di aggiornare il denominatore a 9 nella seconda estrazione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La probabilità dell'unione di due eventi si calcola sommando le singole probabilità e sottraendo la probabilità della loro intersezione, perché altrimenti l'area comune ai due eventi viene contata due volte. Nelle estrazioni con reimmissione, l'intersezione corrisponde all'uscita del gettone giallo sia alla prima sia alla seconda prova, quindi sommare semplicemente 2/10 + 2/10 produce un valore più alto del dovuto. Il distrattore legato al denominatore 9 è invece errato perché l'estrazione avviene con reimmissione e la composizione dell'urna resta invariata."
+    },
+    {
+      "domanda": "Confrontando due estrazioni successive da una scatola con gettoni colorati eseguite con reimmissione oppure senza reimmissione, quale differenza incide direttamente sulla struttura del calcolo della probabilità composta?",
+      "opzioni": [
+        {
+          "testo": "Senza reimmissione gli eventi diventano dipendenti, quindi la probabilità dell'intersezione non si ottiene moltiplicando le probabilità iniziali.",
+          "corretta": true
+        },
+        {
+          "testo": "Con reimmissione è necessario sottrarre la probabilità dell'intersezione nell'unione, mentre senza reimmissione i due eventi risultano incompatibili.",
+          "corretta": false
+        },
+        {
+          "testo": "Senza reimmissione varia esclusivamente il numero totale dei gettoni rimasti, lasciando inalterato il numero di casi favorevoli al secondo turno.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La differenza cruciale riguarda la dipendenza tra gli eventi: reinserendo il gettone, la scatola mantiene la stessa composizione e i due eventi restano indipendenti, consentendo di moltiplicare direttamente le probabilità per trovare l'intersezione. Senza reimmissione, invece, l'esito della prima prova altera la composizione della scatola e rende la seconda prova dipendente dalla prima. L'opzione sul solo cambiamento del totale è corretta solo a metà, perché dimentica che cambia anche il numero dei casi favorevoli in base al colore estratto inizialmente."
+    },
+    {
+      "domanda": "Durante un'attività sul valore etico della probabilità, un alunno sostiene che convenga puntare sul numero 11 al Lotto perché non esce da 15 settimane. Quale argomentazione matematica smonta questa convinzione?",
+      "opzioni": [
+        {
+          "testo": "Il ritardo accumulato riduce progressivamente la probabilità di uscita del numero rispetto alle estrazioni precedenti.",
+          "corretta": false
+        },
+        {
+          "testo": "L'uscita del numero dipende dalla frequenza relativa registrata nelle ultime settimane, che tende a compensarsi nel breve periodo.",
+          "corretta": false
+        },
+        {
+          "testo": "La probabilità che esca l'11 nell'estrazione odierna è identica a quella che aveva undici settimane fa, perché le estrazioni sono indipendenti.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Credere che un numero ritardatario abbia maggiori probabilità di uscire è un'illusione cognitiva, poiché ogni estrazione è un evento indipendente dalle precedenti e il numero 11 mantiene oggi esattamente la stessa probabilità di undici settimane fa. La matematica offre così uno strumento razionale per prendere decisioni consapevoli ed evitare falsi miti legati al gioco d'azzardo. Il distrattore sulla compensazione nel breve periodo è insidioso perché attribuisce erroneamente una memoria alle singole estrazioni."
+    },
+    {
+      "domanda": "Un bambino chiede all'insegnante a cosa serva esercitarsi continuamente con lanci di monete e sacchetti di biglie, dato che nella vita reale non si affrontano situazioni simili. Quale risposta coglie la valenza didattica più profonda?",
+      "opzioni": [
+        {
+          "testo": "Rappresentano modelli paradigmatici che permettono di descrivere e analizzare molteplici situazioni reali, come un sorteggio in classe.",
+          "corretta": true
+        },
+        {
+          "testo": "Servono principalmente a memorizzare le frazioni e le percentuali prima di passare al calcolo combinatorio avanzato.",
+          "corretta": false
+        },
+        {
+          "testo": "Consentono di eliminare l'incertezza dai problemi quotidiani trasformando ogni previsione futura in un risultato certo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Urne, dadi e monete non sono esercizi fini a se stessi, ma modelli matematici che esemplificano tante situazioni reali riconducibili alla stessa struttura, come l'estrazione casuale di un alunno all'interno di una classe. Questo aiuta gli studenti a comprendere che la matematica cerca di ricondurre fenomeni diversi a modelli noti e trattabili. Il distrattore sull'eliminazione dell'incertezza è sbagliato perché la probabilità lavora proprio dentro l'incertezza senza trasformare i singoli esiti in certezze."
+    },
+    {
+      "domanda": "Un'insegnante vuole indagare quale materia scolastica preferiscano gli alunni della scuola e raccoglie le risposte da un piccolo gruppo eterogeneo di studenti. Quale scelta metodologica è coerente con i dati raccolti?",
+      "opzioni": [
+        {
+          "testo": "Deve prima trasformare le materie in voti numerici per poter calcolare la mediana e garantire la rappresentatività del campione.",
+          "corretta": false
+        },
+        {
+          "testo": "Può individuare la moda o eventuali valori modali, ma non può calcolare la media perché la caratteristica indagata è qualitativa.",
+          "corretta": true
+        },
+        {
+          "testo": "Può calcolare la frequenza percentuale solo se intervista l'intera popolazione scolastica anziché limitarsi a un campione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La materia scolastica preferita è una caratteristica qualitativa non misurabile numericamente, quindi consente di individuare la moda o i valori modali ma esclude il calcolo della media e della mediana. Per studiare la scuola senza intervistare ogni singolo alunno è inoltre pienamente legittimo ricorrere a un campione, purché sia eterogeneo e rappresentativo. Il distrattore sulla necessità di intervistare l'intera popolazione è errato perché il campione serve proprio a evitare rilevazioni proibitive o troppo dispendiose."
+    },
+    {
+      "domanda": "Nel confrontare i risultati di un'indagine svolta in una classe di 20 alunni con quelli di un'indagine analoga su 1.000.000 di persone, perché la frequenza relativa è più informativa della frequenza assoluta?",
+      "opzioni": [
+        {
+          "testo": "Perché la frequenza relativa esprime il dato più centrale della distribuzione, eliminando l'effetto di eventuali valori anomali.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché rapporta il numero di occorrenze alla numerosità totale del campione, rendendo confrontabili campioni di dimensioni molto diverse.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché la somma delle frequenze relative restituisce la numerosità esatta del campione, facilitando il confronto tra gruppi diversi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Un valore assoluto come 5 occorrenze ha un peso completamente diverso in un gruppo di 20 persone rispetto a uno di un milione, perciò la frequenza relativa divide la frequenza assoluta per la numerosità del campione. In questo modo relativizza il dato su una scala unitaria compresa tra 0 e 1, permettendo confronti immediati tra indagini di scala differente. Il distrattore sulla somma delle frequenze relative inverte i concetti: è la somma delle frequenze assolute a restituire la numerosità del campione, mentre quella delle frequenze relative vale 1."
+    },
+    {
+      "domanda": "Osservando una tabella di frequenza sulle ore di sonno (6 ore: 5 alunni; 7 ore: 7 alunni; 8 ore: 6 alunni; 9 ore: 2 alunni), uno studente calcola la media sommando 6+7+8+9 e dividendo per 4. Perché il procedimento è sbagliato?",
+      "opzioni": [
+        {
+          "testo": "Perché nella tabella di frequenza occorre dividere per la somma delle frequenze relative anziché per il numero di righe.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché il risultato ottenuto in questo modo coincide con la moda della distribuzione anziché con il valore atteso.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché tratta le quattro modalità come se avessero lo stesso peso, ignorando che ciascun valore si ripete con una frequenza diversa.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Partendo da una tabella di frequenza non si può fare la media semplice dei valori distinti, perché ognuno di essi compare un numero diverso di volte nel campione. Bisogna invece calcolare una media ponderata moltiplicando ciascun dato per la propria frequenza assoluta e dividendo il totale per la numerosità del campione, oppure moltiplicando ogni dato per la rispettiva frequenza relativa. Il distrattore sulla divisione per la somma delle frequenze relative è sbagliato perché tale somma vale sempre 1 e non correggerebbe la mancata ponderazione dei dati."
+    },
+    {
+      "domanda": "In una rilevazione su 20 studenti, i dati ordinati mostrano che dal sesto al dodicesimo posto compare il valore 7, mentre dal tredicesimo al diciottesimo compare il valore 8. Come si determina correttamente la mediana?",
+      "opzioni": [
+        {
+          "testo": "Si calcola la media tra i valori che occupano la decima e l'undicesima posizione, ottenendo comunque 7.",
+          "corretta": true
+        },
+        {
+          "testo": "Si individua direttamente l'unico valore centrale che occupa l'undicesima posizione secondo la regola per i campioni.",
+          "corretta": false
+        },
+        {
+          "testo": "Si calcola la media tra il valore minimo e il valore massimo della sequenza ordinata, poiché i dati sono in numero pari.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Quando la numerosità n del campione è pari, non esiste un singolo dato esattamente al centro della sequenza ordinata. La mediana si ricava quindi facendo la media aritmetica tra i due valori centrali, situati alle posizioni n/2 e n/2 + 1, che per 20 dati corrispondono al decimo e all'undicesimo posto. Il distrattore sull'unico elemento centrale è fuorviante perché applica la regola valida per i campioni con numero dispari di dati, dove la posizione centrale unica è data da (n+1)/2."
+    },
+    {
+      "domanda": "Due ragazzi lanciano due monete: uno vince con 'due teste' e l'altro con 'una testa e una croce'. Perché il secondo giocatore ha il doppio delle probabilità di vincere?",
+      "opzioni": [
+        {
+          "testo": "Perché l'uscita di testa e croce ha una frequenza relativa maggiore rispetto alle coppie uguali nei lanci ripetuti.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché lo spazio degli eventi possibili è formato da tre esiti distinti, di cui due favorevoli a chi sceglie risultati diversi.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché 'una testa e una croce' non fissa l'ordine di uscita e include sia testa-croce sia croce-testa su quattro esiti equiprobabili.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Lanciando due monete lo spazio campionario comprende quattro esiti equiprobabili: testa-testa, testa-croce, croce-testa e croce-croce. L'espressione 'due teste' vincola l'ordine imponendo testa sia al primo sia al secondo lancio (un solo caso su quattro), mentre 'una testa e una croce' lascia libero l'ordine e raccoglie due esiti su quattro. Il distrattore sui tre esiti distinti è un errore tipico di chi non distingue l'ordine delle uscite e ritiene quindi lo spazio formato solo da due teste, due croci e una coppia mista."
+    },
+    {
+      "domanda": "Nel problema 'trova due numeri A e B tali che il triplo di A sia uguale al doppio di B', un gruppo scrive: 'Abbiamo provato diversi esempi, ma non possiamo esserne certi finché non avremo verificato tutti i casi possibili'. Come valorizzare questo intervento nella discussione in classe?",
+      "opzioni": [
+        {
+          "testo": "Invitando il gruppo a proseguire con ulteriori prove numeriche finché non emerge una regolarità statistica accettabile.",
+          "corretta": false
+        },
+        {
+          "testo": "Riconoscendo la loro consapevolezza sul limite degli esempi empirici e guidando la classe verso una giustificazione basata su multipli e divisori.",
+          "corretta": true
+        },
+        {
+          "testo": "Spiegando che in matematica pochi esempi ben scelti bastano a dimostrare la proprietà, senza dover analizzare la struttura del problema.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il gruppo dimostra una consapevolezza preziosa rispetto a chi generalizza frettolosamente da pochi casi: capisce che gli esempi servono a esplorare ma non bastano a garantire la validità generale. Poiché i casi possibili sono infiniti, l'insegnante deve raccogliere questa intuizione e guidare gli alunni dal piano empirico alla dimostrazione strutturale, osservando che A deve essere multiplo di 2 e B multiplo di 3. Il distrattore sulle ulteriori prove numeriche è sbagliato perché nessuna quantità finita di esempi può sostituire una giustificazione matematica generale."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
