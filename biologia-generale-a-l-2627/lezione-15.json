@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Sistemi endocrini",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Organizzazione, evoluzione, meccanismi d'azione e principali ghiandole del sistema endocrino umano",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere il ruolo del sistema endocrino nel mantenimento dell'omeostasi e le differenze rispetto al sistema nervoso.",
+      "Distinguere i meccanismi d'azione cellulare degli ormoni steroidei e degli ormoni peptidici.",
+      "Analizzare l'integrazione tra ipotalamo e ipofisi e il funzionamento dei meccanismi di feedback negativo e positivo.",
+      "Conoscere gli ormoni prodotti da tiroide, paratiroidi, ghiandole surrenali e pancreas endocrino e le relative patologie.",
+      "Interpretare la regolazione ormonale del ciclo mestruale femminile come esempio di controllo a retroazione."
+    ],
+    "concetto_fondamentale": "Il sistema endocrino regola a lungo termine il metabolismo, l'accrescimento, la riproduzione e l'omeostasi dell'organismo rilasciando direttamente nel sangue segnali chimici che agiscono esclusivamente sulle cellule bersaglio dotate di recettori specifici.",
+    "nota_extra": "Concentrati sul confronto diretto tra il meccanismo d'azione degli ormoni steroidei e quello degli ormoni peptidici, e utilizza l'asse ipotalamo-ipofisi-tiroide come modello pratico per fissare il funzionamento del feedback negativo.",
+    "domande_autovalutazione": [
+      "Qual è la differenza strutturale e funzionale tra ghiandole endocrine e ghiandole dotate di dotti, e come si spiega la specificità d'azione di un ormone circolante nel sangue?",
+      "In che modo gli ormoni steroidei e gli ormoni peptidici interagiscono con le cellule bersaglio?",
+      "Come funziona il meccanismo di feedback negativo nell'asse ipotalamo-ipofisi-tiroide e cosa accade in caso di carenza di iodio?",
+      "Quali ormoni vengono prodotti rispettivamente dalla midollare e dalla corteccia delle ghiandole surrenali, e quali patologie derivano dal loro deficit o eccesso?",
+      "Come regolano la glicemia l'insulina e il glucagone e qual è la differenza tra diabete mellito di tipo 1 e di tipo 2?",
+      "Quali ormoni governano il ciclo mestruale femminile e come si alternano le loro concentrazioni tra fase follicolare, ovulazione e fase luteale?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "omeostasi-e-specificita",
+      "titolo_breve": "1. Omeostasi e specificità ormonale",
+      "sottotitolo": "Segnali chimici nel circolo sanguigno e riconoscimento tramite recettori",
+      "titolo_esteso": "1. Omeostasi e specificità ormonale",
+      "testo_modale": "<p>Il sistema endocrino collabora con il sistema nervoso per mantenere l'<strong>omeostasi</strong>, ovvero l'equilibrio fisiologico dei parametri dell'organismo entro intervalli definiti, garantendo un controllo a lungo termine su metabolismo, accrescimento e riproduzione.</p><p>A differenza delle ghiandole dotate di dotti escretori, come le ghiandole salivari, le <strong>ghiandole endocrine</strong> immettono gli ormoni direttamente nel flusso sanguigno. Sebbene l'ormone bagni tutte le cellule del corpo, la sua azione è altamente selettiva:</p><ul><li><strong>Cellule bersaglio:</strong> possiedono un <strong>recettore specifico</strong> capace di legare l'ormone e modificare il metabolismo cellulare.</li><li><strong>Altre cellule:</strong> prive del recettore adatto, non subiscono alcun effetto pur venendo a contatto con la molecola.</li><li><strong>Conservazione evolutiva:</strong> gli ormoni non sono specie-specifici nei vertebrati (ad esempio la tiroxina è chimicamente uguale in uomo, cavallo, mucca e maiale), ma la specificità d'azione dipende sempre dall'organo bersaglio.</li></ul>"
+    },
+    {
+      "id": "ormoni-steroidei-e-peptidici",
+      "titolo_breve": "2. Ormoni steroidei e peptidici",
+      "sottotitolo": "Due diverse strategie molecolari per modificare l'attività delle cellule bersaglio",
+      "titolo_esteso": "2. Ormoni steroidei e peptidici",
+      "testo_modale": "<p>Dal punto di vista chimico, gli ormoni si dividono principalmente in due grandi categorie che determinano un diverso meccanismo di ricezione cellulare:</p><ul><li><strong>Ormoni steroidei:</strong> hanno natura lipidica e attraversano facilmente la membrana plasmatica entrando nel citoplasma di tutte le cellule. Solo nelle cellule dotate di un recettore citoplasmatico specifico formano il complesso ormone-recettore, che entra nel nucleo attraverso i pori nucleari e interagisce direttamente con il <strong>DNA</strong>, attivando o disattivando specifici geni per la sintesi proteica. Ne fanno parte gli ormoni sessuali, i glucocorticoidi e i mineralcorticoidi.</li><li><strong>Ormoni peptidici:</strong> costituiti da peptidi, proteine o amminoacidi, non possono attraversare la membrana cellulare. Si legano a un recettore posto sulla membrana fungendo da <strong>primo messaggero</strong> e attivando nel citoplasma un <strong>secondo messaggero</strong> (come l'AMP ciclico).</li></ul><p>Il secondo messaggero innesca una <strong>cascata enzimatica</strong> in cui una singola molecola ormonale può attivare migliaia di enzimi diversi, amplificando rapidamente la risposta cellulare senza agire direttamente sul DNA.</p>"
+    },
+    {
+      "id": "asse-ipotalamo-ipofisi-tiroide",
+      "titolo_breve": "3. Asse ipotalamo-ipofisi e feedback",
+      "sottotitolo": "Integrazione neuroendocrina e regolazione tramite retroazione",
+      "titolo_esteso": "3. Asse ipotalamo-ipofisi e feedback",
+      "testo_modale": "<p>L'<strong>ipotalamo</strong>, situato nella parte ventrale del diencefalo, collega il sistema nervoso al sistema endocrino regolando funzioni come termoregolazione, sonno, ritmo cardiaco, bilancio idrosalino e assunzione di cibo. È strettamente connesso all'<strong>ipofisi</strong> (o ghiandola pituitaria), alloggiata nella sella turcica dello sfenoide e divisa in lobo anteriore (adenoipofisi) e lobo posteriore (neuroipofisi).</p><p>Le ghiandole comunicano attraverso il principio del <strong>doppio comando</strong> e della <strong>retroazione (feedback)</strong>:</p><ul><li><strong>Feedback negativo:</strong> mantiene l'equilibrio fisiologico. L'ipotalamo rilascia TRH, che stimola l'ipofisi anteriore a produrre TSH, il quale induce la tiroide a secernere <strong>T3</strong> (triiodotironina) e <strong>T4</strong> (tiroxina). Quando T3 e T4 aumentano, inibiscono sia l'ipotalamo sia l'ipofisi.</li><li><strong>Carenza di iodio:</strong> impedisce la sintesi di T3 e T4; venendo meno il feedback negativo, la tiroide viene continuamente stimolata e si ingrossa formando il <strong>gozzo tiroideo</strong>.</li><li><strong>Altri ormoni:</strong> l'adenoipofisi secerne anche GH, prolattina e ACTH; la neuroipofisi rilascia ADH (antidiuretico) e ossitocina.</li></ul>"
+    },
+    {
+      "id": "surrenali-pancreas-e-ciclo",
+      "titolo_breve": "4. Surrenali, pancreas e ciclo",
+      "sottotitolo": "Risposta allo stress, controllo della glicemia e regolazione riproduttiva",
+      "titolo_esteso": "4. Surrenali, pancreas e ciclo",
+      "testo_modale": "<p>Le <strong>ghiandole surrenali</strong>, poste sopra i reni senza legami fisiologici con essi, comprendono due regioni indipendenti regolate dall'ipotalamo tramite ACTH:</p><ul><li><strong>Midollare:</strong> produce <strong>adrenalina</strong> (risposte rapide a stress intenso) e <strong>noradrenalina</strong> (stati più rilassati).</li><li><strong>Corteccia:</strong> secerne <strong>aldosterone</strong> (riassorbimento renale di sali e aumento della pressione), <strong>cortisolo</strong> (aumento della glicemia, accumulo di zuccheri e lipidi, potente antinfiammatorio) e piccoli quantitativi di ormoni sessuali. Un deficit causa la <strong>malattia di Addison</strong>, un eccesso la <strong>sindrome di Cushing</strong>.</li></ul><p>Nel <strong>pancreas endocrino</strong>, le isole di Langerhans secernono <strong>insulina</strong> dopo i pasti (abbassa la glicemia favorendo l'ingresso del glucosio nei tessuti e l'accumulo come glicogeno o grassi) e <strong>glucagone</strong> a digiuno (stimola il rilascio di glucosio). La mancata produzione di insulina causa il <strong>diabete di tipo 1</strong>, mentre la resistenza cellulare all'insulina caratterizza il <strong>diabete di tipo 2</strong>.</p><p>Infine, il <strong>ciclo mestruale femminile</strong> integra FSH, LH, estradiolo e progesterone in un preciso circuito di feedback tra ipotalamo, ipofisi, follicolo ovarico, corpo luteo ed endometrio.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Origine evolutiva, omeostasi e principi generali del sistema endocrino",
+      "testo": "Il sistema endocrino costituisce, insieme al sistema nervoso, il principale apparato di regolazione dell'organismo, garantendo il controllo a lungo termine delle funzioni fisiologiche e il mantenimento dell'omeostasi, cioè dell'equilibrio dinamico dei parametri vitali entro valori ottimali. Mentre il sistema nervoso agisce in modo istantaneo mediante impulsi trasmessi dai neuroni, il sistema endocrino opera in maniera più lenta e prolungata rilasciando segnali chimici, gli ormoni, direttamente nel circolo sanguigno. Questa modalità di secrezione distingue le ghiandole endocrine da quelle provviste di dotti escretori, come le ghiandole salivari che riversano nella bocca enzimi quali il lisozima e l'amilasi salivare, o come il fegato e la porzione esocrina del pancreas. Poiché il sangue trasporta gli ormoni in tutto il corpo, la selettività della risposta dipende esclusivamente dalla presenza di recettori specifici sulle cellule bersaglio: le cellule prive del recettore adatto non subiscono alcuna alterazione metabolica pur essendo bagnate dall'ormone. Dal punto di vista evolutivo, i sistemi endocrini derivano dai meccanismi di comunicazione e riconoscimento cellulare degli antichi protisti eucariotici unicellulari, i cui precursori chimici sono individuabili nei feromoni. A differenza degli ormoni, i feromoni vengono secreti nell'ambiente esterno per comunicare con individui conspecifici, soprattutto nei processi di accoppiamento; un esempio significativo riguarda i ciliati marini del genere Euplotes, il cui feromone Er-1 presenta una struttura ad alfa-elica capace di interagire con il recettore umano dell'interleuchina-2, stimolando i linfociti T. Nei vertebrati, gli ormoni mostrano una notevole conservazione biochimica e non sono specie-specifici: la tiroxina umana è identica a quella di cavallo, mucca o maiale. Un classico esperimento del 1912 dimostrò che nutrendo girini con tiroide di cavallo si induceva una metamorfosi precoce in rane di taglia ridotta, provando che la specificità d'azione risiede nell'organo bersaglio e non nella specie produttrice. Anche gli invertebrati possiedono ormoni, come evidenziato dall'esperimento sul baco da seta legato con una cordicella per limitare il flusso dell'emolinfa nel sistema circolatorio aperto: solo la parte anteriore compiva la muta, dimostrando il trasporto circolatorio dell'ormone della muta (prodotto dalla ghiandola toracica) in contrapposizione all'ormone giovanile (prodotto vicino al cerebro), oggi sfruttato nei pesticidi di tipo 3 per bloccare la metamorfosi delle larve infestanti senza usare tossine.",
+      "check_points": [
+        {
+          "domanda": "Come si differenzia l'azione del sistema endocrino rispetto a quella del sistema nervoso?",
+          "risposta": "Il sistema nervoso agisce in modo istantaneo trasmettendo impulsi elettrici attraverso i neuroni verso bersagli specifici. Il sistema endocrino, invece, esercita un controllo a lungo termine rilasciando molecole chimiche direttamente nel sangue, con un'azione più lenta ma duratura. Entrambi i sistemi collaborano strettamente per mantenere l'omeostasi dell'organismo, regolando parametri fisiologici fondamentali che devono restare entro intervalli precisi."
+        },
+        {
+          "domanda": "Perché un ormone circolante in tutto il sangue agisce solo su determinati tessuti?",
+          "risposta": "Sebbene gli ormoni vengano trasportati dal circolo sanguigno e raggiungano potenzialmente tutte le cellule dell'organismo, la loro azione è strettamente selettiva. Solo le cellule degli organi bersaglio possiedono il recettore molecolare specifico capace di riconoscere e legare quell'ormone, attivando così la sintesi proteica e modificando il metabolismo cellulare. Tutte le altre cellule prive di tale recettore restano indifferenti alla presenza dell'ormone."
+        },
+        {
+          "domanda": "Cosa dimostrano l'esperimento sui girini del 1912 e la legatura del baco da seta?",
+          "risposta": "La somministrazione di tiroide di cavallo ai girini accelerò la loro metamorfosi in rane più piccole, dimostrando che gli ormoni dei vertebrati non sono specie-specifici ma agiscono in base ai recettori dell'organo bersaglio. L'esperimento sul baco da seta legato con una cordicella dimostrò invece che anche negli invertebrati gli ormoni viaggiano nel circolo (l'emolinfa). Bloccando il passaggio dell'emolinfa verso la parte posteriore, solo la porzione anteriore ricevette il segnale per iniziare la muta."
+        }
+      ]
+    },
+    {
+      "titolo": "Funzioni fisiologiche e meccanismi molecolari degli ormoni steroidei e peptidici",
+      "testo": "Gli ormoni svolgono tre grandi funzioni fisiologiche essenziali per la sopravvivenza e l'adattamento dell'organismo. In primo luogo, guidano lo sviluppo corporeo e regolano il comportamento fin dalle primissime fasi embrionali: dopo la fecondazione e la formazione dello zigote, tutte le cellule possiedono lo stesso genoma ma intraprendono destini differenziativi diversi sotto la spinta di segnali ormonali specifici, come avviene anche per il differenziamento sessuale in senso maschile mediato da geni del cromosoma Y che promuovono la produzione di appositi ormoni. In secondo luogo, gli ormoni adattano le prestazioni corporee in presenza di carichi maggiorati e condizioni di stress sia fisiologico sia psicologico. In terzo luogo, mantengono costanti le grandezze fisiologiche interne, come la concentrazione delle diverse molecole nel sangue. Dal punto di vista della struttura chimica, gli ormoni appartengono principalmente a due classi che adottano meccanismi d'azione cellulare profondamente diversi: gli ormoni steroidei e gli ormoni peptidici. Gli ormoni steroidei hanno natura lipidica e per questo riescono ad attraversare agilmente il doppio strato della membrana cellulare, diffondendosi nel citoplasma di tutte le cellule irrorate dai vasi sanguigni. Tuttavia, nelle cellule prive del recettore citoplasmatico adatto l'ormone rimane libero nel citoplasma e viene successivamente degradato. Nelle cellule bersaglio, invece, l'ormone si lega al proprio recettore formando un complesso ormone-recettore capace di attraversare i pori della membrana nucleare ed entrare nel nucleo. Qui il complesso interagisce direttamente con il DNA, attivando o disattivando la trascrizione di geni specifici e determinando quali proteine verranno sintetizzate dai ribosomi. Appartengono a questa categoria gli ormoni sessuali, come progesterone, androstenedione e testosterone, nonché i glucocorticoidi e i mineralcorticoidi prodotti dalla corteccia surrenale. Al contrario, gli ormoni peptidici — costituiti da piccoli peptidi, proteine più complesse o derivati di amminoacidi — non possono attraversare la membrana plasmatica. Il loro recettore è quindi collocato sulla superficie esterna della membrana cellulare. Legandosi al recettore, l'ormone peptidico funge da primo messaggero e induce l'attivazione di una molecola intracellulare detta secondo messaggero, come l'AMP ciclico. Questo secondo messaggero avvia una cascata enzimatica in cui ciascun enzima ne attiva molti altri in sequenza, consentendo a una singola molecola ormonale di generare migliaia di prodotti finali senza entrare nel nucleo né interagire direttamente con il DNA.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le principali funzioni fisiologiche svolte dagli ormoni nell'organismo?",
+          "risposta": "Gli ormoni permettono lo sviluppo corporeo fin dalle fasi embrionali, guidando il differenziamento cellulare e la determinazione sessuale, e regolano il comportamento. Inoltre, adattano le prestazioni dell'organismo per affrontare condizioni di carico maggiorato e di stress fisiologico o psicologico. Infine, assicurano la costanza delle grandezze fisiologiche, mantenendo in equilibrio le concentrazioni di molecole e sali nel sangue."
+        },
+        {
+          "domanda": "In che modo un ormone steroideo modifica il metabolismo della cellula bersaglio?",
+          "risposta": "Grazie alla sua natura lipidica, l'ormone steroideo attraversa la membrana cellulare e raggiunge il citoplasma. Se incontra il recettore specifico, forma un complesso ormone-recettore che entra nel nucleo attraverso i pori nucleari. Una volta nel nucleo, il complesso si lega direttamente al DNA, attivando o disattivando la trascrizione di geni specifici per guidare la sintesi di nuove proteine."
+        },
+        {
+          "domanda": "Cosa si intende per primo messaggero, secondo messaggero e cascata enzimatica negli ormoni peptidici?",
+          "risposta": "Gli ormoni peptidici non possono attraversare la membrana cellulare, quindi si legano a un recettore di superficie agendo come primo messaggero. Questo legame attiva nel citoplasma una molecola chiamata secondo messaggero, come l'AMP ciclico, che non interagisce con il DNA. Il secondo messaggero innesca invece una cascata enzimatica, un meccanismo di amplificazione in cui pochi segnali iniziali attivano migliaia di enzimi a valle."
+        }
+      ]
+    },
+    {
+      "titolo": "Integrazione neuroendocrina: ipotalamo, ipofisi e meccanismi di retroazione",
+      "testo": "Le ghiandole endocrine dell'organismo umano — tra cui ipofisi, tiroide, paratiroidi, ghiandole surrenali, pancreas endocrino, gonadi (testicoli e ovaie), timo (attivo soprattutto nell'infanzia per la produzione di linfociti T e poi soggetto a riassorbimento) ed epifisi — non operano in isolamento, ma sono strettamente integrate tra loro e con il sistema nervoso. Questa cooperazione si fonda sul principio della doppia sicurezza, che affianca il controllo nervoso a quello endocrino, e sul principio del doppio comando, mediante il quale le ghiandole si regolano reciprocamente attraverso meccanismi di retroazione o feedback. Il feedback negativo rappresenta la modalità di regolazione più diffusa e funziona in modo analogo a un termostato domestico impostato a venti gradi: quando un ormone stimola la produzione di un secondo ormone, quest'ultimo, raggiunta una determinata concentrazione, inibisce il rilascio del primo ormone, mantenendo l'equilibrio omeostatico. Al contrario, nel feedback positivo un ormone stimola continuamente il proprio produttore ad aumentarne la secrezione, generando un effetto di amplificazione analogo al fischio prodotto dall'interferenza tra microfono e casse acustiche; sebbene spesso distruttivo, questo meccanismo può risultare utile in processi specifici come la stimolazione della divisione cellulare nei protisti. Il centro di raccordo tra sistema nervoso ed endocrino è l'ipotalamo, situato nella porzione ventrale del diencefalo. Oltre a contenere nuclei che controllano il sistema nervoso periferico autonomo, l'ipotalamo svolge funzioni endocrine regolando termoregolazione, sonno, ritmo cardiaco, bilancio idrosalino e assunzione di cibo. Esso controlla direttamente l'ipofisi (o ghiandola pituitaria), collocata alla base del cranio nella sella turcica dell'osso sfenoide e suddivisa in due lobi anatomicamente separati ma ravvicinati: l'adenoipofisi (lobo anteriore) e la neuroipofisi (lobo posteriore). L'ipofisi anteriore secerne ormoni diretti a tessuti non endocrini, come l'ormone della crescita (GH), che stimola gli osteoblasti e l'accrescimento osseo dalla cartilagine soprattutto durante pubertà e adolescenza, e la prolattina, che promuove la produzione di latte nelle ghiandole mammarie dei mammiferi (e nei piccioni stimola il gozzo a produrre una sostanza nutritiva lattiginosa). L'adenoipofisi rilascia inoltre ormoni tropici diretti ad altre ghiandole, come il TSH (stimolato dal TRH ipotalamico) e l'ACTH. La neuroipofisi rilascia invece due ormoni prodotti dall'ipotalamo: l'ormone antidiuretico (ADH), secreto quando il sangue è poco diluito e durante il sonno per favorire il riassorbimento renale di acqua e limitare l'urina, e l'ossitocina, che induce le contrazioni uterine nel parto e la fuoriuscita del latte durante la poppata.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra feedback negativo e feedback positivo nella regolazione ormonale?",
+          "risposta": "Nel feedback negativo l'aumento di un ormone prodotto a valle inibisce la ghiandola che ne ha stimolato il rilascio, proprio come un termostato che spegne i termosifoni raggiunta la temperatura desiderata, mantenendo così l'omeostasi. Nel feedback positivo, invece, il prodotto stimola ulteriormente la propria produzione generando un'amplificazione crescente. Quest'ultimo è raro nei sistemi ormonali perché può risultare dannoso, ma interviene ad esempio nella divisione cellulare dei protisti."
+        },
+        {
+          "domanda": "Come si collegano anatomicamente e funzionalmente ipotalamo e ipofisi?",
+          "risposta": "L'ipotalamo è una struttura encefalica situata nella parte ventrale del diencefalo che integra le risposte del sistema nervoso autonomo con la produzione di ormoni. Esso controlla l'ipofisi, o ghiandola pituitaria, posizionata nella sella turcica dello sfenoide alla base del cranio. L'ipofisi è divisa in adenoipofisi anteriore e neuroipofisi posteriore: la prima produce ormoni propri sotto stimolo ipotalamico, mentre la seconda rilascia ormoni direttamente sintetizzati dall'ipotalamo."
+        },
+        {
+          "domanda": "Quali sono i ruoli fisiologici di GH, prolattina, ADH e ossitocina?",
+          "risposta": "Il GH stimola gli osteoblasti favorendo l'accrescimento e la solidificazione delle ossa, con un picco durante pubertà e adolescenza, mentre la prolattina stimola la produzione di latte nelle ghiandole mammarie (e del pseudo-latte nel gozzo degli uccelli). L'ADH favorisce il riassorbimento di acqua nei reni quando il sangue è troppo concentrato e durante il sonno, riducendo la diuresi. L'ossitocina provoca invece le contrazioni uterine al momento del parto e facilita l'eiezione del latte."
+        }
+      ]
+    },
+    {
+      "titolo": "Tiroide, paratiroidi e ghiandole surrenali: metabolismo, calcio e risposta allo stress",
+      "testo": "La tiroide è una ghiandola a forma di H o di farfalla che rappresenta un esempio paradigmatico di regolazione a feedback negativo lungo l'asse ipotalamo-ipofisi-tiroide: l'ipotalamo rilascia TRH, che stimola l'adenoipofisi a secernere TSH, il quale induce la tiroide a produrre due ormoni fondamentali per il metabolismo, la triiodotironina (T3, contenente tre atomi di iodio) e la tiroxina (T4). Quando i livelli ematici di T3 e T4 aumentano, entrambi inibiscono sia l'ipotalamo sia l'ipofisi anteriore. Per sintetizzare questi ormoni la tiroide deve concentrare lo iodio fino a livelli circa 25 volte superiori rispetto al sangue; se la dieta è carente di iodio, T3 e T4 non vengono prodotti, manca l'inibizione a feedback e l'ipofisi continua a stimolare la tiroide che si gonfia dando origine al gozzo tiroideo, facilmente prevenibile con l'uso di sale iodato. In stretto rapporto anatomico con la tiroide, ma prive di connessione funzionale con essa, si trovano le ghiandole paratiroidi, che insieme alla calcitonina regolano il metabolismo del calcio e della vitamina D, bilanciando l'accumulo di calcio nelle ossa e il suo rilascio nel sangue. Il calcio è indispensabile per la normale trasmissione degli stimoli neurochimici nei neuroni: una sua carenza ematica provoca la tetania, una disfunzione caratterizzata da contrazioni muscolari involontarie e vibrazioni incontrollate, ad esempio sotto gli occhi o lungo il braccio, risolvibile con integratori di calcio e potassio. Scendendo lungo l'addome, sopra i reni ma senza alcun rapporto fisiologico con essi, si trovano le ghiandole surrenali, regolate dall'ipotalamo tramite l'ormone adrenocorticotropo (ACTH) e divise in due porzioni funzionalmente indipendenti: la midollare interna e la corteccia esterna. La midollare produce adrenalina e noradrenalina, che agiscono anche come neurotrasmettitori: l'adrenalina prepara rapidamente l'organismo a sforzi e stress intensi come una maratona, mentre la noradrenalina prevale in condizioni più rilassate. La corteccia surrenale secerne piccole quantità di androgeni ed estrogeni, mineralcorticoidi come l'aldosterone (che regola il riassorbimento renale di sali aumentando la pressione arteriosa) e glucocorticoidi come il cortisolo. Il cortisolo aumenta la glicemia, promuove l'accumulo di zuccheri e lipidi in fegato, muscoli e tessuto adiposo ed è un potentissimo antinfiammatorio naturale, tanto che il suo analogo esogeno, il cortisone, va riservato a casi gravi (preferendo altrimenti FANS come ibuprofene o ketoprofene, o antipiretici come il paracetamolo) per evitare gonfiore e aumento di peso. Un deficit della corteccia surrenale causa la malattia di Addison, in cui l'eccesso compensatorio di ACTH stimola la melanina scurendo la pelle e la mancanza di cortisolo e aldosterone provoca ipotensione, perdita di sodio e acqua e grave vulnerabilità anche a infezioni lievi; al contrario, un eccesso di ormoni corticali provoca la sindrome di Cushing, caratterizzata da diabete mellito, catabolismo proteico, accumulo di grasso al tronco con arti normali, viso a luna piena, pH basico e ipertensione.",
+      "check_points": [
+        {
+          "domanda": "Come insorge il gozzo tiroideo e perché il sale iodato lo previene?",
+          "risposta": "Per produrre gli ormoni T3 e T4, la tiroide necessita di iodio, che concentra a livelli molto superiori rispetto al sangue. Se la dieta è povera di iodio, la ghiandola non riesce a sintetizzare gli ormoni tiroidei e viene meno il segnale di feedback negativo su ipotalamo e ipofisi. Di conseguenza, questi continuano a secernere TRH e TSH sovrastimolando la tiroide, che si gonfia formando il gozzo; l'aggiunta di iodio tramite il sale iodato ripristina la normale sintesi ormonale."
+        },
+        {
+          "domanda": "Quali sono le differenze funzionali tra midollare e corteccia delle ghiandole surrenali?",
+          "risposta": "La midollare è la parte interna della ghiandola surrenale e produce adrenalina e noradrenalina, ormoni e neurotrasmettitori che regolano le reazioni rapide allo stress intenso o gli stati di rilassamento. La corteccia è invece la parte esterna e secerne aldosterone, che controlla il bilancio salino e la pressione arteriosa, cortisolo, che regola la glicemia e svolge un'azione antinfiammatoria, oltre a piccole quantità di ormoni sessuali. Le due porzioni non hanno connessioni fisiologiche dirette tra loro."
+        },
+        {
+          "domanda": "Cosa distingue la malattia di Addison dalla sindrome di Cushing?",
+          "risposta": "La malattia di Addison deriva da una ridotta produzione di ormoni da parte della corteccia surrenale, causando perdita di sodio e acqua, ipotensione, difficoltà a ricostruire il glucosio nel fegato e scurimento della pelle per l'eccesso di ACTH. La sindrome di Cushing è l'opposto ed è dovuta a un eccesso di cortisolo e aldosterone, spesso legato a tumori surrenalici. Essa provoca diabete mellito, consumo di proteine, obesità concentrata sul tronco, viso arrotondato a luna, pH basico e ipertensione."
+        }
+      ]
+    },
+    {
+      "titolo": "Pancreas endocrino, patologie glicemiche e regolazione del ciclo mestruale",
+      "testo": "Il pancreas è una ghiandola mista che affianca alla funzione esocrina digestiva, svolta tramite i dotti pancreatici, un'essenziale attività endocrina affidata alle isole di Langerhans (o isole pancreatiche). Queste isole secernono nel sangue due ormoni antagonisti che governano il metabolismo del glucosio: l'insulina e il glucagone. Dopo un pasto, quando la concentrazione di glucosio nel sangue aumenta, le isole pancreatiche rilasciano insulina, la quale stimola l'assorbimento del glucosio da parte dei tessuti, in particolare fegato, muscoli e cellule adipose. Nel fegato e nei muscoli il glucosio viene utilizzato per produrre energia o immagazzinato sotto forma di glicogeno, mentre nel tessuto adiposo viene convertito in grassi di riserva. Al contrario, durante il digiuno il pancreas secerne glucagone, che induce fegato, muscoli e cellule adipose a rilasciare glucosio nel circolo sanguigno per sostenere l'organismo. Questo meccanismo spiega perché i digiuni prolungati risultino controproducenti per chi desidera dimagrire: oltre a intaccare i grassi, il glucagone mobilita risorse dai muscoli causando degradazione muscolare e induce l'organismo, una volta ripresa l'alimentazione, a percepire una carestia accumulando il doppio del glucosio nei tessuti; è quindi preferibile associare piccoli pasti regolari all'attività fisica. Le alterazioni dell'azione insulinica danno origine al diabete mellito, distinto in due forme principali. Nel diabete di tipo 1, definito insulino-dipendente, il pancreas non produce insulina e le cellule, incapaci di assorbire il glucosio, ricorrono al catabolismo di proteine e grassi, provocando acidosi ematica potenzialmente letale se non trattata; i pazienti necessitano di iniezioni periodiche di insulina e devono assumere pasti regolari, portando con sé zuccheri rapidi per contrastare eventuali crisi di ipoglicemia e svenimenti. Nel diabete di tipo 2, non insulino-dipendente e spesso associato a obesità e sedentarietà, il pancreas produce regolarmente insulina, ma le cellule epatiche e corporee diventano insulino-resistenti: il glucosio resta nel sangue e viene espulso con le urine, una condizione prevenibile senza farmaci tramite dieta povera di grassi ed esercizio fisico. Infine, la regolazione del ciclo mestruale femminile illustra l'integrazione di più cicli di feedback ormonale. L'ipofisi avvia il ciclo secernendo l'ormone follicolo-stimolante (FSH, o gonadotropina A), che promuove la maturazione del follicolo ovarico, e l'ormone luteinizzante (LH, o gonadotropina B), che stimola la produzione di estradiolo. L'aumento del rapporto tra LH e FSH innesca l'ovulazione: l'ovocita lascia il follicolo, il cui epitelio si trasforma in corpo luteo secernendo grandi quantità di progesterone. Quest'ultimo ispessisce l'endometrio uterino preparandolo ad accogliere l'embrione; in assenza di fecondazione, il corpo luteo degenera, il progesterone crolla e l'endometrio si sfalda causando l'emorragia mestruale. Il preciso feedback di estradiolo e progesterone su ipotalamo e ipofisi può essere modulato farmacologicamente, come avviene nella pillola anticoncezionale e nella pillola del giorno dopo, sfruttando il continuo antagonismo e i diversi rapporti tra estrogeni e progesterone nelle varie fasi.",
+      "check_points": [
+        {
+          "domanda": "Come agiscono in modo opposto insulina e glucagone nella regolazione della glicemia?",
+          "risposta": "L'insulina viene secreta dalle isole di Langerhans dopo i pasti quando la glicemia è elevata e favorisce l'ingresso del glucosio nelle cellule di fegato, muscoli e tessuto adiposo, dove viene usato o accumulato come glicogeno e grassi. Il glucagone interviene invece durante il digiuno quando gli zuccheri scarseggiano, stimolando gli stessi tessuti a liberare glucosio nel sangue. In questo modo i due ormoni mantengono costante la disponibilità energetica dell'organismo."
+        },
+        {
+          "domanda": "Qual è la differenza fondamentale tra diabete mellito di tipo 1 e diabete di tipo 2?",
+          "risposta": "Nel diabete di tipo 1 il pancreas non produce insulina, per cui le cellule non possono assorbire il glucosio e sono costrette a degradare proteine e grassi con rischio di acidosi; la terapia richiede iniezioni di insulina esogena. Nel diabete di tipo 2, invece, il pancreas produce normalmente l'insulina, ma le cellule dell'organismo diventano insulino-resistenti e non rispondono più al segnale ormonale. In questo caso le iniezioni di insulina sono inutili e il controllo si basa su dieta ipolipidica e attività fisica."
+        },
+        {
+          "domanda": "Qual è il ruolo del corpo luteo e del progesterone durante il ciclo mestruale?",
+          "risposta": "Dopo l'ovulazione, indotta dall'aumento del rapporto tra LH e FSH, l'epitelio del follicolo lasciato libero dall'ovocita si trasforma in corpo luteo. Questa struttura produce elevate quantità di progesterone, che agisce sull'endometrio uterino facendolo ispessire per renderlo idoneo ad accogliere un eventuale embrione. Se non avviene la fecondazione, il corpo luteo degenera, i livelli di progesterone calano bruscamente e l'endometrio si rompe provocando la mestruazione."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Che cos'è il sistema endocrino e come garantisce la specificità d'azione degli ormoni?",
+      "back": "Il sistema endocrino è l'insieme di ghiandole e tessuti che secernono molecole segnale, chiamate ormoni, direttamente nel circolo sanguigno per regolare a lungo termine il metabolismo, l'accrescimento, la riproduzione e il mantenimento dell'omeostasi. A differenza delle ghiandole provviste di dotti escretori, come le ghiandole salivari, le ghiandole endocrine riversano i loro prodotti nel sangue, che raggiunge potenzialmente tutte le cellule del corpo. La specificità dell'azione ormonale non dipende dal percorso seguito nel sangue, bensì dalla presenza di recettori molecolari specifici sulle cellule dell'organo bersaglio. Solo le cellule dotate del recettore complementare legano l'ormone, attivando la sintesi proteica e modificando il proprio metabolismo, mentre tutte le altre cellule prive del recettore restano completamente insensibili al segnale chimico pur venendo bagnate dallo stesso sangue."
+    },
+    {
+      "front": "Qual è il legame evolutivo tra feromoni dei protisti e ormoni dei vertebrati?",
+      "back": "Dal punto di vista evolutivo, i sistemi endocrini traggono origine dai meccanismi di comunicazione e riconoscimento cellulare degli organismi eucariotici unicellulari, ossia gli antichi protisti, i cui precursori chimici sono i feromoni. Come gli ormoni, i feromoni agiscono su cellule bersaglio, ma vengono secreti nell'ambiente esterno per essere riconosciuti da individui conspecifici e guidare processi come l'accoppiamento e la coniugazione. Un esempio significativo riguarda i ciliati marini del genere Euplotes: il loro feromone proteico Er-1 possiede una particolare struttura ad alfa-elica capace di interagire con il recettore dell'interleuchina-2 umana, una molecola che stimola i linfociti T durante i processi infiammatori. Inoltre, nei vertebrati gli ormoni mostrano una forte conservazione chimica e non sono specie-specifici: ad esempio la tiroxina di cavallo, mucca o maiale è identica a quella umana e induce persino la metamorfosi precoce nei girini."
+    },
+    {
+      "front": "Come agiscono gli ormoni steroidei all'interno delle cellule bersaglio?",
+      "back": "Gli ormoni steroidei possiedono una struttura chimica di natura lipidica, essendo derivati dai grassi, caratteristica che consente loro di attraversare con facilità il doppio strato della membrana cellulare e di entrare nel citoplasma di tutte le cellule irrorate dai vasi sanguigni. Tuttavia, nelle cellule che non rappresentano il bersaglio specifico, l'ormone rimane libero nel citoplasma e viene progressivamente degradato senza produrre effetti. Nelle cellule bersaglio, invece, l'ormone steroideo incontra e lega uno specifico recettore citoplasmatico formando un complesso ormone-recettore. Questo complesso attraversa i pori della membrana nucleare ed entra nel nucleo, dove interagisce direttamente con il DNA. Tale legame attiva o disattiva la trascrizione di geni specifici, determinando quali proteine verranno prodotte dai ribosomi. Esempi tipici di ormoni steroidei sono gli ormoni sessuali, i glucocorticoidi e i mineralcorticoidi."
+    },
+    {
+      "front": "Come funziona il meccanismo d'azione degli ormoni peptidici?",
+      "back": "Gli ormoni peptidici sono molecole costituite da piccoli peptidi, proteine più grandi o amminoacidi che, a differenza degli ormoni steroidei, non riescono ad attraversare la membrana plasmatica delle cellule. Di conseguenza, i recettori specifici per gli ormoni peptidici si trovano esposti sulla superficie della membrana cellulare e non nel citoplasma. Quando l'ormone peptidico si lega al proprio recettore di membrana, agisce come primo messaggero. Il complesso ormone-recettore non entra nella cellula ma attiva, sul versante citoplasmatico, una seconda molecola chiamata secondo messaggero, come l'AMP ciclico. Questo secondo messaggero innesca una cascata enzimatica, cioè una sequenza di reazioni in cui ciascun enzima attiva numerosi altri enzimi a valle. In questo modo una singola molecola ormonale può generare migliaia di prodotti finali amplificando fortemente il segnale, senza mai interagire direttamente con il DNA nucleare."
+    },
+    {
+      "front": "Che cos'è il feedback negativo e come regola l'asse ipotalamo-ipofisi-tiroide?",
+      "back": "Il feedback negativo, o retroazione negativa, è il meccanismo di doppio comando con cui la maggior parte delle ghiandole endocrine mantiene l'omeostasi, funzionando in modo analogo a un termostato domestico che spegne la caldaia quando la stanza raggiunge la temperatura impostata. Nell'asse ipotalamo-ipofisi-tiroide, l'ipotalamo rilascia l'ormone TRH, che stimola l'ipofisi anteriore a secernere l'ormone TSH (ormone tireotropo). Il TSH agisce a sua volta sulla tiroide inducendola a produrre gli ormoni metabolici triiodotironina (T3) e tiroxina (T4). Quando le concentrazioni di T3 e T4 nel sangue raggiungono livelli adeguati o elevati, questi ormoni esercitano una doppia inibizione: bloccano sia il rilascio di TRH da parte dell'ipotalamo sia la secrezione di TSH da parte dell'adenoipofisi. Se invece T3 e T4 scendono troppo, l'inibizione cessa e l'asse riprende a stimolare la tiroide."
+    },
+    {
+      "front": "Quali sono le differenze tra adenoipofisi e neuroipofisi e quali ormoni rilasciano?",
+      "back": "L'ipofisi, o ghiandola pituitaria, è situata alla base del cranio nella sella turcica dell'osso sfenoide ed è formata da due lobi ravvicinati ma anatomicamente separati: il lobo anteriore, detto adenoipofisi, e il lobo posteriore, detto neuroipofisi. L'adenoipofisi produce e secerne diversi ormoni sotto il controllo dell'ipotalamo: alcuni agiscono su tessuti non endocrini, come l'ormone della crescita (GH), che stimola gli osteoblasti per l'accrescimento osseo dalla cartilagine, e la prolattina, che promuove la produzione di latte nelle ghiandole mammarie; altri hanno invece come bersaglio altre ghiandole endocrine, come il TSH per la tiroide e l'ACTH per la corteccia surrenale. La neuroipofisi non sintetizza ormoni propri ma rilascia nel sangue due ormoni prodotti dall'ipotalamo: l'ormone antidiuretico (ADH), che favorisce il riassorbimento renale di acqua quando il sangue è concentrato e durante il sonno, e l'ossitocina, responsabile delle contrazioni uterine nel parto e della fuoriuscita del latte."
+    },
+    {
+      "front": "Perché si forma il gozzo tiroideo e qual è il ruolo delle paratiroidi?",
+      "back": "La tiroide è una ghiandola a forma di farfalla che produce gli ormoni T3 e T4 legando atomi di iodio alle proprie molecole; per farlo, la ghiandola concentra lo iodio a livelli circa 25 volte superiori rispetto al sangue. Se la dieta è carente di iodio, la tiroide non riesce a sintetizzare T3 e T4. Venendo meno gli ormoni tiroidei in circolo, manca il feedback negativo su ipotalamo e ipofisi, che continuano a produrre TRH e TSH sovrastimolando la tiroide fino a farla gonfiare nel cosiddetto gozzo tiroideo, prevenibile facilmente con il sale iodato. Anatomicamente associate alla tiroide ma funzionalmente indipendenti da essa sono le ghiandole paratiroidi. Insieme alla calcitonina, esse regolano i livelli ematici di calcio e vitamina D, bilanciando il deposito e il rilascio di calcio dalle ossa. Poiché il calcio è essenziale per la trasmissione neurochimica dei neuroni, una sua carenza provoca tetania, ossia contrazioni e vibrazioni muscolari involontarie."
+    },
+    {
+      "front": "Quali ormoni producono le ghiandole surrenali e cosa accade nella malattia di Addison e nella sindrome di Cushing?",
+      "back": "Le ghiandole surrenali si trovano sopra i reni senza avere rapporti fisiologici con essi e comprendono due regioni indipendenti regolate dall'ipotalamo tramite ACTH. La midollare interna secerne adrenalina e noradrenalina, neurotrasmettitori e ormoni che orchestrano le risposte rapide allo stress intenso o gli stati di calma. La corteccia esterna produce invece aldosterone (mineralcorticoide che regola il riassorbimento renale di sali aumentando la pressione), cortisolo (glucocorticoide che eleva la glicemia, accumula zuccheri e lipidi e agisce da potente antinfiammatorio) e modeste quantità di ormoni sessuali. Un deficit della corteccia provoca la malattia di Addison: l'ACTH prodotto in eccesso per compensazione stimola anche la melanina scurendo la pelle, mentre la carenza di cortisolo e aldosterone causa perdita di sodio, ipotensione e grave vulnerabilità alle infezioni. Un eccesso ormonale corticale determina invece la sindrome di Cushing, con diabete mellito, catabolismo proteico, obesità al tronco, viso a luna piena, pH basico e ipertensione."
+    },
+    {
+      "front": "Come funzionano insulina e glucagone e qual è la differenza tra diabete di tipo 1 e tipo 2?",
+      "back": "Le isole di Langerhans del pancreas endocrino secernono insulina e glucagone per mantenere stabile la glicemia. Dopo un pasto, l'aumento degli zuccheri nel sangue stimola il rilascio di insulina, che induce fegato, muscoli e cellule adipose ad assorbire il glucosio per utilizzarlo o immagazzinarlo sotto forma di glicogeno e grassi. A digiuno viene invece secreto il glucagone, che stimola gli stessi tessuti a liberare glucosio nel sangue; per questo i digiuni prolungati possono causare degradazione muscolare e accumulo compensatorio di riserve. Il diabete mellito deriva da un'alterazione di questo sistema. Nel diabete di tipo 1, insulino-dipendente, il pancreas non produce insulina e le cellule metabolizzano proteine e grassi causando acidosi, richiedendo iniezioni periodiche di insulina e controllo dei pasti per evitare ipoglicemie. Nel diabete di tipo 2, non insulino-dipendente e legato spesso a obesità e sedentarietà, l'insulina viene prodotta ma le cellule diventano insulino-resistenti; il glucosio resta nel sangue e compare nelle urine, e la gestione si basa su dieta ipolipidica e attività fisica."
+    },
+    {
+      "front": "Come è regolato dal punto di vista ormonale il ciclo mestruale femminile?",
+      "back": "Il ciclo mestruale femminile rappresenta un sofisticato circuito di feedback che coinvolge ipotalamo, ipofisi e ovaie. Il ciclo inizia quando l'ipofisi secerne la gonadotropina A, ovvero l'ormone follicolo-stimolante (FSH), che promuove la maturazione del follicolo ovarico, insieme alla gonadotropina B, l'ormone luteinizzante (LH), sotto il cui stimolo il follicolo produce estradiolo. Quando il rapporto tra LH e FSH aumenta in modo marcato si verifica l'ovulazione: l'ovocita abbandona il follicolo e l'epitelio follicolare residuo si trasforma in una struttura endocrina chiamata corpo luteo. Il corpo luteo secerne grandi quantità di progesterone, ormone che agisce sull'endometrio uterino facendolo ispessire per accogliere un eventuale embrione. Se non avviene la fecondazione, il corpo luteo degenera, la produzione di progesterone crolla e l'endometrio si sfalda dando luogo all'emorragia mestruale. Il feedback di estradiolo e progesterone su ipotalamo e ipofisi regola l'intero ciclo ed è il bersaglio dei contraccettivi ormonali."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In seguito a uno stimolo fisiologico, un ormone viene secreto nel circolo sanguigno e raggiunge indistintamente le cellule del cuore, del fegato e dei muscoli, ma solo le cellule muscolari modificano il proprio metabolismo. Quale meccanismo spiega questa selettività?",
+      "opzioni": [
+        {
+          "testo": "Le ghiandole endocrine indirizzano l'ormone attraverso dotti specifici che sboccano direttamente nel tessuto muscolare, escludendo gli altri organi.",
+          "corretta": false
+        },
+        {
+          "testo": "Solo le cellule muscolari possiedono il recettore specifico capace di riconoscere e legare quella determinata molecola ormonale.",
+          "corretta": true
+        },
+        {
+          "testo": "Il sistema nervoso riduce temporaneamente l'afflusso di sangue verso cuore e fegato affinché l'ormone si concentri unicamente nei muscoli.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Gli ormoni vengono immessi direttamente nel circolo sanguigno e bagnano potenzialmente ogni cellula dell'organismo, ma possono agire soltanto sulle cellule bersaglio dotate del recettore specifico che li riconosce. Il primo distrattore è insidioso perché confonde le ghiandole endocrine con quelle provviste di dotti escretori, come le ghiandole salivari, che però non rilasciano ormoni nel sangue. Anche il terzo distrattore è errato perché la selettività ormonale non dipende dalla deviazione del flusso sanguigno da parte del sistema nervoso, bensì dal riconoscimento molecolare a livello cellulare."
+    },
+    {
+      "domanda": "Un agricoltore vuole eliminare le larve di un insetto che danneggiano il grano senza disperdere sostanze tossiche per l'uomo o per i fiumi, e decide di trattare il campo con ormone giovanile. Quale effetto produce questo intervento sul ciclo dell'insetto?",
+      "opzioni": [
+        {
+          "testo": "Accelera la metamorfosi delle larve trasformandole precocemente in adulti sterili, che muoiono prima di riuscire a nutrirsi delle spighe di grano.",
+          "corretta": false
+        },
+        {
+          "testo": "Blocca il passaggio dell'emolinfa nella parte posteriore dell'insetto impedendo al cuore dorsale di irrorare i tessuti larvali fino alla morte immediata.",
+          "corretta": false
+        },
+        {
+          "testo": "Impedisce alle larve di compiere la muta e di diventare adulte, mantenendole nello stadio larvale fino alla morte senza possibilità di riprodursi.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "L'ormone giovanile agisce in contrapposizione all'ormone della muta, mantenendo l'insetto nello stadio giovane e bloccando la metamorfosi verso la fase adulta, che è l'unica deputata alla riproduzione. Questo principio è alla base dei pesticidi di tipo 3, che risultano innocui per l'uomo e per l'ambiente poiché non contengono tossine. Il primo distrattore è ingannevole perché inverte l'effetto dell'ormone giovanile con quello dell'ormone della muta o con l'accelerazione della metamorfosi osservata nei girini trattati con tiroxina."
+    },
+    {
+      "domanda": "Mettendo a confronto il meccanismo d'azione cellulare degli ormoni steroidei e di quelli peptidici, qual è la differenza decisiva nel modo in cui modificano l'attività della cellula bersaglio?",
+      "opzioni": [
+        {
+          "testo": "Gli ormoni steroidei entrano nel nucleo legandosi al DNA per regolare la trascrizione genica, mentre quelli peptidici agiscono dalla membrana tramite un secondo messaggero.",
+          "corretta": true
+        },
+        {
+          "testo": "Gli ormoni peptidici attraversano la membrana cellulare grazie alla loro natura lipidica, mentre gli ormoni steroidei attivano l'AMP ciclico restando all'esterno.",
+          "corretta": false
+        },
+        {
+          "testo": "Gli ormoni steroidei attivano una cascata enzimatica nel citoplasma senza entrare nel nucleo, mentre gli ormoni peptidici si legano direttamente ai ribosomi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Gli ormoni steroidei hanno struttura lipidica, attraversano la membrana cellulare, legano un recettore citoplasmatico ed entrano nel nucleo per attivare o disattivare specifici geni sul DNA. Gli ormoni peptidici, invece, non possono oltrepassare la membrana plasmatica: fungono da primo messaggero legandosi a un recettore di superficie e attivando nel citoplasma un secondo messaggero (come l'AMP ciclico) che innesca una cascata enzimatica. Il secondo distrattore è particolarmente insidioso perché inverte esattamente le caratteristiche chimiche e i meccanismi delle due classi ormonali."
+    },
+    {
+      "domanda": "Nel 1912 uno scienziato nutrì dei girini con porzioni di tiroide di cavallo, osservando che gli animali si trasformavano in rane molto prima del normale e con dimensioni corporee ridotte. Che cosa dimostra principalmente questo esperimento?",
+      "opzioni": [
+        {
+          "testo": "Gli ormoni dei vertebrati non sono specie-specifici nella loro struttura chimica, mentre la specificità della risposta dipende dall'organo bersaglio che li riceve.",
+          "corretta": true
+        },
+        {
+          "testo": "La tiroxina è un ormone specie-specifico che nei mammiferi stimola l'accrescimento scheletrico, mentre negli anfibi inibisce lo sviluppo corporeo.",
+          "corretta": false
+        },
+        {
+          "testo": "Le ghiandole endocrine degli anfibi non producono tiroxina endogena e dipendono dall'assunzione alimentare di ormoni esterni per completare la metamorfosi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La tiroxina di cavallo è chimicamente uguale a quella di altri vertebrati e ha potuto attivare i recettori dei girini accelerando il loro metabolismo e anticipando la metamorfosi in rane più piccole. Questo prova che gli ormoni non sono specie-specifici e che l'effetto biologico è determinato dall'organo bersaglio dell'organismo ricevente. Il secondo distrattore è fuorviante perché afferma il contrario rispetto alla conservazione evolutiva degli ormoni e confonde l'azione della tiroxina con quella dell'ormone della crescita sulle ossa."
+    },
+    {
+      "domanda": "In una persona che segue una dieta gravemente carente di iodio, gli esami evidenziano un ingrossamento visibile della tiroide (gozzo tiroideo). Qual è la sequenza di eventi che porta a questa condizione?",
+      "opzioni": [
+        {
+          "testo": "La carenza di iodio stimola la tiroide a produrre quantità eccessive di T3 e T4, che sovraccaricano le cellule ghiandolari provocandone il rigonfiamento.",
+          "corretta": false
+        },
+        {
+          "testo": "Le paratiroidi, prive di iodio, secernono calcitonina in eccesso sulla tiroide adiacente, inducendo un accumulo anomalo di calcio nel tessuto ghiandolare.",
+          "corretta": false
+        },
+        {
+          "testo": "La mancata sintesi di T3 e T4 elimina il feedback negativo su ipotalamo e ipofisi, che continuano a produrre TRH e TSH stimolando incessantemente la tiroide.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Per produrre T3 e T4 la tiroide deve legare lo iodio alle proprie molecole; se lo iodio manca nella dieta, la sintesi di questi ormoni si arresta. Venendo meno T3 e T4 nel sangue, si interrompe l'inibizione a feedback negativo su ipotalamo e ipofisi anteriore, che continuano a inviare TRH e TSH sovrastimolando la ghiandola fino a farla gonfiare. Il primo distrattore è insidioso perché inverte causa ed effetto, attribuendo il gonfiore a un eccesso di ormoni tiroidei anziché alla loro assenza."
+    },
+    {
+      "domanda": "L'ipofisi è suddivisa in adenoipofisi (lobo anteriore) e neuroipofisi (lobo posteriore). Quale affermazione distingue correttamente l'attività di queste due porzioni?",
+      "opzioni": [
+        {
+          "testo": "L'adenoipofisi controlla tessuti non endocrini tramite ossitocina e GH, mentre la neuroipofisi regola tiroide e surrenali mediante TSH e ACTH.",
+          "corretta": false
+        },
+        {
+          "testo": "L'adenoipofisi secerne ormoni propri come GH, prolattina, TSH e ACTH, mentre la neuroipofisi rilascia ADH e ossitocina prodotti dall'ipotalamo.",
+          "corretta": true
+        },
+        {
+          "testo": "I due lobi sono collegati anatomicamente da un dotto interno attraverso cui la neuroipofisi trasferisce gli ormoni ipotalamici verso il lobo anteriore.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'adenoipofisi produce ormoni diretti sia a bersagli non endocrini (come GH e prolattina) sia ad altre ghiandole endocrine (come TSH e ACTH), mentre la neuroipofisi rilascia nel circolo ADH e ossitocina, legati alle funzioni dell'ipotalamo. Il primo distrattore è particolarmente ingannevole perché mescola ormoni effettivamente presenti nella lezione attribuendoli però al lobo sbagliato. Anche il terzo distrattore è errato perché i due lobi dell'ipofisi sono strutture anatomicamente separate, sebbene molto ravvicinate."
+    },
+    {
+      "domanda": "Uno studente legge che, in passato, l'asportazione accidentale delle ghiandole paratiroidi durante un intervento alla tiroide provocava nel paziente contrazioni muscolari involontarie e vibrazioni incontrollate (tetania). Quale spiegazione rende conto di questo effetto?",
+      "opzioni": [
+        {
+          "testo": "La perdita delle paratiroidi altera l'equilibrio del calcio nel sangue, elemento indispensabile per la normale trasmissione degli stimoli neurochimici nei neuroni.",
+          "corretta": true
+        },
+        {
+          "testo": "L'intervento interrompe la connessione funzionale diretta tra tiroide e paratiroidi, impedendo alla tiroxina di regolare la contrazione delle fibre muscolari.",
+          "corretta": false
+        },
+        {
+          "testo": "L'assenza delle paratiroidi blocca il rilascio di ADH dalla neuroipofisi, provocando una ritenzione idrica che ipereccita il sistema nervoso periferico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le paratiroidi, insieme alla calcitonina, regolano i livelli ematici di calcio e vitamina D controllando il deposito e il rilascio di calcio dalle ossa; quando il calcio nel sangue scarseggia, i neuroni vanno incontro a una super stimolazione che causa contrazioni muscolari involontarie dette tetania. Il secondo distrattore è molto insidioso perché sfrutta la vicinanza anatomica delle paratiroidi alla tiroide, dimenticando che tra le due strutture esiste solo un rapporto anatomico e non un legame funzionale."
+    },
+    {
+      "domanda": "Un paziente presenta pelle molto scura, pressione arteriosa bassa, perdita di sodio attraverso i reni ed estrema vulnerabilità anche a un banale raffreddore. Quale squilibrio ormonale spiega questo quadro clinico?",
+      "opzioni": [
+        {
+          "testo": "Un eccesso di cortisolo e aldosterone prodotto dalla corteccia surrenale, tipico della sindrome di Cushing, che altera la pressione arteriosa e il pH.",
+          "corretta": false
+        },
+        {
+          "testo": "Una sovrapproduzione di adrenalina e noradrenalina da parte della midollare surrenale, che mantiene l'organismo in uno stato cronico di stress.",
+          "corretta": false
+        },
+        {
+          "testo": "Un deficit degli ormoni della corteccia surrenale tipico della malattia di Addison, in cui l'eccesso compensatorio di ACTH stimola anche la melanina.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nella malattia di Addison la corteccia surrenale produce quantità insufficienti di cortisolo e aldosterone: ciò provoca perdita renale di sodio e acqua, ipotensione e incapacità di reagire alle infezioni. Nel tentativo di stimolare la corteccia carente, viene iperprodotto l'ormone adrenocorticotropo (ACTH), che attiva anche la sintesi di melanina scurendo la pelle. Il primo distrattore è insidioso perché cita la stessa ghiandola e gli stessi ormoni ma descrive la sindrome opposta (Cushing), caratterizzata invece da ipertensione, obesità del tronco e viso a luna."
+    },
+    {
+      "domanda": "Un paziente affetto da diabete mellito produce quantità normali di insulina dal pancreas, ma il glucosio resta comunque nel sangue e viene espulso con le urine. Perché in questo caso le iniezioni di insulina non risolverebbero il problema?",
+      "opzioni": [
+        {
+          "testo": "Nel diabete di tipo 1 il glucagone delle isole di Langerhans neutralizza l'insulina iniettata prima che possa raggiungere le cellule del fegato.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel diabete di tipo 2 le cellule del fegato e del resto del corpo sono diventate insulino-resistenti e non rispondono più al segnale dell'ormone.",
+          "corretta": true
+        },
+        {
+          "testo": "L'accumulo eccessivo di glicogeno nei muscoli impedisce all'insulina esogena di attraversare la membrana cellulare e raggiungere il DNA nucleare.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel diabete mellito di tipo 2, non insulino-dipendente, il pancreas secerne regolarmente l'insulina, ma le cellule bersaglio non interagiscono più con essa diventando insulino-resistenti; pertanto aggiungere altra insulina tramite iniezioni è inutile e la prevenzione si affida a dieta povera di grassi ed esercizio fisico. Il primo distrattore è ingannevole perché confonde il diabete di tipo 2 con quello di tipo 1 (dove invece l'insulina manca del tutto) e attribuisce al glucagone un blocco chimico inesistente."
+    },
+    {
+      "domanda": "Durante la seconda metà del ciclo mestruale femminile, in assenza di fecondazione, si verifica la rottura dell'endometrio con conseguente emorragia mestruale. Quale variazione ormonale determina direttamente questo evento?",
+      "opzioni": [
+        {
+          "testo": "L'aumento improvviso del rapporto tra LH e FSH stimola la maturazione di un nuovo follicolo che provoca il distacco della mucosa uterina.",
+          "corretta": false
+        },
+        {
+          "testo": "La degenerazione del corpo luteo fa calare la produzione di progesterone, ormone indispensabile per mantenere ispessito l'endometrio.",
+          "corretta": true
+        },
+        {
+          "testo": "L'estradiolo secreto dall'ipofisi anteriore attiva l'ossitocina, inducendo contrazioni uterine che interrompono l'afflusso sanguigno all'endometrio.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Dopo l'ovulazione, il follicolo si trasforma in corpo luteo e secerne grandi quantità di progesterone per ispessire l'endometrio e prepararlo a un eventuale embrione; se la fecondazione non avviene, il corpo luteo degenera, il progesterone crolla e l'endometrio si sfalda. Il primo distrattore è insidioso perché descrive correttamente il meccanismo dell'ovulazione (l'aumento del rapporto tra LH e FSH), ma lo colloca nella fase sbagliata attribuendogli la causa della mestruazione. Il terzo distrattore è errato perché l'estradiolo è prodotto dal follicolo ovarico e non dall'ipofisi."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
