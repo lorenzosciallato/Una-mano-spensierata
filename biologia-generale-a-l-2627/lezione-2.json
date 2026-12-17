@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Divisione cellulare",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla crescita e divisione della cellula eucariotica ai meccanismi della riproduzione sessuale e asessuale negli organismi viventi",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere le fasi del ciclo cellulare (G1, S, G2, M) e la condensazione del DNA in cromosomi.",
+      "Distinguere le quattro fasi della mitosi e le differenze di citodieresi tra cellula animale e vegetale.",
+      "Spiegare i meccanismi di morte cellulare (necrosi e apoptosi) e le funzioni biologiche della mitosi.",
+      "Analizzare la meiosi, il crossing over e la formazione dei gameti aploidi nella riproduzione sessuale.",
+      "Valutare i vantaggi evolutivi della sessualità rispetto alla riproduzione asessuale tramite esempi naturali."
+    ],
+    "concetto_fondamentale": "Mentre la mitosi assicura la crescita, la rigenerazione e la riproduzione asessuale generando cellule figlie geneticamente identiche (cloni), la meiosi dimezza il corredo cromosomico da diploide ad aploide e rimescola il patrimonio genetico tramite assortimento casuale e crossing over, producendo gameti unici alla base della variabilità biologica.",
+    "nota_extra": "Prima di memorizzare i nomi delle singole sottofasi, concentrati sul significato biologico di ciò che accade al DNA: capire quando i cromosomi si duplicano in cromatidi fratelli e quando invece si separano gli omologhi rende immediata la differenza tra mitosi e meiosi. Ripassa anche brevemente le macromolecole biologiche e la struttura degli organuli cellulari come base preliminare.",
+    "domande_autovalutazione": [
+      "Che cosa avviene rispettivamente nelle fasi G1, S, G2 e M del ciclo cellulare e che cosa si intende per interfase?",
+      "Qual è la differenza strutturale e funzionale tra cromatidi fratelli e cromosomi omologhi?",
+      "In che modo la citodieresi di una cellula vegetale differisce da quella di una cellula animale?",
+      "Perché la necrosi provoca infiammazione nei tessuti mentre l'apoptosi no?",
+      "Quali sono i due eventi fondamentali della meiosi I che la distinguono dalla mitosi e garantiscono la variabilità genetica?",
+      "In che modo i rotiferi e i parameci dimostrano che riproduzione e sessualità possono operare come processi distinti?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "ciclo-cellulare-cromosomi",
+      "titolo_breve": "1. Il ciclo cellulare e i cromosomi",
+      "sottotitolo": "Crescita cellulare, replicazione del DNA e compattamento della cromatina",
+      "titolo_esteso": "1. Il ciclo cellulare e i cromosomi",
+      "testo_modale": "<p>Il <strong>ciclo cellulare</strong> è la sequenza ordinata di crescita, replicazione del DNA e divisione comune a tutte le cellule eucariotiche, sia animali sia vegetali. Viene suddiviso in quattro fasi continue: <strong>G1</strong>, <strong>S</strong>, <strong>G2</strong> (che insieme formano l'<strong>interfase</strong>) e <strong>M</strong> (mitosi).</p><ul><li><strong>Fase G1 (Growth 1):</strong> la cellula cresce e sintetizza proteine funzionali necessarie alle fasi successive.</li><li><strong>Fase S (Sintesi):</strong> avviene la replicazione semiconservativa del DNA; ogni cromosoma singolo si duplica formando una <strong>diade</strong> composta da due <strong>cromatidi fratelli</strong> identici uniti nel <strong>centromero</strong>.</li><li><strong>Fase G2 (Growth 2):</strong> la cellula produce proteine strutturali e raggiunge il massimo accrescimento prima di dividersi.</li></ul><p>Prima della divisione, la <strong>cromatina</strong> nucleare (DNA avvolto attorno a proteine chiamate <strong>istoni</strong>) si compatta mediante superavvolgimento in corpuscoli solidi e trasportabili, i <strong>cromosomi</strong>, evitando la frammentazione del materiale genetico.</p>"
+    },
+    {
+      "id": "mitosi-e-morte-cellulare",
+      "titolo_breve": "2. Mitosi, citodieresi e morte cellulare",
+      "sottotitolo": "Divisione equazionale in due cloni, rigenerazione e vie di uscita dal ciclo",
+      "titolo_esteso": "2. Mitosi, citodieresi e morte cellulare",
+      "testo_modale": "<p>La <strong>mitosi</strong> (fase M) ripartisce equamente il DNA duplicato in due cellule figlie geneticamente identiche alla cellula madre (<strong>cloni</strong>) attraverso quattro sottofasi: <strong>profase</strong>, <strong>metafase</strong>, <strong>anafase</strong> e <strong>telofase</strong>.</p><ul><li><strong>Meccanismo:</strong> la membrana nucleare si dissolve, i <strong>centrioli</strong> migrano ai poli opposti formando il <strong>fuso mitotico</strong>, i cromosomi si allineano all'equatore e i <strong>microtubuli</strong> separano i cromatidi fratelli trascinandoli ai poli opposti.</li><li><strong>Citodieresi:</strong> nella cellula animale la divisione procede per strozzatura dalla periferia verso il centro; nella cellula vegetale, dotata di parete rigida, vescicole del Golgi costruiscono la nuova membrana dal centro verso la periferia.</li><li><strong>Funzioni e morte cellulare:</strong> la mitosi permette l'accrescimento dallo zigote, la riproduzione asessuale e la rigenerazione (come nel fegato o nelle stelle marine). Le cellule differenziate come i neuroni escono dal ciclo, così come le cellule destinate a morire per <strong>necrosi</strong> (danno acuto con infiammazione) o per <strong>apoptosi</strong> (morte programmata priva di infiammazione).</li></ul>"
+    },
+    {
+      "id": "meiosi-e-variabilita",
+      "titolo_breve": "3. La meiosi e la variabilità genetica",
+      "sottotitolo": "Riduzione da diploide ad aploide, crossing over e gametogenesi",
+      "titolo_esteso": "3. La meiosi e la variabilità genetica",
+      "testo_modale": "<p>Le cellule somatiche umane sono <strong>diploidi (2n)</strong> con 46 cromosomi (22 coppie di <strong>autosomi omologhi</strong> e una coppia sessuale XX o XY), mentre i <strong>gameti</strong> sono <strong>aploidi (n)</strong> con 23 cromosomi. La <strong>meiosi</strong> avviene negli organi riproduttivi (testicoli e ovaie) mediante una sola duplicazione del DNA seguita da due divisioni successive, producendo quattro cellule aploidi.</p><ul><li><strong>Meiosi I (riduzionale):</strong> nella profase I i <strong>cromosomi omologhi</strong> si appaiano e si scambiano segmenti tramite <strong>crossing over</strong> nei punti detti <strong>chiasmi</strong>; nell'anafase I i microtubuli separano le intere diadi omologhe anziché i singoli cromatidi.</li><li><strong>Meiosi II:</strong> equivale a una mitosi e separa i cromatidi fratelli nelle quattro cellule finali.</li><li><strong>Gametogenesi:</strong> la <strong>spermatogenesi</strong> genera migliaia di spermatozoi funzionali, mentre l'<strong>ovogenesi</strong> produce una sola cellula uovo feconda e tre <strong>globuli polari</strong> che degenerano.</li></ul><p>Grazie all'assortimento casuale dei cromosomi e al crossing over, ogni gamete e ogni nuovo zigote risultano geneticamente unici.</p>"
+    },
+    {
+      "id": "sessualita-e-riproduzione",
+      "titolo_breve": "4. Sessualità, riproduzione ed evoluzione",
+      "sottotitolo": "Confronto tra strategie asessuali, sessuali e processi indipendenti",
+      "titolo_esteso": "4. Sessualità, riproduzione ed evoluzione",
+      "testo_modale": "<p>In biologia <strong>riproduzione</strong> e <strong>sessualità</strong> sono processi distinti, benché nei vertebrati risultino fusi. La riproduzione asessuale offre un vantaggio numerico immediato, come mostrano le popolazioni unisessuali di <strong>lucertole</strong> (solo femmine che depongono uova diploidi per mitosi), ma genera cloni vulnerabili a bruschi cambiamenti ambientali.</p><ul><li><strong>Vantaggio evolutivo della sessualità:</strong> nelle popolazioni bisessuali la ricombinazione genetica produce individui diversi, aumentando la probabilità che parte della specie sopravviva a eventi critici come cali termici o eruzioni.</li><li><strong>Strategia mista nei rotiferi:</strong> questi microscopici animali d'acqua dolce si riproducono asessualmente in condizioni favorevoli, ma passano alla meiosi e alla fecondazione prima che lo stagno si prosciughi, formando <strong>uova dormienti (cisti)</strong> resistenti.</li><li><strong>Sessualità senza riproduzione nel paramecio:</strong> il protista ciliato si divide per mitosi trasversale, ma in condizioni avverse attua la <strong>coniugazione</strong> tra due dei suoi 14 <strong>mating type</strong> riconosciuti tramite <strong>feromoni</strong>, scambiando materiale genetico e ringiovanendo senza aumentare di numero.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Il ciclo cellulare, l'interfase e la struttura dei cromosomi",
+      "testo": "Ogni cellula eucariotica possiede un ciclo vitale definito, chiamato ciclo cellulare, che comprende la sequenza ordinata di accrescimento, replicazione del patrimonio genetico e divisione cellulare. Questa organizzazione è comune sia alle cellule animali sia a quelle vegetali, entrambe caratterizzate dalla compartimentazione del DNA all'interno del nucleo, delimitato da una doppia membrana fosfolipidica detta membrana nucleare, analoga nella struttura alla membrana plasmatica esterna. Sebbene il ciclo cellulare sia un processo biologico continuo, viene suddiviso per comodità di studio in quattro fasi principali: G1, S, G2 e M. Le prime tre costituiscono l'interfase, ovvero il periodo compreso tra una divisione e la successiva. In passato si riteneva che le fasi G1 e G2 fossero semplici pause di attesa, motivo per cui la lettera G indicava il termine gap (interruzione); le indagini citologiche hanno invece dimostrato un'intensa attività biochimica, trasformando il significato della sigla in growth (crescita). Nella fase G1 la cellula aumenta leggermente di volume e sintetizza soprattutto proteine funzionali necessarie a preparare i passaggi successivi. Segue la fase S, dedicata alla sintesi di nuovo DNA: affinché le due cellule figlie ricevano un corredo completo, il DNA a doppia elica si replica in modo semiconservativo, generando due copie identiche a partire da ciascuna molecola originaria. Nella fase G2 la cellula produce abbondanti proteine strutturali e raggiunge il massimo accrescimento dimensionale prima di entrare nella fase M di divisione. Durante gran parte dell'interfase il DNA non è visibile sotto forma di bastoncelli distinti, ma si trova disteso nel nucleo come cromatina, un complesso di acido desossiribonucleico e proteine. Per poter ripartire con precisione il materiale genetico senza spezzarlo o disperderlo come avverrebbe con una massa fluida, poco prima della divisione la cromatina si compatta tramite un intenso superavvolgimento attorno a proteine specifiche dette istoni. Questa condensazione riduce filamenti che distesi misurerebbero alcuni metri in corpuscoli solidi inferiori al micron, i cromosomi. Dopo la fase S, ciascun cromosoma appare come una diade formata da due bastoncelli identici chiamati cromatidi fratelli o gemelli, uniti in corrispondenza di una strozzatura centrale nota come centromero. Non tutte le cellule mantengono attivo questo ciclo per tutta la vita dell'organismo: molte cellule altamente differenziate, come i neuroni adulti, escono definitivamente dal ciclo cellulare perdendo la capacità di dividersi, ragione per cui le lesioni gravi al midollo spinale che interrompono la connessione tra sistema nervoso centrale e periferico non possono essere riparate spontaneamente.",
+      "check_points": [
+        {
+          "domanda": "Come è cambiato il significato della sigla G nelle fasi G1 e G2 del ciclo cellulare?",
+          "risposta": "Originariamente i biologi utilizzavano la lettera G per indicare il termine inglese gap, cioè interruzione, poiché pensavano che la cellula non svolgesse attività rilevanti in attesa della fase successiva. Studi citologici più approfonditi hanno rivelato che in realtà durante questi intervalli la cellula lavora attivamente e si accresce. Di conseguenza la lettera G è stata mantenuta, ma oggi viene interpretata come growth, ossia crescita, distinguendo la sintesi di proteine funzionali in G1 da quella di proteine strutturali in G2."
+        },
+        {
+          "domanda": "Perché la cromatina deve condensarsi in cromosomi prima della fase M?",
+          "risposta": "Durante l'interfase il DNA si trova in forma distesa nella cromatina, associato a proteine, e risulterebbe estremamente difficile da spartire in modo equo tra due cellule figlie senza causare rotture o errori di distribuzione. Avvolgendosi sugli istoni e subendo un processo di superavvolgimento, filamenti lunghi metri si compattano in corpuscoli solidi inferiori al micron. Questa forma compatta e definita consente ai microtubuli del fuso mitotico di agganciare i centromeri e trasportare i cromosomi con precisione ai poli opposti."
+        },
+        {
+          "domanda": "Che cosa distingue la fase S dalla fase G2 e che cos'è una diade?",
+          "risposta": "La fase S è caratterizzata dalla sintesi di nuovo DNA mediante replicazione semiconservativa, pur accompagnandosi a un ulteriore lieve aumento delle dimensioni cellulari. La fase G2 è invece dedicata alla produzione di proteine strutturali e rappresenta il momento di massimo accrescimento della cellula prima della divisione. Al termine della fase S ogni cromosoma risulta duplicato in una diade, cioè una struttura formata da due cromatidi fratelli con sequenza genetica identica uniti nel centromero."
+        }
+      ]
+    },
+    {
+      "titolo": "La mitosi, la citodieresi, le funzioni biologiche e la morte cellulare",
+      "testo": "La fase M del ciclo cellulare comprende la mitosi, suddivisa nelle quattro sottofasi di profase, metafase, anafase e telofase, e si conclude con la separazione fisica delle due cellule figlie. Nella profase la cromatina completa la condensazione nei cromosomi duplicati, la membrana nucleare viene progressivamente riassorbita fino a scomparire e due organuli chiamati centrosomi o centrioli migrano ai poli opposti della cellula. Da questi poli si irradiano fasci di microtubuli che costituiscono il fuso mitotico e si agganciano ai centromeri dei cromosomi. Nella metafase i cromosomi, ormai privi di involucro nucleare, vengono disposti all'equatore del fuso formando la piastra metafasica e sottoposti a una trazione equilibrata da entrambi i poli. Durante l'anafase i centromeri si dividono e i cromatidi fratelli di ciascuna diade si separano: ciascun cromatidio diventa così un singolo cromosoma indipendente e viene trascinato verso uno dei due poli opposti della cellula. Nella telofase i singoli cromosomi raggiungono i poli, attorno a essi inizia a riformarsi la membrana nucleare e la cellula avvia la citodieresi, ossia la divisione del citoplasma. Il risultato finale è la formazione di due cellule figlie di dimensioni dimezzate rispetto alla cellula in G2, ma geneticamente identiche tra loro e alla cellula madre, definite perciò cloni. Il meccanismo di divisione citoplasmatica differisce tra cellule animali e vegetali: nelle cellule animali si forma una strozzatura della membrana plasmatica che procede dalla periferia verso il centro fino a separare le due figlie; nelle cellule vegetali, invece, la presenza di una parete cellulare rigida impedisce la strozzatura esterna, per cui vescicole prodotte dall'apparato di Golgi si fondono al centro della cellula costruendo la nuova membrana e poi la parete dal centro verso la periferia. La mitosi svolge ruoli biologici essenziali: negli organismi unicellulari come alcuni flagellati coincide con la riproduzione dell'intero individuo, mentre negli organismi pluricellulari permette l'accrescimento a partire dall'unica cellula iniziale, lo zigote, fino a formare miliardi di cellule specializzate. Inoltre consente la riproduzione asessuale in diversi invertebrati, come la gemmazione nell'Hydra d'acqua dolce, e sostiene la rigenerazione di parti mancanti, evidente nei vermi piatti sezionati, nelle stelle marine capaci di ricostruire l'intero corpo da un singolo braccio e, nell'uomo, nella rigenerazione del fegato dopo asportazioni parziali. Infine, le cellule possono uscire dal ciclo cellulare non solo per differenziamento, ma anche per morte cellulare, che avviene secondo due modalità opposte: la necrosi e l'apoptosi. La necrosi deriva da traumi fisici, agenti tossici o mancanza di nutrienti, provoca la rottura della membrana con fuoriuscita del citoplasma nello spazio extracellulare e scatena una risposta infiammatoria nei tessuti circostanti, come accade in seguito a un graffio o al contatto con un acido. L'apoptosi è invece una morte cellulare programmata o suicidio cellulare guidato geneticamente: la cellula si disgrega in corpi apoptotici ordinati che vengono fagocitati dalle cellule vicine senza provocare infiammazione. Questo meccanismo elimina cellule con anomalie genetiche, globuli bianchi ormai carichi di patogeni e strutture embrionali temporanee, come le commessure tra le dita di mani e piedi riassorbite durante lo sviluppo.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza fondamentale tra l'anafase mitotica e la citodieresi animale rispetto a quella vegetale?",
+          "risposta": "Nell'anafase mitotica si spezzano i centromeri che tenevano uniti i cromatidi fratelli, trasformando ciascun cromatidio in un cromosoma singolo che migra verso un polo cellulare. Al termine della telofase, la citodieresi separa le due cellule figlie con modalità diverse nei due regni: nelle cellule animali avviene per strozzatura dalla periferia verso il centro. Nelle cellule vegetali, invece, la parete cellulare rigida impedisce la strozzatura e la divisione procede dal centro verso la periferia grazie a vescicole del Golgi."
+        },
+        {
+          "domanda": "Perché i pescatori che tagliavano in due le stelle marine ottenevano l'effetto opposto a quello desiderato?",
+          "risposta": "Le stelle marine si nutrono di molluschi come cozze e vongole e i pescatori cercavano di eliminarle spaccandole con un coltello prima di rigettarle in mare. Tuttavia, questi invertebrati possiedono una capacità rigenerativa molto spiccata basata sulla divisione mitotica delle proprie cellule. Di conseguenza, da ciascuna metà o persino da un singolo braccio si rigenerava un intero organismo completo, raddoppiando il numero di stelle marine invece di ridurlo."
+        },
+        {
+          "domanda": "In che cosa si differenziano necrosi e apoptosi sia per le cause sia per gli effetti sui tessuti?",
+          "risposta": "La necrosi è una morte accidentale causata da danni fisici, sostanze tossiche o assenza di nutrienti, che porta alla rottura della cellula e al riversamento del contenuto citoplasmatico all'esterno, generando infiammazione, gonfiore e calore nei tessuti. L'apoptosi è invece una morte cellulare programmata geneticamente, in cui la cellula si frammenta in corpi apoptotici riassorbiti dalle cellule adiacenti senza innescare infiammazione. Essa interviene sia per eliminare cellule danneggiate o globuli bianchi dopo l'ingestione di patogeni, sia per rimodellare tessuti durante lo sviluppo embrionale."
+        }
+      ]
+    },
+    {
+      "titolo": "Aploidia, diploidia e il meccanismo della meiosi",
+      "testo": "Per comprendere la riproduzione con processi sessuali è indispensabile distinguere la condizione aploide da quella diploide, entrambe riferite al numero di cromosomi presenti in una cellula. Una cellula aploide, indicata con la lettera n, contiene un solo cromosoma per ciascun tipo; una cellula diploide, indicata con 2n, possiede invece due cromosomi per ogni tipo, organizzati in coppie di cromosomi omologhi. Nella specie umana le cellule somatiche sono diploidi e contengono 46 cromosomi totali, suddivisi in 22 coppie di cromosomi omologhi più una coppia di cromosomi sessuali (XX nelle femmine e XY nei maschi). I cromosomi omologhi non vanno confusi con i cromatidi fratelli: mentre i cromatidi fratelli sono copie identiche dello stesso DNA, i cromosomi omologhi portano gli stessi tipi di geni nello stesso ordine, ad esempio il gene per il colore degli occhi, ma possono avere sequenze leggermente diverse che determinano varianti differenti dello stesso carattere, come occhi verdi o occhi neri. I gameti, cioè le cellule sessuali (spermatozoo e cellula uovo), fanno eccezione rispetto alle cellule somatiche perché sono aploidi: nell'uomo possiedono 23 cromosomi. Se i gameti fossero prodotti per mitosi e mantenessero 46 cromosomi, alla fecondazione lo zigote ne avrebbe 92, raddoppiando il contenuto di DNA a ogni generazione e uscendo dalla specie di appartenenza. Il dimezzamento del corredo cromosomico è garantito da un tipo speciale di divisione cellulare chiamata meiosi, che negli animali avviene esclusivamente in cellule specializzate localizzate negli organi riproduttivi, ossia i testicoli nel maschio e le ovaie nella femmina. Per dimezzare il numero di cromosomi, la cellula che intraprende la meiosi duplica il proprio DNA una sola volta, durante la fase S precedente, ma si divide due volte consecutive, attraversando la prima divisione meiotica (profase I, metafase I, anafase I, telofase I) e la seconda divisione meiotica (profase II, metafase II, anafase II, telofase II), generando quattro cellule finali aploidi. In testi specialistici o di botanica alcune sottofasi della profase I ricevono nomi specifici come zigotene, pachitene e diplotene, ma la logica di fondo resta legata al comportamento delle coppie omologhe. Nella profase I, a differenza di quanto avviene nella mitosi, i cromosomi omologhi duplicati si avvicinano e si appaiano strettamente tra loro. In questa fase avviene un evento esclusivo della meiosi chiamato crossing over: i cromatidi di cromosomi omologhi si sovrappongono in punti detti chiasmi e si scambiano fisicamente porzioni corrispondenti di DNA, senza alcuna perdita di materiale genetico. Successivamente, durante l'anafase I, i microtubuli del fuso non separano i cromatidi fratelli, ma trascinano verso i poli opposti le intere diadi dei cromosomi omologhi. Al termine della prima divisione si ottengono così due cellule già aploidi per numero di tipi cromosomici, ma in cui ogni cromosoma è ancora formato da due cromatidi. La seconda divisione meiotica procede poi esattamente come una mitosi, senza ulteriore duplicazione del DNA e senza appaiamento: i cromatidi fratelli vengono separati e distribuiti in quattro cellule aploidi definitive, ciascuna con un solo cromosoma a singolo bastoncello per ogni coppia originaria.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra cromosomi omologhi e cromatidi fratelli?",
+          "risposta": "I cromatidi fratelli derivano dalla duplicazione del DNA nella fase S e possiedono quindi esattamente la stessa sequenza genetica, risultando identici tra loro. I cromosomi omologhi, invece, costituiscono una coppia presente nelle cellule diploidi in cui uno proviene dal padre e l'altro dalla madre: entrambi contengono gli stessi tipi di geni, come quello per il colore degli occhi, ma possono presentare sequenze geniche leggermente diverse che codificano varianti differenti del medesimo carattere."
+        },
+        {
+          "domanda": "Perché i gameti non possono essere prodotti per mitosi e dove avviene la meiosi negli animali?",
+          "risposta": "La mitosi genera cellule figlie con lo stesso contenuto di DNA della cellula madre; se spermatozoi e cellule uovo fossero prodotti per mitosi avrebbero un corredo diploide e la loro fusione produrrebbe uno zigote con un numero doppio di cromosomi rispetto alla specie. Per mantenere costante il numero cromosomico di generazione in generazione, i gameti devono essere aploidi. Negli animali la meiosi avviene unicamente in cellule specializzate situate negli organi riproduttivi, cioè nei testicoli e nelle ovaie."
+        },
+        {
+          "domanda": "Quali differenze principali distinguono la meiosi I dalla meiosi II e dalla mitosi?",
+          "risposta": "Nella meiosi I i cromosomi omologhi si appaiano durante la profase I e possono scambiarsi segmenti di DNA tramite crossing over in corrispondenza dei chiasmi, fenomeni assenti nella mitosi. Inoltre, nell'anafase I i microtubuli separano le intere diadi omologhe anziché dividere i cromatidi fratelli al centromero. La meiosi II, al contrario, non prevede appaiamento degli omologhi e funziona essenzialmente come una mitosi che separa i cromatidi fratelli delle due cellule risultanti, portando a quattro cellule aploidi."
+        }
+      ]
+    },
+    {
+      "titolo": "Ricombinazione genetica, gametogenesi e determinazione cromosomica del sesso",
+      "testo": "Il significato biologico profondo della meiosi non si esaurisce nella riduzione del numero di cromosomi dalla condizione diploide a quella aploide, ma risiede soprattutto nella produzione di combinazioni genetiche inedite. Oltre al crossing over, che crea cromosomi ibridi contenenti segmenti sia materni sia paterni, durante la meiosi avviene un assortimento casuale dei cromosomi omologhi nei gameti: le cellule aploidi prodotte non ricevono tutti i cromosomi del padre in un gamete e tutti quelli della madre in un altro, bensì un rimescolamento casuale di entrambi. Già con sole tre coppie di cromosomi omologhi una cellula può generare otto tipi diversi di gameti, mentre nella specie umana, dotata di 46 cromosomi, le combinazioni possibili superano i sedici milioni senza neppure contare l'ulteriore variabilità introdotta dal crossing over. Di conseguenza, l'individuo che nasce dalla fecondazione non è una copia di uno dei genitori né una semplice somma meccanica delle due metà, ma un organismo geneticamente nuovo e irripetibile, come dimostra l'osservazione reale dei tratti somatici tra genitori e figli. La formazione dei gameti prende il nome generale di gametogenesi e si differenzia nei due sessi. Nell'individuo maschile avviene nei testicoli attraverso la spermatogenesi: numerose cellule iniziano la meiosi e da ciascuna derivano quattro spermatozoi aploidi funzionali, portando alla produzione continua di decine o centinaia di migliaia di gameti. Nell'individuo femminile avviene nelle ovaie tramite l'ovogenesi: anche in questo caso la meiosi genera quattro cellule aploidi, ma la ripartizione è asimmetrica poiché una sola diventa una cellula uovo matura e feconda, mentre le altre tre, chiamate globuli polari, sono piccoli insiemi di cromosomi non funzionali che vengono riassorbiti e degenerano. Sebbene molti invertebrati siano ermafroditi e possano produrre sia gameti maschili sia femminili nello stesso individuo, nella maggioranza degli animali complessi come i vertebrati e in molte piante i sessi sono separati. Nei mammiferi e in altri gruppi animali la determinazione del sesso è legata ai cromosomi sessuali, distinti dai rimanenti cromosomi chiamati autosomi. Nell'uomo vi sono 44 autosomi più due cromosomi X nella femmina (XX) e un cromosoma X unito a un cromosoma Y nel maschio (XY). Il cromosoma Y è piccolissimo e ospita pochissimi geni, la cui funzione principale è indurre lo sviluppo dell'embrione verso il sesso maschile. Il cromosoma X è invece molto più grande e contiene numerosi geni essenziali non legati al sesso, tra cui quelli per la percezione dei colori verde e rosso e per fattori della coagulazione coinvolti nell'emofilia. Questa asimmetria spiega la maggiore frequenza maschile di alcune malattie recessive legate al cromosoma X, come il daltonismo: una donna con un cromosoma X mutato e uno normale non manifesta il daltonismo perché l'allele sano produce le proteine necessarie alla visione dei colori, mentre un maschio, possedendo un solo cromosoma X, esprime inevitabilmente la mutazione se eredita la copia difettosa.",
+      "check_points": [
+        {
+          "domanda": "Quali sono i tre obiettivi biologici raggiunti dalla meiosi per la riproduzione sessuale?",
+          "risposta": "In primo luogo la meiosi dimezza il numero di cromosomi passando dalla condizione diploide a quella aploide, indispensabile per evitare il raddoppio del DNA alla fecondazione. In secondo luogo ridistribuisce in modo casuale i cromosomi di origine materna e paterna, generando milioni di combinazioni diverse nella specie umana. Infine promuove la ricombinazione genetica tramite il crossing over, producendo cromosomi misti che rendono ogni nuovo organismo geneticamente unico."
+        },
+        {
+          "domanda": "In che cosa differiscono spermatogenesi e ovogenesi rispetto all'esito delle quattro cellule meiotiche?",
+          "risposta": "Entrambi i processi avvengono per meiosi negli organi riproduttivi e producono quattro cellule aploidi per ogni cellula di partenza. Tuttavia, nella spermatogenesi maschile tutte e quattro le cellule diventano spermatozoi funzionali e numerose cellule entrano in meiosi generando decine o centinaia di migliaia di gameti. Nell'ovogenesi femminile, invece, una sola delle quattro cellule diventa una cellula uovo feconda, mentre le altre tre formano globuli polari non funzionali destinati a degenerare."
+        },
+        {
+          "domanda": "Perché il daltonismo colpisce molto più frequentemente i maschi rispetto alle femmine?",
+          "risposta": "Il daltonismo è causato da una mutazione recessiva localizzata sul cromosoma X, che porta i geni per la percezione dei colori verde e rosso, mentre il cromosoma Y non possiede tali geni. Le femmine hanno due cromosomi X, per cui se uno è mutato ma l'altro è normale riescono comunque a produrre le proteine necessarie e non sviluppano la malattia. I maschi possiedono un solo cromosoma X e, se questo è mutato, non dispongono di una copia di riserva e manifestano il daltonismo."
+        }
+      ]
+    },
+    {
+      "titolo": "Riproduzione asessuale, sessualità ed evoluzione nei cicli naturali",
+      "testo": "In biologia la sessualità e la riproduzione sono due processi concettualmente e evolutivamente separati, anche se nei vertebrati appaiono fusi in un unico evento. Parlare genericamente di riproduzione sessuale può risultare impreciso, poiché in natura esistono sia forme di riproduzione senza sessualità sia forme di sessualità senza riproduzione. Per valutare i vantaggi e gli svantaggi delle due strategie è utile confrontare due popolazioni della stessa specie di lucertola poste in un ambiente controllato: una popolazione unisessuale, composta esclusivamente da femmine che producono uova diploidi per mitosi generando cloni identici alla madre, e una popolazione bisessuale con maschi e femmine separati. Nel breve periodo la popolazione unisessuale cresce in modo esponenziale fino a superare di diverse volte quella bisessuale, poiché il cento per cento degli individui può deporre uova e non vi è alcuna difficoltà legata all'incontro tra i sessi in ambienti vasti. Tuttavia, se l'ambiente subisce un cambiamento brusco, ad esempio un calo di temperatura di dieci gradi causato da un evento atmosferico o da un'eruzione vulcanica, una popolazione di cloni geneticamente identici e sensibili al freddo può estinguersi completamente. Nella popolazione bisessuale, invece, la ricombinazione genetica garantisce che alcuni individui risultino spontaneamente resistenti alla variazione termica, sopravvivendo e trasmettendo tali caratteri alla progenie. Un'elegante soluzione intermedia è adottata dai rotiferi, minuscoli animali pluricellulari d'acqua dolce lunghi circa trecento-trecentocinquanta micron e dotati di una corona di ciglia vibranti simile a ruote. In condizioni ambientali favorevoli, i rotiferi sono rappresentati da femmine amittiche che producono per mitosi e partenogenesi uova diploidi da cui nascono altre femmine, moltiplicandosi rapidamente. Quando però lo stagno estivo rischia di prosciugarsi e aumenta la salinità dell'acqua, dalle uova si schiudono femmine mittiche capaci di effettuare la meiosi: esse generano uova aploidi da cui nascono piccoli maschi aploidi incapaci di nutrirsi, i quali producono spermi per mitosi e fecondano le femmine. Da questa fecondazione nascono uova dormienti o cisti dotate di un guscio resistente, capaci di sopravvivere al prosciugamento completo fino al ritorno dell'acqua. La separazione netta tra sessualità e riproduzione emerge infine nel paramecio, un protista ciliato unicellulare eucariotico a forma di pantofola. In condizioni favorevoli il paramecio si riproduce asessualmente per mitosi mediante una strozzatura trasversale detta divisione omotetogenica. In condizioni sfavorevoli due individui si uniscono nella coniugazione: eseguono la meiosi dei soli nuclei, si scambiano materiale genetico e poi si separano. All'inizio e alla fine del processo restano esattamente due cellule, quindi non vi è riproduzione ma pura sessualità, che permette alle cellule di ringiovanire e ricominciare il ciclo vitale. Inoltre il paramecio supera la difficoltà d'incontro grazie alla presenza di quattordici diversi tipi coniugativi o mating type (e persino una sessualità aperta nel genere affine Euplotes), riconoscibili mediante il rilascio di sostanze chimiche dette feromoni. La ricerca su questi organismi ha mostrato anche un rilevante valore medico ed evolutivo: molti ormoni umani, come l'interleuchina o gli ormoni tiroidei e ipotalamici, potrebbero essersi evoluti proprio dai feromoni dei protisti ancestrali, e la prima proteina mai osservata direttamente tramite risonanza magnetica nucleare fu proprio un feromone di Euplotes, studio valso il premio Nobel per la chimica nel 2003.",
+      "check_points": [
+        {
+          "domanda": "Quali svantaggi presenta la popolazione bisessuale di lucertole nel breve periodo e qual è invece il suo vantaggio decisivo?",
+          "risposta": "Nel breve periodo la popolazione bisessuale cresce molto più lentamente di quella unisessuale perché metà degli individui (i maschi) non può deporre uova e perché maschi e femmine devono riuscire a incontrarsi in un ambiente esteso per accoppiarsi. Tuttavia, il suo vantaggio decisivo risiede nella variabilità genetica prodotta dalla ricombinazione meiotica. Di fronte a un cambiamento ambientale improvviso, come un forte abbassamento di temperatura, alcuni individui possono risultare naturalmente resistenti e salvare la specie dall'estinzione totale che colpirebbe invece una popolazione di cloni."
+        },
+        {
+          "domanda": "Come alternano riproduzione asessuale e sessualità i rotiferi in risposta alle condizioni dello stagno?",
+          "risposta": "Quando temperatura, cibo e qualità dell'acqua sono ottimali, le femmine amittiche dei rotiferi producono uova diploidi per mitosi generando per partenogenesi altre femmine in modo rapido ed efficiente. Prima che lo stagno evapori e aumenti eccessivamente la salinità, compaiono femmine mittiche che svolgono la meiosi producendo uova aploidi da cui nascono maschi aploidi. Dopo la fecondazione interna vengono prodotte uova dormienti o cisti con guscio resistente, capaci di sopravvivere al prosciugamento e schiudersi la stagione successiva."
+        },
+        {
+          "domanda": "Perché la coniugazione del paramecio dimostra che sessualità e riproduzione sono processi distinti?",
+          "risposta": "Durante la coniugazione due cellule di paramecio appartenenti a mating type diversi, riconosciuti tramite specifici feromoni, si affiancano, sottopongono a meiosi i propri nuclei e si scambiano materiale genetico per poi separarsi. Poiché il processo inizia con due cellule e termina esattamente con due cellule, non vi è alcun aumento del numero di individui e quindi nessuna riproduzione. Si è invece verificato un processo sessuale puro, che rimescola il patrimonio genetico e ringiovanisce entrambe le cellule."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Quali sono le quattro fasi del ciclo cellulare e che cosa avviene in ciascuna di esse?",
+      "back": "Il ciclo cellulare delle cellule eucariotiche si articola in quattro fasi continue: G1, S, G2 (che insieme formano l'interfase) e M. Nella fase G1 la cellula si accresce leggermente e sintetizza proteine funzionali preparatorie; il nome G deriva oggi da growth (crescita), superando la vecchia ipotesi che fosse una pausa inattiva (gap). Nella fase S avviene la sintesi di nuovo DNA per replicazione semiconservativa, trasformando ogni cromosoma singolo in una diade di due cromatidi fratelli identici uniti nel centromero, mentre la cellula continua a crescere. Nella fase G2 la cellula produce abbondanti proteine strutturali raggiungendo il massimo volume prima della divisione. Infine, nella fase M (mitosi) il materiale genetico duplicato viene ripartito equamente e la cellula si divide in due cellule figlie cloni, più piccole, pronte a ricominciare il ciclo."
+    },
+    {
+      "front": "Che cosa sono i cromatidi fratelli e in cosa differiscono dai cromosomi omologhi?",
+      "back": "I cromatidi fratelli sono le due copie esattamente identiche di uno stesso cromosoma che si formano durante la fase S del ciclo cellulare in seguito alla duplicazione semiconservativa del DNA. Essi rimangono uniti in corrispondenza del centromero formando una diade e possiedono la medesima sequenza genetica, venendo separati durante l'anafase mitotica o la meiosi II per diventare singoli cromosomi. I cromosomi omologhi, invece, sono coppie di cromosomi presenti nelle cellule diploidi, uno di origine materna e uno di origine paterna: essi portano gli stessi tipi di geni nella medesima posizione, come ad esempio il gene per il colore degli occhi, ma possono presentare varianti leggermente diverse della sequenza genica che determinano caratteristiche differenti, come occhi verdi o occhi neri."
+    },
+    {
+      "front": "Come avviene la separazione del DNA durante le quattro sottofasi della mitosi?",
+      "back": "La mitosi ripartisce il corredo genetico duplicato attraverso quattro sottofasi successive: profase, metafase, anafase e telofase. Nella profase la cromatina si condensa in cromosomi visibili formati da due cromatidi fratelli, la membrana nucleare viene riassorbita e i centrioli migrano ai poli opposti della cellula estendendo i microtubuli del fuso mitotico fino ai centromeri. Nella metafase la membrana nucleare è ormai assente e i cromosomi vengono allineati all'equatore del fuso formando la piastra metafasica. Nell'anafase i centromeri si dividono e i microtubuli trascinano i singoli cromatidi fratelli ai poli opposti, trasformandoli in cromosomi indipendenti con identica sequenza di DNA. Nella telofase attorno ai due gruppi di cromosomi si riforma la membrana nucleare e la cellula completa la divisione citoplasmatica producendo due cloni identici alla madre."
+    },
+    {
+      "front": "Qual è la differenza tra la citodieresi di una cellula animale e quella di una cellula vegetale?",
+      "back": "Al termine della telofase mitotica, il processo di divisione nucleare è identico nelle cellule animali e vegetali, ma la separazione fisica delle due cellule figlie, nota come citodieresi, segue due direzioni opposte a causa della diversa struttura esterna. Nelle cellule animali, prive di parete rigida, la membrana plasmatica forma un'invaginazione o strozzatura lungo il piano equatoriale che si approfondisce progressivamente dalla periferia verso il centro fino a strozzare la cellula madre in due cellule figlie distinte. Nelle cellule vegetali, invece, la presenza di una parete cellulare molto rigida impedisce il ripiegamento dall'esterno; pertanto vescicole prodotte dall'apparato di Golgi si accumulano e si fondono nella zona centrale formando la nuova membrana cellulare dal centro verso la periferia, fino a raggiungere la parete esistente e completare la separazione."
+    },
+    {
+      "front": "Quali sono le differenze fondamentali tra necrosi e apoptosi?",
+      "back": "Necrosi e apoptosi rappresentano le due modalità con cui una cellula esce definitivamente dal ciclo cellulare morendo, ma differiscono profondamente per cause, meccanismo ed effetti sui tessuti circostanti. La necrosi è una morte cellulare accidentale causata da danni fisici, come un graffio, dal contatto con sostanze tossiche come un acido o dalla mancanza di nutrienti; la cellula si rompe e riversa all'esterno il contenuto del citoplasma, scatenando una reazione infiammatoria caratterizzata da gonfiore e calore locale. L'apoptosi è invece una morte cellulare programmata geneticamente, definita anche suicidio cellulare: la cellula si frammenta ordinatamente in corpi apoptotici che vengono eliminati dalle cellule adiacenti senza provocare alcuna infiammazione. Essa serve a eliminare cellule con errori genetici, globuli bianchi carichi di patogeni o strutture embrionali temporanee come le commessure tra le dita."
+    },
+    {
+      "front": "Come avviene il dimezzamento del numero di cromosomi durante la meiosi I e la meiosi II?",
+      "back": "La meiosi riduce il corredo cromosomico da diploide ad aploide per generare gameti mediante un'unica replicazione del DNA seguita da due divisioni cellulari consecutive, chiamate meiosi I e meiosi II. Prima della meiosi I i cromosomi si duplicano formando diadi di cromatidi fratelli; durante la profase I i cromosomi omologhi si appaiano strettamente tra loro e possono scambiarsi segmenti di DNA tramite il crossing over. Nell'anafase I i microtubuli del fuso non separano i cromatidi fratelli al centromero, ma trascinano le intere diadi omologhe ai poli opposti, dimezzando già il numero di tipi cromosomici nelle due cellule figlie. Successivamente, senza alcuna nuova replicazione del DNA, le due cellule entrano nella meiosi II, che si svolge esattamente come una mitosi separando i cromatidi fratelli e producendo quattro cellule aploidi definitive."
+    },
+    {
+      "front": "Che cos'è il crossing over e qual è il suo ruolo biologico insieme all'assortimento casuale?",
+      "back": "Il crossing over è lo scambio fisico di porzioni corrispondenti di DNA tra cromosomi omologhi appaiati che si verifica durante la profase I della meiosi, in corrispondenza di punti di incrocio chiamati chiasmi, senza alcuna perdita di materiale genetico. Insieme all'assortimento casuale dei cromosomi di origine materna e paterna durante la prima divisione meiotica, il crossing over garantisce che i gameti aploidi non contengano semplicemente metà del corredo materno e metà di quello paterno in blocco, bensì cromosomi rimescolati e combinazioni genetiche del tutto inedite. Basti pensare che con sole tre coppie di cromosomi si ottengono otto tipi di gameti, mentre nell'uomo con quarantasei cromosomi le combinazioni superano i sedici milioni prima ancora di considerare il crossing over, rendendo ogni figlio un individuo geneticamente unico."
+    },
+    {
+      "front": "Come si differenziano la spermatogenesi e l'ovogenesi nei mammiferi e qual è il ruolo dei cromosomi X e Y?",
+      "back": "La gametogenesi avviene per meiosi negli organi riproduttivi: nei testicoli maschili la spermatogenesi trasforma ciascuna cellula in meiosi in quattro spermatozoi aploidi funzionali, producendone decine o centinaia di migliaia. Nelle ovaie femminili l'ovogenesi genera ugualmente quattro cellule aploidi, ma una sola diventa una cellula uovo matura feconda, mentre le altre tre, dette globuli polari, sono piccoli insiemi di cromosomi non funzionali che degenerano. Nell'uomo le cellule somatiche hanno 44 autosomi più i cromosomi sessuali XX nelle femmine o XY nei maschi. Il cromosoma Y è piccolissimo e contiene quasi solo geni per indirizzare l'embrione verso il sesso maschile, mentre il cromosoma X ospita molti geni importanti, come quelli per la percezione dei colori verde e rosso e per l'emofilia, spiegando perché malattie recessive come il daltonismo colpiscano soprattutto i maschi."
+    },
+    {
+      "front": "Quali vantaggi e svantaggi emergono dal confronto tra lucertole unisessuali e bisessuali?",
+      "back": "L'osservazione sperimentale di popolazioni di lucertole unisessuali e bisessuali in ambienti controllati illustra il compromesso evolutivo tra riproduzione asessuale e sessualità. Le lucertole unisessuali sono tutte femmine che producono per mitosi uova già diploidi, generando figlie cloni identiche alla madre; ciò conferisce un enorme vantaggio numerico nel breve periodo, poiché l'intera popolazione è riproduttiva e non occorre incontrare un partner, portando a una crescita esponenziale molto più rapida. Al contrario, nelle popolazioni bisessuali metà degli individui è costituita da maschi che non depongono uova e l'accoppiamento richiede l'incontro tra i sessi. Tuttavia, se l'ambiente subisce un calo termico improvviso di dieci gradi, la popolazione di cloni può estinguersi interamente, mentre la variabilità genetica della popolazione bisessuale consente ad alcuni individui resistenti di sopravvivere e perpetuare la specie."
+    },
+    {
+      "front": "In che modo rotiferi e parameci dimostrano la separazione biologica tra sessualità e riproduzione?",
+      "back": "I rotiferi, microscopici animali d'acqua dolce, alternano le due strategie in base all'ambiente: in condizioni favorevoli femmine amittiche si moltiplicano rapidamente producendo uova diploidi per mitosi e partenogenesi; prima che lo stagno si prosciughi, compaiono femmine mittiche che svolgono la meiosi generando uova aploidi da cui nascono maschi aploidi, la cui fecondazione produce uova dormienti (cisti) resistenti al disseccamento. Il paramecio, protista ciliato unicellulare, spinge oltre questa distinzione: in buone condizioni si riproduce asessualmente per mitosi trasversale (divisione omotetogenica), mentre in condizioni sfavorevoli attua la coniugazione tra due dei suoi quattordici mating type riconosciuti tramite feromoni. Nella coniugazione due cellule si scambiano materiale genetico nucleare ottenuto per meiosi e si separano ringiovanite senza aumentare di numero, realizzando una sessualità pura priva di riproduzione."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente osserva al microscopio una cellula eucariotica durante la fase S e nota che i cromosomi a bastoncello non sono ancora visibili nel nucleo. Quale interpretazione spiega correttamente questa osservazione?",
+      "opzioni": [
+        {
+          "testo": "Il materiale genetico è già organizzato in diadi compatte attorno agli istoni, ma rimane invisibile finché la membrana nucleare non viene riassorbita.",
+          "corretta": false
+        },
+        {
+          "testo": "Il DNA è ancora distribuito nel nucleo come cromatina per permetterne la sintesi, poiché il superavvolgimento in corpuscoli solidi avviene poco prima della divisione cellulare.",
+          "corretta": true
+        },
+        {
+          "testo": "Durante la replicazione semiconservativa le molecole di DNA si sciolgono nel citoplasma e rientrano nel nucleo soltanto al termine della fase G2.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Durante l'interfase, inclusa la fase S di sintesi, il DNA si trova in forma distesa all'interno della cromatina proprio per consentire i processi biochimici di duplicazione. La condensazione tramite superavvolgimento sugli istoni avviene solo poco prima della fase M, quando è necessario trasformare il materiale genetico in corpuscoli solidi facilmente trasportabili ai poli opposti. Il distrattore più insidioso suggerisce che le diadi compatte siano già formate ma nascoste dalla membrana nucleare: in realtà, prima della profase mitotica i cromosomi non hanno ancora assunto la loro forma condensata e visibile."
+    },
+    {
+      "domanda": "Confrontando il termine della divisione mitotica in una cellula epiteliale animale e in una cellula fogliare vegetale, quale differenza strutturale determina il diverso svolgimento della citodieresi?",
+      "opzioni": [
+        {
+          "testo": "La presenza della parete cellulare rigida nelle piante impedisce la strozzatura esterna della membrana, imponendo la costruzione di una nuova separazione dal centro verso la periferia tramite vescicole del Golgi.",
+          "corretta": true
+        },
+        {
+          "testo": "Nelle cellule vegetali i centrioli non riescono a formare il fuso mitotico completo, perciò la separazione dei nuclei richiede l'intervento diretto delle vescicole prodotte dal reticolo.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambe le cellule separano il citoplasma mediante una strozzatura progressiva, ma nelle piante il ripiegamento procede dall'interno verso l'esterno grazie alla doppia membrana fosfolipidica.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La mitosi nucleare si svolge in modo identico nelle cellule animali e vegetali, ma la citodieresi finale cambia a causa della parete cellulare rigida presente nelle piante. Poiché questa struttura impedisce alla cellula vegetale di ripiegarsi e strozzarsi dall'esterno, vescicole prodotte dall'apparato di Golgi si fondono al centro per costruire la nuova membrana e poi la parete verso la periferia. L'opzione che parla di una strozzatura dall'interno verso l'esterno è fuorviante perché mescola i due meccanismi: la strozzatura è tipica esclusivamente delle cellule animali e procede dalla periferia verso il centro."
+    },
+    {
+      "domanda": "In un caso in cui un globulo bianco abbia fagocitato un agente patogeno accumulando sostanze tossiche, l'organismo deve eliminarlo senza danneggiare i tessuti circostanti. Quale processo interviene e con quale esito?",
+      "opzioni": [
+        {
+          "testo": "La cellula subisce una necrosi rapida che rompe la membrana plasmatica, attirando altre cellule immunitarie grazie alla risposta infiammatoria locale.",
+          "corretta": false
+        },
+        {
+          "testo": "Il globulo bianco esce temporaneamente dal ciclo cellulare come i neuroni adulti, rimanendo inattivo fino al completo smaltimento delle tossine interne.",
+          "corretta": false
+        },
+        {
+          "testo": "La cellula attiva l'apoptosi, disgregandosi in corpi apoptotici ordinati che vengono eliminati dalle cellule vicine senza scatenare infiammazione.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Quando una cellula deve essere eliminata in modo controllato, come un globulo bianco carico di patogeni o le cellule delle commessure embrionali, interviene l'apoptosi o morte cellulare programmata. La cellula si frammenta in corpi apoptotici che vengono fagocitati dalle cellule adiacenti, evitando qualsiasi danno o reazione infiammatoria nei tessuti vicini. Il primo distrattore è particolarmente insidioso perché associa l'eliminazione di un globulo bianco alla risposta infiammatoria della necrosi, dimenticando che la necrosi deriva da traumi o tossine esterne incontrollate e provoca gonfiore e calore dannosi."
+    },
+    {
+      "domanda": "Alcuni pescatori, nel tentativo di ridurre i predatori dei molluschi, spaccano a metà le stelle marine catturate nelle reti e le rigettano in mare, ottenendo però un aumento della loro popolazione. Come si spiega questo risultato?",
+      "opzioni": [
+        {
+          "testo": "Il trauma fisico stimola la meiosi nelle cellule danneggiate, inducendo il rilascio immediato di gameti aploidi che si fecondano liberamente nell'acqua.",
+          "corretta": false
+        },
+        {
+          "testo": "Le stelle marine possiedono una spiccata capacità rigenerativa basata sulla mitosi, che permette a ciascun frammento separato di ricostruire un intero organismo completo.",
+          "corretta": true
+        },
+        {
+          "testo": "La divisione del corpo innesca la formazione di gemme dormienti resistenti, simili a quelle dei rotiferi, capaci di attendere condizioni favorevoli prima di schiudersi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le stelle marine, così come i vermi piatti, possiedono un'elevata capacità di rigenerazione cellulare basata esclusivamente sulla mitosi, che consente di riformare l'intero organismo anche a partire da un singolo braccio o da una metà del corpo. Tagliandole in due e gettandole in acqua, i pescatori ottenevano quindi due stelle marine geneticamente identiche al posto di una. L'opzione sulle gemme dormienti confonde questo fenomeno con la riproduzione sessuale di resistenza dei rotiferi, mentre le stelle marine in questo caso attuano una moltiplicazione asessuale per rigenerazione mitotica."
+    },
+    {
+      "domanda": "Qual è la differenza sostanziale che distingue una coppia di cromatidi fratelli da una coppia di cromosomi omologhi all'interno di una cellula diploide?",
+      "opzioni": [
+        {
+          "testo": "I cromatidi fratelli provengono uno dal padre e uno dalla madre con varianti geniche diverse, mentre gli omologhi rappresentano copie identiche generate in fase S.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambe le coppie possiedono esattamente la stessa sequenza nucleotidica di DNA, ma i cromatidi fratelli restano separati fino al momento della fecondazione.",
+          "corretta": false
+        },
+        {
+          "testo": "I cromatidi fratelli sono copie identiche dello stesso cromosoma prodotte nella duplicazione, mentre gli omologhi portano gli stessi tipi di geni ma possono avere sequenze diverse.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "I cromatidi fratelli si formano durante la fase S quando un cromosoma si duplica in una diade, risultando esattamente identici nella sequenza di DNA. I cromosomi omologhi, invece, formano le coppie presenti negli organismi diploidi e contengono gli stessi tipi di geni (ad esempio quello per il colore degli occhi), ma possono presentare sequenze leggermente differenti che determinano varianti diverse dello stesso carattere. Il primo distrattore inverte esattamente le definizioni dei due concetti, un errore molto comune quando si confonde l'origine della coppia duplicata con l'origine materna e paterna."
+    },
+    {
+      "domanda": "Immaginiamo che, a causa di un'anomalia, i gameti di una specie animale vengano prodotti mediante mitosi anziché mediante meiosi. Quale conseguenza si verificherebbe al momento della fecondazione?",
+      "opzioni": [
+        {
+          "testo": "Lo zigote avrebbe un contenuto di DNA doppio rispetto a quello tipico della specie, compromettendo la stabilità del corredo cromosomico dell'organismo.",
+          "corretta": true
+        },
+        {
+          "testo": "I cromosomi risulterebbero comunque dimezzati rispetto alle cellule somatiche, ma mancherebbe la ricombinazione genetica dovuta allo scambio di segmenti.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo zigote manterrebbe il numero normale di cromosomi della specie, ma darebbe origine a un organismo sterile incapace di formare tessuti differenziati.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La mitosi genera cellule figlie con lo stesso contenuto di DNA della cellula madre (diploidi), quindi se producesse spermatozoi e cellule uovo questi non sarebbero aploidi. Alla fecondazione i due corredi diploidi si sommerebbero formando uno zigote con il doppio dei cromosomi tipici della specie, che non apparterrebbe più alla specie stessa. Il secondo distrattore è insidioso perché ricorda correttamente che la mitosi non fa crossing over, ma dimentica che senza meiosi viene meno innanzitutto il dimezzamento cromosomico."
+    },
+    {
+      "domanda": "In che modo il comportamento dei cromosomi durante l'anafase della meiosi I si distingue in modo decisivo da quello osservato nella meiosi II e nella mitosi?",
+      "opzioni": [
+        {
+          "testo": "Nella meiosi I i centromeri si spezzano prima dell'allineamento equatoriale, mentre nella meiosi II i cromosomi rimangono appaiati fino alla citodieresi finale.",
+          "corretta": false
+        },
+        {
+          "testo": "Nella meiosi I i microtubuli trascinano ai poli opposti le intere diadi dei cromosomi omologhi, mentre nella meiosi II separano i singoli cromatidi fratelli.",
+          "corretta": true
+        },
+        {
+          "testo": "Nella meiosi I avviene esclusivamente la duplicazione del DNA senza divisione cellulare, lasciando alla meiosi II il compito di dimezzare il numero cromosomico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La caratteristica che rende riduzionale la prima divisione meiotica è che durante l'anafase I i cromatidi fratelli restano uniti al centromero e i microtubuli separano gli interi cromosomi omologhi sotto forma di diadi. La seconda divisione meiotica equivale invece a una mitosi, poiché non vi è ulteriore duplicazione del DNA e i microtubuli dividono i singoli cromatidi fratelli portando a quattro cellule aploidi. Il terzo distrattore è sbagliato perché la duplicazione del DNA avviene una sola volta prima della meiosi I, ed è proprio la meiosi I a dimezzare il numero di tipi cromosomici."
+    },
+    {
+      "domanda": "Una coppia di genitori osserva che il daltonismo si manifesta molto più frequentemente nei figli maschi rispetto alle figlie femmine. Quale spiegazione genetica rende conto di questa asimmetria?",
+      "opzioni": [
+        {
+          "testo": "Il gene responsabile si trova sul cromosoma X come tratto recessivo: i maschi hanno un solo cromosoma X e manifestano la mutazione se ereditata, mentre le femmine possono compensarla con il secondo X normale.",
+          "corretta": true
+        },
+        {
+          "testo": "La mutazione è localizzata sul cromosoma Y, che viene trasmesso esclusivamente dal padre ai figli maschi insieme ai geni necessari per la visione dei colori verde e rosso.",
+          "corretta": false
+        },
+        {
+          "testo": "Durante l'ovogenesi materna i tre globuli polari riassorbono preferenzialmente l'allele sano del cromosoma X, lasciando più spesso l'allele mutato nella cellula uovo matura.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il cromosoma X ospita numerosi geni non legati al sesso, tra cui quelli per la percezione dei colori verde e rosso, la cui mutazione recessiva causa il daltonismo. Poiché le femmine hanno due cromosomi X (XX), un cromosoma sano compensa quello eventualmente mutato producendo le proteine necessarie; i maschi (XY) invece dispongono di una sola copia di X ed esprimono inevitabilmente la malattia se quel cromosoma è difettoso. Il secondo distrattore confonde il ruolo dei due cromosomi sessuali, poiché il cromosoma Y è piccolissimo e serve quasi esclusivamente a indirizzare l'embrione verso il sesso maschile."
+    },
+    {
+      "domanda": "Su un'isola dal clima stabile, una popolazione di lucertole unisessuali (solo femmine) cresce molto più velocemente di una popolazione bisessuale, ma si estingue in seguito a un brusco calo di temperatura di dieci gradi. Perché la popolazione bisessuale riesce invece a sopravvivere?",
+      "opzioni": [
+        {
+          "testo": "Perché nelle popolazioni bisessuali la mitosi produce uova diploidi con guscio più spesso, offrendo una protezione termica diretta agli embrioni durante l'inverno.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché la presenza dei maschi raddoppia la velocità di riproduzione nei periodi critici, compensando con il numero elevato le perdite dovute al freddo.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché la ricombinazione genetica legata alla meiosi e alla fecondazione genera variabilità, aumentando la probabilità che alcuni individui siano naturalmente resistenti al freddo.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Le lucertole unisessuali generano per mitosi figlie che sono cloni identici alla madre: se la popolazione è sensibile al freddo, un brusco calo termico uccide l'intera specie. Nella popolazione bisessuale, invece, l'assortimento casuale dei cromosomi e il crossing over creano individui geneticamente diversi, permettendo ad alcuni esemplari resistenti di sopravvivere e trasmettere i propri geni. Il secondo distrattore inverte il rapporto numerico dimostrato dall'esperimento: la popolazione bisessuale cresce in realtà più lentamente perché metà degli individui (i maschi) non depone uova e deve incontrare un partner."
+    },
+    {
+      "domanda": "Uno studente nota che due parameci si uniscono in coniugazione, si scambiano materiale genetico nucleare e poi si separano formando ancora due cellule. Perché questo evento dimostra che in biologia sessualità e riproduzione sono processi distinti?",
+      "opzioni": [
+        {
+          "testo": "Perché la divisione trasversale del paramecio avviene soltanto quando le condizioni ambientali sono favorevoli, mentre la riproduzione vera richiede la formazione di cisti dormienti.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché si è verificato uno scambio e rimescolamento genetico che ringiovanisce le cellule senza produrre alcun aumento nel numero totale di individui.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché i parameci utilizzano i feromoni solo per riconoscere individui identici dello stesso mating type, evitando così di alterare il proprio corredo cromosomico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Durante la coniugazione dei parameci la meiosi avviene soltanto nei nuclei per scambiare materiale genetico tra due individui, i quali al termine del processo si separano restando esattamente due cellule ringiovanite e geneticamente rinnovate. Si verifica quindi un processo sessuale puro privo di riproduzione, dato che il numero di organismi non aumenta come invece accade nella divisione mitotica trasversale. Il primo distrattore confonde il ciclo del paramecio con quello dei rotiferi, che producono uova dormienti (cisti) per superare il prosciugamento dello stagno."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
