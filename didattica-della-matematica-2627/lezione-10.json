@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "4 novembre 2026 – Rappresentazione degli oggetti matematici astratti",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Registri semiotici, trattamenti, conversioni e generalizzazione algebrica nella didattica delle relazioni e funzioni",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere tra trattamenti e conversioni secondo il quadro teorico di Duval.",
+      "Riconoscere il ruolo educativo dell'abituare lo sguardo degli studenti al passaggio tra registri semiotici diversi.",
+      "Analizzare una stessa relazione matematica attraverso registri verbali, tabulari, grafici, geometrici e algebrici.",
+      "Coordinare strategie di conteggio equivalenti per guidare la generalizzazione dall'aritmetica all'algebra.",
+      "Interpretare la funzione inversa a livello algebrico, tabulare e geometrico mediante simmetria assiale."
+    ],
+    "concetto_fondamentale": "Poiché gli oggetti matematici non sono accessibili tramite l'esperienza sensibile comune, la conoscenza matematica si costruisce confrontando diverse rappresentazioni dello stesso oggetto e padroneggiando il passaggio tra registri semiotici differenti.",
+    "nota_extra": "Quando analizzi un quesito didattico, risolvilo prima in prima persona provando più strategie: le difficoltà che incontri nel generalizzare o nel cambiare registro sono il punto di partenza più efficace per prevedere gli ostacoli degli studenti.",
+    "domande_autovalutazione": [
+      "Perché in matematica è impossibile confrontare direttamente l'oggetto con la sua rappresentazione, a differenza di quanto avviene in fisica o in biologia?",
+      "Qual è la differenza tra trattamento e conversione e perché quest'ultima risulta cognitivamente più complessa per gli studenti?",
+      "Che cosa si intende per conversione trasparente rispetto a una conversione opaca?",
+      "In che modo scritture algebriche equivalenti come n² + n e n(n + 1) mettono in luce proprietà matematiche differenti?",
+      "Qual è la differenza tra un approccio ricorsivo e un approccio funzionale nella risoluzione di problemi di generalizzazione?",
+      "Come si manifesta la relazione tra una funzione e la sua inversa nei registri tabulare, algebrico e grafico?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "duval-trattamenti-conversioni",
+      "titolo_breve": "1. Trattamenti, conversioni e occhio teorico",
+      "sottotitolo": "Epistemologia della rappresentazione matematica e ruolo dei registri semiotici",
+      "titolo_esteso": "1. Trattamenti, conversioni e occhio teorico",
+      "testo_modale": "<p>Gli oggetti matematici non sono accessibili attraverso l'esperienza diretta: mentre nelle altre scienze si confronta la realtà con la sua rappresentazione, in matematica si possono confrontare solo <strong>rappresentazioni diverse</strong> dello stesso oggetto.</p><ul><li><strong>Trattamento</strong>: trasformazione di una rappresentazione in un'altra all'interno dello stesso sistema semiotico, come passare da (x+1)(x+2)=0 a x²+3x+2=0 nel registro algebrico.</li><li><strong>Conversione</strong>: trasformazione di una rappresentazione in un altro registro semiotico, ad esempio dal registro algebrico (a+b)² a quello verbale o geometrico tramite scomposizione di un quadrato.</li><li><strong>Occhio teorico</strong>: la capacità di cogliere relazioni dipende dalle conoscenze pregresse; il passaggio tra registri non è spontaneo e richiede un'educazione mirata.</li></ul>"
+    },
+    {
+      "id": "registri-multipli-proprieta",
+      "titolo_breve": "2. Registri diversi e proprietà emergenti",
+      "sottotitolo": "Come il cambio di rappresentazione rivela informazioni e proprietà nascoste",
+      "titolo_esteso": "2. Registri diversi e proprietà emergenti",
+      "testo_modale": "<p>Ogni registro semiotico illumina aspetti specifici di una relazione matematica e orienta strategie risolutive diverse, rendendo fondamentale offrire agli studenti più canali di accesso all'informazione.</p><ul><li><strong>Caso della paga oraria</strong>: la tabella fornisce dati puntuali legati ai giorni, la frase esprime la tariffa unitaria e il grafico cartesiano mostra l'andamento continuo, pur richiedendo attenzione critica sul dominio (ore non negative).</li><li><strong>Proporzionalità diretta</strong>: il legame costante tra grandezze si traduce graficamente in una semiretta uscente dall'origine con pendenza pari alla costante di proporzionalità.</li><li><strong>Somma di un numero e del suo quadrato</strong>: la forma n²+n evidenzia la chiusura rispetto alle operazioni in N, mentre il trattamento in n(n+1) rende visibile che il prodotto è sempre pari.</li></ul>"
+    },
+    {
+      "id": "tavoli-generalizzazione-algebrica",
+      "titolo_breve": "3. Dai disegni alla generalizzazione algebrica",
+      "sottotitolo": "Il problema dei tavoli quadrati tra approccio ricorsivo e formule equivalenti",
+      "titolo_esteso": "3. Dai disegni alla generalizzazione algebrica",
+      "testo_modale": "<p>Il passaggio dal conteggio su piccoli numeri mediante disegno alla formulazione di una legge generale per numeri grandi costituisce uno dei nodi didattici centrali nel nucleo relazioni e funzioni.</p><ul><li><strong>Approccio ricorsivo vs funzionale</strong>: notare che ogni tavolo aggiunto incrementa i posti di due unità permette di procedere passo dopo passo, ma solo la formula algebrica consente di calcolare direttamente casi molto grandi.</li><li><strong>Equivalenza di strategie</strong>: le espressioni <strong>2t+2</strong>, <strong>2(t-2)+6</strong> e <strong>2(t+1)</strong> sono algebricamente equivalenti ma rispecchiano modi diversi di scomporre visivamente i tavoli e contare i posti.</li><li><strong>Ruolo del docente</strong>: coordinare e validare collettivamente le diverse rappresentazioni emerse in classe aiuta a dare significato condiviso alle lettere.</li></ul>"
+    },
+    {
+      "id": "configurazioni-funzione-inversa",
+      "titolo_breve": "4. Configurazioni alternative e funzione inversa",
+      "sottotitolo": "Vincoli geometrici, proporzionalità, simmetria rispetto alla bisettrice e sequenze",
+      "titolo_esteso": "4. Configurazioni alternative e funzione inversa",
+      "testo_modale": "<p>Modificare la disposizione geometrica dei tavoli cambia il modello matematico sottostante, introducendo vincoli sul dominio o nuove variabili, mentre invertire la domanda trasforma la relazione nella sua funzione inversa.</p><ul><li><strong>Variazioni di configurazione</strong>: la disposizione a L mantiene la legge 2t+2; il ferro di cavallo simmetrico impone un numero dispari di tavoli; il contatto per un solo vertice produce 4t, unica vera proporzionalità diretta; le isole introducono vincoli di parità o due variabili libere.</li><li><strong>Funzione inversa</strong>: passare dalle persone ai tavoli produce y=(x-2)/2, che corrisponde allo scambio delle colonne in tabella e alla <strong>simmetria assiale</strong> rispetto alla bisettrice del primo e terzo quadrante.</li><li><strong>Sequenze geometriche</strong>: descrivere figure di triangoli uniti per un lato richiede precisione verbale per evitare ambiguità e prepara la generalizzazione ad altri poligoni.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Epistemologia della rappresentazione in matematica: trattamenti, conversioni e occhio teorico",
+      "testo": "Il problema della rappresentazione occupa una posizione centrale e unica nella didattica della matematica a causa di una precisa peculiarità epistemologica della disciplina. A differenza di tutte le altre scienze sperimentali come la biologia, la fisica o la chimica, nelle quali è possibile confrontare direttamente l'oggetto reale della propria indagine con una sua rappresentazione, gli oggetti matematici sono astratti e non risultano accessibili attraverso la comune esperienza sensibile. Di conseguenza, in matematica non è mai possibile un confronto diretto tra oggetto e rappresentazione: l'unica operazione conoscitiva praticabile consiste nel confrontare tra loro diverse rappresentazioni dello stesso oggetto matematico. Per orientarsi consapevolmente in questo processo, si adotta la distinzione teorica elaborata da Duval tra trattamenti e conversioni all'interno dei sistemi semiotici, intesi come specifici linguaggi o modalità di rappresentazione. Si definisce trattamento una trasformazione di una rappresentazione in un'altra che rimane all'interno dello stesso sistema semiotico o registro. Un esempio chiaro è il passaggio algebrico dall'equazione espressa come prodotto di binomi (x + 1)(x + 2) = 0 alla sua forma sviluppata x² + 3x + 2 = 0: le due scritture sono diverse, ma appartengono entrambe al registro algebrico. Lo stesso vale nel registro verbale quando si parafrasa una frase rimanendo nella medesima lingua, oppure descrivendo a parole le due espressioni precedenti. Al contrario, si chiama conversione la trasformazione di una rappresentazione in un'altra appartenente a un sistema semiotico differente. L'esempio emblematico è il quadrato del binomio (a + b)²: questa scrittura algebrica può essere convertita nel registro verbale o ibrido dicendo il quadrato del binomio a e b, e ulteriormente convertita nel registro geometrico costruendo un quadrato sul segmento somma di a e b. La rappresentazione geometrica mostra visivamente che il quadrato totale si decompone nel quadrato costruito su a, nel quadrato costruito su b e in due rettangoli di lati a e b, offrendo così una giustificazione immediata del doppio prodotto 2ab che spesso viene dimenticato nel trattamento algebrico a² + b² + 2ab. Le conversioni risultano tipicamente molto più difficili da padroneggiare per gli studenti rispetto ai trattamenti, poiché comportano uno shift cognitivo tra linguaggi diversi, ma sono anche quelle che aprono prospettive più feconde sugli oggetti matematici. Inoltre, esse possono essere più o meno trasparenti: tradurre y > 2x con l'insieme dei punti la cui ordinata è maggiore del doppio dell'ascissa è una conversione trasparente e letterale, mentre tradurre xy > 0 dicendo che è l'insieme dei punti in cui ascissa e ordinata sono concordi rappresenta una conversione più opaca e interpretativa. Questa capacità di vedere relazioni e passare da un registro all'altro non è spontanea: richiamando l'idea dell'occhio come organo teorico e il concetto filosofico di precomprensione di Gadamer, due persone davanti allo stesso grafico vedono cose diverse in base alle proprie conoscenze pregresse, motivo per cui il compito didattico fondamentale è educare progressivamente lo sguardo degli studenti.",
+      "check_points": [
+        {
+          "domanda": "Perché il ruolo della rappresentazione in matematica è diverso rispetto alle altre discipline scientifiche?",
+          "risposta": "Nelle scienze come la fisica, la chimica o la biologia è possibile confrontare l'oggetto reale, accessibile tramite i sensi o gli esperimenti, con la sua rappresentazione. In matematica, invece, gli oggetti sono astratti e non attingibili mediante l'esperienza comune. Pertanto, l'unico modo per lavorare intorno a un oggetto matematico è confrontare tra loro diverse rappresentazioni, rendendo indispensabile la capacità di passare da un registro all'altro."
+        },
+        {
+          "domanda": "Qual è la differenza fondamentale tra trattamento e conversione secondo Duval?",
+          "risposta": "Il trattamento è una trasformazione tra due rappresentazioni che restano all'interno dello stesso sistema semiotico, come riscrivere (x+1)(x+2)=0 in x²+3x+2=0 nel registro algebrico. La conversione implica invece il passaggio da un registro semiotico a un altro, come rappresentare geometricamente tramite aree il quadrato del binomio espresso algebricamente come (a+b)². Proprio per il cambio di linguaggio, le conversioni richiedono uno sforzo cognitivo maggiore rispetto ai trattamenti."
+        },
+        {
+          "domanda": "Che cosa distingue una conversione trasparente da una conversione opaca?",
+          "risposta": "Una conversione è trasparente quando traduce in modo quasi letterale gli elementi di un registro in un altro, come rendere y > 2x con i punti la cui ordinata è maggiore del doppio dell'ascissa. Diventa invece opaca quando richiede un passaggio interpretativo ulteriore che cripta o sintetizza la struttura originaria. Ad esempio, descrivere xy > 0 come l'insieme dei punti con ascissa e ordinata concordi invece di parlare esplicitamente del segno del prodotto è una conversione opaca."
+        }
+      ]
+    },
+    {
+      "titolo": "Registri multipli e proprietà emergenti: la paga operaia e la somma tra un numero naturale e il suo quadrato",
+      "testo": "L'uso coordinato di più registri semiotici permette di osservare come ciascuna rappresentazione metta in luce informazioni specifiche e renda praticabili strategie differenti. Analizzando una stessa situazione lavorativa espressa contemporaneamente attraverso una tabella settimanale, una frase verbale che indica la paga di venti euro all'ora e un grafico cartesiano, emergono subito aspetti critici e potenzialità diverse. Sul piano della correttezza formale, il grafico cartesiano tracciato come un'intera retta contiene un'imprecisione legata al contesto reale, poiché sconfina nei valori negativi delle ascisse che non hanno significato per le ore lavorate; inoltre, occorre riflettere se il modello adeguato sia una semiretta continua, ammettendo frazioni di ora come cinque ore e mezza, oppure un insieme di punti isolati per ore intere. Sul piano dell'accesso all'informazione, ogni registro risponde a bisogni diversi: se si vuole conoscere il guadagno ottenuto dall'operaio in un giorno specifico come martedì o mercoledì, l'unica fonte utile è la tabella, perché né la frase né il grafico contengono il riferimento ai giorni della settimana. Se invece si chiede quanto guadagna per nove ore di lavoro o quante ore corrispondono a mille e seicento euro, si aprono percorsi soggettivi e complementari: si può integrare la tabella e la frase partendo dalle otto ore associate a centosessanta euro e aggiungendo venti euro per l'ora mancante, oppure usare direttamente la frase moltiplicando venti per nove. Avendo a disposizione soltanto il grafico completo, si individua il nove sull'asse delle ascisse, si proietta verticalmente fino a intersecare la retta e si legge l'ordinata corrispondente sull'asse verticale. Se poi del grafico si possiede solo un ritaglio parziale in cui compare il punto relativo a due ore per quaranta euro, occorre individuare la paga unitaria oraria di venti euro oppure impostare una proporzione diretta tra rapporti, 2 sta a 40 come 9 sta a x, riconoscendo che la proporzionalità diretta è rappresentata da una retta passante per l'origine il cui coefficiente angolare esprime proprio la costante di proporzionalità. Un secondo esempio dimostra in maniera ancora più netta come un semplice cambio di scrittura all'interno del registro algebrico faccia emergere proprietà invisibili nella forma iniziale. Considerando la somma tra un numero naturale n e il suo quadrato, ossia n² + n, la prima proprietà evidente è che il risultato è sempre un numero naturale, giustificabile anche senza algebra ricordando che elevamento a potenza, moltiplicazione e addizione sono operazioni interne all'insieme N. Tuttavia, eseguendo un trattamento algebrico mediante raccoglimento a fattor comune, l'espressione diventa n(n + 1), che si legge verbalmente come il prodotto tra un numero naturale e il suo successivo. Questa nuova configurazione rivela immediatamente un'altra proprietà fondamentale: il risultato è sempre un numero pari. La dimostrazione procede naturalmente per casi: se n è pari, il prodotto contiene un fattore pari e quindi è pari; se n è dispari, allora il suo successivo n + 1 è necessariamente pari, rendendo ancora una volta pari l'intero prodotto. Questa proprietà non era affatto immediata osservando n² + n, a conferma che la forma della rappresentazione guida direttamente ciò che riusciamo a scorgere.",
+      "check_points": [
+        {
+          "domanda": "Quali imprecisioni o scelte di modellizzazione emergono analizzando il grafico cartesiano della paga operaia?",
+          "risposta": "Il grafico tracciato come retta completa estende la relazione anche ai valori negativi delle ascisse, i quali risultano privi di senso in un contesto in cui x rappresenta le ore lavorate. Occorre quindi limitare il dominio ai valori non negativi. Resta inoltre aperta la riflessione didattica tra rappresentare il legame con una semiretta continua, ammettendo frazioni di ora, oppure con punti isolati qualora si considerino solo ore intere."
+        },
+        {
+          "domanda": "Come si può ricavare la paga per 9 ore avendo a disposizione solo un ritaglio del grafico cartesiano?",
+          "risposta": "Non potendo proiettare direttamente il valore 9 sul grafico completo, è necessario individuare un punto leggibile di riferimento sul ritaglio, come 2 ore corrispondenti a 40 euro. Da lì si può ricavare il costo unitario dividendo 40 per 2 e moltiplicando 20 euro per 9 ore, oppure impostare la proporzione 2 : 40 = 9 : x. Entrambi i procedimenti sfruttano il concetto di proporzionalità diretta, la cui costante coincide con il coefficiente angolare della retta."
+        },
+        {
+          "domanda": "Che differenza c'è tra ciò che mostra l'espressione n² + n e ciò che rivela n(n + 1)?",
+          "risposta": "La scrittura n² + n mette facilmente in evidenza che il risultato appartiene sempre ai numeri naturali, poiché coinvolge addizione e moltiplicazione che sono operazioni interne a N. Il trattamento che trasforma l'espressione in n(n + 1), cioè il prodotto di un numero per il suo successivo, fa invece emergere la parità costante del risultato. Quest'ultima proprietà si dimostra agevolmente per casi, osservando che tra due numeri consecutivi uno è sempre pari."
+        }
+      ]
+    },
+    {
+      "titolo": "Il problema dei tavoli del ristorante: dal conteggio aritmetico alla generalizzazione algebrica",
+      "testo": "Il problema dei tavoli quadrati di un ristorante costituisce un'attività esemplare per osservare il passaggio dal ragionamento concreto e aritmetico alla generalizzazione algebrica e alla coordinazione di strategie risolutive diverse. La situazione iniziale prevede tavoli quadrati da quattro posti, uno per lato: un singolo tavolo accoglie quattro persone, due tavoli uniti lungo un lato ne accolgono sei e tre tavoli uniti ne accolgono otto. Quando viene chiesto quante persone possano sedersi unendo dieci tavoli, la strategia spontanea iniziale consiste nel disegnare i tavoli e contare i posti uno a uno, giungendo a ventidue. Tuttavia, già in questa fase emergono i primi tentativi di astrazione: alcuni riconoscono subito che su ogni tavolo si siedono due persone e che alle estremità si aggiungono i due capotavola, mentre altri costruiscono una tabella dei primi casi e generalizzano induttivamente osservando che il numero di persone è il doppio del successivo del numero dei tavoli, ovvero 2(n + 1). La seconda domanda chiede se sia possibile sistemare dodici persone. Sul piano logico e linguistico emerge subito una sottigliezza legata alla formulazione del testo: non essendo esplicitato il divieto di lasciare posti vuoti, si potrebbe rispondere affermativamente già solo osservando che dodici è minore dei ventidue posti disponibili su dieci tavoli. Volendo invece occupare esattamente tutti i posti, le strategie si diversificano ulteriormente. Chi dispone già del modello algebrico 2n + 2 = 12 risolve l'equazione inversa sottraendo i due capotavola e dividendo per due, ottenendo cinque tavoli. Altri ragionano direttamente sul disegno fissando prima i due tavoli esterni, che accolgono tre persone ciascuno per un totale di sei posti, e deducendo che per le restanti sei persone servono tre tavoli interni da due posti ciascuno, arrivando nuovamente a cinque. Altri ancora adottano una logica iterativa passo-passo: partendo dai tre tavoli con otto persone, osservano che ogni tavolo aggiunto porta tre nuovi posti ma fa perdere il posto sul lato che viene unito, con un guadagno netto di due persone per ogni tavolo aggiunto, fino a raggiungere dodici al quinto tavolo. Quando il quesito richiede di esprimere in generale come varia il numero dei posti rispetto al numero dei tavoli t, con t appartenente ai numeri naturali poiché non ha senso considerare frazioni di tavolo, affiorano tre scritture algebriche equivalenti che corrispondono a modi differenti di vedere e contare la disposizione geometrica. L'espressione 2t + 2 conta due posti superiori e inferiori per ciascuno di tutti i tavoli più i due capotavola estremi. L'espressione 2(t - 2) + 6 distingue i due tavoli esterni, che hanno tre posti ciascuno, dai t - 2 tavoli interni che ne hanno due. Infine, l'espressione 2(t + 1) interpreta i due capotavola come un tavolo aggiuntivo su cui siedono due persone. Confrontando invece chi usa la tabella osservando l'incremento costante +2 da una riga all'altra con chi usa la formula, emerge la distinzione tra approccio ricorsivo e approccio funzionale: il ragionamento additivo è più naturale ma risulta inefficiente per numeri grandi come centotrentuno tavoli, mentre la formula moltiplicativa permette un calcolo immediato.",
+      "check_points": [
+        {
+          "domanda": "Quali diverse strategie di conteggio si nascondono dietro le formule equivalenti 2t + 2, 2(t - 2) + 6 e 2(t + 1)?",
+          "risposta": "Sebbene algebricamente equivalenti, le tre espressioni riflettono scomposizioni visive distinte della fila di tavoli. La formula 2t + 2 conta due posti per ogni tavolo e aggiunge separatamente i due capotavola; 2(t - 2) + 6 separa i t - 2 tavoli interni da due posti dai due tavoli esterni da tre posti ciascuno; infine 2(t + 1) accorpa idealmente i due capotavola in un tavolo supplementare da due posti."
+        },
+        {
+          "domanda": "Perché il ragionamento ricorsivo basato sull'incremento costante in tabella mostra dei limiti rispetto alla formula algebrica?",
+          "risposta": "L'approccio ricorsivo, basato sull'osservazione che passando da una riga alla successiva si aggiungono sempre due posti, sfrutta una logica additiva molto intuitiva. Tuttavia, per determinare quanti posti corrispondono a un numero elevato di tavoli, come 131, sarebbe necessario conoscere prima il risultato per 130, 129 e tutti i precedenti. La formula algebrica funzionale supera questo ostacolo consentendo il calcolo diretto per qualsiasi valore."
+        },
+        {
+          "domanda": "Quale ambiguità testuale può emergere alla domanda sulla possibilità di sistemare dodici persone e come va gestita didatticamente?",
+          "risposta": "Se il testo non specifica esplicitamente che tutti i posti disponibili devono essere occupati, è matematicamente corretto rispondere che dodici persone possono accomodarsi semplicemente perché 12 è minore dei 22 posti di dieci tavoli, lasciando sedie vuote. Esplicitare il vincolo di non lasciare posti vuoti permette invece di orientare la classe verso la ricerca del numero esatto di tavoli necessari."
+        }
+      ]
+    },
+    {
+      "titolo": "Configurazioni alternative dei tavoli, funzione inversa e analisi didattica del percorso",
+      "testo": "Ampliare il problema dei tavoli immaginando disposizioni geometriche alternative consente di esplorare come cambia il modello matematico al variare dei vincoli spaziali. Disponendo i tavoli a L, la configurazione geometrica muta nell'aspetto, ma il numero di posti disponibili e le formule risolutive restano identici al caso lineare, ossia 2t + 2, perché ogni tavolo interno continua a perdere due lati e i due estremi mantengono tre posti liberi. Una situazione simile si verifica con la disposizione a ferro di cavallo: sebbene il conto totale resti espresso da 2t + 2, l'imposizione di una forma simmetrica a due rami uguali introduce un vincolo sul dominio, obbligando il numero totale di tavoli t a essere dispari e maggiore o uguale a tre affinché la figura non sia degenere. Un cambiamento radicale avviene invece unendo i tavoli soltanto per un vertice: in questo caso nessun lato viene oscurato e ogni tavolo mantiene intatti tutti e quattro i propri posti, generando la legge 4t. Questa configurazione rappresenta l'unico caso di proporzionalità diretta autentica tra le disposizioni esplorate, poiché il grafico giace su una retta passante per l'origine, a differenza della legge 2t + 2 che presenta un'intercetta positiva. Altrettanto istruttive sono le disposizioni a isola o rettangolari, come i moduli quadrati di quattro tavoli accoppiati due per due che accolgono otto persone e possono essere ripetuti in strisce o ampliati in griglie. Tali configurazioni impongono vincoli di parità sul numero di tavoli oppure introducono due variabili indipendenti libere, il numero di tavoli per fila e il numero di file, aprendo anche a discussioni su criteri di ottimizzazione come accogliere il maggior numero di persone con meno tavoli oppure occupare meno spazio possibile. Tornando alla configurazione lineare base, l'inversione della relazione porta a esprimere il numero dei tavoli in funzione del numero di persone, passando da y = 2x + 2 alla funzione inversa y = (x - 2)/2, equivalente a x/2 - 1. Questa inversione si legge nei diversi registri: algebricamente si ricava la variabile indipendente e si scambiano x e y; tabularmente si invertono le due colonne della tabella trasformando ogni coppia (t, p) nella coppia (p, t); graficamente, rappresentando entrambe le funzioni in GeoGebra, le rette che uniscono i punti isolati risultano simmetriche l'una dell'altra rispetto alla bisettrice del primo e terzo quadrante. Con gli studenti più giovani, questa proprietà geometrica può essere scoperta concretamente disegnando i punti diretti e inversi su un foglio e piegandolo lungo la diagonale per verificarne la perfetta sovrapposizione per simmetria assiale. Sul piano dell'analisi didattica, le difficoltà principali incontrate in questo percorso riguardano il salto dalla risoluzione aritmetica basata sul disegno alla generalizzazione per numeri grandi, l'introduzione della lettera come variabile al posto del numero specifico e l'esecuzione delle conversioni tra registri diversi, mentre il ruolo cruciale dell'insegnante consiste nel coordinare e validare collettivamente le molteplici rappresentazioni prodotte dai gruppi.",
+      "check_points": [
+        {
+          "domanda": "Quali differenze matematiche emergono tra la disposizione a ferro di cavallo e quella con contatto per un vertice?",
+          "risposta": "La disposizione a ferro di cavallo simmetrica conserva la stessa legge di conteggio del caso lineare, 2t + 2, ma introduce un vincolo sul dominio imponendo che il numero totale di tavoli t sia dispari. La disposizione a contatto per un vertice elimina invece ogni lato condiviso, portando alla formula 4t. Quest'ultima è l'unica configurazione che realizza una proporzionalità diretta, rappresentabile su una retta passante per l'origine."
+        },
+        {
+          "domanda": "Come si collega la funzione inversa nei registri algebrico, tabulare e grafico nel problema dei tavoli?",
+          "risposta": "Nel registro algebrico, invertire la relazione significa ricavare la variabile originariamente indipendente da y = 2x + 2 e scambiare i ruoli di x e y ottenendo y = (x - 2)/2. Nel registro tabulare ciò corrisponde esattamente allo scambio tra la colonna dei tavoli e quella delle persone, trasformando coppie come (1, 4) in (4, 1). Nel registro grafico, i punti e le rette risultanti sono l'uno il simmetrico dell'altro rispetto alla bisettrice del primo e terzo quadrante."
+        },
+        {
+          "domanda": "Quali sono le principali difficoltà didattiche che emergono in un'attività come quella dei tavoli?",
+          "risposta": "La difficoltà più rilevante riguarda la generalizzazione, ossia l'abbandono della strategia ingenua basata sul disegno quando il numero di tavoli o persone diventa troppo grande. A questo si lega l'ostacolo del passaggio alla scrittura algebrica con l'uso delle lettere per esprimere una legge valida per tutti i casi. Inoltre, gli studenti incontrano fatica nelle conversioni tra registri diversi, rendendo necessario l'intervento del docente per coordinare e validare le strategie."
+        }
+      ]
+    },
+    {
+      "titolo": "Descrizione di processi e sequenze geometriche: il problema degli stecchini e dei triangoli",
+      "testo": "L'ultima parte del percorso sposta l'attenzione sulla verbalizzazione accurata e sull'analisi di processi iterativi attraverso una sequenza di figure geometriche composte da triangoli. Osservando una successione crescente di configurazioni formate da triangoli uniti tra loro lungo i lati, viene richiesto innanzitutto di descrivere a parole ciò che si vede, formulando una o due frasi efficaci. Questa prima consegna mette subito in luce le difficoltà legate alla conversione dal registro figurale al registro verbale: descrizioni impressionistiche o parziali, come paragonare la quarta figura allo sviluppo della superficie laterale di una piramide oppure notare che le configurazioni con un numero dispari di triangoli assumono la forma di un trapezio, non risultano sufficienti a permettere a chi non guarda l'immagine di ricostruire la sequenza esattamente. Per ottenere una descrizione generativa adeguata occorre esplicitare le caratteristiche geometriche essenziali e le regole di costruzione: bisogna precisare che si tratta di una successione di triangoli equilateri uniti tra loro in modo da condividere un lato con il precedente, avendo cura di specificare che i nuovi triangoli non devono sovrapporsi a quelli già presenti. La consegna successiva trasforma l'osservazione geometrica in un problema di conteggio e generalizzazione analogo a quello dei tavoli, immaginando che ogni lato dei triangoli sia formato da uno stecchino o da un fiammifero. A partire dalle prime figure osservate, viene chiesto di stabilire il numero di stecchini necessari per costruire la decima figura, la ventisettesima e la centotrentesima. Come nei problemi precedenti, l'obiettivo didattico primario non risiede soltanto nel trovare il valore numerico esatto per i casi richiesti, bensì nell'esplicitare e rappresentare il procedimento mentale adottato per contarli, confrontando strategie additive, geometriche e algebriche. Inoltre, il problema apre naturalmente alla generalizzazione strutturale mediante la variazione del poligono di base: ci si chiede infatti che cosa cambi nella legge di crescita e nelle espressioni risolutive qualora, al posto dei triangoli, la sequenza fosse costruita concatenando lungo un lato dei quadrati, dei pentagoni, degli esagoni o poligoni con un numero generico di lati. Anche altri contesti narrativi, come la lettura in chiave di relazione funzionale di un brano tratto da I sette messaggeri di Buzzati, mostrano come la capacità di riconoscere legami tra grandezze e tradurli tra registri diversi possa essere esercitata a partire da stimoli testuali e geometrici molto vari.",
+      "check_points": [
+        {
+          "domanda": "Perché descrizioni come 'sembra un trapezio' o 'sviluppo di una piramide' sono didatticamente insufficienti per la sequenza di triangoli?",
+          "risposta": "Queste descrizioni colgono solo un aspetto visivo locale o una somiglianza globale di alcune figure, ma non forniscono una regola costruttiva generale. Chi legge una frase del genere senza avere il disegno davanti non sarebbe in grado di riprodurre la sequenza corretta. Per essere funzionale alla ricostruzione, la descrizione deve specificare che si tratta di triangoli equilateri uniti per un lato senza sovrapposizioni."
+        },
+        {
+          "domanda": "Qual è il focus didattico principale nel chiedere il numero di stecchini della decima, ventisettesima e centotrentesima figura?",
+          "risposta": "L'interesse principale non è il risultato numerico isolato, quanto l'esplicitazione del processo di conteggio e della rappresentazione utilizzata per ricavarlo. Chiedere figure molto avanzate come la centotrentesima impedisce di affidarsi al disegno diretto, spingendo gli studenti a cercare una regola generale. Inoltre, il confronto tra le diverse strategie di conteggio permette al docente di coordinare i ragionamenti della classe."
+        },
+        {
+          "domanda": "Come si può estendere il problema degli stecchini per favorire un livello ulteriore di generalizzazione?",
+          "risposta": "L'attività si presta a essere generalizzata chiedendo che cosa cambia se si modifica il numero di lati del poligono che costituisce il modulo base della sequenza. Passando dai triangoli ai quadrati, ai pentagoni o agli esagoni uniti lungo un lato, gli studenti possono osservare come varia l'incremento costante di stecchini per ogni poligono aggiunto. Questo prepara la costruzione di modelli funzionali ancora più generali."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Perché la rappresentazione ha un ruolo epistemologico unico in matematica?",
+      "back": "La rappresentazione riveste un ruolo centrale e insostituibile in matematica perché gli oggetti matematici sono entità astratte non accessibili attraverso l'esperienza sensibile comune. Nelle altre discipline scientifiche, come la biologia, la fisica o la chimica, lo studioso e lo studente possono confrontare direttamente l'oggetto reale con una sua rappresentazione per verificarne la fedeltà o comprenderne le proprietà. In matematica questo confronto diretto con la realtà dell'oggetto è impossibile: l'unico modo per accedere agli oggetti matematici, pensarli, discuterli e verificarne le proprietà consiste nel confrontare tra loro rappresentazioni diverse dello stesso oggetto. Da questa peculiarità deriva l'importanza didattica fondamentale di educare gli studenti a produrre, leggere e mettere in relazione più rappresentazioni, passando con consapevolezza da un registro semiotico all'altro."
+    },
+    {
+      "front": "Che cos'è un trattamento secondo Duval e qual è un esempio significativo?",
+      "back": "Nel quadro teorico di Duval, si definisce trattamento la trasformazione di una rappresentazione matematica in un'altra rappresentazione che rimane però all'interno dello stesso sistema semiotico, ossia nello stesso registro espressivo. Un esempio tipico nel registro algebrico è il passaggio dall'equazione scritta come prodotto di due binomi (x + 1)(x + 2) = 0 alla sua forma espansa come somma di monomi x² + 3x + 2 = 0, oppure lo sviluppo di (a + b)² in a² + b² + 2ab. Allo stesso modo, si compie un trattamento nel registro verbale quando si parafrasa una descrizione matematica rimanendo all'interno della medesima lingua. Rispetto alle conversioni, i trattamenti risultano generalmente più semplici da gestire per gli studenti perché non richiedono di cambiare codice linguistico o sistema di segni."
+    },
+    {
+      "front": "Che cos'è una conversione e perché il quadrato del binomio ne è un esempio chiave?",
+      "back": "Si chiama conversione la trasformazione di una rappresentazione matematica in un'altra espressa in un sistema semiotico differente, cioè in un altro registro. A differenza dei trattamenti, le conversioni sono cognitivamente più impegnative per gli studenti perché comportano un cambio di linguaggio e di prospettiva, ma risultano anche estremamente feconde per la comprensione concettuale. L'esempio del quadrato del binomio lo dimostra chiaramente: partendo dalla scrittura algebrica (a + b)², la si può convertire nel registro verbale dicendo il quadrato del binomio a e b, e poi nel registro geometrico costruendo un quadrato sul segmento somma di a e b. La figura geometrica rende visibili il quadrato su a, il quadrato su b e i due rettangoli di area ab, giustificando concretamente la presenza del doppio prodotto nello sviluppo algebrico."
+    },
+    {
+      "front": "Cosa si intende per 'occhio come teorico' e come si collega alla didattica?",
+      "back": "L'espressione occhio come teorico indica che l'atto di osservare una rappresentazione matematica non è mai neutro né puramente percettivo, ma dipende strettamente dalle conoscenze pregresse, dall'esperienza e dalla precomprensione dell'osservatore, in linea con la riflessione filosofica di Gadamer. Due persone che guardano lo stesso grafico o la stessa espressione non vedono le stesse cose se possiedono preparazioni disciplinari differenti, esattamente come chi non ha basi di economia non riesce a interpretare un grafico economico. Sul piano didattico, ciò significa che la capacità di cogliere relazioni matematiche e di muoversi tra registri diversi non è spontanea negli studenti: l'insegnante deve quindi progettare attività mirate per educare progressivamente lo sguardo degli allievi a riconoscere strutture e legami significativi."
+    },
+    {
+      "front": "Qual è la differenza tra conversione trasparente e conversione opaca?",
+      "back": "Una stessa espressione matematica può essere convertita in un altro registro secondo gradi diversi di aderenza alla struttura di partenza, dando luogo a conversioni trasparenti oppure opache. Si parla di conversione trasparente quando la traduzione nel nuovo registro rispecchia in modo diretto e quasi letterale gli elementi della rappresentazione originaria: ad esempio, convertire y > 2x nel registro verbale dicendo l'insieme dei punti la cui ordinata è maggiore del doppio dell'ascissa. La conversione è invece opaca quando comporta un passaggio interpretativo che riformula il significato globale senza ricalcare i singoli operatori di partenza: ad esempio, descrivere la disuguaglianza xy > 0 dicendo che è l'insieme dei punti in cui ascissa e ordinata sono concordi, anziché menzionare esplicitamente che il loro prodotto è positivo."
+    },
+    {
+      "front": "Come cambia la comprensione di n² + n passando al registro equivalente n(n + 1)?",
+      "back": "Considerando la somma tra un numero naturale e il suo quadrato, scritta algebricamente come n² + n, la prima proprietà che emerge con chiarezza è che il risultato è sempre un numero naturale, poiché la potenza è una moltiplicazione ripetuta e sia la moltiplicazione sia l'addizione sono operazioni interne all'insieme N. Tuttavia, eseguendo un trattamento algebrico tramite raccoglimento a fattor comune per ottenere n(n + 1), ossia il prodotto di un numero naturale per il suo successivo, viene alla luce una proprietà diversa che nella prima scrittura restava nascosta: il numero ottenuto è sempre pari. Questo si dimostra per casi osservando che se n è pari il prodotto è pari, mentre se n è dispari il suo successivo n + 1 è necessariamente pari, garantendo comunque la parità del risultato."
+    },
+    {
+      "front": "Che cosa distingue l'approccio ricorsivo dall'approccio funzionale nel problema dei tavoli?",
+      "back": "Nel problema dei tavoli quadrati disposti in fila lineare, l'approccio ricorsivo si manifesta quando gli studenti costruiscono una tabella e notano che, passando da un numero di tavoli al successivo, il numero di persone aumenta sempre di due unità. Questa strategia additiva risulta molto naturale e intuitiva nei primi casi, ma mostra un limite pratico evidente se si chiede quante persone possano accomodarsi su un numero elevato di tavoli, come centotrentuno, poiché richiederebbe di calcolare prima tutti i valori precedenti. L'approccio funzionale, espresso da una formula algebrica generale come 2t + 2, permette invece di determinare direttamente il numero di persone per qualsiasi numero di tavoli t in N, superando il vincolo del calcolo sequenziale."
+    },
+    {
+      "front": "Perché le formule 2t + 2, 2(t - 2) + 6 e 2(t + 1) riflettono strategie diverse pur essendo equivalenti?",
+      "back": "Dal punto di vista strettamente algebrico, le tre espressioni producono lo stesso risultato per ogni numero naturale t di tavoli, poiché sviluppando i calcoli si riducono tutte a 2t + 2. Tuttavia, sul piano cognitivo e didattico esse corrispondono a tre diverse modalità di visualizzare i tavoli e contare i posti disponibili. La scrittura 2t + 2 conta due posti laterali per ciascuno dei t tavoli e aggiunge alla fine i due posti di capotavola. La scrittura 2(t - 2) + 6 isola invece i due tavoli estremi, che accolgono tre persone ciascuno per un totale di sei posti, lasciando due posti su ognuno dei t - 2 tavoli interni. Infine, 2(t + 1) interpreta i due capotavola come equivalenti a un tavolo aggiuntivo da due posti."
+    },
+    {
+      "front": "Come varia la legge matematica dei tavoli cambiando disposizione geometrica?",
+      "back": "Modificando la configurazione spaziale dei tavoli quadrati emergono modelli matematici con proprietà e vincoli differenti rispetto al caso lineare base. Disponendo i tavoli a L, il numero di persone accolte e le formule risolutive rimangono identici al caso lineare, cioè 2t + 2. Anche la disposizione a ferro di cavallo mantiene la legge 2t + 2, ma se si impone che i due rami laterali siano uguali introduce un vincolo sul dominio, richiedendo che il numero di tavoli t sia dispari e almeno pari a tre. Al contrario, unendo i tavoli esclusivamente per un vertice non si perde alcun lato: ogni tavolo ospita quattro persone e si ottiene la formula 4t, l'unica configurazione tra quelle esplorate che rappresenta una proporzionalità diretta passante per l'origine."
+    },
+    {
+      "front": "Come si riconosce la funzione inversa nei registri algebrico, tabulare e grafico?",
+      "back": "Nel problema dei tavoli, invertire la relazione significa passare dall'esprimere le persone in funzione dei tavoli all'esprimere il numero di tavoli t in funzione del numero di persone p. Nel registro algebrico si parte dall'equazione diretta y = 2x + 2, si ricava la x e si scambiano le variabili ottenendo y = (x - 2)/2, equivalente a x/2 - 1. Nel registro tabulare questa operazione corrisponde allo scambio integrale delle due colonne, trasformando ogni coppia ordinata come (1, 4) nella coppia inversa (4, 1). Nel registro grafico, rappresentando entrambe le relazioni sul piano cartesiano, i punti e le rette della funzione inversa risultano esattamente simmetrici rispetto a quelli della funzione diretta prendendo come asse di simmetria la bisettrice del primo e terzo quadrante."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In un confronto tra la didattica della fisica e quella della matematica, perché in matematica il passaggio tra registri diversi assume una funzione conoscitiva insostituibile?",
+      "opzioni": [
+        {
+          "testo": "Perché in matematica l'esperienza sensibile permette di verificare un'ipotesi solo dopo averne costruito una rappresentazione grafica.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché gli oggetti matematici non sono accessibili direttamente tramite i sensi, quindi si possono conoscere solo confrontando rappresentazioni diverse.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché i registri algebrici risultano più rigorosi dei registri verbali, rendendo necessario sostituire il linguaggio comune con formule.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In fisica o in biologia è possibile confrontare direttamente l'oggetto reale con la sua rappresentazione, mentre in matematica l'oggetto è astratto e non attingibile attraverso l'esperienza comune. Di conseguenza, l'unica strada per accedere all'oggetto matematico consiste nel confrontare tra loro rappresentazioni differenti. Il distrattore che richiama la verifica dopo il grafico è sbagliato perché in matematica l'esperienza sensibile diretta sull'oggetto resta impossibile anche dopo aver tracciato un grafico. Analogamente, lo scopo del passaggio tra registri non è sostituire il linguaggio verbale con quello algebrico, ma illuminare aspetti diversi dello stesso oggetto."
+    },
+    {
+      "domanda": "Uno studente riscrive l'equazione (x + 1)(x + 2) = 0 nella forma x² + 3x + 2 = 0 e poi descrive a parole quest'ultima come 'la somma del quadrato di x, del suo triplo e di due uguagliata a zero'. Quale sequenza di trasformazioni ha eseguito?",
+      "opzioni": [
+        {
+          "testo": "Prima una conversione e poi un trattamento, perché ha cambiato la struttura dei polinomi e infine ha parafrasato l'uguaglianza.",
+          "corretta": false
+        },
+        {
+          "testo": "Due conversioni successive, poiché il passaggio dai binomi ai monomi modifica il modo di interpretare le soluzioni dell'equazione.",
+          "corretta": false
+        },
+        {
+          "testo": "Prima un trattamento e poi una conversione, perché nel primo passo resta nel registro algebrico mentre nel secondo passa a quello verbale.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il passaggio da (x + 1)(x + 2) = 0 a x² + 3x + 2 = 0 avviene interamente all'interno del linguaggio algebrico, quindi costituisce un trattamento. Il passaggio successivo alla descrizione a parole trasferisce l'equazione dal registro algebrico al registro verbale, realizzando una conversione tra sistemi semiotici differenti. Il distrattore che parla di due conversioni è insidioso perché cambiare da prodotto di binomi a somma di monomi modifica effettivamente ciò che si legge nell'espressione, ma senza cambiare il sistema semiotico di riferimento."
+    },
+    {
+      "domanda": "Qual è la differenza sostanziale che distingue la frase 'i punti in cui il prodotto tra ascissa e ordinata è positivo' dalla frase 'i punti in cui ascissa e ordinata sono concordi' rispetto alla scrittura xy > 0?",
+      "opzioni": [
+        {
+          "testo": "La prima è una conversione trasparente che traduce letteralmente gli operatori, mentre la seconda è una conversione opaca che richiede un'interpretazione.",
+          "corretta": true
+        },
+        {
+          "testo": "La prima rappresenta un trattamento nel registro verbale, mentre la seconda costituisce una conversione dal registro algebrico a quello geometrico.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima descrive l'insieme completo delle soluzioni nel piano cartesiano, mentre la seconda esclude i punti appartenenti al terzo quadrante.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Tradurre xy > 0 parlando del prodotto positivo tra ascissa e ordinata ricalca quasi letteralmente i simboli della disuguaglianza, configurandosi come una conversione trasparente. Formulare invece la stessa condizione dicendo che ascissa e ordinata sono concordi richiede di interpretare la regola dei segni del prodotto, risultando quindi una conversione opaca. Il distrattore che chiama in causa il registro geometrico è fuorviante perché entrambe le frasi appartengono al registro verbale e descrivono esattamente lo stesso insieme di punti."
+    },
+    {
+      "domanda": "Avendo a disposizione soltanto un ritaglio del grafico cartesiano della paga di un operaio in cui è leggibile il punto (2, 40), come si può determinare la paga per 9 ore di lavoro senza vedere il resto del disegno?",
+      "opzioni": [
+        {
+          "testo": "Si individua il 9 sull'asse orizzontale e si proietta verticalmente sulla retta per leggere direttamente il valore corrispondente sull'asse verticale.",
+          "corretta": false
+        },
+        {
+          "testo": "Si ricava la paga oraria unitaria dal rapporto costante tra ordinata e ascissa oppure si imposta la proporzione 2 : 40 = 9 : x.",
+          "corretta": true
+        },
+        {
+          "testo": "Si calcola l'incremento additivo tra le due coordinate del punto noto e lo si somma al valore delle ore richieste per mantenere la pendenza.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In una situazione di proporzionalità diretta, la retta passa per l'origine e il rapporto tra paga e ore lavorate rimane costante e pari al coefficiente angolare, cioè 20 euro l'ora; da qui si ottiene la paga per 9 ore moltiplicando o usando la proporzione 2 : 40 = 9 : x. Il distrattore sulla proiezione verticale descrive una procedura corretta in generale quando si dispone dell'intero grafico, ma è inapplicabile nel caso specifico in cui il ritaglio non mostra l'ascissa 9. L'opzione basata sulla differenza additiva confonde invece il legame proporzionale moltiplicativo con una traslazione lineare."
+    },
+    {
+      "domanda": "Uno studente osserva l'espressione n² + n per n naturale e afferma che il risultato è pari, ma fatica a dimostrarlo. Quale trasformazione rende immediatamente evidente questa proprietà e perché?",
+      "opzioni": [
+        {
+          "testo": "Il trattamento in n(n + 1), perché mostra il prodotto tra due numeri consecutivi e permette di dimostrare la parità distinguendo i casi n pari e n dispari.",
+          "corretta": true
+        },
+        {
+          "testo": "La conversione nel registro verbale 'la somma di un quadrato e della sua base', perché evidenzia che potenza e addizione sono operazioni interne a N.",
+          "corretta": false
+        },
+        {
+          "testo": "La verifica numerica su una tabella dei primi cinque valori naturali, perché la regolarità riscontrata garantisce la validità della proprietà.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Raccogliendo a fattor comune n si compie un trattamento algebrico che trasforma n² + n in n(n + 1), cioè il prodotto di un numero per il suo successivo. Questa forma rende visibile che uno dei due fattori è pari in qualsiasi caso, consentendo una dimostrazione rigorosa per casi (n pari oppure n dispari). Il distrattore sulle operazioni interne a N cita una proprietà effettivamente dimostrata nella lezione, ma serve a giustificare che il risultato resta in N e non che sia pari. Analogamente, verificare alcuni casi numerici aiuta a formulare l'ipotesi ma non costituisce una dimostrazione."
+    },
+    {
+      "domanda": "Nel problema dei tavoli quadrati disposti in fila, un gruppo scrive la formula 2(t - 2) + 6 mentre un altro scrive 2(t + 1). Che cosa esprime questa differenza di scrittura?",
+      "opzioni": [
+        {
+          "testo": "Un errore di conteggio del secondo gruppo, poiché aggiungere un tavolo fittizio modifica il numero reale di capotavola disponibili.",
+          "corretta": false
+        },
+        {
+          "testo": "Due modelli matematici incompatibili che forniscono risultati uguali soltanto quando il numero dei tavoli è superiore a due.",
+          "corretta": false
+        },
+        {
+          "testo": "Due diverse strategie visive di conteggio che restano algebricamente equivalenti, separando i tavoli esterni nel primo caso e accorpando i capotavola nel secondo.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Entrambe le espressioni si riducono a 2t + 2 e calcolano correttamente i posti per qualsiasi numero naturale di tavoli, inclusi t = 1 e t = 2. Tuttavia, 2(t - 2) + 6 riflette la scelta di contare prima i due tavoli estremi da tre posti ciascuno e poi i t - 2 tavoli interni da due posti, mentre 2(t + 1) interpreta i due capotavola come equivalenti a un tavolo supplementare da due posti. Il distrattore sull'incompatibilità per t minore o uguale a due è insidioso perché la presenza di (t - 2) può far pensare che la formula valga solo da tre tavoli in su, ma algebricamente restituisce 4 per t = 1 e 6 per t = 2."
+    },
+    {
+      "domanda": "Dovendo prevedere quanti posti offrono 131 tavoli disposti in fila, quale limite presenta il ragionamento ricorsivo in tabella rispetto alla formula funzionale?",
+      "opzioni": [
+        {
+          "testo": "L'approccio ricorsivo richiede di disegnare fisicamente la configurazione geometrica, mentre la formula funzionale opera direttamente sui numeri naturali.",
+          "corretta": false
+        },
+        {
+          "testo": "L'approccio ricorsivo obbliga a conoscere il risultato per 130 tavoli e per i precedenti, mentre la formula funzionale permette il calcolo diretto.",
+          "corretta": true
+        },
+        {
+          "testo": "L'approccio ricorsivo funziona solo quando l'incremento tra una riga e la successiva è costante, mentre la formula funzionale vale per incrementi variabili.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il ragionamento ricorsivo coglie la variazione additiva da una riga alla successiva (+2 posti per ogni tavolo aggiunto), che è intuitiva sui piccoli numeri ma costringe a risalire passo dopo passo tutta la sequenza per raggiungere 131. Al contrario, la formula funzionale 2t + 2 collega direttamente la variabile indipendente t al numero di posti senza dipendere dai valori precedenti. Il distrattore sul disegno fisico confonde la strategia aritmetica iniziale del disegno con il ragionamento ricorsivo per incrementi in tabella."
+    },
+    {
+      "domanda": "Volendo disporre i tavoli quadrati in modo che il legame tra numero di tavoli e numero di persone sia una proporzionalità diretta, quale configurazione bisogna adottare?",
+      "opzioni": [
+        {
+          "testo": "La disposizione a ferro di cavallo simmetrico, perché mantiene uguale il numero di persone sui due rami laterali imponendo un numero dispari di tavoli.",
+          "corretta": false
+        },
+        {
+          "testo": "La disposizione a L, perché modificando l'orientamento di un ramo elimina l'effetto dei due capotavola sull'equazione lineare.",
+          "corretta": false
+        },
+        {
+          "testo": "La disposizione con contatto esclusivo per un vertice, perché lascia liberi i quattro lati di ciascun tavolo generando la legge 4t.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Una proporzionalità diretta è rappresentata da una legge del tipo y = kx il cui grafico passa per l'origine, condizione soddisfatta solo dalla formula 4t ottenuta unendo i tavoli per un vertice senza oscurare alcun lato. Le disposizioni lineare, a L e a ferro di cavallo seguono invece la legge 2t + 2, che presenta un'intercetta pari a 2 e non passa per l'origine. Il distrattore sul ferro di cavallo può trarre in inganno perché introduce effettivamente un vincolo sul dominio (t dispari almeno pari a 3), ma la legge matematica sottostante non cambia."
+    },
+    {
+      "domanda": "Un gruppo rappresenta su GeoGebra la retta y = 2x + 2 (posti in funzione dei tavoli) e vuole visualizzare la relazione inversa (tavoli in funzione dei posti). Come appare il nuovo grafico rispetto al primo?",
+      "opzioni": [
+        {
+          "testo": "È il simmetrico della prima retta rispetto alla bisettrice del primo e terzo quadrante, poiché le coordinate di ogni punto vengono scambiate.",
+          "corretta": true
+        },
+        {
+          "testo": "È una retta parallela alla prima ma traslata verso il basso di due unità, poiché occorre sottrarre i due capotavola dall'equazione iniziale.",
+          "corretta": false
+        },
+        {
+          "testo": "Coincide con la prima retta ristretta ai valori positivi delle ascisse, poiché la relazione tra tavoli e persone resta bilaterale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Passare dalla funzione diretta y = 2x + 2 alla sua inversa y = (x - 2)/2 equivale a scambiare le due colonne della tabella, trasformando ogni punto (x, y) nel punto (y, x). Geometricamente, questo scambio di coordinate produce esattamente la simmetria assiale rispetto alla bisettrice del primo e terzo quadrante, verificabile anche piegando il foglio lungo tale diagonale. Il distrattore sulla retta parallela traslata nasce dall'errore di leggere il '-2' nella formula inversa come una semplice traslazione verticale, ignorando che cambia anche il coefficiente angolare da 2 a 1/2."
+    },
+    {
+      "domanda": "Osservando una sequenza crescente di figure composte da triangoli, uno studente scrive: 'Quando i triangoli sono in numero dispari formano un trapezio, mentre la quarta figura ricorda lo sviluppo di una piramide'. Perché questa descrizione è insufficiente sul piano didattico?",
+      "opzioni": [
+        {
+          "testo": "Perché utilizza termini geometrici troppo avanzati come trapezio e piramide invece di contare direttamente il numero di stecchini.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché coglie aspetti visivi parziali ma non fornisce le regole costruttive necessarie a chi non vede il disegno per riprodurlo.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché descrive le figure in modo ricorsivo anziché tradurre subito la legge di crescita degli stecchini in una formula algebrica.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Una buona conversione dal registro figurale al registro verbale deve permettere a chi legge senza avere l'immagine davanti di ricostruire esattamente la sequenza. Le osservazioni su trapezi o sviluppi di piramidi descrivono somiglianze visive locali, ma omettono le istruzioni generative essenziali, cioè che si tratta di triangoli equilateri uniti lungo un lato senza sovrapposizioni. Il distrattore sull'assenza di una formula algebrica è fuori luogo perché la consegna iniziale chiedeva una descrizione geometrica verbale della sequenza, non ancora il calcolo degli stecchini."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
