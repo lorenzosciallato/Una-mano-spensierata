@@ -92,11 +92,14 @@
     if (RIDUCI || !document.getElementById('brandStage')) return;
     var cv = null, ctx, dpr = Math.min(window.devicePixelRatio || 1, 2), W, H, f = [], vivo = false, raf;
     function misura() { if (!cv) return; W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
-    function passo() {
+    var prima = 0;
+    function passo(t) {
       if (!vivo) return;
+      // velocità legata al tempo, non ai fotogrammi: uguale anche se la pagina è più pesante
+      var k = prima ? Math.min(4, (t - prima) / 16.67) : 1; prima = t || 0;
       ctx.clearRect(0, 0, W, H);
       for (var i = 0; i < f.length; i++) {
-        var p = f[i]; p.y += p.v; p.o += .01; p.x += Math.sin(p.o) * .35;
+        var p = f[i]; p.y += p.v * k; p.o += .01 * k; p.x += Math.sin(p.o) * .35 * k;
         if (p.y > H + 5) { p.y = -5; p.x = Math.random() * W; }
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fillStyle = 'rgba(255,255,255,' + p.a + ')'; ctx.fill();
       }
@@ -109,7 +112,7 @@
       document.body.appendChild(cv); ctx = cv.getContext('2d'); misura();
       f = []; var N = Math.round(Math.min(160, W * H / 8000));
       for (var i = 0; i < N; i++) { var z = Math.random(); f.push({ x: Math.random() * W, y: Math.random() * H - H, r: .8 + z * 2.6, v: .25 + z * .9, o: Math.random() * 6.28, a: .35 + z * .55 }); }
-      vivo = true; passo();
+      vivo = true; prima = 0; raf = requestAnimationFrame(passo);
     }
     function ferma() {
       if (!vivo) return; vivo = false;

@@ -71,8 +71,8 @@
          8: palette editoriale · 9: progress bar senza loop perenne
          Sta dopo night-mode-style per vincere in cascata.
     ================================================================ -->
-<link rel="stylesheet" href="css/ums-natale.css?v=20261217g">
-<script src="js/ums-natale.js?v=20261217g"></script>
+<link rel="stylesheet" href="css/ums-natale.css?v=20261217h">
+<script src="js/ums-natale.js?v=20261217h"></script>
 </head>
 <body>
     <a href="#master-content" id="ums-salta">Salta al contenuto</a>
@@ -3875,5 +3875,50 @@ body.night-mode .ums-menu-pop .vista-on{ background:rgba(143,180,232,.16); }
 </script>
 <!-- ================= FINE · VIDEO PER ARGOMENTO ================= -->
 
+<!-- ================= AVVISO: LEZIONE DELL'ANNO ACCADEMICO 2025/26 =================
+     Le cartelle senza suffisso d'anno (es. "storiacontemporanea") sono del 2025/26:
+     in ogni lezione compare un avviso ben visibile sotto il titolo. -->
+<style id="ums-annata-style">
+#ums-avviso-annata{max-width:760px; width:100%; margin:0 auto 1.6rem; padding:1rem 1.25rem 1.05rem; border-radius:16px; text-align:left;
+  display:flex; gap:14px; align-items:flex-start; background:#FBF4E4; border:1px solid #D9C08C; border-left:5px solid #9A7A3F;
+  box-shadow:0 8px 24px rgba(15,17,23,.08); color:#4A3D24; font-family:var(--font-body,'DM Sans',sans-serif); position:relative; z-index:2;}
+#ums-avviso-annata .ua-ico{flex:none; width:34px; height:34px; border-radius:50%; background:#9A7A3F; color:#fff;
+  display:flex; align-items:center; justify-content:center; font-family:var(--font-display,Georgia,serif); font-weight:700; font-size:1.15rem;}
+#ums-avviso-annata .ua-k{display:block; font-size:.66rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:#9A7A3F; margin-bottom:3px;}
+#ums-avviso-annata .ua-t{display:block; font-family:var(--font-display,Georgia,serif); font-weight:700; font-size:1.08rem; color:#2C2414; margin-bottom:4px;}
+#ums-avviso-annata p{font-size:.86rem; line-height:1.55; margin:0;}
+body.night-mode #ums-avviso-annata{background:#2A2418; border-color:#6E5A33; border-left-color:#C8A96E; color:#E3D6B8;}
+body.night-mode #ums-avviso-annata .ua-t{color:#F1E2BE;}
+html.natale:not(.xn-semplice) #ums-avviso-annata{background:rgba(40,30,16,.72); border-color:rgba(216,188,133,.55); border-left-color:#D8BC85; color:#EADDBF; backdrop-filter:blur(4px);}
+html.natale:not(.xn-semplice) #ums-avviso-annata .ua-t{color:#F6E7C2;}
+html.natale:not(.xn-semplice) #ums-avviso-annata .ua-ico{background:#D8BC85; color:#0B1426;}
+@media (max-width:600px){#ums-avviso-annata{margin:0 auto 1.2rem; padding:.85rem 1rem;} #ums-avviso-annata p{font-size:.82rem;}}
+@media print{#ums-avviso-annata{display:none !important;}}
+</style>
+<script>
+(function(){
+  var f=null; try{ f=new URLSearchParams(location.search).get('file'); }catch(e){}
+  if(!f) return;
+  var cartella=String(f).split('/')[0];
+  if(/-\d{4}$/.test(cartella)) return;          // 2026/27 e successivi: nessun avviso
+  function metti(){
+    if(document.getElementById('ums-avviso-annata')) return;
+    var box=document.createElement('div'); box.id='ums-avviso-annata'; box.setAttribute('role','note');
+    box.innerHTML='<span class="ua-ico" aria-hidden="true">!</span><span>'+
+      '<span class="ua-k">Anno accademico 2025/26</span>'+
+      '<span class="ua-t">Attenzione: lezione dell\u2019insegnamento 2025/26</span>'+
+      '<p>Il presente materiale si riferisce all\u2019insegnamento erogato nell\u2019anno accademico 2025/26. '+
+      'Prima di farne uso ai fini della preparazione dell\u2019esame, si raccomanda di verificare che l\u2019insegnamento, '+
+      'il docente titolare e il programma d\u2019esame attualmente in vigore siano rimasti invariati, consultando il programma '+
+      'ufficiale pubblicato dall\u2019Ateneo. Una Mano Spensierata non garantisce la corrispondenza tra il presente materiale '+
+      'e i contenuti richiesti in sede d\u2019esame.</p></span>';
+    // tra la testata e il foglio della lezione, a tutta riga
+    var card=document.querySelector('.content-card');
+    if(card){ card.insertBefore(box, card.firstChild); }
+    else { var h=document.querySelector('header'); if(h) h.parentNode.insertBefore(box, h.nextSibling); }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', metti); else metti();
+})();
+</script>
 </body>
 </html>
