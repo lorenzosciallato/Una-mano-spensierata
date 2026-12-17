@@ -83,99 +83,7 @@
       (function () { var s = ''; for (var i = 0; i < 26; i++) { var t = i / 25, x = 40 + 260 * t, y = 24 - Math.sin(Math.PI * t) * 12; s += '<path d="M' + x + ' ' + y + ' l-7 -8 M' + x + ' ' + y + ' l-7 7" stroke="#2E6B50" stroke-width="2" stroke-linecap="round"/>'; } return s; })() +
       '<line x1="132" y1="15" x2="132" y2="30" stroke="#D8BC85" stroke-width="1"/><circle cx="132" cy="37" r="7" fill="#7A1A2A" stroke="#D8BC85" stroke-width="1"/>' +
       '<line x1="208" y1="15" x2="208" y2="34" stroke="#D8BC85" stroke-width="1"/><circle cx="208" cy="41" r="6" fill="#D8BC85"/>' +
-      '<text x="170" y="80" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-weight="600" font-size="22" fill="#E9D3A1">Buone feste</text></svg>';
-  }
-
-  function paesaggio() {
-    // Macerata d'inverno, di notte: la città sul colle con la Torre civica,
-    // il campanile del Duomo, la cupola, lo Sferisterio sulle mura e il
-    // tempietto dei Caduti; neve sui tetti, finestre accese, abeti con lucine
-    var W = 1600, H = 240, o = '';
-    var r = 11; function R() { r = (r * 16807) % 2147483647; return r / 2147483647; }
-    var CITTA = '#13234A', MURA = '#0F1C3C', NEVE = '#DDE6F3', LUCE = '#F3D28A';
-    function finestre(x, y, w, h, n) {
-      var s = '';
-      for (var i = 0; i < n; i++) {
-        var fx = x + 4 + R() * (w - 10), fy = y + 4 + R() * (h - 10);
-        s += '<rect x="' + fx.toFixed(1) + '" y="' + fy.toFixed(1) + '" width="2.6" height="3.6" fill="' + LUCE + '" opacity="' + (.45 + R() * .5).toFixed(2) + '"/>';
-      }
-      return s;
-    }
-    function casa(x, base, w, h, tetto) {
-      var top = base - h;
-      var s = '<rect x="' + x + '" y="' + top + '" width="' + w + '" height="' + h + '" fill="' + CITTA + '"/>';
-      if (tetto) s += '<path d="M' + (x - 2) + ' ' + top + ' L' + (x + w / 2) + ' ' + (top - w * .22) + ' L' + (x + w + 2) + ' ' + top + ' Z" fill="' + CITTA + '"/>' +
-        '<path d="M' + (x - 2) + ' ' + top + ' L' + (x + w / 2) + ' ' + (top - w * .22) + ' L' + (x + w + 2) + ' ' + top + '" stroke="' + NEVE + '" stroke-width="2" fill="none" stroke-linejoin="round" opacity=".85"/>';
-      else s += '<rect x="' + (x - 1) + '" y="' + (top - 2) + '" width="' + (w + 2) + '" height="2.4" fill="' + NEVE + '" opacity=".8"/>';
-      return s + finestre(x, top, w, h, Math.max(1, Math.round(w * h / 420)));
-    }
-    function abete(x, b, k, c, lucine) {
-      var s = '<rect x="' + (x - k * .04) + '" y="' + (b - k * .14) + '" width="' + k * .08 + '" height="' + k * .14 + '" fill="' + c + '"/>';
-      var P = [[.48, .1, .40], [.74, .34, .31], [1, .58, .22]];
-      for (var i = 0; i < 3; i++) {
-        var t = b - k * P[i][0], bs = b - k * P[i][1], w = k * P[i][2];
-        s += '<path d="M' + x + ' ' + t + ' L' + (x - w) + ' ' + bs + ' L' + (x + w) + ' ' + bs + ' Z" fill="' + c + '"/>';
-        s += '<path d="M' + x + ' ' + t + ' L' + (x - w * .34) + ' ' + (t + (bs - t) * .34) + ' L' + x + ' ' + (t + (bs - t) * .4) + ' L' + (x + w * .34) + ' ' + (t + (bs - t) * .34) + ' Z" fill="' + NEVE + '" opacity=".7"/>';
-      }
-      if (lucine) for (var j = 0; j < 7; j++) {
-        var yy = b - k * (.16 + R() * .72), half = k * .36 * (1 - (b - yy) / k), xx = x + (R() * 2 - 1) * half * .85;
-        s += '<circle cx="' + xx.toFixed(1) + '" cy="' + yy.toFixed(1) + '" r="' + (k * .022 + .6).toFixed(1) + '" fill="' + LUCE + '"/>';
-      }
-      s += '<path d="M' + x + ' ' + (b - k * 1.07) + ' l1.6 3.4 3.6.4-2.7 2.4.8 3.6-3.3-1.9-3.3 1.9.8-3.6-2.7-2.4 3.6-.4z" fill="' + LUCE + '" transform="translate(0,-2)"/>';
-      return s;
-    }
-
-    // colline lontane
-    o += '<path d="M0 150 C220 120 420 136 640 126 C900 112 1120 140 1360 124 C1480 116 1560 126 1600 122 V240 H0Z" fill="#172B52"/>';
-    // il colle della città
-    o += '<path d="M240 200 C300 160 380 132 470 120 L1150 116 C1240 122 1320 150 1380 200 Z" fill="' + MURA + '"/>';
-    // case in fila sul crinale
-    var x = 470;
-    while (x < 1140) {
-      var w = 22 + R() * 30, h = 18 + R() * 26;
-      o += casa(Math.round(x), 122, Math.round(w), Math.round(h), R() > .45);
-      x += w - 2;
-    }
-    // Sferisterio: lungo muro con colonne, sulle mura a sinistra
-    o += '<rect x="500" y="122" width="170" height="40" fill="' + MURA + '"/>' +
-      '<rect x="500" y="118" width="170" height="4" fill="' + NEVE + '" opacity=".85"/>';
-    for (var c = 0; c < 15; c++) o += '<rect x="' + (506 + c * 11) + '" y="126" width="4" height="32" fill="#1C315D"/>';
-    o += finestre(500, 126, 170, 30, 6);
-    // tempietto dei Caduti (tondo, con cupoletta), a sinistra della città
-    o += '<rect x="420" y="130" width="40" height="26" fill="' + CITTA + '"/>' +
-      '<path d="M416 130 Q440 104 464 130 Z" fill="' + CITTA + '"/><path d="M416 130 Q440 104 464 130" stroke="' + NEVE + '" stroke-width="2" fill="none" opacity=".85"/>' +
-      '<rect x="438" y="106" width="4" height="8" fill="' + CITTA + '"/>';
-    for (var k = 0; k < 5; k++) o += '<rect x="' + (424 + k * 7.5) + '" y="133" width="2.6" height="20" fill="#1C315D"/>';
-    // cupola con lanterna
-    o += '<rect x="742" y="78" width="66" height="44" fill="' + CITTA + '"/>' +
-      '<path d="M742 78 Q775 30 808 78 Z" fill="' + CITTA + '"/>' +
-      '<path d="M744 76 Q775 32 806 76" stroke="' + NEVE + '" stroke-width="2.2" fill="none" opacity=".9"/>' +
-      '<rect x="769" y="36" width="12" height="14" fill="' + CITTA + '"/><path d="M767 36 L775 26 L783 36Z" fill="' + CITTA + '"/>' +
-      '<rect x="773" y="16" width="4" height="12" fill="' + CITTA + '"/><rect x="769.5" y="20" width="11" height="3" fill="' + CITTA + '"/>';
-    o += finestre(742, 84, 66, 34, 4);
-    // campanile del Duomo, con cuspide
-    o += '<rect x="868" y="46" width="26" height="76" fill="' + CITTA + '"/>' +
-      '<path d="M866 46 L881 14 L896 46 Z" fill="' + CITTA + '"/><path d="M866 46 L881 14 L896 46" stroke="' + NEVE + '" stroke-width="1.8" fill="none" opacity=".8"/>' +
-      '<rect x="873" y="52" width="6" height="10" rx="3" fill="' + LUCE + '" opacity=".75"/><rect x="883" y="52" width="6" height="10" rx="3" fill="' + LUCE + '" opacity=".75"/>';
-    // Torre civica: alta, quadrata, orologio, cella campanaria e coronamento
-    o += '<rect x="960" y="22" width="34" height="100" fill="' + CITTA + '"/>' +
-      '<rect x="956" y="18" width="42" height="6" fill="' + CITTA + '"/>' +
-      '<rect x="964" y="2" width="26" height="17" fill="' + CITTA + '"/>' +
-      '<path d="M962 2 L977 -10 L992 2 Z" fill="' + CITTA + '"/><path d="M962 2 L977 -10 L992 2" stroke="' + NEVE + '" stroke-width="1.6" fill="none" opacity=".85"/>' +
-      '<rect x="970" y="6" width="5" height="9" rx="2.5" fill="' + LUCE + '" opacity=".8"/><rect x="979" y="6" width="5" height="9" rx="2.5" fill="' + LUCE + '" opacity=".8"/>' +
-      '<circle cx="977" cy="40" r="7" fill="#F1E2BE" opacity=".95"/><path d="M977 40 v-4.5 M977 40 l3 2" stroke="#13234A" stroke-width="1.3" stroke-linecap="round"/>' +
-      '<rect x="956" y="17" width="42" height="2" fill="' + NEVE + '" opacity=".85"/>';
-    o += finestre(962, 56, 30, 60, 3);
-    // mura sotto la città
-    o += '<path d="M300 200 C340 176 400 162 470 160 L1150 158 C1230 162 1300 178 1340 200 Z" fill="' + MURA + '"/>';
-    o += '<path d="M470 160 L1150 158" stroke="' + NEVE + '" stroke-width="1.4" opacity=".35"/>';
-    // neve in primo piano e abeti con le lucine
-    o += '<path d="M0 206 C260 186 520 204 800 196 C1080 188 1340 206 1600 194 V240 H0Z" fill="#0C1730"/>';
-    var alberi = [[90, 214, 70], [150, 216, 50], [215, 214, 84], [275, 218, 56], [340, 220, 66], [400, 222, 46], [1200, 222, 48], [1262, 220, 70], [1330, 218, 54], [1395, 214, 86], [1460, 216, 58], [1525, 214, 74]];
-    for (var a = 0; a < alberi.length; a++) o += abete(alberi[a][0], alberi[a][1], alberi[a][2], '#0E2A2A', true);
-    o += '<path d="M0 222 C300 208 600 222 900 214 C1200 206 1420 220 1600 212 V240 H0Z" fill="' + NEVE + '" opacity=".16"/>';
-    o += '<path d="M0 232 C300 222 620 232 920 226 C1220 220 1440 230 1600 224 V240 H0Z" fill="#0A1426"/>';
-    return '<svg viewBox="0 -14 ' + W + ' ' + (H + 14) + '" preserveAspectRatio="xMidYMax slice" width="100%" height="100%">' + o + '</svg>';
+      '<text x="170" y="84" text-anchor="middle" font-family="Great Vibes, cursive" font-size="36" fill="url(#xfo)">Buone feste!</text></svg>';
   }
 
   /* ---------------- neve all'ingresso ---------------- */
@@ -256,6 +164,13 @@
 
     var bs = document.getElementById('brandStage');
     var lez = !bs && document.getElementById('dyn-title');
+    if (lez) {
+      // lezione sempre in versione notturna: sfondo blu e testi chiari ovunque
+      document.body.classList.add('xn-lezione');
+      var notte = function () { if (!document.body.classList.contains('night-mode')) document.body.classList.add('night-mode'); };
+      notte();
+      new MutationObserver(notte).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    }
     var semplice = root.classList.contains('xn-semplice');
     if (bs || lez) {
       // decori appesi in alto, solo nella schermata iniziale
@@ -273,9 +188,7 @@
       var eb = lez && document.querySelector('header .header-eyebrow');
       if (eb) { eb.insertAdjacentHTML('beforebegin', stella('xn-deco')); }
       var he = bs && document.getElementById('hero-extras');
-      if (he) { var au = document.createElement('span'); au.id = 'xn-auguri'; au.className = 'xn-deco'; au.textContent = 'Buone feste'; he.appendChild(au); }
-      // paesaggio d'inverno in basso
-      { var pa = document.createElement('div'); pa.id = 'xn-paesaggio'; pa.className = 'xn-deco'; pa.setAttribute('aria-hidden', 'true'); pa.innerHTML = paesaggio(); document.body.appendChild(pa); }
+      if (he) { var au = document.createElement('span'); au.id = 'xn-auguri'; au.className = 'xn-deco'; au.textContent = 'Buone feste!'; he.appendChild(au); }
     }
     var piede = document.querySelector('footer.site-footer');
     if (piede) { var fi = document.createElement('div'); fi.id = 'xn-firma'; fi.className = 'xn-deco'; fi.innerHTML = firma(); piede.insertBefore(fi, piede.firstChild); }
