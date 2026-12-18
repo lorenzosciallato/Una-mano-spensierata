@@ -1,25 +1,372 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "28 ottobre 2026 – Episodi di apprendimento situato - il metodo eas",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Progettare sessioni didattiche centrate sull'apprendimento attivo attraverso le tre fasi dell'EAS, la coerenza tra artefatti e processi, e la progettazione a ritroso.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Riconoscere la funzione specifica delle tre fasi dell'EAS: preparatoria, operatoria e ristrutturativa.",
+      "Collegare la scelta di un artefatto concreto al tipo di apprendimento e alle competenze che intende sostenere.",
+      "Progettare domande efficaci per facilitare il debriefing e la rielaborazione riflessiva finale.",
+      "Formulare scelte progettuali motivate e argomentate in relazione ai processi cognitivi attivati negli studenti.",
+      "Distinguere tra Pattern A e Pattern B, tra dispositivo e metodo, e applicare la logica della progettazione a ritroso."
+    ],
+    "concetto_fondamentale": "Un'attività didattica diventa una reale occasione di apprendimento quando il docente progetta intenzionalmente uno spazio-tempo strutturato — come l'Episodio di Apprendimento Situato (EAS) — in cui obiettivi, consegne, artefatti, evidenze e momenti di riflessione finale sono allineati per favorire il cambiamento concettuale.",
+    "nota_extra": "Quando analizzi o progetti una lezione, non limitarti a memorizzare le etichette teoriche: esercitati sempre a motivare il perché di ogni scelta didattica, distinguendo chiaramente ciò che gli studenti osservano (i dati) da come lo spiegano (l'interpretazione) e verificando che la consegna attivi proprio il processo cognitivo desiderato.",
+    "domande_autovalutazione": [
+      "Quali sono le tre fasi dell'EAS, a quale logica di apprendimento risponde ciascuna e quale ruolo svolgono docente e studenti in ognuna di esse?",
+      "In che modo la scelta dell'artefatto da produrre nella fase operatoria (ad esempio un grafico rispetto a un cartellone) modifica il tipo di apprendimento reso visibile?",
+      "Qual è la differenza tra Pattern A e Pattern B e perché non vanno confusi con il Dispositivo 1 e il Dispositivo 2 della strategia del conflitto?",
+      "Che cosa si intende per cambiamento concettuale (conceptual change) e come si può guidare il passaggio dalle idee ingenue al sapere formalizzato?",
+      "In cosa consiste la progettazione a ritroso (backward design) e quali rischi si corrono quando obiettivi, evidenze e attività non sono perfettamente allineati?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "tre-fasi-eas",
+      "titolo_breve": "1. Le tre fasi dell'EAS",
+      "sottotitolo": "Dall'attivazione iniziale alla produzione di un artefatto fino al debriefing riflessivo.",
+      "titolo_esteso": "1. Le tre fasi dell'EAS",
+      "testo_modale": "<p>L'Episodio di Apprendimento Situato (<strong>EAS</strong>), formalizzato da Pier Cesare Rivoltella, struttura la sessione di lavoro in tre momenti interconnessi, ciascuno guidato da una specifica logica di apprendimento:</p><ul><li><strong>Fase preparatoria (problem solving):</strong> il docente introduce un problema o uno stimolo anticipatorio (in classe tramite un esperimento o un oggetto, oppure a casa con la <em>flipped classroom</em>), fornisce un <em>framework</em> orientativo e assegna una prima consegna per far emergere le ipotesi e le conoscenze pregresse degli studenti.</li><li><strong>Fase operatoria (learning by doing):</strong> gli alunni passano all'azione concreta costruendo un <strong>artefatto</strong> (testo, tabella, grafico, cartellone, presentazione, lapbook, plastico o prodotto multimediale), selezionando i dati pertinenti e confrontando le previsioni iniziali con i risultati osservati.</li><li><strong>Fase ristrutturativa (reflective learning):</strong> attraverso il <strong>debriefing</strong> e la formalizzazione, il docente guida la classe a confrontare i diversi prodotti, a mettere a fuoco le evidenze che sostengono le conclusioni, a precisare i concetti disciplinari e a rivedere criticamente le idee iniziali.</li></ul>"
+    },
+    {
+      "id": "conflitto-e-conceptual-change",
+      "titolo_breve": "2. Conflitto cognitivo e conceptual change",
+      "sottotitolo": "Come trasformare le idee ingenue in conoscenze scientifiche attraverso l'esperienza.",
+      "titolo_esteso": "2. Conflitto cognitivo e conceptual change",
+      "testo_modale": "<p>Nell'approccio basato sul problema, il punto di partenza non è la trasmissione immediata della teoria, bensì l'emersione delle <strong>idee ingenue</strong> degli studenti. Nell'esperimento dei due vasetti di ghiaccio — uno libero e uno avvolto in una sciarpa di lana — emergono spontaneamente due interpretazioni contrastanti: chi si affida all'esperienza quotidiana pensa che la sciarpa produca calore e sciolga prima il ghiaccio; chi richiama il sapere scolastico riconosce invece la lana come <strong>isolante termico</strong>.</p><ul><li><strong>Metodo sperimentale:</strong> per verificare le ipotesi si modifica una sola variabile (il rivestimento esterno) mantenendo costanti tutte le altre condizioni (massa iniziale, contenitori, temperatura della stanza, tempo).</li><li><strong>Dati contro interpretazione:</strong> distinguere ciò che si osserva (nel vasetto con la lana resta più ghiaccio) dalla spiegazione del fenomeno (la lana trattiene l'aria e rallenta il trasferimento di energia termica dall'ambiente caldo al ghiaccio freddo).</li><li><strong>Conceptual change:</strong> il confronto tra pari e la verifica empirica portano lo studente a rivedere la propria previsione iniziale, passando da una concezione ingenua a una concettualizzazione matura.</li></ul>"
+    },
+    {
+      "id": "artefatti-pattern-dispositivi",
+      "titolo_breve": "3. Artefatti, pattern e dispositivi",
+      "sottotitolo": "Coerenza tra scelte progettuali, processi cognitivi attivati e tipologie di apprendimento.",
+      "titolo_esteso": "3. Artefatti, pattern e dispositivi",
+      "testo_modale": "<p>Progettare in modo consapevole significa sapere quali processi cognitivi vengono attivati da ciascuna decisione didattica. L'EAS, pur essendo definito metodo dal suo autore, nella progettazione didattica funziona a tutti gli effetti come un <strong>dispositivo</strong> (o un pacchetto di dispositivi): una micro-struttura spazio-temporale predisposta intenzionalmente per generare apprendimento, distinta da un metodo ampio e organico come quello montessoriano.</p><ul><li><strong>Scelta dell'artefatto:</strong> chiedere un grafico a colonne sviluppa competenze matematiche e di lettura dei dati; chiedere un cartellone a sequenze rinforza le capacità percettive, narrative e di ricostruzione procedurale.</li><li><strong>Pattern A e Pattern B:</strong> il <em>Pattern A</em> parte da un problema per attivare gli studenti (affine all'EAS e alla strategia del conflitto); il <em>Pattern B</em> segue una logica espositiva ed erogativa (spiegazione, esercizio, verifica). Non vanno confusi con il <strong>Dispositivo 1</strong> (emersione del conflitto) e il <strong>Dispositivo 2</strong> (ricostruzione).</li><li><strong>Esplicitare e problematizzare:</strong> è necessario alternare attività volte a <em>problematizzare</em> (far sorgere dubbi e conflitti) ad attività volte a <em>esplicitare</em> (formalizzare alla lavagna e fissare i risultati), integrando tipologie di apprendimento diverse come appropriazione, collaborazione e indagine.</li></ul>"
+    },
+    {
+      "id": "progettazione-a-ritroso",
+      "titolo_breve": "4. Progettazione a ritroso e supporti",
+      "sottotitolo": "Partire dai risultati attesi e dalle evidenze per costruire attività e scaffolding efficaci.",
+      "titolo_esteso": "4. Progettazione a ritroso e supporti",
+      "testo_modale": "<p>Secondo il modello della <strong>progettazione a ritroso</strong> (<em>backward design</em>) proposto da Wiggins e McTighe, il docente non deve partire dall'elenco dei contenuti da trattare, ma dall'obiettivo finale di comprensione. Questo approccio si articola in tre domande guida fondamentali:</p><ul><li><strong>Risultati attesi:</strong> che cosa devono comprendere davvero gli studenti al termine della sessione? (Ad esempio, comprendere il concetto di isolamento termico ed evitare che la classe confonda il focus con i passaggi di stato della materia).</li><li><strong>Evidenze di comprensione:</strong> quali azioni, prodotti o argomentazioni dimostreranno che gli studenti hanno effettivamente capito e non hanno semplicemente copiato una tabella?</li><li><strong>Attività e supporti (scaffolding):</strong> quali esperienze e quali strumenti facilitano il percorso? Il docente può predisporre tabelle con righe colorate e unità di misura esplicite, fornire strutture linguistiche guidate (frasi avviate) per la stesura delle conclusioni e calibrare i suggerimenti in itinere osservando i gruppi al lavoro.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "L'esperimento del ghiaccio e della sciarpa: idee ingenue, metodo sperimentale e cambiamento concettuale",
+      "testo": "Per comprendere quando un'attività diventa una reale occasione di apprendimento, si parte da una situazione problematica concreta: due vasetti identici contengono la stessa quantità iniziale di ghiaccio (circa venti grammi ciascuno, per un peso complessivo identico di 245 grammi compreso il contenitore) e vengono posti nella stessa stanza a temperatura ambiente di circa 22-23 gradi. Un vasetto resta scoperto, mentre l'altro viene avvolto in una sciarpa di lana asciutta. Prima di osservare l'esito dopo circa trenta minuti, agli studenti viene chiesto di formulare individualmente per iscritto una previsione e una motivazione, e successivamente di confrontarsi a coppie o a triplette per condividere le spiegazioni o mantenere esplicitamente le eventuali posizioni divergenti. In questa fase emergono due spiegazioni entrambe plausibili dal punto di vista cognitivo. Da un lato, chi si affida all'esperienza quotidiana pensa che la sciarpa produca calore, perché in inverno ci scalda, e quindi prevede che il ghiaccio coperto si scioglierà più velocemente; non si tratta di un errore banale, bensì di un'idea ingenua radicata nell'esperienza vissuta. Dall'altro lato, chi attinge al sapere scolastico ricorda le proprietà dei materiali e ipotizza che la lana funga da isolante termico, impedendo al calore esterno di entrare e mantenendo il freddo all'interno, proprio come accade nelle borracce termiche che conservano sia il tè caldo sia l'acqua fresca. L'esperimento introduce così il metodo sperimentale: per confrontare in modo valido due situazioni occorre modificare una sola variabile — in questo caso la presenza o l'assenza del rivestimento di lana — mantenendo uguali tutte le altre condizioni (massa iniziale, tipo di contenitore, ambiente, temperatura e durata). I dati raccolti in tre prove simulate mostrano chiaramente che nel contenitore senza lana rimane meno ghiaccio (9 grammi, 8 grammi, 9 grammi) rispetto a quello avvolto nella lana (14 grammi, 13 grammi, 14 grammi), risultato confermato anche dalla pesata finale dei vasetti dopo aver eliminato l'acqua fusa. A questo punto è cruciale distinguere l'osservazione (il dato quantitativo: nel vasetto coperto resta più ghiaccio) dall'interpretazione (il meccanismo fisico): la fusione, cioè il passaggio dallo stato solido a quello liquido, avviene grazie al trasferimento di energia termica dall'ambiente più caldo verso il ghiaccio più freddo; la lana asciutta trattiene l'aria e rallenta questo scambio di calore, proteggendo il ghiaccio esattamente come protegge il corpo umano a 36 gradi dal freddo esterno. La scansione didattica si completa chiedendo agli alunni di scrivere una breve conclusione basata sui dati, spiegare l'origine dell'energia, proporre una nuova prova per verificare o confutare l'ipotesi (ad esempio ripetendo l'esperienza con una bibita calda per testare l'isolamento in senso inverso) e infine rivedere la propria previsione iniziale. Questo percorso realizza il cosiddetto cambiamento concettuale (conceptual change): rendere visibili le idee ingenue, mettere in relazione evidenze e spiegazioni, raffinare i concetti tramite il confronto tra pari e infine riorganizzare il sapere esplicitando cosa ha permesso di cambiare idea.",
+      "check_points": [
+        {
+          "domanda": "Perché l'idea che la sciarpa sciolga più velocemente il ghiaccio non è considerata un semplice errore ma un'idea ingenua?",
+          "risposta": "L'idea che la sciarpa riscaldi nasce dall'esperienza quotidiana pregressa degli studenti, i quali associano la sciarpa alla sensazione di calore provata quando la indossano al freddo. Non si tratta quindi di una concezione priva di logica, ma di un'interpretazione fondata sull'esperienza diretta che non ha ancora integrato il concetto fisico di isolamento termico. Farla emergere all'inizio della lezione permette di creare un conflitto cognitivo produttivo su cui innestare l'indagine sperimentale."
+        },
+        {
+          "domanda": "Qual è la differenza tra osservazione dei dati e interpretazione del fenomeno nell'esperimento?",
+          "risposta": "L'osservazione riguarda la rilevazione oggettiva dei risultati sperimentali, ovvero il fatto che dopo trenta minuti nel vasetto avvolto nella lana rimane una massa maggiore di ghiaccio rispetto al vasetto lasciato libero. L'interpretazione consiste invece nello spiegare perché ciò accade, collegando i dati al trasferimento di energia termica dall'ambiente più caldo al ghiaccio più freddo e al ruolo della lana come materiale isolante che trattiene l'aria e rallenta tale scambio."
+        },
+        {
+          "domanda": "Come si realizza il conceptual change (cambiamento concettuale) al termine del percorso?",
+          "risposta": "Il cambiamento concettuale avviene quando lo studente, al termine dell'esperienza e del confronto con i compagni, torna sulla propria previsione iniziale e la confronta con le evidenze raccolte. Attraverso la richiesta esplicita di indicare quale parte dell'ipotesi è stata confermata, quale modificata e quale dato o domanda ha provocato il ripensamento, l'alunno trasforma un'idea ingenua in una concettualizzazione scientifica più matura e consapevole."
+        }
+      ]
+    },
+    {
+      "titolo": "Chiarimenti teorici sulla progettazione: Pattern A e B, Dispositivi 1 e 2, Esplicitazione e Problematizzazione",
+      "testo": "Nella progettazione di una sessione di lavoro coerente con il modulo e con il curricolo, secondo i tre sguardi micro, meso e macro, occorre tenere ben distinti alcuni costrutti teorici fondamentali che spesso generano confusione. Il primo binomio riguarda il Pattern A e il Pattern B, che rappresentano due diversi modi di impostare l'architettura complessiva di una lezione. Il Pattern A parte da un problema aperto, da una situazione concreta o da un quesito sfidante per attivare immediatamente gli studenti, stimolare la formulazione di ipotesi e innescare la riflessione; l'esperienza del ghiaccio e della sciarpa ne è un esempio emblematico. Il Pattern B segue invece una logica espositiva, descrittiva ed erogativa: il docente presenta e spiega i concetti (ad esempio illustrando gli stati della materia e la definizione di fusione), assegna successivamente esercizi applicativi per far consolidare quanto spiegato e infine verifica la correttezza delle risposte. A parità di contenuto disciplinare, la scelta tra Pattern A e Pattern B cambia radicalmente i processi cognitivi attivati negli alunni e dipende dal contesto della classe, dal tempo disponibile e soprattutto dall'idea di apprendimento del docente: chi ritiene che la sola spiegazione frontale porti a dimenticare facilmente privilegerà il Pattern A, mentre chi confida nella trasmissione diretta ricorrerà più spesso al Pattern B. Un errore frequente consiste nel sovrapporre Pattern A e Pattern B con il Dispositivo 1 e il Dispositivo 2: questi ultimi non indicano modelli di lezione, bensì due componenti interne alla strategia del conflitto cognitivo. Il Dispositivo 1 ha la funzione specifica di far emergere le idee ingenue e scatenare il conflitto tra ipotesi diverse, mentre il Dispositivo 2 serve a ricostruire il sapere in modo ordinato e condiviso. Un'ulteriore distinzione operativa riguarda le attività volte a problematizzare e quelle volte a esplicitare. Problematizzare significa progettare situazioni che mettono in discussione le certezze, fanno affiorare dubbi, criticità e conflitti interpretativi, spingendo gli studenti a porsi interrogativi (come chiedersi che cosa succederà ai due vasetti di ghiaccio). Esplicitare significa invece formalizzare, rendere visibili, concrete e condivise le idee, i criteri e le conoscenze costruite, ad esempio scrivendo alla lavagna le conclusioni raggiunte. Non esiste una regola meccanica per riconoscerle, perché occorre sempre leggere l'intenzione progettuale sottesa all'attività; tuttavia, in classe è indispensabile alternare entrambi i momenti: se ci si limitasse a problematizzare senza mai esplicitare e formalizzare, gli studenti resterebbero nel dubbio e non raggiungerebbero gli obiettivi di apprendimento stabiliti.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza sostanziale tra Pattern A e Pattern B nella progettazione di una lezione?",
+          "risposta": "Il Pattern A imposta la lezione partendo da un problema per attivare l'indagine, le ipotesi e il coinvolgimento diretto degli studenti prima della spiegazione formale. Il Pattern B adotta invece un approccio espositivo ed erogativo in cui il docente presenta i contenuti, fa esercitare gli alunni su quanto ascoltato e verifica i risultati. La scelta tra i due modifica i processi cognitivi attivati, pur mantenendo identico l'argomento disciplinare."
+        },
+        {
+          "domanda": "Perché non bisogna confondere Pattern A e Pattern B con Dispositivo 1 e Dispositivo 2?",
+          "risposta": "Pattern A e Pattern B descrivono due modalità generali di organizzazione dell'intera sessione didattica (problem-based contro espositiva). Al contrario, il Dispositivo 1 e il Dispositivo 2 sono due elementi specifici che appartengono alla strategia del conflitto cognitivo: il primo serve a far emergere le idee ingenue e il conflitto tra interpretazioni, mentre il secondo ha la funzione di ricostruire e riorganizzare la conoscenza."
+        },
+        {
+          "domanda": "Come devono rapportarsi tra loro le attività di problematizzazione e quelle di esplicitazione?",
+          "risposta": "Problematizzare serve a stimolare domande, dubbi e conflitti cognitivi, mentre esplicitare serve a formalizzare, chiarire e mettere per iscritto i criteri e i risultati raggiunti. Nessuna delle due modalità può sostituire l'altra: una didattica efficace richiede di alternarle continuamente. Lavorare solo sulla problematizzazione impedirebbe alla classe di arrivare a conclusioni condivise e di raggiungere gli obiettivi fissati."
+        }
+      ]
+    },
+    {
+      "titolo": "Gli Episodi di Apprendimento Situato (EAS): definizione, statuto di dispositivo e le tre fasi",
+      "testo": "Il metodo degli Episodi di Apprendimento Situato (EAS), ideato da Pier Cesare Rivoltella, risponde a una domanda centrale per la professionalità docente: quando un'attività svolta in classe diventa davvero un'occasione di apprendimento e quali decisioni progettuali la rendono tale? Dal punto di vista terminologico e teorico, benché l'autore lo chiami metodo, nell'analisi didattica l'EAS è a tutti gli effetti un dispositivo — o un pacchetto coordinato di dispositivi — ossia una micro-struttura spazio-temporale predisposta intenzionalmente per produrre un apprendimento specifico. A differenza di un metodo in senso ampio, come il metodo Montessori che abbraccia un intero sistema di principi e strutture pedagogiche, l'EAS si concentra su un singolo episodio situato e si avvicina molto alla logica del Pattern A, poiché muove da un problema per attivare gli studenti. La struttura dell'EAS si articola in tre fasi rigorosamente collegate. La prima è la fase preparatoria, retta dalla logica del problem solving: il suo scopo è preparare il terreno cognitivo prima della costruzione formale del sapere. Può essere svolta in classe mediante un'attività anticipatoria in cui il docente porta oggetti e pone domande spiazzanti, oppure a casa secondo il modello della flipped classroom (lezione rovesciata), assegnando video, brevi testi o esperienze preliminari da esplorare con i propri tempi. In questa fase il docente fornisce un framework orientativo (indicazioni e strutture di base), lancia uno stimolo e assegna una prima consegna operativa, insieme ai materiali di supporto necessari. La seconda è la fase operatoria, governata dalla logica del learning by doing (imparare facendo): l'alunno non si limita a leggere o ascoltare, ma opera attivamente per produrre un artefatto concreto, che può essere un testo, una tabella, un grafico, un cartellone, una presentazione PowerPoint, un plastico, una drammatizzazione, un lapbook, uno strumento tridimensionale o un prodotto multimediale come una registrazione audio o video. Durante questa fase lo studente seleziona i dati pertinenti, confronta ciò che aveva previsto con i risultati ottenuti e costruisce una spiegazione. La terza è la fase ristrutturativa, fondata sulla logica del reflective learning (apprendimento riflessivo): è il momento del debriefing e della formalizzazione finale. Il docente seleziona alcuni prodotti realizzati dai gruppi, guida la classe a individuare le differenze tra le spiegazioni, chiede quali dati sostengono le conclusioni raggiunte, introduce o precisa i concetti disciplinari corretti e invita ciascuno a rivedere il proprio lavoro alla luce di quanto emerso dal confronto con i compagni, verificando se e come si sono modificate le idee iniziali.",
+      "check_points": [
+        {
+          "domanda": "Perché l'EAS viene considerato un dispositivo didattico più che un metodo in senso stretto?",
+          "risposta": "In didattica, per metodo si intende un impianto pedagogico ampio e articolato che coordina molteplici strutture e principi, come nel caso del metodo Montessori. Un dispositivo è invece uno spazio-tempo predisposto intenzionalmente dal docente per generare un apprendimento specifico. Poiché l'EAS è per definizione un episodio circoscritto e modulare, funziona a tutti gli effetti come un dispositivo, o come un pacchetto integrato di dispositivi per anticipare, costruire e riflettere."
+        },
+        {
+          "domanda": "Che cosa caratterizza la fase preparatoria di un EAS e quali modalità può assumere?",
+          "risposta": "La fase preparatoria segue la logica del problem solving e serve ad attivare gli studenti prima della spiegazione formale, fornendo un framework orientativo, uno stimolo e una prima consegna. Può essere realizzata direttamente in aula tramite un'attività anticipatoria basata su oggetti e domande, oppure a casa attraverso la flipped classroom, affidando agli alunni video, testi o piccole esperienze da preparare autonomamente prima della discussione in classe."
+        },
+        {
+          "domanda": "Qual è il ruolo del docente nella fase ristrutturativa finale dell'EAS?",
+          "risposta": "Nella fase ristrutturativa, guidata dal reflective learning, il docente gestisce il debriefing e la formalizzazione dei saperi. Il suo compito è selezionare e far confrontare i prodotti realizzati dai gruppi, mettere a fuoco i dati che giustificano le conclusioni, introdurre e precisare i concetti chiave e sollecitare gli studenti a rivedere criticamente le proprie idee iniziali, favorendo la consapevolezza di ciò che è stato appreso."
+        }
+      ]
+    },
+    {
+      "titolo": "Artefatti, tipologie di apprendimento e coerenza didattica",
+      "testo": "Uno dei passaggi più delicati nella progettazione di un EAS riguarda la scelta dell'artefatto richiesto nella fase operatoria. Non è sufficiente chiedere genericamente agli studenti di costruire qualcosa: ogni tipologia di prodotto attiva processi cognitivi differenti e rende visibile un preciso tipo di apprendimento. Se, al termine dell'esperimento sul ghiaccio, il docente chiede di realizzare un grafico a colonne con i tempi e i pesi delle tre prove, gli alunni devono saper leggere i dati, selezionare quelli pertinenti, rappresentarli proporzionalmente in modo chiaro e saperli spiegare; in tal caso si sostengono e si rendono visibili soprattutto le competenze matematiche e di analisi quantitativa. Se invece la consegna prevede la costruzione di un cartellone che illustri le fasi dell'esperimento con immagini e brevi didascalie esplicative (mettere i cubetti nei bicchieri, pesare, lasciare sciogliere, eliminare l'acqua, ripesare), l'apprendimento rafforzato riguarda la sequenza procedurale, la struttura logica del percorso, le capacità percettive di rappresentazione e le competenze narrative, lasciando in secondo piano numeri e proporzioni. Analogamente, in un diverso esempio di EAS rivolto a una classe quinta primaria — costruire un biglietto di accoglienza per i bambini di prima utilizzando i pezzi del tangram — la fase preparatoria prevede il ritaglio e la comprensione delle forme, quella operatoria la creazione concreta del mosaico decorativo e quella ristrutturativa la riflessione sul percorso svolto. La coerenza tra artefatto, consegna e apprendimento atteso può essere analizzata anche attraverso le tipologie di apprendimento proposte da Laurillard, esaminando tre scenari didattici tipici. Nel primo scenario, in cui si mostra un video informativo sulla fusione, si somministra una scheda a crocette e si correggono le risposte, si adotta un Pattern B erogativo: non c'è produzione di un artefatto originale da parte degli alunni e la tipologia prevalente è l'apprendimento per appropriazione, basato su ricezione, riproduzione e feedback correttivo. Nel secondo scenario, in cui gli studenti svolgono un esperimento, realizzano insieme un cartellone e lo espongono alla classe, emergono l'apprendimento per collaborazione e per produzione di un artefatto condiviso, costituendo una solida base per un EAS. Nel terzo scenario, centrato su formulazione di ipotesi, spiegazione basata sui dati e revisione del lavoro, si attiva principalmente l'apprendimento per indagine, dove il docente predispone risorse e domande lasciando agli studenti il compito di esaminare le evidenze e rivedere le conclusioni. In un EAS ben progettato queste diverse tipologie non si escludono affatto, ma possono coesistere armoniosamente nelle diverse fasi della medesima sessione.",
+      "check_points": [
+        {
+          "domanda": "In che modo la scelta dell'artefatto condiziona l'apprendimento reso visibile negli studenti?",
+          "risposta": "Ogni artefatto richiede operazioni cognitive specifiche e mette in luce competenze diverse. Ad esempio, costruire un grafico a colonne a partire dai dati sperimentali attiva competenze matematiche, di lettura e rappresentazione quantitativa; al contrario, realizzare un cartellone illustrato con didascalie potenzia la comprensione della sequenza procedurale, le capacità percettive e la dimensione narrativa."
+        },
+        {
+          "domanda": "Come si classificano i tre scenari didattici secondo le tipologie di apprendimento di Laurillard?",
+          "risposta": "La lezione basata su video esplicativo, scheda a crocette e correzione corrisponde all'apprendimento per appropriazione (tipico del Pattern B). L'esperimento seguito dalla creazione e presentazione di un cartellone di gruppo attiva l'apprendimento per collaborazione e produzione. Infine, il percorso basato su previsioni, spiegazione tramite dati e revisione finale rientra nell'apprendimento per indagine."
+        },
+        {
+          "domanda": "Le diverse tipologie di apprendimento possono convivere all'interno di uno stesso EAS?",
+          "risposta": "Sì, in un EAS ben costruito le diverse tipologie di apprendimento non si escludono a vicenda ma si integrano nelle tre fasi. Un video fruito a casa nella fase preparatoria può attivare l'appropriazione, la realizzazione di un esperimento e di un prodotto di gruppo nella fase operatoria mobilita indagine e collaborazione, mentre la discussione finale sostiene la riflessione condivisa."
+        }
+      ]
+    },
+    {
+      "titolo": "La progettazione a ritroso (Backward Design) e i supporti per gli studenti",
+      "testo": "Per evitare che le attività risultino dispersive o scollegate dagli obiettivi reali, la progettazione dell'EAS si integra efficacemente con il modello della progettazione a ritroso (backward design) elaborato da Wiggins e McTighe. L'errore più comune dei docenti consiste nel partire dai contenuti disciplinari — decidendo ad esempio di parlare della Repubblica romana o degli stati dell'acqua — senza aver prima chiarito la meta finale. La progettazione a ritroso ribalta questa prospettiva e impone di partire dalla fine attraverso tre passaggi sequenziali: prima definire che cosa si vuole che gli studenti comprendano in profondità e a quale bisogno formativo risponde il percorso; poi stabilire quali evidenze osservabili (prodotti, azioni, spiegazioni) permetteranno di verificare con certezza che la comprensione è avvenuta; infine progettare le attività e i supporti più adatti a sostenere tale comprensione. L'importanza di questo allineamento emerge chiaramente analizzando un possibile slittamento di focus avvenuto durante l'esperimento sul ghiaccio: sebbene l'obiettivo intenzionale riguardasse l'isolamento termico, l'impostazione iniziale ha portato molti partecipanti a pensare che il tema centrale fosse il passaggio di stato (proponendo nuove prove con frigorifero, termosifone, phon o lampada invece che con materiali isolanti o bevande calde). Questo dimostra che non basta ottenere un risultato corretto, ad esempio una tabella ricopiata bene sul quaderno: l'evidenza di comprensione si ha solo quando lo studente usa consapevolmente il concetto di isolamento, collega le conclusioni ai dati dei due bicchieri, descrive lo scambio di energia e sa motivare perché ha cambiato idea. Per rendere accessibili compiti complessi e prevenire difficoltà operative, il docente deve inoltre progettare in anticipo adeguati supporti (scaffolding) e regolarli dinamicamente mentre osserva i gruppi al lavoro. Ad esempio, se una tabella con i dati delle tre prove rischia di confondere gli alunni tra righe e colonne, è utile evidenziare le righe con colori diversi e specificare chiaramente le unità di misura. Per la stesura della relazione scritta entro un vincolo di parole (ad esempio 80 parole), si possono offrire strutture linguistiche guidate con frasi già avviate (come «Siamo partiti da...», «Abbiamo capito che...», «Diciamo questo perché nella prova...»). Infine, è essenziale guidare gli alunni a distinguere nettamente il risultato osservato dalla sua spiegazione causale e a riconoscere il contributo individuale all'interno del lavoro di gruppo, definendo nella consegna anche vincoli chiari di formato e di tempo.",
+      "check_points": [
+        {
+          "domanda": "Quali sono i tre passaggi fondamentali della progettazione a ritroso secondo Wiggins e McTighe?",
+          "risposta": "La progettazione a ritroso parte dalla definizione dei risultati attesi, chiedendosi che cosa gli studenti debbano comprendere in profondità al termine del percorso. Nel secondo passaggio individua le evidenze di comprensione, ovvero i prodotti, le azioni o le spiegazioni che dimostrano l'avvenuto apprendimento. Solo nel terzo passaggio sceglie le attività didattiche e i supporti coerenti per sostenere quella comprensione."
+        },
+        {
+          "domanda": "Che cosa insegna l'esempio dello slittamento tra isolamento termico e passaggi di stato nell'esperimento del ghiaccio?",
+          "risposta": "Mostra che se obiettivi, stimoli e consegne non sono perfettamente allineati, gli studenti possono fraintendere il focus della lezione anche svolgendo correttamente l'attività pratica. Molti partecipanti avevano interpretato l'esperienza come una lezione sui passaggi di stato proponendo prove con fonti di calore o freddo, anziché concentrarsi sul ruolo del rivestimento isolante, evidenziando la necessità di verificare costantemente la coerenza tra ciò che si propone e ciò che si vuole far comprendere."
+        },
+        {
+          "domanda": "Quali supporti pratici può predisporre il docente per aiutare gli studenti durante la fase operatoria?",
+          "risposta": "Il docente può prevedere le possibili difficoltà e offrire supporti mirati, come tabelle strutturate con righe colorate e unità di misura esplicite per facilitarne la lettura. Per la scrittura delle conclusioni può fornire frasi già avviate che guidino il ragionamento, aiutare esplicitamente a separare i dati osservati dalle spiegazioni interpretative e definire vincoli chiari di tempo e formato, calibrando poi l'aiuto in base all'osservazione dei gruppi."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Che cos'è il metodo EAS e quali sono le sue tre fasi fondamentali?",
+      "back": "L'EAS, acronimo di Episodi di Apprendimento Situato, è un approccio progettuale formalizzato da Pier Cesare Rivoltella per trasformare un'attività didattica in una concreta occasione di apprendimento centrata su un obiettivo specifico. Si articola in tre fasi sequenziali, ciascuna retta da una precisa logica formativa. La prima è la fase preparatoria, basata sul problem solving, in cui il docente introduce un problema o uno stimolo anticipatorio (in aula o a casa tramite flipped classroom), fornisce un framework orientativo e assegna una prima consegna per far emergere le ipotesi degli studenti. La seconda è la fase operatoria, guidata dal learning by doing, dove gli alunni selezionano i dati pertinenti e costruiscono un artefatto concreto per verificare e spiegare i risultati. La terza è la fase ristrutturativa, fondata sul reflective learning, dedicata al debriefing, al confronto tra prodotti, alla formalizzazione dei concetti e alla revisione delle idee iniziali."
+    },
+    {
+      "front": "Qual è la differenza tra dispositivo e metodo nella progettazione didattica, e come si colloca l'EAS?",
+      "back": "Nella progettazione didattica la distinzione tra dispositivo e metodo riguarda soprattutto l'estensione e la funzione della struttura educativa. Con il termine metodo si indica generalmente un impianto pedagogico ampio, organico e complesso che raccoglie un intero sistema di principi, logiche di fondo e molteplici pratiche operative coerenti tra loro, come avviene ad esempio nel metodo Montessori. Un dispositivo è invece una micro-struttura spazio-temporale predisposta intenzionalmente dal docente per produrre uno specifico apprendimento in una determinata situazione. Sebbene Pier Cesare Rivoltella definisca l'EAS un metodo, nell'analisi didattica esso funziona a tutti gli effetti come un dispositivo — o meglio come un pacchetto coordinato di dispositivi per anticipare, costruire e riflettere — proprio perché circoscrive un episodio situato e mirato."
+    },
+    {
+      "front": "Che cosa avviene nella fase preparatoria di un EAS e quali funzioni svolge?",
+      "back": "La fase preparatoria costituisce il momento iniziale dell'Episodio di Apprendimento Situato e risponde alla logica del problem solving, preparando le condizioni affinché gli studenti si attivino cognitivamente prima della spiegazione formale. In questa fase il docente non trasmette ancora nuove definizioni, ma propone uno stimolo capace di generare domande e far emergere le idee ingenue e le conoscenze pregresse della classe. Può essere svolta direttamente in aula attraverso un'attività anticipatoria con oggetti ed esperimenti — come presentare due vasetti di ghiaccio, uno libero e uno avvolto nella lana — oppure assegnata a casa in modalità flipped classroom, tramite la visione di un video o la lettura di un breve testo. Contestualmente il docente fornisce un framework di riferimento, i materiali di supporto necessari e una consegna chiara per avviare la formulazione delle prime ipotesi."
+    },
+    {
+      "front": "Che cos'è la fase operatoria dell'EAS e perché è centrale la produzione di un artefatto?",
+      "back": "La fase operatoria rappresenta il cuore attivo dell'EAS e si fonda sulla logica del learning by doing, ovvero sull'imparare facendo. A differenza della fase preparatoria, in cui gli studenti osservano materiali o leggono testi, qui è sempre prevista la costruzione concreta di un artefatto da parte del singolo o del gruppo, come un testo argomentativo, una tabella, un grafico, un cartellone, una presentazione PowerPoint, un plastico, un lapbook o una registrazione multimediale. La produzione dell'artefatto è centrale perché obbliga gli alunni a selezionare i dati pertinenti, confrontare le previsioni iniziali con le evidenze raccolte e formulare una spiegazione causale. Inoltre, la scelta specifica del tipo di artefatto da parte del docente orienta direttamente le competenze esercitate e rende visibile un preciso tipo di apprendimento."
+    },
+    {
+      "front": "Quali sono gli obiettivi e le domande guida della fase ristrutturativa (debriefing)?",
+      "back": "La fase ristrutturativa conclude l'EAS seguendo la logica del reflective learning, ossia dell'apprendimento riflessivo, e ha l'obiettivo di rileggere l'esperienza svolta, fissare i concetti disciplinari e consolidare la consapevolezza di quanto appreso. Durante il debriefing il docente seleziona alcuni dei prodotti realizzati nella fase operatoria e guida la classe attraverso domande mirate: invita a individuare che cosa rende differenti le spiegazioni dei vari gruppi, chiede quali dati sperimentali sostengano effettivamente le conclusioni, aiuta a precisare il concetto corretto (come il ruolo isolante della lana nello scambio termico) e sollecita gli studenti a rivedere il proprio lavoro iniziale. Chiedere esplicitamente che cosa cambierebbero alla luce dei dati e del confronto con i compagni permette di trasformare l'esperienza pratica in conoscenza strutturata e duratura."
+    },
+    {
+      "front": "Che cos'è il conceptual change e come si manifesta nell'esperimento del ghiaccio e della sciarpa?",
+      "back": "Il conceptual change, o cambiamento concettuale, è il processo cognitivo attraverso il quale uno studente passa da un'idea ingenua, spesso radicata nell'esperienza quotidiana, a una concezione scientifica più matura grazie a un'esperienza diretta e alla riflessione guidata. Nell'esperimento del ghiaccio e della sciarpa molti alunni ipotizzano inizialmente che il vasetto avvolto nella lana si sciolga prima, associando la sciarpa alla sensazione di calore che essa garantisce al corpo umano in inverno. Attraverso la misurazione dei dati reali — che mostrano come nel vasetto coperto resti più ghiaccio — e la comprensione del trasferimento di energia termica dall'ambiente più caldo al ghiaccio più freddo, gli studenti scoprono che la lana non produce calore ma funge da isolante termico. La revisione finale scritta della propria previsione iniziale consolida questo cambiamento concettuale."
+    },
+    {
+      "front": "In che cosa si differenziano Pattern A e Pattern B rispetto a Dispositivo 1 e Dispositivo 2?",
+      "back": "Pattern A e Pattern B indicano due diverse architetture complessive per impostare una sessione di lavoro didattico. Il Pattern A parte da una situazione problematica per stimolare l'attivazione, le ipotesi e l'indagine degli studenti (ed è la logica più affine all'EAS), mentre il Pattern B adotta un modello espositivo ed erogativo in cui il docente spiega i contenuti, assegna esercizi e verifica i risultati. Dispositivo 1 e Dispositivo 2 non sono invece modelli generali di lezione, ma due componenti specifiche della strategia del conflitto cognitivo: il Dispositivo 1 serve a far emergere le idee ingenue e a generare il conflitto tra interpretazioni diverse, mentre il Dispositivo 2 ha la funzione di ricostruire e formalizzare la conoscenza. Saperli distinguere evita sovrapposizioni concettuali nella progettazione."
+    },
+    {
+      "front": "Che differenza c'è tra attività volte a problematizzare e attività volte a esplicitare?",
+      "back": "Problematizzare ed esplicitare rappresentano due funzioni didattiche distinte ma complementari che devono essere alternate all'interno della progettazione. Un'attività volta a problematizzare ha lo scopo di mettere in discussione le conoscenze o i criteri impliciti degli studenti, far emergere dubbi, criticità e conflitti cognitivi, spingendo la classe a porsi interrogativi prima di ricevere risposte preconfezionate (come chiedersi cosa accadrà ai due vasetti di ghiaccio). Un'attività volta a esplicitare serve invece a formalizzare, chiarire, scrivere alla lavagna e rendere visibili e condivise le idee, i criteri e le conclusioni raggiunte. Non esistono regole meccaniche per distinguerle se non l'analisi dell'intenzione del docente: se si problematizza soltanto non si arriva mai ai risultati, mentre l'alternanza delle due azioni garantisce comprensione e sintesi."
+    },
+    {
+      "front": "In cosa consiste la progettazione a ritroso (backward design) di Wiggins e McTighe?",
+      "back": "La progettazione a ritroso, proposta da ricercatori come Wiggins e McTighe, invita i docenti a ribaltare l'abitudine tradizionale di pianificare le lezioni partendo dall'elenco dei contenuti da spiegare. Al contrario, questo modello richiede di iniziare dalla fine, rispondendo a tre domande sequenziali. La prima riguarda i risultati attesi: che cosa devono comprendere in profondità gli studenti e a quale bisogno formativo risponde l'attività? La seconda definisce le evidenze di comprensione: quali azioni, prodotti o argomentazioni permetteranno al docente di essere sicuro che gli alunni hanno capito davvero (e non solo copiato una tabella)? La terza individua le attività e i supporti più coerenti per sostenere quella comprensione. Mantenere allineati obiettivi, evidenze ed esperienze evita slittamenti di focus, come confondere una lezione sull'isolamento termico con una sui passaggi di stato."
+    },
+    {
+      "front": "Quali tipologie di supporti (scaffolding) può predisporre il docente per facilitare il lavoro nell'EAS?",
+      "back": "Durante la progettazione e la conduzione di un EAS, il docente deve prevedere le difficoltà che gli studenti potrebbero incontrare e predisporre supporti mirati, regolandoli dinamicamente mentre osserva i gruppi al lavoro. Sul piano della lettura dei dati, se una tabella sperimentale rischia di generare confusione tra righe e colonne, è utile differenziare le righe con colori diversi ed esplicitare sempre le unità di misura. Sul piano della produzione scritta, soprattutto quando si impongono vincoli di lunghezza come un massimo di ottanta parole, il docente può offrire una struttura linguistica con frasi già avviate per guidare l'argomentazione. Infine, è fondamentale aiutare gli alunni a distinguere chiaramente il risultato osservato dalla spiegazione causale, nonché il contributo individuale rispetto al lavoro condiviso di gruppo."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In un esperimento in classe sull'isolamento termico, un gruppo propone di verificare l'effetto della sciarpa di lana mettendo un vasetto avvolto vicino al termosifone e un vasetto scoperto al centro dell'aula. Perché questo protocollo non è valido per testare l'ipotesi?",
+      "opzioni": [
+        {
+          "testo": "Perché la vicinanza al termosifone impedisce alla lana di trattenere l'aria, annullando la sua funzione di materiale isolante",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'esperimento dovrebbe durare almeno trenta minuti in entrambe le postazioni per poter raccogliere dati quantitativi attendibili",
+          "corretta": false
+        },
+        {
+          "testo": "Perché modifica contemporaneamente la temperatura ambientale e il rivestimento, impedendo di attribuire l'esito alla sola sciarpa",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il metodo sperimentale richiede di cambiare una sola variabile per volta mantenendo uguali tutte le altre condizioni, come temperatura della stanza, contenitore, massa iniziale e tempo. Se cambiano sia il rivestimento sia la posizione rispetto al termosifone, non è più possibile stabilire quale dei due fattori abbia accelerato o rallentato la fusione. Il secondo distrattore richiama un dettaglio reale del protocollo (la durata di trenta minuti), ma non coglie il vizio logico che invalida il confronto."
+    },
+    {
+      "domanda": "Analizzando la propria progettazione, un futuro insegnante afferma che il Pattern A corrisponde al Dispositivo 1 e il Pattern B al Dispositivo 2. Qual è l'errore di fondo in questo abbinamento?",
+      "opzioni": [
+        {
+          "testo": "I pattern riguardano l'impostazione complessiva della lezione, mentre i due dispositivi sono fasi interne alla strategia del conflitto",
+          "corretta": true
+        },
+        {
+          "testo": "Il Pattern A si usa nella fase preparatoria a casa, mentre i dispositivi intervengono soltanto durante la correzione finale in aula",
+          "corretta": false
+        },
+        {
+          "testo": "I pattern descrivono l'organizzazione delle discipline scientifiche, mentre i dispositivi regolano la gestione della discussione in gruppo",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Pattern A (basato su un problema) e Pattern B (espositivo ed erogativo) rappresentano due modi diversi di strutturare l'intera sessione didattica. Il Dispositivo 1 (far emergere le idee ingenue e il conflitto) e il Dispositivo 2 (ricostruire il sapere) sono invece elementi specifici della strategia del conflitto cognitivo e non vanno sovrapposti ai pattern. Il primo distrattore è insidioso perché confonde i due piani con la scansione temporale dell'EAS tra lavoro a casa e debriefing."
+    },
+    {
+      "domanda": "Prima di osservare i risultati dei due vasetti di ghiaccio, molti studenti prevedono che il cubetto avvolto nella lana si scioglierà più in fretta perché «la sciarpa scalda». Come va letta questa previsione iniziale sul piano didattico?",
+      "opzioni": [
+        {
+          "testo": "Come una dimenticanza delle nozioni scolastiche sui passaggi di stato, da correggere subito con una spiegazione frontale",
+          "corretta": false
+        },
+        {
+          "testo": "Come un'idea ingenua radicata nell'esperienza quotidiana, utile per generare un conflitto cognitivo da cui avviare l'indagine",
+          "corretta": true
+        },
+        {
+          "testo": "Come la prova che la consegna iniziale era troppo generica e non orientava la classe verso il concetto di temperatura",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nella vita di tutti i giorni gli studenti sperimentano che la sciarpa li tiene al caldo in inverno, perciò trasferiscono questa esperienza al vasetto di ghiaccio: non è un errore privo di senso, ma un'idea ingenua plausibile. Far emergere queste concezioni iniziali serve proprio a creare un conflitto cognitivo produttivo quando i dati sperimentali mostrano l'opposto. Il primo distrattore è sbagliato perché anticipare la spiegazione frontale annullerebbe il processo di scoperta e di cambiamento concettuale."
+    },
+    {
+      "domanda": "Nella fase operatoria di un EAS sul ghiaccio, un docente chiede di costruire un grafico a colonne con tempi e pesi residui anziché un cartellone illustrato con i passaggi dell'esperimento. Quale differenza produce questa scelta sull'apprendimento?",
+      "opzioni": [
+        {
+          "testo": "Il grafico rende autosufficiente il risultato visivo, permettendo di saltare la fase ristrutturativa di confronto tra i gruppi",
+          "corretta": false
+        },
+        {
+          "testo": "Il grafico sposta l'attività verso l'apprendimento per appropriazione, riducendo lo spazio dedicato alla rielaborazione attiva",
+          "corretta": false
+        },
+        {
+          "testo": "Il grafico attiva competenze matematiche e di lettura quantitativa dei dati rispetto alla sequenza narrativa e procedurale",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La scelta dell'artefatto non è neutra: chiedere un grafico obbliga gli studenti a leggere, selezionare e rappresentare proporzionalmente dati numerici, rendendo visibili le competenze matematiche. Al contrario, un cartellone con immagini e didascalie rafforza la comprensione della sequenza procedurale e le capacità percettive e narrative. Il primo distrattore è errato perché, qualunque sia il prodotto costruito, la fase ristrutturativa di debriefing resta indispensabile per formalizzare i concetti."
+    },
+    {
+      "domanda": "Confrontando il lessico della progettazione didattica con quello di Pier Cesare Rivoltella, per quale ragione nel corso l'EAS viene considerato un dispositivo anziché un metodo in senso stretto?",
+      "opzioni": [
+        {
+          "testo": "Perché l'EAS prevede l'impiego di risorse multimediali e video preparatori, a differenza dei metodi tradizionali basati sul testo",
+          "corretta": false
+        },
+        {
+          "testo": "Perché l'EAS è una micro-struttura spazio-temporale centrata su un singolo episodio, mentre un metodo abbraccia un impianto più ampio",
+          "corretta": true
+        },
+        {
+          "testo": "Perché l'EAS si applica unicamente alle attività laboratoriali di gruppo, mentre il metodo indica la lezione condotta dal docente",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In didattica un metodo (come il metodo Montessori) individua un sistema ampio e organico di principi e strutture coerenti, mentre un dispositivo è uno spazio-tempo predisposto intenzionalmente per generare un apprendimento specifico. Poiché l'EAS è per definizione un episodio circoscritto, funziona come un dispositivo o un pacchetto di dispositivi (per anticipare, costruire e riflettere). Il primo distrattore è fuorviante perché lega la distinzione all'uso del digitale anziché alla scala progettuale."
+    },
+    {
+      "domanda": "Un insegnante progetta tre sessioni consecutive basate unicamente su attività aperte che fanno emergere dubbi e ipotesi contrastanti, senza prevedere momenti di sintesi condivisa alla lavagna. Che cosa rischia di accadere?",
+      "opzioni": [
+        {
+          "testo": "La classe non raggiunge gli obiettivi di apprendimento, perché alla problematizzazione manca l'alternanza con l'esplicitazione",
+          "corretta": true
+        },
+        {
+          "testo": "Gli studenti consolidano comunque i concetti attraverso il confronto tra pari, purché annotino le proprie ipotesi sul quaderno",
+          "corretta": false
+        },
+        {
+          "testo": "La sequenza si trasforma progressivamente in un Pattern B, riducendo la partecipazione attiva degli alunni durante la discussione",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le attività volte a problematizzare (far emergere dubbi, criteri e conflitti) devono alternarsi a momenti di esplicitazione, in cui si formalizzano e si mettono per iscritto i risultati raggiunti. Se si lavora solo sulla problematizzazione senza mai ricostruire e fissare il sapere, gli studenti restano nell'incertezza e non conseguono gli obiettivi fissati. Il secondo distrattore è ingannevole perché il semplice confronto tra pari, senza guida verso la formalizzazione, non garantisce il superamento delle idee ingenue."
+    },
+    {
+      "domanda": "Un docente mostra un video informativo sulla fusione del ghiaccio, consegna una scheda con domande a crocette e poi corregge le risposte con la classe. Quale tipologia di apprendimento secondo Laurillard caratterizza questa lezione?",
+      "opzioni": [
+        {
+          "testo": "L'apprendimento per indagine, poiché la scheda spinge gli studenti a verificare le informazioni ascoltate nel video iniziale",
+          "corretta": false
+        },
+        {
+          "testo": "L'apprendimento per produzione, poiché la compilazione della scheda genera un elaborato scritto individuale su cui dare un voto",
+          "corretta": false
+        },
+        {
+          "testo": "L'apprendimento per appropriazione, poiché gli alunni recepiscono un contenuto esposto, lo riproducono e ricevono un feedback",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Mostrare un video esplicativo, far svolgere un esercizio a crocette e correggerlo rispecchia una logica erogativa (Pattern B) in cui non c'è creazione di un artefatto originale né formulazione di ipotesi. Secondo le tipologie di Laurillard, questo percorso corrisponde all'apprendimento per appropriazione, basato su ricezione, riproduzione nel test e verifica correttiva. Il primo distrattore confonde la verifica di comprensione con l'apprendimento per indagine, che richiede invece di esaminare dati e formulare spiegazioni autonome."
+    },
+    {
+      "domanda": "Dopo l'esperimento dei due vasetti di ghiaccio, diversi studenti propongono come nuova prova di mettere un contenitore nel frigorifero e un altro sotto una lampada accesa. Che cosa segnala questa proposta al docente?",
+      "opzioni": [
+        {
+          "testo": "Rivela uno slittamento del focus dall'isolamento termico ai passaggi di stato, indicando che stimoli e obiettivi non erano ben allineati",
+          "corretta": true
+        },
+        {
+          "testo": "Dimostra che gli alunni hanno compreso l'isolamento termico, ma preferiscono esplorare variabili più semplici da misurare in aula",
+          "corretta": false
+        },
+        {
+          "testo": "Indica che il tempo concesso nella fase operatoria è stato troppo breve per consentire una discussione approfondita nei gruppi",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Proporre fonti di caldo o di freddo (lampada, termosifone, frigorifero) invece di altri materiali isolanti o bevande calde mostra che la classe ha interpretato la lezione come uno studio sui passaggi di stato dell'acqua. Nella prospettiva della progettazione a ritroso, ciò evidenzia che le attività e gli stimoli iniziali non hanno orientato con sufficiente chiarezza verso il risultato atteso (l'isolamento termico). Il secondo distrattore è sbagliato perché la proposta rivela proprio che il concetto di isolamento non è stato ancora messo a fuoco."
+    },
+    {
+      "domanda": "Durante il debriefing finale, uno studente ricopia in modo ordinato sul quaderno la tabella corretta con i pesi del ghiaccio raccolti dalla classe. Perché la progettazione a ritroso non considera questo fatto una prova sufficiente di comprensione?",
+      "opzioni": [
+        {
+          "testo": "Perché le tabelle numeriche appartengono alla fase preparatoria e non rientrano tra i prodotti validi per verificare gli apprendimenti",
+          "corretta": false
+        },
+        {
+          "testo": "Perché ricopiare i dati non dimostra se lo studente sa collegarli alla conclusione spiegando il ruolo dell'isolante e l'eventuale cambio di idea",
+          "corretta": true
+        },
+        {
+          "testo": "Perché nella progettazione a ritroso le evidenze di comprensione devono emergere da una prova scritta individuale svolta in un momento successivo",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nella progettazione a ritroso occorre distinguere l'esecuzione corretta di un compito procedurale dalla reale comprensione concettuale. Uno studente può trascrivere perfettamente una tabella senza aver capito perché il ghiaccio nella lana si è sciolto meno; l'evidenza autentica emerge solo quando usa il concetto di isolamento, collega i dati alla conclusione e motiva perché ha rivisto la propria ipotesi iniziale. Il terzo distrattore è errato perché le evidenze possono essere raccolte proprio attraverso i prodotti, le azioni e le spiegazioni in classe."
+    },
+    {
+      "domanda": "Nel predisporre la consegna per la fase operatoria, un insegnante consegna agli alunni una tabella con righe di colore diverso, unità di misura esplicite e frasi già avviate per scrivere la conclusione. Qual è lo scopo di questi accorgimenti?",
+      "opzioni": [
+        {
+          "testo": "Semplificare il lavoro di gruppo rendendo superflua la fase finale di confronto tra le spiegazioni dei diversi compagni",
+          "corretta": false
+        },
+        {
+          "testo": "Convertire un compito aperto di indagine in un esercizio guidato di tipo erogativo, coerente con l'impostazione del Pattern B",
+          "corretta": false
+        },
+        {
+          "testo": "Rimuovere ostacoli tecnici di lettura e scrittura affinché gli alunni possano concentrarsi sul legame tra evidenze e spiegazione",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Prevedere le difficoltà operative degli studenti — come confondere righe e colonne di una tabella o bloccarsi nella stesura di un testo di ottanta parole — consente al docente di offrire supporti mirati (scaffolding). Colori, unità di misura e frasi avviate sostengono l'espressione del ragionamento senza sostituirsi al pensiero dello studente, che resta impegnato a distinguere dati e spiegazioni. Il secondo distrattore è insidioso perché confonde il supporto strutturato alla comprensione con la trasmissione erogativa del Pattern B."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
