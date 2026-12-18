@@ -1,28 +1,376 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Il testo argomentativo",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Funzione conativa, struttura dell'argomentazione, tipologie di titoli, prove, confutazione e connettivi logici.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere la definizione, lo scopo persuasivo e la funzione conativa del testo argomentativo.",
+      "Riconoscere i diversi generi in cui si manifesta l'argomentazione, dal dialogo quotidiano al saggio scientifico.",
+      "Distinguere gli elementi strutturali del testo: titolo, premessa, tesi, argomenti, prove, antitesi, confutazione e conclusione.",
+      "Classificare i tipi di argomento e di prova, nonché distinguere tra testo circolare e testo progressivo.",
+      "Analizzare il ruolo dei connettivi logici e applicare i tre criteri di verifica dell'efficacia argomentativa."
+    ],
+    "concetto_fondamentale": "Il testo argomentativo ha l'obiettivo di sostenere una tesi su un tema determinato e convincere il destinatario della sua veridicità attraverso ragionamenti coerenti sostenuti da prove ed esempi. La sua efficacia dipende dalla chiarezza espositiva, dalla solidità delle prove, dalla capacità di anticipare e confutare le obiezioni e dall'uso preciso dei connettivi logici.",
+    "nota_extra": "Quando redigi una tesina o una tesi di laurea, inizia assegnando titoli puramente informativi ai capitoli e ai paragrafi per definire con chiarezza l'oggetto di indagine; solo al termine della stesura, quando le conclusioni saranno mature, potrai riformularli in chiave argomentativa o brillante.",
+    "domande_autovalutazione": [
+      "Qual è la differenza tra la funzione conativa e la funzione emotiva secondo il modello di Jakobson nel contesto di un testo argomentativo?",
+      "Che differenza c'è tra la premessa e la tesi, e quale ruolo svolge lo stato dell'arte nella premessa di un saggio o di una tesi?",
+      "In che modo si distinguono un testo argomentativo circolare e un testo argomentativo progressivo?",
+      "Quali sono le differenze tra argomenti pragmatici, argomenti di valore e argomenti per analogia?",
+      "Come si distinguono le prove di autorità dalle prove oggettive e perché la bibliografia è essenziale nei testi scientifici?",
+      "Attraverso quali meccanismi retorici e logici si costruiscono la concessione e la confutazione di un'antitesi?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "definizione-funzione-conativa",
+      "titolo_breve": "1. Definizione, funzione conativa e generi",
+      "sottotitolo": "Convincere il destinatario attraverso tesi e argomenti in contesti quotidiani e accademici",
+      "titolo_esteso": "1. Definizione, funzione conativa e generi",
+      "testo_modale": "<p>Un testo si definisce <strong>argomentativo</strong> quando ha lo scopo di sostenere una <strong>tesi</strong>, ovvero un'opinione su un tema determinato, e di convincere chi legge o ascolta della sua veridicità mediante una serie di <strong>argomenti</strong>, cioè ragionamenti sostenuti da esempi e prove.</p><p>Secondo le funzioni della lingua di Jakobson, questo tipo di testo realizza principalmente la <strong>funzione conativa</strong>, poiché si concentra sul destinatario con l'intento di scatenare una reazione e modificarne l'atteggiamento, distinguendosi dalla funzione emotiva anche quando il tono appare coinvolto.</p><ul><li><strong>Dialogo quotidiano</strong>: persuadere un interlocutore elencando vantaggi oggettivi (come chiedere il motorino motivandone l'utilità pratica).</li><li><strong>Editoriale</strong>: articolo di fondo in prima pagina che esprime la linea della testata tramite commenti e valutazioni, diverso dalla cronaca.</li><li><strong>Recensione</strong>: testo con funzione di critica e filtro, dal consiglio informale su un film fino alla valutazione scritta di un ristorante.</li><li><strong>Saggio critico o scientifico</strong>: testi di ricerca in rivista o volume con note e bibliografia, tra cui rientrano la <strong>tesina</strong> e la <strong>tesi di laurea</strong> (triennale, magistrale o di dottorato).</li></ul>"
+    },
+    {
+      "id": "struttura-titolo-tesi",
+      "titolo_breve": "2. Struttura, funzione del titolo e tipi di testo",
+      "sottotitolo": "Dalla premessa alla conclusione: testo circolare, progressivo e ruolo del titolo",
+      "titolo_esteso": "2. Struttura, funzione del titolo e tipi di testo",
+      "testo_modale": "<p>L'ossatura del testo argomentativo ruota attorno a elementi indispensabili come il <strong>titolo</strong>, la <strong>tesi</strong> (il centro propulsore) e gli <strong>argomenti sostenuti da prove</strong>, affiancati da componenti opzionali quali la <strong>premessa</strong>, l'<strong>antitesi con confutazione</strong> e la <strong>conclusione</strong> (oltre alla <strong>bibliografia</strong> nei saggi scientifici).</p><p>La <strong>premessa</strong> delimita il campo di indagine, contestualizza il problema e nei lavori accademici ricostruisce lo stato dell'arte (<em>status quaestionis</em>) per individuare una lacuna di ricerca, senza esprimere ancora la posizione dell'autore.</p><ul><li><strong>Tipi di titolo</strong>: può essere puramente <em>informativo</em> (indica solo l'argomento), puramente <em>argomentativo</em> (anticipa la tesi, spesso con ironia o figure idiomatiche), <em>completo</em> (unisce informazione e presa di posizione) oppure esprimere una <em>sospensione del giudizio</em> sul metodo.</li><li><strong>Testo circolare</strong>: enuncia la tesi all'inizio, la sviluppa con gli argomenti e la ribadisce nella conclusione.</li><li><strong>Testo progressivo</strong>: presenta prima i fatti e i passaggi logici, facendo emergere e coincidere la tesi direttamente con la conclusione finale.</li><li><strong>Tesi implicita</strong>: può trovarsi anche nelle pieghe del testo attraverso l'ironia e l'<strong>antifrasi</strong>, affermando il contrario di ciò che si intende realmente.</li></ul>"
+    },
+    {
+      "id": "argomenti-prove-confutazione",
+      "titolo_breve": "3. Argomenti, prove, antitesi e confutazione",
+      "sottotitolo": "Classificazione dei ragionamenti, delle evidenze e gestione delle obiezioni",
+      "titolo_esteso": "3. Argomenti, prove, antitesi e confutazione",
+      "testo_modale": "<p>La forza persuasiva di un'argomentazione si fonda sulla solidità dei passaggi logici (<strong>argomenti</strong>) e sulla verificabilità dei dati a supporto (<strong>prove</strong>), che trasformano un'opinione personale in un ragionamento rigoroso.</p><ul><li><strong>Argomento pragmatico</strong>: valuta le conseguenze pratiche di una scelta (ad esempio non sprecare risorse didattiche già disponibili).</li><li><strong>Argomento di valore</strong>: fa leva su principi condivisi dall'interlocutore, come il diritto all'inclusione o la missione educativa della scuola.</li><li><strong>Argomento per analogia</strong>: trasferisce la stessa logica a un contesto diverso e più intuitivo, arrivando talvolta al ragionamento per assurdo.</li><li><strong>Prove oggettive e di autorità</strong>: le prime si basano su dati scientifici, statistiche, sondaggi e formule matematiche; le seconde sulla credibilità e competenza di un esperto citato.</li></ul><p>Un testo efficace non ignora le obiezioni contrarie (<strong>antitesi</strong>), ma le anticipa mediante la <strong>concessione</strong>, riconoscendone la parte valida o ragionevole, per poi operare la <strong>confutazione</strong> attaccando il ragionamento, dimostrando la debolezza delle prove o distinguendo i casi e i contesti d'uso.</p>"
+    },
+    {
+      "id": "connettivi-e-verifica",
+      "titolo_breve": "4. Connettivi logici e verifica dell'efficacia",
+      "sottotitolo": "La segnaletica del ragionamento e le tre domande per valutare un testo",
+      "titolo_esteso": "4. Connettivi logici e verifica dell'efficacia",
+      "testo_modale": "<p>La chiarezza è il motore della persuasione, poiché l'oscurità impedisce di convincere chi legge o ascolta. I <strong>connettivi</strong> funzionano come una vera e propria segnaletica testuale che scandisce il ragionamento e rende espliciti i rapporti logici tra le frasi.</p><ul><li><strong>Ordinamento gerarchico</strong>: <em>anzitutto</em>, <em>in secondo luogo</em>, <em>infine</em>.</li><li><strong>Introduzione dell'antitesi</strong>: <em>si obietta che</em>, <em>c'è chi sostiene che</em>.</li><li><strong>Concessione e opposizione</strong>: <em>è vero che</em>, <em>certo</em>, <em>anche se</em> per concedere; <em>ma</em>, <em>tuttavia</em>, <em>eppure</em>, <em>invece</em>, <em>mentre</em> per opporre e confutare.</li><li><strong>Deduzione e conclusione</strong>: <em>quindi</em>, <em>perciò</em>, <em>ne consegue che</em> per le conseguenze; <em>in conclusione</em>, <em>insomma</em>, <em>in definitiva</em>, <em>alla fine di tutto</em> per chiudere.</li></ul><p>Per verificare la tenuta di un testo argomentativo occorre rispondere a <strong>tre domande</strong>: cosa vuole dimostrare chi scrive (identificazione della tesi), come lo dimostra (analisi di argomenti e prove) e se riesce effettivamente a dimostrarlo nelle conclusioni.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Definizione, funzione conativa e generi del testo argomentativo",
+      "testo": "Il testo argomentativo è una tipologia testuale caratterizzata dall'obiettivo di sostenere una tesi, ossia un'opinione su un determinato argomento, e di convincere il destinatario della sua validità e veridicità attraverso una catena coerente di argomenti. Gli argomenti non sono semplici affermazioni isolate, bensì veri e propri ragionamenti articolati che poggiano su esempi concreti e prove verificabili. Anche una situazione comunicativa quotidiana, come il dialogo tra un ragazzo di nome Andrea e i suoi genitori per ottenere l'acquisto di un motorino, costituisce un esercizio di argomentazione a tutti gli effetti: nel momento in cui il ragazzo non si limita a esprimere un desiderio, ma elenca vantaggi pratici e oggettivi — andare a scuola, districarsi nel traffico caotico della città, uscire con gli amici, ribadendo che il mezzo non è pericoloso — sta formulando una tesi e portando ragioni a suo sostegno per persuadere l'interlocutore. Dal punto di vista teorico, secondo il modello delle funzioni della lingua di Roman Jakobson, il testo argomentativo realizza in modo predominante la funzione conativa, poiché l'attenzione dell'emittente è interamente rivolta alla reazione del destinatario con lo scopo di modificarne l'atteggiamento o il comportamento. È fondamentale non confondere la funzione conativa con quella emotiva: sebbene le funzioni linguistiche non si presentino quasi mai allo stato puro e in un testo persuasivo possano affiorare sfumature espressive o enfatiche, l'intenzione primaria di chi argomenta non è manifestare i propri stati d'animo, ma produrre un cambiamento nell'opinione altrui. Questa struttura persuasiva attraversa generi testuali molto diversi tra loro. In ambito giornalistico si ritrova nell'editoriale, cioè l'articolo di fondo collocato in apertura della prima pagina, che tradizionalmente non era firmato mentre oggi reca spesso la firma del direttore e riflette la linea della testata proponendo commenti, tesi e valutazioni, distinguendosi nettamente dall'articolo di cronaca generico che si limita a riferire i fatti. Un altro genere tipicamente argomentativo è la recensione, la quale svolge una funzione critica e di filtro: essa si manifesta tanto nelle conversazioni informali, quando si raccomanda un film a un amico lodandone la trama avvincente o la fotografia perfetta, quanto nelle valutazioni scritte online, come una recensione negativa su Google volta a dissuadere altri utenti dal frequentare un ristorante. Infine, il modello canonico del testo argomentativo è rappresentato dal saggio critico o scientifico, pubblicato in rivista o in volume, che affronta un problema disciplinare sostenendo una tesi tramite note a piè di pagina e bibliografia; a questa famiglia appartengono anche la tesina, saggio breve fondato su fonti bibliografiche relative a una materia d'esame, e la tesi di laurea triennale, magistrale o di dottorato, che costituisce un saggio lungo in cui un ragionamento complesso si dipana per capitoli e paragrafi fino alle conclusioni.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra tesi e argomenti in un testo argomentativo?",
+          "risposta": "La tesi rappresenta l'opinione o la posizione specifica che l'autore intende sostenere riguardo a un tema determinato. Gli argomenti sono invece i ragionamenti logici, sostenuti da esempi e prove, che servono a giustificare la tesi davanti all'interlocutore. Senza argomenti adeguati, la tesi resterebbe una semplice affermazione personale priva di forza persuasiva."
+        },
+        {
+          "domanda": "Perché il testo argomentativo è associato alla funzione conativa di Jakobson e non a quella emotiva?",
+          "risposta": "La funzione conativa è orientata sul destinatario e mira a provocarne una reazione o a modificarne l'atteggiamento, che è esattamente lo scopo della persuasione. Anche se le funzioni linguistiche si mescolano e possono comparire espressioni enfatiche tipiche della funzione emotiva, l'obiettivo centrale resta convincere chi ascolta o legge. Pertanto, l'intenzione comunicativa dominante rimane di natura conativa."
+        },
+        {
+          "domanda": "In che modo l'editoriale si distingue dall'articolo di cronaca e quali altri generi rientrano nell'argomentazione?",
+          "risposta": "L'articolo di cronaca generico si limita a raccontare oggettivamente i fatti accaduti, mentre l'editoriale, posto in apertura della prima pagina, esprime la linea del giornale attraverso valutazioni, commenti e una tesi precisa. Oltre all'editoriale, sono testi argomentativi le recensioni (sia orali sia scritte, come quelle sui ristoranti o sui film) e i saggi critici o scientifici. Questi ultimi includono anche le tesine universitarie e le tesi di laurea di ogni livello."
+        }
+      ]
+    },
+    {
+      "titolo": "L'ossatura del testo argomentativo e il ruolo della premessa",
+      "testo": "Per comprendere il funzionamento interno di un testo argomentativo è necessario analizzarne l'ossatura strutturale, distinguendo tra le componenti essenziali, senza le quali il testo non può esistere come tale, e le componenti facoltative, che ne arricchiscono l'efficacia o dipendono dal genere testuale. Il cuore pulsante e insostituibile dell'intera costruzione è la tesi, affiancata dal titolo e dagli argomenti sostenuti dalle relative prove, che possono essere numerose in base alla complessità del tema trattato. Possono invece mancare la premessa, l'antitesi accompagnata dalla confutazione e persino una sezione conclusiva separata, qualora la tesi riesca ad autoconcludersi attraverso lo stesso sviluppo argomentativo. Nei saggi critici e nelle tesi di laurea diventa invece imprescindibile la bibliografia: mentre nel parlato quotidiano è accettabile esprimere opinioni basate sul senso comune, nella ricerca scientifica e accademica ogni assioma o dato richiamato deve fondarsi su fonti trasparenti e controllabili, affinché il lettore possa verificare la veridicità delle affermazioni e la correttezza delle prove di autorità. L'analisi del testo guida dedicato all'uso dello smartphone a scuola permette di osservare concretamente come si articolano queste parti. Il testo si apre con una premessa basata su un fatto di attualità: a partire dall'anno scolastico 2025/2026, una circolare del Ministero dell'Istruzione e del Merito pubblicata il 16 giugno 2025 ha esteso anche alle scuole secondarie di secondo grado il divieto del cellulare in classe, già vigente nel primo ciclo, includendo l'uso didattico ma lasciando consentiti tablet e computer sotto supervisione dei docenti. Questa sezione introduttiva è puramente informativa: delimita il campo di indagine, circoscrive il tema e fornisce al lettore le coordinate essenziali per comprendere il contesto, ma non rivela ancora cosa pensi l'autore né contiene alcun ragionamento persuasivo. Confondere la premessa con la tesi è un errore frequente da evitare. In ambito universitario, la premessa assolve a un compito metodologico cruciale, poiché corrisponde alla definizione dello stato dell'arte, o status quaestionis. Prima di proporre una propria interpretazione in una tesina o in una tesi, è indispensabile informarsi su ciò che è già stato scritto sull'argomento, ricostruendo chi lo ha definito e quali risultati siano stati raggiunti, così da individuare una lacuna nella ricerca entro cui inserire un contributo originale anziché ripetere teorie formulate decenni prima.",
+      "check_points": [
+        {
+          "domanda": "Quali parti della struttura argomentativa sono obbligatorie e quali possono mancare?",
+          "risposta": "Il titolo, la tesi (centro propulsore del testo) e gli argomenti sostenuti dalle prove non possono mancare in un testo argomentativo. Al contrario, la premessa, l'antitesi con la relativa confutazione e persino una conclusione autonoma sono elementi facoltativi che possono essere omessi se la tesi si esaurisce già nello svolgimento. Nei saggi critici e nelle tesi di laurea, tuttavia, la bibliografia diventa un elemento fondamentale."
+        },
+        {
+          "domanda": "Qual è la funzione della premessa e perché non va confusa con la tesi?",
+          "risposta": "La premessa serve a delimitare il campo di indagine, circoscrivere l'argomento e contestualizzare storicamente o nell'attualità il problema trattato, come avviene nel testo guida con il riferimento alla circolare ministeriale del 2025. Essa fornisce soltanto le informazioni essenziali per entrare nel tema, senza esprimere il punto di vista dell'autore. La tesi, invece, dichiara apertamente la posizione che si intende dimostrare."
+        },
+        {
+          "domanda": "Che cos'è lo status quaestionis e a cosa serve nella stesura di una tesi di laurea?",
+          "risposta": "Lo status quaestionis, o stato dell'arte, consiste nell'analisi preliminare di tutto ciò che è già stato studiato e pubblicato su un determinato argomento. Serve a evitare di presentare come nuove idee o teorie già formulate da altri studiosi in passato. Individuando con precisione lo stato attuale delle conoscenze, il ricercatore può scoprire una lacuna di ricerca e colmarla con un contributo realmente originale."
+        }
+      ]
+    },
+    {
+      "titolo": "Il titolo argomentativo e la collocazione della tesi: testi circolari e progressivi",
+      "testo": "Il titolo rappresenta il primo segnale attraverso cui è possibile riconoscere la natura e l'orientamento di un testo argomentativo, poiché può assolvere a una funzione informativa, a una funzione argomentativa oppure a entrambe contemporaneamente. Un titolo puramente informativo, come \"Sull'inglese all'università\" o \"Inglese ai corsi di laurea magistrale e al dottorato\", comunica esclusivamente il tema dell'intervento senza svelare l'opinione di chi scrive. Al contrario, un titolo solo argomentativo, come \"Un proclama accattivante e le sue molte insidie\" o \"Non c'è competizione senza italiano\", anticipa chiaramente la presa di posizione dell'autore — lasciando intuire in questi casi una critica decisa — pur senza specificare nel dettaglio l'oggetto della discussione. Esistono poi titoli completi che combinano le due dimensioni, esattamente come \"Smartphone in classe sì, ma con regole chiare\" o \"Perché l'unificazione completa dei programmi universitari è inefficace e iniqua\", in cui il lettore coglie subito sia l'argomento sia la tesi sostenuta. Il titolo può inoltre ricorrere all'ironia e a risorse stilistiche brillanti, giocando con prestiti linguistici e frasi idiomatiche rivisitate, come in \"Non è tutto oro quel che è basic\" o \"Una gag, non una proposta, ovvero tu vuoi fa' l'americano\", oppure esprimere una sospensione del giudizio centrata sul metodo anziché sulla scelta finale, come in \"Prima raccogliere e valutare dati empirici, poi decidere\". Per chi redige una tesina o una tesi di laurea, è consigliabile adottare inizialmente titoli puramente referenziali e informativi per l'elaborato, i capitoli e i paragrafi, rimandando alla fase finale l'eventuale riformulazione in chiave argomentativa o evocativa, quando l'intero percorso logico è ormai compiuto e le conclusioni sono consolidate. Anche la posizione della tesi all'interno del testo può variare sensibilmente, dando origine a due modelli principali: il testo circolare e il testo progressivo. Nel testo circolare, illustrato sia dall'articolo sugli smartphone sia dalla prima recensione del nuovo bar del campus, la tesi viene enunciata esplicitamente all'inizio (\"è il posto giusto per una pausa, non per studiare\"), viene poi sviluppata attraverso gli argomenti favorevoli e contrari e infine viene ribadita nella conclusione (\"meglio la biblioteca\"). Esiste anche la possibilità che la tesi non compaia in modo letterale ma emerga dalle pieghe del testo grazie all'antifrasi, la figura retorica che consiste nell'affermare il contrario di ciò che si intende dire per effetto dell'ironia, come nel caso in cui si definisca \"raccolto\" e \"consigliatissimo per studiare\" un bar con musica ad alto volume e Wi-Fi instabile. Nel testo progressivo, invece, la tesi iniziale è assente: l'autore presenta in sequenza una serie di fatti e osservazioni oggettive — i tavoli occupati prima delle undici, la musica alta, il caffè buono, i prezzi onesti — guidando il lettore passo dopo passo fino alla frase finale, in cui la conclusione viene a coincidere con la tesi stessa.",
+      "check_points": [
+        {
+          "domanda": "Quali tipologie di titolo possono caratterizzare un testo argomentativo?",
+          "risposta": "Un titolo può essere puramente informativo, limitandosi a indicare l'argomento trattato, oppure puramente argomentativo, anticipando la posizione o la critica dell'autore senza chiarire subito il tema. Può inoltre essere completo, unendo entrambe le funzioni come nel caso di 'Smartphone in classe sì, ma con regole chiare', oppure esprimere una sospensione del giudizio concentrandosi sul metodo. Infine, può sfruttare registri ironici e brillanti per colpire l'attenzione del lettore."
+        },
+        {
+          "domanda": "Che differenza passa tra un testo argomentativo circolare e uno progressivo?",
+          "risposta": "Il testo circolare dichiara la propria tesi fin dall'inizio, la sostiene attraverso una serie di argomenti e infine la riprende e la ribadisce nella conclusione. Il testo progressivo, invece, non anticipa la tesi in apertura, ma accompagna il lettore attraverso una sequenza ordinata di fatti e ragionamenti. In questo secondo modello, la tesi viene scoperta gradualmente e coincide con la conclusione stessa del testo."
+        },
+        {
+          "domanda": "Come funziona l'antifrasi nella presentazione di una tesi argomentativa?",
+          "risposta": "L'antifrasi è una figura retorica che consiste nell'esprimere un concetto utilizzando parole che significano esattamente l'opposto, producendo un effetto ironico. In un testo argomentativo, come nella seconda recensione del bar del campus, l'autore elogia ironicamente il locale definendolo adatto allo studio proprio mentre elenca musica altissima e assenza di connessione. In tal modo, la tesi reale non è scritta esplicitamente ma si ricava per contrasto dalle pieghe del testo."
+        }
+      ]
+    },
+    {
+      "titolo": "Tipologie di argomenti, prove a sostegno, antitesi e confutazione",
+      "testo": "La validità di un testo argomentativo non si misura sulla coercizione dell'interlocutore, bensì sulla qualità dei passaggi logici, cioè gli argomenti, e sulla solidità delle prove addotte a loro sostegno. Nel testo dedicato allo smartphone in classe si osservano diverse strategie argomentative efficaci. L'argomento pragmatico guarda direttamente alle conseguenze concrete e pratiche di una decisione: affermare che in molte aule manca un computer per ogni banco mentre quasi ogni studente possiede un telefono, e che quindi vietarlo equivale a rinunciare a risorse già disponibili, pone un dato di realtà difficilmente contestabile. L'argomento di valore fa invece appello a un principio etico, normativo o sociale generalmente condiviso da chi ascolta: richiamare la legge 170 del 2010 sul diritto agli strumenti compensativi per gli studenti con disturbi specifici dell'apprendimento e il Piano Didattico Personalizzato dimostra che il telefono è già riconosciuto come strumento di inclusione; analogamente, definire la scuola come il luogo deputato a formare lo spirito critico, la verifica delle fonti e la protezione dei dati si fonda su un valore educativo condiviso. Molto persuasivo è poi l'argomento per analogia, che trasferisce il medesimo schema logico in un ambito più intuitivo o evidente, spingendosi talvolta fino al ragionamento per assurdo: sostenere che lasciare l'educazione digitale fuori dall'aula sia come insegnare a guidare spiegando il codice della strada senza mai salire in macchina chiarisce immediatamente l'inefficacia del divieto, così come ricordare che anche un romanzo aperto sotto il banco distrae ma nessuno propone di vietare i libri smonta l'assolutismo del divieto stesso. Ogni argomento deve poggiare su prove adeguate, riconducibili a due categorie principali: le prove di autorità e le prove oggettive. Le prove di autorità fondano la validità di un assunto sulla credibilità e sulla competenza di un esperto autorevole o dello stesso autore, qualora sia uno specialista della materia. Le prove oggettive si basano su principi logici, dati empirici verificabili, sondaggi, statistiche o formule matematiche, risultando essenziali anche nelle discipline scientifiche, dove un saggio di matematica dimostra le proprie tesi tramite calcoli e dimostrazioni formali; in ogni caso, nei testi scritti le fonti devono essere citate in nota per consentirne il controllo autonomo. Infine, un'argomentazione matura non elude le posizioni contrarie, ma introduce l'antitesi. Prima di smontarla, è retoricamente efficace ricorrere alla concessione, riconoscendo ciò che nell'obiezione altrui è fondato o comprensibile, come ammettere che il divieto ha il pregio della chiarezza o che i dati OCSE-PISA 2022 confermano che il 65% dei quindicenni si distrae con i dispositivi digitali durante la matematica. Subito dopo interviene la confutazione, che attacca il ragionamento avversario mostrando la debolezza delle prove o distinguendo i contesti: quei dati misurano un uso incontrollato e non guidato da consegne didattiche precise, mentre il problema delle diseguaglianze tra dispositivi si supera con il lavoro a coppie, gli strumenti scolastici o attività equivalenti su carta, trasformando così l'obiezione in un ulteriore supporto alla propria tesi.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le caratteristiche dell'argomento pragmatico, di valore e per analogia?",
+          "risposta": "L'argomento pragmatico valuta le conseguenze pratiche e concrete di una scelta, mostrando ciò che si guadagna o si perde sul piano operativo. L'argomento di valore fa appello a principi etici, legali o sociali condivisi dal pubblico, come l'inclusione scolastica o l'educazione allo spirito critico. L'argomento per analogia sposta il ragionamento su un caso parallelo più evidente per chiarire il concetto o dimostrarne l'assurdità."
+        },
+        {
+          "domanda": "Che differenza esiste tra prove di autorità e prove oggettive?",
+          "risposta": "Le prove di autorità si basano sulla credibilità, sul prestigio e sulla competenza riconosciuta di chi sostiene una determinata affermazione, come uno studioso o un esperto del settore. Le prove oggettive si fondano invece su dati verificabili, statistiche, ricerche empiriche, sondaggi o formule logico-matematiche. Entrambe garantiscono la serietà dell'argomentazione, ma nei saggi scientifici devono essere sempre accompagnate da riferimenti verificabili in nota."
+        },
+        {
+          "domanda": "In che modo collaborano la concessione e la confutazione nella gestione dell'antitesi?",
+          "risposta": "La concessione consiste nel riconoscere apertamente gli aspetti veri, seri o ragionevoli dell'obiezione contraria, rendendo il discorso più onesto e credibile agli occhi del destinatario. Subito dopo, la confutazione smonta l'antitesi dimostrando che le sue prove sono parziali, deboli o non pertinenti al contesto specifico proposto, oppure offrendo soluzioni alternative. Questo passaggio permette di neutralizzare le critiche preventive e rafforzare la tesi principale."
+        }
+      ]
+    },
+    {
+      "titolo": "I connettivi logici e i criteri di verifica dell'argomentazione",
+      "testo": "La solidità delle idee e delle prove non è sufficiente a rendere persuasivo un testo argomentativo se l'esposizione risulta oscura o disordinata, perché l'oscurità non convince nessuno e impedisce al destinatario di seguire il filo del discorso. Per accompagnare chi legge o ascolta lungo i passaggi logici della dimostrazione svolgono un ruolo determinante i connettivi, ovvero parole e locuzioni che fungono da vera e propria segnaletica testuale. Essi segnalano in ogni momento la funzione svolta dalla frase all'interno del ragionamento complessivo, chiarendo i rapporti di causa, effetto, ordine, opposizione o sintesi. Nel testo analizzato sui dispositivi mobili in classe, ad esempio, l'architettura interna degli argomenti viene resa esplicita mediante connettivi di ordinamento gerarchico come anzitutto, in secondo luogo e infine, che scandiscono con precisione la successione delle ragioni a favore della tesi. Sebbene in un testo reale non sia obbligatorio ricorrere a una scansione così marcatamente didascalica, rendere visibile la struttura aiuta enormemente la comprensione. Altre formule ormai cristallizzate nell'uso servono a introdurre l'antitesi, come si obietta che oppure c'è chi sostiene che, avvisando il lettore che sta per essere presentata una posizione avversa. Quando si passa al riconoscimento parziale delle ragioni altrui intervengono i connettivi concessivi — è vero che, certo, anche se — seguiti immediatamente dai connettivi avversativi e oppositivi che marcano la confutazione, tra cui ma, tuttavia, eppure, invece e mentre in funzione avversativa. I passaggi di deduzione logica e di conseguenza sono segnalati da espressioni quali quindi, perciò e ne consegue che, mentre la chiusura del ragionamento è affidata a indicatori conclusivi come in conclusione, insomma, in definitiva o alla fine di tutto. L'impiego consapevole di questa segnaletica linguistica giova sia a chi scrive o parla, costringendolo a verificare la coerenza dei propri nessi, sia a chi legge o ascolta, facilitandone l'orientamento. Infine, per valutare in modo sistematico l'efficacia e la tenuta di qualsiasi testo argomentativo, è utile applicare un metodo di verifica fondato su tre domande fondamentali. La prima domanda chiede cosa voglia dimostrare chi scrive, permettendo di verificare se la tesi centrale sia identificabile con chiarezza. La seconda domanda indaga come l'autore la dimostri, portando a individuare le argomentazioni impiegate, i procedimenti logici e la natura delle prove di autorità o oggettive poste a sostegno. La terza domanda verifica se chi scrive riesca effettivamente a raggiungere l'obiettivo prefissato attraverso il riconoscimento delle conclusioni finali.",
+      "check_points": [
+        {
+          "domanda": "Perché i connettivi sono paragonati a una segnaletica nel testo argomentativo?",
+          "risposta": "I connettivi indicano in modo esplicito al lettore o all'ascoltatore quale direzione sta prendendo il ragionamento e che legame logico unisce una frase alla successiva. Essi aiutano a orientarsi distinguendo l'ordine degli argomenti, l'introduzione di un'obiezione, una concessione, un'opposizione o una conseguenza. In questo modo garantiscono la chiarezza espositiva, che è la condizione indispensabile per risultare davvero convincenti."
+        },
+        {
+          "domanda": "Quali categorie di connettivi vengono impiegate per gestire antitesi, concessione e conclusione?",
+          "risposta": "Per introdurre l'antitesi si utilizzano formule come 'si obietta che' o 'c'è chi sostiene che', mentre per la concessione si impiegano espressioni come 'è vero che', 'certo' o 'anche se'. La confutazione e l'opposizione sono introdotte da connettivi come 'ma', 'tuttavia', 'eppure', 'invece' o 'mentre'. Infine, la deduzione usa 'quindi' e 'perciò', mentre la chiusura ricorre a 'in conclusione', 'insomma' o 'in definitiva'."
+        },
+        {
+          "domanda": "Quali sono le tre domande che permettono di verificare la forza di un testo argomentativo?",
+          "risposta": "La prima domanda verifica cosa voglia dimostrare chi scrive, accertando che la tesi sia chiaramente riconoscibile. La seconda domanda analizza come la tesi venga dimostrata, controllando la solidità degli argomenti e la pertinenza delle prove oggettive o di autorità. La terza domanda accerta se l'autore riesca effettivamente a raggiungere il proprio scopo persuasivo attraverso le conclusioni raggiunte."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Che cos'è un testo argomentativo e quali sono i suoi elementi costitutivi di base?",
+      "back": "Un testo si definisce argomentativo quando ha lo scopo di sostenere una tesi e di convincere chi ascolta o legge della sua veridicità attraverso una serie di argomenti. In questo schema, la tesi rappresenta l'opinione personale o la posizione assunta su un tema determinato, mentre gli argomenti costituiscono i ragionamenti logici articolati nel testo e sostenuti da esempi concreti e prove. Anche situazioni comunicative informali, come un dialogo familiare in cui si cerca di ottenere qualcosa elencando vantaggi oggettivi, realizzano una struttura argomentativa a tutti gli effetti. Ogni testo di questo tipo, dal più semplice al più complesso trattato scientifico, condivide la presenza di una tesi, di argomenti a sostegno e di un destinatario da persuadere lungo un ragionamento che conduce verso le conclusioni."
+    },
+    {
+      "front": "Quale funzione linguistica di Jakobson caratterizza il testo argomentativo e perché non va confusa con quella emotiva?",
+      "back": "Secondo il modello delle funzioni della lingua elaborato da Jakobson, il testo argomentativo realizza in modo predominante la funzione conativa, ovvero quella funzione comunicativa che si concentra direttamente sul destinatario e sulla sua reazione. L'intento di chi argomenta è infatti scatenare una risposta precisa e modificare l'atteggiamento, le convinzioni o il comportamento di chi legge o ascolta. È importante non confonderla con la funzione emotiva, anche quando nel discorso compaiono formule enfatiche o coinvolgenti come 'è utilissimo, anzi indispensabile'. Sebbene nei testi reali le diverse funzioni linguistiche non compaiano quasi mai allo stato puro e possano coesistere, nel testo argomentativo l'obiettivo prioritario non è far emergere i sentimenti dell'emittente, bensì persuadere l'interlocutore."
+    },
+    {
+      "front": "Quali sono i principali generi in cui si manifesta il testo argomentativo?",
+      "back": "Il testo argomentativo abbraccia una tipologia testuale molto variegata che spazia dalla comunicazione quotidiana alla ricerca accademica. In ambito giornalistico si ritrova nell'editoriale, ossia l'articolo di fondo situato in apertura della prima pagina, che esprime la linea della testata tramite commenti e valutazioni, distinguendosi dall'articolo di cronaca generico che riporta solo i fatti. Un altro genere fondamentale è la recensione, che funge da critica e filtro tanto nelle conversazioni informali su un film quanto nelle valutazioni scritte online su un ristorante. Infine, la forma canonica è costituita dal saggio critico o scientifico, pubblicato in rivista o in volume con note e bibliografia, categoria a cui appartengono anche la tesina e le tesi di laurea triennale, magistrale e di dottorato."
+    },
+    {
+      "front": "Qual è la differenza tra la premessa e la tesi, e cos'è lo status quaestionis?",
+      "back": "La premessa è una sezione introduttiva facoltativa che serve a delimitare il campo di indagine, circoscrivere l'argomento e contestualizzarlo storicamente o nell'attualità, come accade quando si richiama una circolare ministeriale recente per introdurre un dibattito scolastico. Essa fornisce soltanto informazioni essenziali senza esprimere l'opinione dell'autore né sviluppare un ragionamento persuasivo, motivo per cui non deve mai essere confusa con la tesi, che è invece il centro propulsore del testo. Nei saggi critici e nelle tesi di laurea, la premessa coincide spesso con la definizione dello status quaestionis, cioè la ricognizione dello stato dell'arte su ciò che è già stato scritto da altri studiosi, passaggio indispensabile per individuare una lacuna di ricerca e offrire risultati originali."
+    },
+    {
+      "front": "Quali funzioni può svolgere il titolo di un testo argomentativo e quale strategia conviene usare in una tesi?",
+      "back": "Il titolo di un testo argomentativo può assolvere a una funzione puramente informativa, indicando soltanto l'argomento trattato senza svelare l'opinione di chi scrive, oppure a una funzione puramente argomentativa, anticipando la tesi o una critica attraverso formule incisive o ironiche. Esistono inoltre titoli completi che uniscono entrambe le dimensioni, dichiarando sia il tema sia la posizione dell'autore, e titoli che esprimono una sospensione del giudizio intervenendo sul metodo anziché sul merito. Nella stesura di tesine e tesi di laurea conviene iniziare con titoli referenziali e informativi per definire chiaramente l'oggetto di capitoli e paragrafi, rimandando alla fase finale la riscrittura in forma brillante o argomentata, quando le conclusioni sono ormai mature."
+    },
+    {
+      "front": "Che differenza c'è tra testo argomentativo circolare e testo argomentativo progressivo?",
+      "back": "La distinzione tra testo circolare e testo progressivo dipende dalla collocazione della tesi all'interno dello sviluppo discorsivo. Nel testo argomentativo circolare, la tesi viene enunciata esplicitamente all'inizio, viene poi sostenuta attraverso una serie di argomenti e prove e infine viene ripresa e ribadita nella conclusione, chiudendo il cerchio logico del ragionamento. Nel testo progressivo, al contrario, la tesi non viene anticipata in apertura: l'autore presenta in sequenza una serie di fatti, osservazioni e passaggi logici che guidano gradualmente il lettore, facendo coincidere la formulazione della tesi direttamente con la conclusione finale. Esistono inoltre casi in cui la tesi resta implicita nelle pieghe del testo, emergendo per ironia attraverso la figura retorica dell'antifrasi."
+    },
+    {
+      "front": "Come si distinguono gli argomenti pragmatici, di valore e per analogia?",
+      "back": "Gli argomenti sono i ragionamenti logici che articolano il testo argomentativo e possono assumere forme diverse a seconda della leva persuasiva adottata. L'argomento pragmatico guarda alle conseguenze pratiche e concrete di una scelta, dimostrando ad esempio che rinunciare a uno strumento già presente in classe significa sprecare risorse utili. L'argomento di valore fa invece appello a un principio etico, giuridico o sociale condiviso da chi ascolta, come il diritto all'inclusione o la missione educativa della scuola. L'argomento per analogia sposta infine la stessa logica su un contesto diverso e più facilmente condivisibile — arrivando talvolta al ragionamento per assurdo — come quando si paragona l'educazione digitale fuori dall'aula all'insegnare a guidare senza mai salire in macchina."
+    },
+    {
+      "front": "Che differenza passa tra prove di autorità e prove oggettive, e perché serve la bibliografia?",
+      "back": "Le prove sono dati, esempi, testimonianze e citazioni che sostengono gli argomenti e garantiscono la serietà e la veridicità dell'intero testo, al punto che la confutazione di una tesi può basarsi proprio sulla dimostrazione della falsità delle prove addotte. Le prove di autorità si fondano sul principio per cui la verità di un assunto è comprovata dal valore e dalla credibilità di un esperto autorevole o dell'autore stesso se specialista della materia. Le prove oggettive si basano invece su principi logici e scientifici verificabili, quali statistiche, sondaggi, ricerche empiriche o formule matematiche. Nei saggi critici e nelle tesi di laurea la bibliografia e le note sono fondamentali perché garantiscono trasparenza, permettendo al lettore di consultare le fonti e verificarne l'autenticità."
+    },
+    {
+      "front": "Come funzionano l'antitesi, la concessione e la confutazione all'interno dell'argomentazione?",
+      "back": "Un buon testo argomentativo non ignora le possibili obiezioni, ma le anticipa introducendo l'antitesi, cioè la tesi contraria o un rilievo critico che il destinatario potrebbe formulare. Per rendere il ragionamento più credibile e serio sul piano retorico, l'antitesi viene spesso accompagnata dalla concessione, con cui si riconosce apertamente ciò che è vero, fondato o comprensibile nella posizione avversaria. Subito dopo interviene la confutazione, che smonta l'obiezione attaccando il ragionamento logico, dimostrando la debolezza o falsità delle prove addotte oppure distinguendo i casi e i contesti d'uso, come quando si chiarisce che i dati sulla distrazione da smartphone riguardano un utilizzo non guidato e non una consegna didattica precisa."
+    },
+    {
+      "front": "Qual è il ruolo dei connettivi logici e quali sono le tre domande di verifica dell'efficacia?",
+      "back": "I connettivi sono parole e locuzioni che fungono da segnaletica all'interno del testo argomentativo, indicando a chi legge o ascolta in quale punto del ragionamento ci si trova e quali legami logici intercorrono tra le frasi. Essi comprendono indicatori di ordinamento gerarchico ('anzitutto', 'in secondo luogo', 'infine'), formule per introdurre l'antitesi ('si obietta che'), connettivi concessivi ('è vero che', 'anche se'), oppositivi ('ma', 'tuttavia', 'eppure', 'mentre'), deduttivi ('quindi', 'perciò') e conclusivi ('in conclusione', 'insomma', 'in definitiva'). Per verificare la forza di un testo argomentativo occorre infine porsi tre domande: cosa vuole dimostrare chi scrive (identificando la tesi), come lo dimostra (esaminando argomenti e prove) e se riesce effettivamente a dimostrarlo nelle conclusioni."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "In un dialogo quotidiano, un ragazzo chiede al padre di comprargli il motorino dicendo con tono coinvolto: \"È utilissimo, anzi indispensabile per andare a scuola e districarmi nel traffico, e non è pericoloso\". Quale funzione linguistica predomina secondo il modello di Jakobson?",
+      "opzioni": [
+        {
+          "testo": "Prevale la funzione emotiva, poiché l'uso di aggettivi enfatici come \"indispensabile\" serve anzitutto a manifestare il desiderio personale del parlante.",
+          "corretta": false
+        },
+        {
+          "testo": "Prevale la funzione conativa, poiché l'intenzione principale è agire sul destinatario per modificarne l'atteggiamento attraverso ragioni pratiche.",
+          "corretta": true
+        },
+        {
+          "testo": "Prevale la funzione informativa, poiché il ragazzo si limita a descrivere in modo oggettivo le caratteristiche del traffico cittadino e del mezzo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La risposta corretta individua la funzione conativa, che si concentra sulla reazione del destinatario con l'obiettivo di convincerlo e modificarne l'atteggiamento attraverso prove e ragionamenti. Il distrattore più insidioso è quello sulla funzione emotiva, perché l'enfasi espressiva può effettivamente coesistere nel testo, dato che le funzioni linguistiche non compaiono quasi mai allo stato puro. Tuttavia, l'intenzione primaria di chi argomenta non è esprimere i propri stati d'animo, bensì persuadere l'interlocutore."
+    },
+    {
+      "domanda": "Qual è la differenza decisiva tra un articolo di cronaca generico e un editoriale pubblicato in apertura della prima pagina di un quotidiano?",
+      "opzioni": [
+        {
+          "testo": "L'editoriale riporta fatti recenti con l'aggiunta di note bibliografiche a piè di pagina, mentre la cronaca si basa su testimonianze orali.",
+          "corretta": false
+        },
+        {
+          "testo": "L'editoriale si distingue esclusivamente perché viene firmato dal direttore del giornale, mentre la cronaca resta tradizionalmente anonima.",
+          "corretta": false
+        },
+        {
+          "testo": "L'editoriale riflette la linea della testata sostenendo una tesi tramite commenti e valutazioni, mentre la cronaca si limita a raccontare i fatti.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "L'editoriale, o articolo di fondo, appartiene ai testi argomentativi perché non si limita a riferire accadimenti, ma esprime l'orientamento del giornale proponendo valutazioni e una tesi precisa. Il distrattore sulla firma del direttore è particolarmente insidioso perché richiama un dettaglio reale della lezione, ma invertendone il senso: tradizionalmente l'editoriale non era firmato e oggi lo è spesso dal direttore, tuttavia non è la firma a renderlo argomentativo bensì la presenza di commento e tesi."
+    },
+    {
+      "domanda": "Uno studente sta preparando la propria tesi di laurea e dedica le prime pagine a ricostruire ciò che altri studiosi hanno già pubblicato sul tema, prima di esporre la propria idea. Quale funzione svolge questa sezione iniziale?",
+      "opzioni": [
+        {
+          "testo": "Costituisce la premessa volta a definire lo stato dell'arte e a individuare una lacuna nella ricerca in cui inserire un contributo originale.",
+          "corretta": true
+        },
+        {
+          "testo": "Rappresenta la tesi centrale dell'elaborato, poiché raccoglie le prove di autorità necessarie a convincere il lettore fin dall'apertura.",
+          "corretta": false
+        },
+        {
+          "testo": "Serve a formulare l'antitesi preliminare del lavoro, anticipando le obiezioni degli altri studiosi prima ancora di presentare l'argomento.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nei saggi critici e nelle tesi di laurea, la premessa assolve al compito di delimitare il campo di indagine ricostruendo lo status quaestionis, cioè ciò che è già stato scritto sull'argomento, per evitare ripetizioni e individuare una lacuna da colmare. Il distrattore più insidioso confonde questa fase con la tesi centrale o con la raccolta delle prove di autorità. In realtà, la premessa fornisce solo il contesto informativo e metodologico senza esprimere ancora la posizione originale dell'autore."
+    },
+    {
+      "domanda": "Un autore intitola il proprio intervento \"Prima raccogliere e valutare dati empirici, poi decidere\". Che tipo di aspettativa genera questo titolo rispetto alla struttura dell'argomentazione?",
+      "opzioni": [
+        {
+          "testo": "Annuncia un titolo completo, poiché indica chiaramente sia l'oggetto specifico dell'analisi sia la posizione definitiva dell'autore.",
+          "corretta": false
+        },
+        {
+          "testo": "Segnala una sospensione del giudizio, suggerendo che il testo si concentrerà sul metodo di indagine anziché giungere a una tesi netta.",
+          "corretta": true
+        },
+        {
+          "testo": "Anticipa un testo circolare di taglio ironico, in cui la presa di posizione verrà ribaltata per antifrasi nel corso della trattazione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Questo titolo non rivela né l'argomento specifico né una posizione a favore o contro, ma esprime una sospensione del giudizio che sposta l'attenzione sul metodo da seguire prima di decidere. Il distrattore sul titolo completo è ingannevole perché l'enunciato ha un tono deciso che può sembrare una presa di posizione, ma in realtà manca sia la componente informativa sul tema sia una vera tesi di merito. Un titolo completo, invece, esplicita chiaramente entrambi gli aspetti."
+    },
+    {
+      "domanda": "Quale differenza strutturale separa un testo argomentativo circolare da un testo argomentativo progressivo?",
+      "opzioni": [
+        {
+          "testo": "Il testo circolare riprende le obiezioni avversarie alla fine di ogni paragrafo, mentre il testo progressivo evita di inserire antitesi.",
+          "corretta": false
+        },
+        {
+          "testo": "Il testo circolare si fonda su argomenti pragmatici e dati statistici, mentre il testo progressivo utilizza analogie ed esempi quotidiani.",
+          "corretta": false
+        },
+        {
+          "testo": "Il testo circolare enuncia la tesi in apertura per poi ribadirla alla fine, mentre il testo progressivo fa emergere la tesi soltanto nella conclusione.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La distinzione tra modello circolare e progressivo riguarda la collocazione della tesi: nel primo caso viene dichiarata all'inizio, argomentata e infine ribadita; nel secondo caso viene scoperta passo dopo passo fino a coincidere con la conclusione. Il distrattore sulle obiezioni avversarie è fuorviante perché associa erroneamente l'antitesi alla struttura circolare. In realtà, la presenza dell'antitesi e della confutazione è un elemento facoltativo che non determina l'andamento circolare o progressivo del testo."
+    },
+    {
+      "domanda": "In una recensione, un autore scrive che il nuovo bar del campus è \"consigliatissimo per studiare\", subito dopo aver descritto musica ad alto volume, Wi-Fi che cade di continuo e tavoli già occupati. Come opera qui l'argomentazione?",
+      "opzioni": [
+        {
+          "testo": "La tesi reale rimane nascosta nelle pieghe del testo ed emerge per antifrasi, affermando ironicamente il contrario di ciò che si intende sostenere.",
+          "corretta": true
+        },
+        {
+          "testo": "La frase iniziale costituisce una concessione retorica che riconosce i pregi del locale prima di passare alla confutazione dei suoi difetti.",
+          "corretta": false
+        },
+        {
+          "testo": "Si tratta di una premessa descrittiva neutra che si limita a contestualizzare il luogo senza ancora orientare il giudizio del lettore.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'antifrasi è la figura retorica con cui si afferma l'opposto di ciò che si vuole comunicare, permettendo alla tesi contraria (il bar non è adatto allo studio) di emergere per ironia dal contrasto con i fatti descritti. Il distrattore sulla concessione è particolarmente insidioso perché anche la concessione riconosce qualcosa di positivo prima di opporre una critica. Tuttavia, nella concessione il riconoscimento è reale e sincero, mentre nell'antifrasi l'elogio è puramente ironico e serve a negare ciò che dichiara alla lettera."
+    },
+    {
+      "domanda": "Per opporsi al divieto assoluto dei cellulari a scuola, chi scrive osserva che \"anche un romanzo aperto sotto il banco distrae, eppure nessuno propone di vietare i libri\". Quale strategia argomentativa viene applicata?",
+      "opzioni": [
+        {
+          "testo": "Un argomento pragmatico, perché calcola le conseguenze economiche e organizzative derivanti dalla sostituzione dei dispositivi digitali con i volumi cartacei.",
+          "corretta": false
+        },
+        {
+          "testo": "Un argomento per analogia, perché trasferisce la medesima logica a un contesto parallelo più condivisibile per mostrare l'incoerenza del divieto.",
+          "corretta": true
+        },
+        {
+          "testo": "Un argomento di valore, perché richiama il diritto costituzionale all'istruzione e alla libera circolazione della cultura nelle istituzioni scolastiche.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'argomento per analogia sposta il ragionamento su un caso parallelo e intuitivo — il romanzo che può distrarre senza che per questo vengano proibiti i libri — arrivando talvolta al ragionamento per assurdo per dimostrare la debolezza della posizione avversaria. Il distrattore sull'argomento pragmatico è insidioso perché richiama un'altra strategia effettivamente usata nello stesso testo sui cellulari, legata però alle risorse pratiche già presenti in classe. Qui, invece, non si valutano conseguenze operative, ma si istituisce un paragone logico."
+    },
+    {
+      "domanda": "Che cosa distingue principalmente una prova di autorità da una prova oggettiva all'interno di un saggio argomentativo?",
+      "opzioni": [
+        {
+          "testo": "La prova di autorità è riservata alle recensioni e ai dialoghi informali, mentre la prova oggettiva compare unicamente nelle tesi di laurea scientifiche.",
+          "corretta": false
+        },
+        {
+          "testo": "La prova di autorità non richiede alcuna indicazione bibliografica in nota, poiché la fama dello studioso citato basta a renderla verificabile.",
+          "corretta": false
+        },
+        {
+          "testo": "La prova di autorità poggia sulla credibilità e competenza di uno specialista riconosciuto, mentre la prova oggettiva si fonda su dati, statistiche o formule verificabili.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La prova di autorità trae la propria forza dalla credibilità e dal prestigio dell'esperto che sostiene l'assunto, mentre la prova oggettiva si basa su principi logici e scientifici come calcoli, sondaggi o analisi empiriche. Il distrattore sulle note bibliografiche è molto insidioso, perché può far pensare che il nome noto basti da solo. Al contrario, nei testi di ricerca è proprio la citazione esatta in nota e in bibliografia a garantire la trasparenza e la verificabilità sia delle fonti autorevoli sia dei dati scientifici."
+    },
+    {
+      "domanda": "Dopo aver ammesso che i dati OCSE-PISA confermano la distrazione causata dagli smartphone in classe, l'autore replica che tali rilevazioni misurano un uso libero e non un'attività guidata dal docente. Quale sequenza retorica sta realizzando?",
+      "opzioni": [
+        {
+          "testo": "Concede la fondatezza parziale dell'obiezione contraria per poi confutarla distinguendo i contesti di utilizzo dello strumento.",
+          "corretta": true
+        },
+        {
+          "testo": "Sostituisce la propria tesi originaria con l'antitesi, accettando che le prove statistiche rendano insostenibile l'impiego didattico del telefono.",
+          "corretta": false
+        },
+        {
+          "testo": "Introduce una nuova premessa di attualità per delimitare nuovamente l'argomento prima di esporre le conclusioni finali del testo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In questo passaggio l'autore riconosce la serietà dell'antitesi tramite una concessione sostenuta da dati reali, ma subito dopo la confuta distinguendo tra uso anarchico e uso didattico guidato. Il distrattore che parla di sostituzione della tesi cade nell'errore opposto, scambiando l'ammissione iniziale di un dato statistico per una resa argomentativa. In realtà, concedere ciò che è vero nell'obiezione altrui rende il ragionamento più credibile proprio perché prepara una confutazione mirata."
+    },
+    {
+      "domanda": "Un lettore vuole verificare la tenuta logica di un articolo d'opinione usando i tre criteri di controllo illustrati nella lezione. Su quale aspetto deve concentrarsi per rispondere alla terza domanda di verifica?",
+      "opzioni": [
+        {
+          "testo": "Sulla presenza di indicatori di ordine gerarchico come \"anzitutto\" e \"infine\", che bastano da soli a garantire la validità scientifica delle prove.",
+          "corretta": false
+        },
+        {
+          "testo": "Sulla capacità dell'autore di formulare un titolo brillante e ironico che anticipi fin dalla prima riga l'oggetto della discussione.",
+          "corretta": false
+        },
+        {
+          "testo": "Sul riconoscimento delle conclusioni finali, per accertare se chi scrive sia riuscito effettivamente a dimostrare l'obiettivo annunciato dalla tesi.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Le tre domande di verifica chiedono cosa voglia dimostrare chi scrive (la tesi), come lo dimostri (argomenti e prove) e infine se riesca a dimostrarlo attraverso il riconoscimento delle conclusioni. Il distrattore sui connettivi gerarchici è insidioso perché tali parole aiutano effettivamente la chiarezza del testo e funzionano come segnaletica del ragionamento. Tuttavia, i connettivi ordinano l'esposizione ma non garantiscono da soli né la validità delle prove né il raggiungimento dell'obiettivo persuasivo finale."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
-    "url": ""
+    "url": "https://notebooklm.google.com/notebook/71b8fdf5-c2b6-44b3-a606-5b1b671f3c28"
   }
 }
