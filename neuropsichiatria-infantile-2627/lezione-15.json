@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "10 dicembre 2026 – Disturbo da deficit di attenzione iperattività",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Criteri diagnostici, traiettorie evolutive, basi neurobiologiche e percorso clinico dell'ADHD",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere le tre dimensioni sintomatologiche e i criteri diagnostici del DSM-5-TR per l'ADHD.",
+      "Riconoscere le differenze epidemiologiche per età e sesso, incluso il fenomeno del camouflage femminile.",
+      "Analizzare le traiettorie evolutive del disturbo dall'età prescolare all'età adulta e le principali comorbidità.",
+      "Distinguere le funzioni esecutive e i diversi tipi di attenzione in relazione alla maturazione della corteccia prefrontale.",
+      "Conoscere le fasi della prima visita neuropsichiatrica e la diagnosi differenziale con sindromi genetiche e feto-alcolica."
+    ],
+    "concetto_fondamentale": "L'ADHD è un disturbo del neurosviluppo caratterizzato da un funzionamento atipico dell'attenzione e delle funzioni esecutive legato a un ritardo di maturazione della corteccia prefrontale e dei suoi network. Riconoscerlo precocemente e attivare una rete di supporto scolastico e familiare è determinante per prevenire traiettorie evolutive sfavorevoli in adolescenza e in età adulta.",
+    "nota_extra": "Per fissare i concetti chiave, collega sempre ogni criterio diagnostico (come la presenza in almeno due contesti) alla sua ragione clinica e biologica, e tieni ben distinte le funzioni esecutive dalle diverse tipologie di attenzione.",
+    "domande_autovalutazione": [
+      "Quali sono i requisiti di età, numero di sintomi, contesti e impatto funzionale richiesti dal DSM-5-TR per la diagnosi di ADHD?",
+      "Perché l'ADHD risulta meno riconosciuto nel sesso femminile rispetto a quello maschile e quale manifestazione prevale dopo i sei anni?",
+      "Come evolve la sintomatologia di un bambino con ADHD non supportato dall'età prescolare fino all'età adulta?",
+      "Qual è la differenza tra funzioni esecutive e attenzione, e come si distinguono attenzione selettiva, divisa e sostenuta?",
+      "Quale ruolo svolgono la corteccia prefrontale e i network cerebrali di rilassamento nell'ADHD?",
+      "Quali elementi clinici osserva il neuropsichiatra durante l'esame obiettivo per escludere cause genetiche o una sindrome alcolico-fetale?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "criteri-dsm5-tr",
+      "titolo_breve": "1. Criteri diagnostici e specificatori",
+      "sottotitolo": "Dimensioni cliniche, soglie sintomatologiche e requisiti del DSM-5-TR",
+      "titolo_esteso": "1. Criteri diagnostici e specificatori",
+      "testo_modale": "<p>Il Disturbo da Deficit di Attenzione e Iperattività (<strong>ADHD</strong>, o <strong>DDAI</strong> in italiano) appartiene ai disturbi del neurosviluppo e si articola in tre dimensioni: <strong>disattenzione</strong>, <strong>iperattività</strong> e <strong>impulsività</strong>.</p><ul><li><strong>Soglie sintomatologiche:</strong> il DSM-5-TR prevede 9 sintomi per la disattenzione e 9 per iperattività/impulsività; devono esserne presenti almeno <strong>6 su 9 nei bambini</strong> e <strong>5 su 9 negli adulti</strong>.</li><li><strong>Esordio e pervasività:</strong> i sintomi devono comparire <strong>prima dei 12 anni</strong>, non essere spiegati da altre condizioni mediche o psichiatriche, manifestarsi in <strong>almeno due contesti</strong> (per confermare la natura costitutiva e biologica) e compromettere significativamente la qualità della vita.</li><li><strong>Specificatori:</strong> si distinguono la manifestazione con disattenzione predominante, con iperattività-impulsività predominante e combinata; si segnalano inoltre la <strong>gravità</strong> (lieve, moderata, severa) e l'eventuale <strong>remissione parziale</strong> dopo i 18 anni.</li></ul>"
+    },
+    {
+      "id": "traiettorie-ed-epidemiologia",
+      "titolo_breve": "2. Epidemiologia e traiettorie evolutive",
+      "sottotitolo": "Prevalenza, differenze di genere, decorso nel tempo e comorbidità",
+      "titolo_esteso": "2. Epidemiologia e traiettorie evolutive",
+      "testo_modale": "<p>L'ADHD è la condizione neuropsichiatrica più frequente in età evolutiva, con stime di prevalenza intorno al <strong>9,57%</strong> negli Stati Uniti, al <strong>5%</strong> a livello mondiale e tra il <strong>2% e il 4%</strong> in Italia. È più diagnosticato nei maschi rispetto alle femmine (da 3:1 fino a 16:1), anche perché nelle femmine prevale la forma disattentiva e si osserva un maggiore ricorso al <strong>camouflage</strong> per nascondere i sintomi.</p><ul><li><strong>Età e manifestazioni:</strong> tra 3 e 5 anni prevale la forma iperattivo-impulsiva, mentre dai 6 anni all'età adulta diventa più frequente la manifestazione <strong>disattentiva</strong>.</li><li><strong>Decorso longitudinale:</strong> circa il 40% mantiene i criteri diagnostici in età adulta e circa il 50% raggiunge una remissione parziale.</li><li><strong>Rischi senza supporto:</strong> l'assenza di riconoscimento e di supporto scolastico può portare da ipercinesia prescolare a difficoltà scolastiche e bassa autostima alla primaria, fino ad abbandono scolastico, abuso di sostanze, incidenti stradali e disturbi psichiatrici adulti (ansia, umore, personalità).</li></ul>"
+    },
+    {
+      "id": "funzioni-esecutive-attenzione",
+      "titolo_breve": "3. Funzioni esecutive e attenzione",
+      "sottotitolo": "Profilo neuropsicologico, regolazione del comportamento e tipi di attenzione",
+      "titolo_esteso": "3. Funzioni esecutive e attenzione",
+      "testo_modale": "<p>Sul piano neuropsicologico, l'assetto neurobiologico dell'ADHD compromette le <strong>funzioni esecutive</strong>, ossia i processi cerebrali che consentono di agire in modo efficace, nei tempi giusti e in maniera adeguata al contesto.</p><ul><li><strong>Componenti esecutive:</strong> comprendono la <strong>pianificazione</strong>, l'<strong>autoregolazione emotiva</strong>, l'<strong>inibizione della risposta</strong>, la <strong>flessibilità cognitiva</strong> (adattare la strategia agli imprevisti) e la <strong>memoria di lavoro</strong> (integrare rapidamente stimoli uditivi, tattili e cognitivi).</li><li><strong>Tipi di attenzione:</strong> l'attenzione non è una funzione esecutiva, ma una capacità biologica di supporto suddivisa in <strong>attenzione selettiva</strong> (filtrare gli stimoli utili, come nel fenomeno del cocktail party), <strong>attenzione divisa</strong> e <strong>attenzione sostenuta</strong>.</li><li><strong>Funzionamento atipico:</strong> nell'ADHD non manca quantità di attenzione in senso assoluto, ma l'attenzione funziona in modo diverso e può presentare fragilità selettive in una sola componente.</li></ul>"
+    },
+    {
+      "id": "neurobiologia-e-diagnosi",
+      "titolo_breve": "4. Neurobiologia e iter diagnostico",
+      "sottotitolo": "Corteccia prefrontale, sindrome feto-alcolica e prima visita neuropsichiatrica",
+      "titolo_esteso": "4. Neurobiologia e iter diagnostico",
+      "testo_modale": "<p>Gli studi di neuroimaging mostrano che nella popolazione senza ADHD la maturazione dello spessore corticale e delle sinapsi nella <strong>corteccia prefrontale</strong> avviene intorno ai <strong>7 anni</strong>, mentre nei bambini con ADHD si completa più tardi, verso i <strong>10-12 anni</strong>. La corteccia prefrontale interagisce con nuclei della base, cervelletto, amigdala e ippocampo, regolando anche la gestione della gratificazione.</p><ul><li><strong>Network cerebrali:</strong> aree come la corteccia cingolata anteriore e posteriore, che dovrebbero attivarsi solo a riposo o nel pensiero riflessivo, mostrano nell'ADHD oscillazioni eccessive restando attive durante i compiti.</li><li><strong>Fattori ambientali e genetici:</strong> oltre alla predisposizione genetica e a sindromi come Down, X fragile e Rett, l'esposizione prenatale all'alcol può causare una <strong>sindrome alcolico-fetale</strong> (dismorfismi facciali con filtro naso-labiale piatto e labbro superiore sottile, ipoaccrescimento, microcefalia e deficit comportamentali).</li><li><strong>Prima visita:</strong> avviata spesso su segnalazione di insegnanti, genitori o allenatori, comprende anamnesi, esame obiettivo (anche per macchie cutanee da neurofibromatosi di tipo 1 o sclerosi tuberosa), osservazione e colloquio per formulare un <strong>sospetto diagnostico</strong> e avviare i test neuropsicologici.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Inquadramento clinico, criteri diagnostici del DSM-5-TR ed evoluzione storica",
+      "testo": "Il Disturbo da Deficit di Attenzione e Iperattività, indicato a livello internazionale con l'acronimo inglese ADHD e talvolta in italiano come DDAI, rappresenta uno dei capitoli fondamentali dei disturbi del neurosviluppo. Sul piano clinico il disturbo è definito da tre dimensioni sintomatologiche principali: la disattenzione, l'iperattività e l'impulsività. Per garantire che tutti gli operatori sanitari utilizzino parametri omogenei e condivisi, il manuale diagnostico DSM-5-TR stabilisce criteri rigorosi per l'inquadramento. Il manuale elenca nove sintomi relativi alla disattenzione e nove sintomi relativi all'iperattività e all'impulsività: per porre diagnosi nei bambini è necessaria la presenza di almeno sei sintomi su nove in almeno una delle due aree, mentre negli adulti la soglia scende ad almeno cinque sintomi su nove. Un requisito temporale essenziale riguarda l'esordio: i sintomi devono essere presenti prima dei dodici anni e non devono comparire solo successivamente né essere attribuibili ad altre condizioni mediche o psichiatriche. Inoltre, le manifestazioni devono verificarsi in almeno due contesti differenti di vita, come la scuola e la famiglia, poiché tale criterio permette di accertare che non si tratti di comportamenti semplicemente attivati da un singolo ambiente, bensì di caratteristiche costitutive e biologiche dell'individuo. Non è sufficiente presentare qualche tratto di distrazione o vivacità: i sintomi devono determinare un impatto significativo sulla qualità della vita, compromettendo il funzionamento sociale, scolastico, lavorativo e relazionale. Il DSM-5-TR richiede inoltre l'uso di specificatori precisi per descrivere il quadro clinico: si distingue la manifestazione con disattenzione predominante, quando sono soddisfatti esclusivamente i criteri della sfera attentiva; la manifestazione con iperattività e impulsività predominanti, quando prevalgono questi ultimi sintomi; e la manifestazione combinata, in cui coesistono entrambe le dimensioni. Poiché dopo i diciotto anni circa il cinquanta per cento delle persone sperimenta una riduzione sia in intensità sia in frequenza dei sintomi pur mantenendo caratteristiche di base, è previsto lo specificatore della remissione parziale, affiancato dalla valutazione della gravità in lieve, moderata o severa in base al grado di compromissione quotidiana. Nelle relazioni scolastiche può infine comparire il codice ICD della sindrome ipercinetica dell'infanzia, utilizzato in particolare per bambini al di sotto dei sette anni con ipercinesia motoria molto persistente. Storicamente, la prima descrizione risale a Still nel 1902, ma l'ingresso nei manuali psichiatrici avviene solo nel 1968 con il DSM-II sotto la dicitura di reazione ipercinetica del bambino. Negli anni Ottanta, con il DSM-III, si assiste a un ribaltamento concettuale che sposta il focus sull'attenzione, introducendo il disturbo da deficit dell'attenzione con o senza iperattività, fino al 1987, quando il DSM-III-R sancisce la definizione attuale che integra stabilmente attenzione e iperattività.",
+      "check_points": [
+        {
+          "domanda": "Perché il DSM-5-TR richiede che i sintomi si manifestino in almeno due contesti?",
+          "risposta": "La presenza dei sintomi in almeno due contesti diversi, come quello scolastico e quello familiare, è indispensabile per escludere che il comportamento sia semplicemente innescato da fattori ambientali specifici. Questo criterio consente al clinico di verificare che la disattenzione, l'iperattività o l'impulsività rappresentino caratteristiche costitutive e biologiche della persona. Senza questa trasversalità, non sarebbe possibile formulare un inquadramento attendibile di disturbo del neurosviluppo."
+        },
+        {
+          "domanda": "Quali sono le differenze tra gli specificatori di manifestazione e di remissione parziale?",
+          "risposta": "Gli specificatori di manifestazione descrivono il profilo sintomatologico prevalente: disattenzione predominante, iperattività-impulsività predominante oppure combinata quando entrambe le soglie sono raggiunte. Lo specificatore di remissione parziale si applica invece dopo i diciotto anni nei soggetti che riducono l'intensità e la frequenza dei sintomi rispetto all'infanzia, pur conservando caratteristiche costitutive del disturbo. A questi si aggiunge sempre l'indicazione della gravità in lieve, moderata o severa in base all'impatto sulla qualità della vita."
+        },
+        {
+          "domanda": "Come si è evoluto il concetto di ADHD nei manuali diagnostici del Novecento?",
+          "risposta": "Dopo la prima descrizione clinica di Still nel 1902, il disturbo entra nei manuali diagnostici soltanto nel 1968 con il DSM-II, venendo definito come reazione ipercinetica del bambino. Negli anni Ottanta il DSM-III sposta la centralità dal comportamento motorio al deficit attentivo, parlando di disturbo da deficit dell'attenzione con o senza iperattività. Infine, nel 1987, la revisione DSM-III-R unifica definitivamente le due dimensioni nel Disturbo da Deficit di Attenzione e Iperattività."
+        }
+      ]
+    },
+    {
+      "titolo": "Epidemiologia, differenze di genere, traiettorie evolutive e comorbidità",
+      "testo": "Dal punto di vista epidemiologico, il Disturbo da Deficit di Attenzione e Iperattività è la condizione neuropsichiatrica più frequente in età evolutiva, sebbene le stime varino sensibilmente in base alle aree geografiche e agli studi considerati. Ricerche statunitensi condotte su circa ventisettemila soggetti di età compresa tra i tre e i diciassette anni riportano una prevalenza intorno al 9,57 per cento, mentre le stime mondiali si attestano attorno al 5 per cento e quelle italiane risultano più contenute, oscillando tra il 2 e il 4 per cento. Un dato ricorrente riguarda la maggiore prevalenza nel sesso maschile rispetto a quello femminile, con proporzioni che variano da tre a uno fino a sedici a uno a seconda delle casistiche esaminate. Tale divario non riflette necessariamente una reale assenza del disturbo nelle bambine, ma dipende in larga parte dal fatto che nel sesso femminile è più frequente la manifestazione con disattenzione predominante rispetto a quella con iperattività e impulsività, risultando meno visibile e meno disturbante nel contesto classe. A ciò si aggiunge una maggiore tendenza femminile all'imitazione e al camouflage, ovvero al nascondimento attivo dei sintomi per adeguarsi alle aspettative sociali, fattore che riduce ulteriormente il riconoscimento clinico. Osservando la distribuzione delle manifestazioni lungo lo sviluppo, uno studio internazionale pubblicato sull'Italian Journal of Pediatrics nel 2023 evidenzia che tra i tre e i cinque anni prevale la forma con iperattività e impulsività predominanti, mentre dai sei anni fino all'età adulta la manifestazione più frequente diventa quella disattentiva, seguita dalla combinata e da quella iperattivo-impulsiva. Sul piano del decorso a lungo termine, uno studio longitudinale di sedici anni condotto su 558 soggetti mostra che circa il 40 per cento mantiene caratteristiche sintomatologiche sufficienti a confermare la diagnosi piena anche in età adulta, mentre circa il 50 per cento evolve verso una remissione parziale. Tuttavia, la traiettoria evolutiva nei primi diciotto anni può assumere esiti critici quando mancano una rete di supporto, il riconoscimento precoce, un Piano Didattico Personalizzato a scuola e la consapevolezza genitoriale. In questi casi, se in età prescolare dominano ipercinesia, iperreattività e disregolazione comportamentale, con l'ingresso alla scuola primaria compaiono difficoltà accademiche, problemi di socializzazione con i pari e scarsa autostima. Nella scuola secondaria di primo e secondo grado tali fragilità possono trasformarsi in abbandono scolastico, difficoltà relazionali, comportamenti a rischio, trasgressioni della legge e abuso di tabacco o sostanze stupefacenti, preparando in età adulta un maggior rischio di difficoltà lavorative, incidenti stradali e disturbi psichiatrici dell'umore, d'ansia o di personalità che rappresentano spesso la punta dell'iceberg di un ADHD non riconosciuto. Quanto alle comorbidità, prima dei diciotto anni predominano i disturbi del comportamento, come il disturbo oppositivo-provocatorio e i disturbi della condotta, più legati alla traiettoria iperattivo-impulsiva, mentre negli adulti prevalgono i disturbi d'ansia e dell'umore, più associati alla traiettoria disattentiva.",
+      "check_points": [
+        {
+          "domanda": "Quali fattori spiegano il minore riconoscimento dell'ADHD nel sesso femminile?",
+          "risposta": "Nel sesso femminile la manifestazione più comune è quella con disattenzione predominante, che genera meno comportamenti dirompenti rispetto all'iperattività e all'impulsività e attira meno l'attenzione di insegnanti e familiari. Inoltre, le ragazze mostrano statisticamente una maggiore capacità di imitazione e camouflage, riuscendo a mascherare e compensare i propri sintomi. Questi due elementi combinati determinano una sottostima diagnostica rispetto ai coetanei maschi."
+        },
+        {
+          "domanda": "Come cambia la manifestazione predominante dell'ADHD passando dall'età prescolare all'età scolare?",
+          "risposta": "Secondo i dati riportati dallo studio pubblicato sull'Italian Journal of Pediatrics nel 2023, nella fascia tra i tre e i cinque anni prevale la manifestazione con iperattività e impulsività predominanti. A partire dai sei anni e fino all'età adulta, invece, il profilo più frequente diventa quello con disattenzione predominante, che raggiunge il 37,3 per cento rispetto al 31,1 per cento della forma combinata e al 23 per cento di quella iperattivo-impulsiva."
+        },
+        {
+          "domanda": "Quali sono le differenze tra le comorbidità tipiche dell'età evolutiva e quelle dell'età adulta?",
+          "risposta": "Nei bambini e negli adolescenti al di sotto dei diciotto anni le comorbidità più frequenti sono i disturbi del comportamento, in particolare il disturbo oppositivo-provocatorio e i disturbi della condotta, spesso associati al profilo iperattivo-impulsivo. In età adulta predominano invece i disturbi d'ansia e i disturbi dell'umore, cioè sintomi internalizzati che si legano più frequentemente alla traiettoria della disattenzione predominante. In assenza di supporto precoce, molte diagnosi psichiatriche adulte nascondono un ADHD sottostante non riconosciuto."
+        }
+      ]
+    },
+    {
+      "titolo": "Basi genetiche, funzioni esecutive e articolazione dei processi attentivi",
+      "testo": "L'ADHD non va interpretato come una patologia moderna, bensì come un fenotipo ancestrale, ossia un insieme di caratteristiche che erano presenti nei primi esseri umani e che si sono progressivamente ridotte nel corso dell'evoluzione. Esiste una chiara predisposizione genetica al disturbo, ma sintomi compatibili con l'ADHD possono manifestarsi anche all'interno di specifiche sindromi genetiche causate dalla mutazione di singoli geni che ne altera il funzionamento, tra cui la sindrome di Down, la sindrome dell'X fragile e la sindrome di Rett. Sul piano neuropsicologico, l'effetto diretto di questo assetto genetico e neurobiologico si riflette nell'alterazione delle funzioni esecutive, un ambito che nel contesto scolastico richiede particolare attenzione e strategie di supporto mirate. Le funzioni esecutive rappresentano l'insieme delle capacità cerebrali che permettono all'individuo di agire in modo efficace, in un tempo adeguato e in maniera coerente con le richieste del contesto. Tra queste funzioni rientrano la capacità di pianificazione, l'autoregolazione emotiva e l'inibizione della risposta, cioè la possibilità di fermarsi, riflettere e organizzare l'azione prima di reagire impulsivamente. Un altro pilastro fondamentale è la flessibilità cognitiva, intesa come l'abilità di adattare il proprio comportamento di fronte a un imprevisto e di modificare la strategia quando si incontra un ostacolo. A essa si affianca la memoria di lavoro, ovvero la capacità di integrare in maniera rapida ed efficace più stimoli contemporaneamente, siano essi uditivi, tattili o cognitivi. È essenziale distinguere le funzioni esecutive dall'attenzione in senso stretto: l'attenzione non è una funzione esecutiva, bensì una capacità biologica di base, paragonabile alla vista o all'udito, che supporta le funzioni esecutive e dipende dall'attivazione della corteccia prefrontale. L'attenzione si declina in diverse componenti distinte. L'attenzione selettiva consente di selezionare in modo coerente e funzionale soltanto gli stimoli utili al compito in corso, elaborandoli in maniera accurata ed evitando interferenze; un esempio classico è il fenomeno del cocktail party, descritto negli anni Novanta, che evidenzia la difficoltà di focalizzarsi su un solo interlocutore quando molte persone parlano simultaneamente. L'attenzione divisa permette invece di distribuire la concentrazione su più stimoli di natura diversa per utilizzarli in base al loro significato, mentre l'attenzione sostenuta consente di mantenere il focus su uno stimolo specifico per un periodo prolungato. Un aspetto cruciale per comprendere l'ADHD è che non tutte le forme di attenzione sono necessariamente compromesse allo stesso modo nello stesso soggetto: un bambino o un adolescente può mostrare una marcata fragilità nell'attenzione selettiva pur conservando una buona attenzione sostenuta, oppure avere difficoltà soprattutto nell'attenzione divisa. Per questa ragione l'ADHD non corrisponde a una minore quantità di attenzione, ma a un'attenzione che funziona secondo modalità differenti.",
+      "check_points": [
+        {
+          "domanda": "Cosa sono le funzioni esecutive e quali componenti risultano coinvolte nell'ADHD?",
+          "risposta": "Le funzioni esecutive sono le funzioni cerebrali che permettono di agire in modo efficace, tempestivo e adeguato al contesto. Nell'ADHD possono risultare alterate la pianificazione, l'autoregolazione emotiva, l'inibizione della risposta impulsiva, la flessibilità cognitiva necessaria per gestire gli imprevisti e la memoria di lavoro. Quest'ultima è fondamentale per integrare rapidamente più stimoli uditivi, tattili e cognitivi nello stesso momento."
+        },
+        {
+          "domanda": "Qual è il rapporto tra attenzione e funzioni esecutive e come si definisce l'attenzione selettiva?",
+          "risposta": "L'attenzione non è una funzione esecutiva, ma una capacità biologica di base, simile alla vista o all'udito, che supporta le funzioni esecutive attraverso l'attivazione della corteccia prefrontale. L'attenzione selettiva è l'abilità di selezionare soltanto gli stimoli pertinenti al compito in corso ed evitare interferenze, come accade nel fenomeno del cocktail party. Nell'ADHD questa componente può essere fragile anche quando altre tipologie di attenzione risultano preservate."
+        },
+        {
+          "domanda": "Perché si afferma che l'ADHD non è una minore quantità di attenzione?",
+          "risposta": "Nell'ADHD non si osserva necessariamente un deficit uniforme in tutte le dimensioni attentive, ossia selettiva, divisa e sostenuta. Un singolo bambino può avere grandi difficoltà a filtrare gli stimoli distraenti nell'attenzione selettiva, ma riuscire a mantenere una buona attenzione sostenuta su ciò che lo coinvolge, o viceversa. Il disturbo riflette quindi un'organizzazione qualitativa diversa dei processi attentivi, piuttosto che una semplice riduzione quantitativa."
+        }
+      ]
+    },
+    {
+      "titolo": "Neurobiologia cerebrale, network neurali ed esposizione prenatale all'alcol",
+      "testo": "Dal punto di vista anatomico e neurobiologico, il centro nevralgico dei processi attentivi e delle funzioni esecutive risiede nella corteccia prefrontale, situata nel lobo frontale, la porzione più anteriore del cervello. Oltre a regolare l'attenzione, la corteccia prefrontale governa la capacità di modulare il comportamento in base al contesto, di controllare le emozioni e le relative reazioni comportamentali e di gestire l'attesa della gratificazione. Mentre nell'essere umano lo sviluppo tipico consente di agire orientandosi verso una gratificazione futura e tollerandone l'attesa, nell'ADHD la richiesta di gratificazione immediata risulta costante e continua. I grandi studi di neuroimaging hanno chiarito una delle basi strutturali di questo funzionamento, dimostrando un ritardo nella maturazione corticale e sinaptica, compreso il processo di pruning: nei bambini senza ADHD lo spessore corticale della corteccia prefrontale raggiunge una formazione adeguata intorno ai sette anni, mentre nei bambini con ADHD tale traguardo matura più tardivamente, tra i dieci e i dodici anni. Questo scarto maturativo spiega perché il bambino con ADHD tenda spesso ad agire come se fosse più piccolo rispetto alla propria età anagrafica. Tuttavia, la corteccia prefrontale non opera come un laboratorio isolato, bensì come un motore i cui ingranaggi sono distribuiti in tutto l'encefalo, lavorando in costante connessione con i nuclei della base, il cervelletto, l'amigdala e l'ippocampo. Le ricerche più recenti si concentrano inoltre sui network cerebrali, ovvero insiemi di aree che collaborano in modo sincronizzato come un'orchestra, includendo strutture quali la corteccia cingolata posteriore e la corteccia cingolata anteriore. Normalmente queste aree si attivano quando l'individuo si disconnette dall'azione attiva per rilassarsi o riflettere; nell'ADHD si registra invece una difficoltà nel regolare correttamente l'accensione e lo spegnimento di tale circuito, con oscillazioni eccessive per cui le aree del rilassamento restano attive anche durante lo svolgimento di un compito cognitivo attivo. Accanto alle cause genetiche e neurobiologiche endogene, esiste anche un'importante causa ambientale prenatale: l'esposizione all'alcol durante la gravidanza, indicata come Prenatal Alcohol Exposure (PAE), responsabile della sindrome alcolico-fetale o feto-alcolica. Il rischio aumenta in relazione al trimestre gestazionale di esposizione e può danneggiare sia gli organi interni, provocando deficit visivi o cardiologici, sia il neurosviluppo sul piano esclusivamente comportamentale. Poiché non esistono test di laboratorio in grado di misurare il grado di esposizione prenatale all'alcol, la diagnosi di sindrome feto-alcolica è strettamente clinica e si basa su quattro caratteristiche cardinali: i dismorfismi facciali, tra cui spiccano il filtro naso-labiale piatto, il labbro superiore molto sottile e una zona medio-frontale appiattita; l'ipoaccrescimento staturo-ponderale; la microcefalia; e le problematiche comportamentali.",
+      "check_points": [
+        {
+          "domanda": "Cosa dimostrano gli studi di neuroimaging sulla maturazione della corteccia prefrontale nell'ADHD?",
+          "risposta": "Gli studi di neuroimaging evidenziano che nei bambini senza ADHD la corteccia prefrontale raggiunge una maturazione corticale e sinaptica adeguata intorno ai sette anni. Nei bambini con ADHD questo processo di maturazione, incluso il pruning, avviene in ritardo, completandosi tra i dieci e i dodici anni. Questo divario temporale spiega perché questi bambini manifestino spesso comportamenti e livelli di autoregolazione tipici di un'età inferiore."
+        },
+        {
+          "domanda": "Quale disfunzione caratterizza i network della corteccia cingolata nell'ADHD?",
+          "risposta": "La corteccia cingolata anteriore e posteriore fanno parte di un network cerebrale che normalmente si attiva nelle fasi di rilassamento, riflessione e sospensione dell'azione attiva. Nei soggetti con ADHD si osservano oscillazioni eccessive e una difficoltà di commutazione di questo circuito, che fatica a spegnersi al momento opportuno. Di conseguenza, tali aree continuano ad attivarsi in modo inappropriato anche durante l'esecuzione di un compito attivo."
+        },
+        {
+          "domanda": "Su quali quattro caratteristiche cliniche si fonda la diagnosi di sindrome feto-alcolica?",
+          "risposta": "Non esistendo esami strumentali o di laboratorio per quantificare l'esposizione prenatale all'alcol, la diagnosi di sindrome feto-alcolica è esclusivamente clinica. Essa si basa sull'individuazione di quattro elementi principali: i dismorfismi facciali tipici (filtro naso-labiale piatto, labbro superiore sottile e zona medio-frontale piatta), l'ipoaccrescimento staturo-ponderale, la microcefalia e le alterazioni comportamentali compatibili con l'ADHD."
+        }
+      ]
+    },
+    {
+      "titolo": "Il percorso diagnostico: dalla segnalazione alla prima visita neuropsichiatrica",
+      "testo": "Il percorso che conduce un bambino e la sua famiglia a una diagnosi di Disturbo da Deficit di Attenzione e Iperattività inizia quasi sempre attraverso una segnalazione esterna o un'osservazione maturata nei contesti di vita quotidiana. Nella maggior parte dei casi sono gli insegnanti a consigliare alla famiglia di richiedere una prima visita neuropsichiatrica, seguiti dagli stessi genitori e, in misura minore, dal pediatra. Talvolta l'invio nasce anche in ambito extrascolastico, su segnalazione di allenatori e tecnici sportivi che rilevano nel bambino difficoltà nel rispettare le regole del gioco, problemi di coordinazione motoria, fatica nell'interazione con i compagni e scarsa tolleranza nell'accettare la sconfitta. Una volta prenotata la valutazione specialistica, l'osservazione clinica del neuropsichiatra comincia già nella sala d'aspetto, prima ancora dell'ingresso in ambulatorio. Un bambino con sospetto ADHD, soprattutto se con componente iperattiva e impulsiva, appare spesso difficile da richiamare e tende a passare continuamente da un gioco all'altro; inoltre, proprio per la complessità della gestione comportamentale, non è raro che i genitori si presentino insieme o siano accompagnati e supportati dai nonni o da altri familiari. All'interno dello studio, la prima visita segue una prassi clinica strutturata, modulata in base all'età e al motivo dell'invio, che si apre con la raccolta dettagliata dell'anamnesi fisiologica, patologica remota, patologica prossima e familiare, indagando l'eventuale presenza di fratelli o sorelle e di condizioni neurologiche o psichiatriche ricorrenti in famiglia. Segue l'esame obiettivo generale e neurologico, che nell'adolescente può essere svolto più rapidamente mentre nei bambini piccoli di tre, quattro o cinque anni viene eseguito con estrema accuratezza. La finalità di un esame obiettivo così attento, esteso anche alla valutazione pediatrica del volto, della proporzione corporea e dell'armonia degli arti, è escludere altre cause mediche o sindromi sottostanti che possono esprimersi con un quadro di ADHD. Ad esempio, l'osservazione attenta dei tratti del volto può orientare immediatamente verso il sospetto di una sindrome alcolico-fetale, mentre l'ispezione cutanea alla ricerca di specifiche macchie permette di individuare eventuali sindromi neurocutanee: macchie scure iperpigmentate sono tipiche della neurofibromatosi di tipo 1, laddove macchie ipocromiche caratterizzano la sclerosi tuberosa. Completano la visita l'osservazione diretta del comportamento e un colloquio con il bambino o il ragazzo finalizzato a valutare le competenze attentive. L'obiettivo centrale della prima visita neuropsichiatrica non è quasi mai quello di emettere subito una diagnosi definitiva, salvo casi particolari, bensì di stabilire se sussista un fondato sospetto diagnostico, in presenza del quale lo specialista prescrive una valutazione neuropsicologica approfondita basata su test standardizzati.",
+      "check_points": [
+        {
+          "domanda": "Chi avvia più frequentemente la segnalazione per una prima visita neuropsichiatrica nell'ADHD?",
+          "risposta": "Nella maggior parte dei casi il consiglio di rivolgersi a uno specialista proviene dagli insegnanti, che osservano quotidianamente il bambino in un contesto strutturato, oppure dai genitori stessi. Meno frequentemente la segnalazione parte dal pediatra, mentre risultano significative anche le osservazioni degli allenatori sportivi. Quest'ultimi notano spesso difficoltà nel seguire le regole, nella coordinazione motoria, nella relazione con i pari e nell'accettazione della sconfitta."
+        },
+        {
+          "domanda": "Perché durante la prima visita viene eseguito un esame obiettivo generale e cutaneo accurato?",
+          "risposta": "L'esame obiettivo generale e pediatrico serve a escludere altre cause mediche o sindromi genetiche che possono manifestarsi con sintomi di ADHD. L'osservazione del volto permette ad esempio di sospettare una sindrome alcolico-fetale, mentre l'analisi delle macchie cutanee può rilevare condizioni specifiche come la neurofibromatosi di tipo 1, caratterizzata da macchie scure, o la sclerosi tuberosa, associata a macchie ipocromiche."
+        },
+        {
+          "domanda": "Qual è l'obiettivo principale della prima visita neuropsichiatrica e cosa segue dopo?",
+          "risposta": "Tranne in casi specifici, l'obiettivo della prima visita neuropsichiatrica non è formulare immediatamente la diagnosi definitiva, bensì verificare la presenza di un fondato sospetto diagnostico. Per raggiungere questo traguardo il clinico integra l'osservazione in sala d'aspetto, l'anamnesi completa, l'esame obiettivo e il colloquio con il ragazzo. Una volta posto il sospetto diagnostico, il neuropsichiatra richiede generalmente una valutazione neuropsicologica tramite test standardizzati."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Quali sono le tre dimensioni sintomatologiche dell'ADHD e le soglie diagnostiche del DSM-5-TR?",
+      "back": "L'ADHD, noto in italiano anche come Disturbo da Deficit di Attenzione e Iperattività o DDAI, è un disturbo del neurosviluppo definito da tre dimensioni sintomatologiche fondamentali: la disattenzione, l'iperattività e l'impulsività. Il DSM-5-TR elenca nove sintomi per l'area della disattenzione e nove sintomi per l'area dell'iperattività e dell'impulsività, stabilendo criteri precisi per consentire a tutti gli operatori sanitari di adottare parametri diagnostici uniformi. Nei bambini è richiesta la presenza di almeno sei sintomi su nove in almeno una delle due categorie, mentre negli adulti la soglia diagnostica scende ad almeno cinque sintomi su nove. Oltre al numero di sintomi, il manuale richiede che l'esordio avvenga prima dei dodici anni, che i sintomi si manifestino in almeno due contesti di vita, che non siano spiegati da altre condizioni mediche o psichiatriche e che causino un impatto significativo sulla qualità della vita."
+    },
+    {
+      "front": "Quali specificatori richiede il DSM-5-TR per inquadrare l'ADHD?",
+      "back": "Per definire in modo completo la diagnosi di ADHD, il DSM-5-TR chiede al clinico di indicare diversi specificatori. Il primo riguarda la tipologia di manifestazione: si parla di manifestazione con disattenzione predominante quando sono soddisfatti esclusivamente i criteri dell'area attentiva, di manifestazione con iperattività e impulsività predominanti quando prevalgono soltanto questi ultimi sintomi, e di manifestazione combinata quando risultano soddisfatti i criteri di entrambe le dimensioni. Un secondo specificatore riguarda la remissione parziale, applicabile dopo i diciotto anni nei circa cinquanta per cento dei soggetti che mostrano una riduzione di intensità e frequenza dei sintomi pur mantenendo caratteristiche costitutive. Infine, è necessario specificare il grado di gravità in lieve, moderato o severo in base a quanto i sintomi presenti compromettono concretamente la qualità della vita e il funzionamento nei diversi contesti."
+    },
+    {
+      "front": "Qual è stata l'evoluzione storica del concetto di ADHD nei manuali DSM nel Novecento?",
+      "back": "Sebbene la prima descrizione clinica riconducibile all'ADHD risalga a Still nel 1902, il riconoscimento ufficiale all'interno dei manuali diagnostici e statistici della psichiatria avviene soltanto nel 1968 con la seconda edizione del DSM, il DSM-II, dove la condizione viene classificata come reazione ipercinetica del bambino. Negli anni Ottanta si verifica un profondo ribaltamento concettuale che sposta l'attenzione clinica dall'iperattività motoria al deficit attentivo: nel DSM-III la condizione viene rinominata disturbo da deficit dell'attenzione, specificando che l'iperattività poteva essere presente o assente. È soltanto nel 1987, con la revisione della terza edizione denominata DSM-III-R, che viene introdotta per la prima volta la formulazione unitaria di Disturbo da Deficit di Attenzione e Iperattività, riconoscendo disattenzione e iperattività come due dimensioni che convivono e coesistono stabilmente nello stesso quadro clinico."
+    },
+    {
+      "front": "Perché l'ADHD è diagnosticato più frequentemente nei maschi rispetto alle femmine?",
+      "back": "Negli studi epidemiologici l'ADHD mostra una prevalenza nettamente superiore nel sesso maschile rispetto a quello femminile, con rapporti che variano da tre a uno fino a sedici a uno a seconda delle ricerche considerate. Una spiegazione fondamentale di questa discrepanza risiede nel fatto che nel sesso femminile risulta statisticamente più diffusa la manifestazione con disattenzione predominante rispetto a quella con iperattività e impulsività. Poiché i sintomi disattentivi generano meno comportamenti dirompenti o oppositivi, essi vengono notati e segnalati con minore frequenza rispetto all'iperattività motoria tipicamente più evidente nei maschi. A questo fattore si associa una maggiore presenza nel sesso femminile di strategie di imitazione e di camouflage, ovvero la capacità di nascondere e mascherare attivamente i propri sintomi per uniformarsi al gruppo, determinando un ridotto riconoscimento clinico del disturbo nelle bambine e nelle ragazze."
+    },
+    {
+      "front": "Quali sono i dati longitudinali e la traiettoria evolutiva dell'ADHD non supportato?",
+      "back": "Uno studio longitudinale pubblicato nel 2022 su 558 soggetti seguiti per sedici anni dimostra che circa il 40 per cento delle persone con ADHD mantiene criteri sintomatologici tali da confermare la diagnosi piena anche in età adulta, mentre circa il 50 per cento evolve verso una remissione parziale. Quando però manca una rete di supporto adeguata, un riconoscimento precoce, un Piano Didattico Personalizzato a scuola e consapevolezza familiare, la traiettoria nei primi diciotto anni può complicarsi progressivamente. In età prescolare dominano ipercinesia, iperreattività e disregolazione comportamentale; alla scuola primaria emergono difficoltà accademiche, problemi di socializzazione e bassa autostima; alle scuole secondarie compaiono abbandono scolastico, comportamenti a rischio, trasgressioni e abuso di tabacco o sostanze. In età adulta ciò aumenta il rischio di difficoltà professionali, incidenti stradali e disturbi psichiatrici d'ansia, dell'umore o di personalità."
+    },
+    {
+      "front": "Che differenza c'è tra funzioni esecutive e attenzione, e quali funzioni esecutive sono coinvolte nell'ADHD?",
+      "back": "Le funzioni esecutive sono le funzioni cerebrali superiori che permettono all'individuo di agire in modo efficace, entro un tempo adeguato e in maniera appropriata al contesto. Esse comprendono la capacità di pianificazione, l'autoregolazione emotiva, l'inibizione della risposta prima di agire, la flessibilità cognitiva per modificare le strategie davanti agli imprevisti e la memoria di lavoro, che consente di integrare rapidamente e contemporaneamente stimoli uditivi, tattili e cognitivi. L'attenzione, invece, non è una funzione esecutiva, ma una capacità biologica di base, analoga alla vista o all'udito, che supporta le funzioni esecutive attraverso l'attivazione della corteccia prefrontale. Nell'ADHD l'assetto neurobiologico e genetico determina un'alterazione delle funzioni esecutive e un funzionamento atipico dell'attenzione, rendendo fondamentale il supporto educativo e scolastico per compensare queste fragilità."
+    },
+    {
+      "front": "Come si distinguono attenzione selettiva, attenzione divisa e attenzione sostenuta nell'ADHD?",
+      "back": "L'attenzione si articola in diverse componenti biologiche che possono risultare alterate in modo non uniforme nell'ADHD. L'attenzione selettiva è l'abilità di selezionare in maniera coerente e funzionale soltanto gli stimoli utili al compito svolto, evitando interferenze esterne; un esempio classico è il fenomeno del cocktail party, descritto negli anni Novanta, che illustra la difficoltà di concentrarsi su un singolo interlocutore quando molte persone parlano insieme. L'attenzione divisa consiste nella capacità di distribuire la concentrazione su più stimoli di natura diversa in base al loro significato, mentre l'attenzione sostenuta permette di mantenere il focus su uno stimolo preciso per un periodo prolungato. Poiché un soggetto con ADHD può avere difficoltà in una sola di queste aree e funzionare bene nelle altre, il disturbo non rappresenta una minore quantità di attenzione, ma un'attenzione che funziona diversamente."
+    },
+    {
+      "front": "Qual è il ruolo della corteccia prefrontale e della sua maturazione tardiva nell'ADHD?",
+      "back": "La corteccia prefrontale, situata nel lobo frontale nella parte anteriore del cervello, costituisce il motore dei processi attentivi e regola le funzioni esecutive, la modulazione del comportamento in base al contesto, il controllo delle emozioni e la capacità di gestire l'attesa della gratificazione. Mentre nello sviluppo tipico la persona riesce a tollerare l'attesa di una ricompensa futura, nell'ADHD la richiesta di gratificazione è costante e continua. Gli studi di neuroimaging hanno dimostrato che nei bambini senza ADHD la maturazione dello spessore corticale e delle sinapsi prefrontali, incluso il pruning, si completa intorno ai sette anni, laddove nei bambini con ADHD tale maturazione arriva più tardivamente tra i dieci e i dodici anni. Questo ritardo biologico spiega perché il bambino agisca spesso come se fosse più piccolo, tenendo conto che la corteccia prefrontale interagisce costantemente con nuclei della base, cervelletto, amigdala e ippocampo."
+    },
+    {
+      "front": "Che cos'è la sindrome alcolico-fetale e come viene diagnosticata?",
+      "back": "La sindrome alcolico-fetale, o sindrome feto-alcolica, è una condizione legata all'esposizione prenatale all'alcol durante la gravidanza (Prenatal Alcohol Exposure, PAE), che rappresenta una causa ambientale non genetica di sintomi del neurosviluppo e di ADHD. Il rischio varia in base al trimestre di esposizione e gli effetti possono colpire sia gli organi interni, causando ad esempio deficit visivi o cardiologici, sia esclusivamente il funzionamento neurobiologico e comportamentale. Non esiste alcun esame di laboratorio o test strumentale che permetta di misurare il grado di esposizione all'alcol avvenuto in gravidanza; pertanto la diagnosi è esclusivamente clinica. Essa si fonda su quattro caratteristiche principali: i dismorfismi facciali tipici (filtro naso-labiale piatto, labbro superiore molto sottile e zona medio-frontale appiattita), l'ipoaccrescimento staturo-ponderale, la microcefalia e le problematiche comportamentali."
+    },
+    {
+      "front": "Come si svolge la prima visita neuropsichiatrica per sospetto ADHD e qual è il suo obiettivo?",
+      "back": "La prima visita neuropsichiatrica, spesso richiesta su consiglio di insegnanti, genitori o allenatori sportivi, inizia con l'osservazione del bambino già in sala d'aspetto, dove un soggetto con iperattività e impulsività appare difficile da richiamare, cambia spesso gioco ed è frequentemente accompagnato da entrambi i genitori o dai nonni. In ambulatorio si raccolgono l'anamnesi fisiologica, patologica remota, prossima e familiare, seguite da un esame obiettivo generale e neurologico molto accurato soprattutto nei bambini piccoli. Tale esame serve a escludere altre cause mediche o sindromi sottostanti: l'osservazione del volto può suggerire una sindrome alcolico-fetale, mentre eventuali macchie cutanee scure orientano verso la neurofibromatosi di tipo 1 e macchie ipocromiche verso la sclerosi tuberosa. Dopo il colloquio e l'osservazione delle competenze attentive, l'obiettivo della prima visita è formulare un sospetto diagnostico per poi richiedere test neuropsicologici standardizzati."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un bambino di 8 anni mostra forte irrequietezza e difficoltà di concentrazione esclusivamente durante le ore di scuola primaria, mentre a casa e agli allenamenti sportivi segue le regole senza alcuna compromissione. Secondo i criteri del DSM-5-TR, quale conclusione è corretta?",
+      "opzioni": [
+        {
+          "testo": "È possibile formulare una diagnosi di ADHD con specificatore di gravità lieve, perché i sintomi compaiono prima dei dodici anni e compromettono il rendimento scolastico.",
+          "corretta": false
+        },
+        {
+          "testo": "Non è possibile porre diagnosi di ADHD, perché l'assenza dei sintomi in un secondo ambiente indica che il comportamento potrebbe essere attivato dal singolo contesto anziché essere costitutivo.",
+          "corretta": true
+        },
+        {
+          "testo": "Si configura il quadro della sindrome ipercinetica dell'infanzia prevista dall'ICD, categoria utilizzata quando la sintomatologia emerge in un unico ambiente strutturato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il DSM-5-TR richiede esplicitamente che i sintomi si manifestino in almeno due contesti di vita per garantire che si tratti di caratteristiche biologiche e costitutive dell'individuo e non di reazioni innescate da un ambiente specifico. Il primo distrattore è insidioso perché richiama criteri reali del manuale, come l'esordio prima dei dodici anni e l'impatto scolastico, ma ignora che la gravità lieve descrive un impatto contenuto pur in presenza di tutti i criteri diagnostici, inclusa la trasversalità dei contesti. Anche il riferimento alla sindrome ipercinetica dell'infanzia è errato, poiché tale codice ICD si applica ai bambini sotto i sette anni con marcata ipercinesia motoria, non per aggirare il requisito dei due ambienti."
+    },
+    {
+      "domanda": "Un giovane di 20 anni, diagnosticato con ADHD nell'infanzia, presenta oggi una riduzione sia nella frequenza sia nell'intensità dei sintomi, pur mantenendo alcune caratteristiche di base. Qual è la differenza che conta nell'applicazione degli specificatori del DSM-5-TR?",
+      "opzioni": [
+        {
+          "testo": "L'attenuazione sintomatologica dopo i diciotto anni si registra con la remissione parziale, mentre la gravità continua a valutare quanto i sintomi residui impattano sulla qualità della vita.",
+          "corretta": true
+        },
+        {
+          "testo": "La riduzione dei sintomi in età adulta comporta automaticamente l'assegnazione della gravità lieve, rendendo necessario lo specificatore di remissione parziale solo a guarigione avvenuta.",
+          "corretta": false
+        },
+        {
+          "testo": "Il passaggio alla soglia diagnostica di cinque sintomi su nove per gli adulti sostituisce la valutazione della gravità, lasciando attivo unicamente lo specificatore di manifestazione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il DSM-5-TR prevede lo specificatore di remissione parziale per circa il cinquanta per cento dei soggetti che dopo i diciotto anni riducono intensità e frequenza dei sintomi pur conservando tratti costitutivi, mentre la gravità (lieve, moderata o severa) misura separatamente il livello di compromissione quotidiana. Il secondo distrattore è particolarmente fuorviante perché confonde il concetto di remissione parziale con la scomparsa totale dei sintomi e sovrappone il decorso temporale alla scala di gravità. Il terzo distrattore mescola invece correttamente la soglia ridotta per l'età adulta (cinque sintomi su nove) con gli specificatori clinici, ma trae una conseguenza falsa sull'eliminazione della gravità."
+    },
+    {
+      "domanda": "Nel percorso storico che va dal DSM-II (1968) al DSM-III (anni Ottanta) fino al DSM-III-R (1987), quale trasformazione concettuale distingue in modo decisivo le tre edizioni?",
+      "opzioni": [
+        {
+          "testo": "Il DSM-II introdusse il deficit attentivo come criterio primario, mentre il DSM-III aggiunse la dimensione motoria come requisito indispensabile per la diagnosi.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel 1968 Still descrisse la reazione ipercinetica del bambino, ma solo nel DSM-III la condizione venne riconosciuta all'interno dei disturbi del neurosviluppo.",
+          "corretta": false
+        },
+        {
+          "testo": "Il DSM-II centrava il disturbo sull'ipercinesia motoria, il DSM-III spostò il fulcro sull'attenzione ammettendo l'assenza di iperattività e il DSM-III-R unificò stabilmente le due dimensioni.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "L'evoluzione nosografica del Novecento vede inizialmente la reazione ipercinetica del bambino nel DSM-II (1968), seguita negli anni Ottanta da un ribaltamento concettuale nel DSM-III che mise al centro il deficit dell'attenzione con o senza iperattività, fino alla sintesi del DSM-III-R nel 1987 che sancì la coesistenza di entrambe le dimensioni. Il primo distrattore inverte esattamente la direzione storica tra componente motoria e attentiva. Il secondo distrattore è insidioso perché cita due riferimenti reali della lezione (Still e il 1968), ma attribuisce erroneamente al 1968 la descrizione originale di Still, che risale invece al 1902."
+    },
+    {
+      "domanda": "In una classe di scuola primaria, un'alunna resta composta al proprio banco ma fatica a seguire le consegne per distrazione, cercando al contempo di imitare i gesti delle compagne per non attirare l'attenzione. Quale spiegazione collega correttamente questo caso al divario diagnostico tra maschi e femmine?",
+      "opzioni": [
+        {
+          "testo": "Nelle bambine prevale fino ai dodici anni la manifestazione combinata, i cui tratti meno evidenti in aula portano a confondere il quadro con una semplice difficoltà emotiva.",
+          "corretta": false
+        },
+        {
+          "testo": "Le stime epidemiologiche italiane tra il 2% e il 4% si basano prevalentemente su campioni maschili, poiché i criteri escludono i soggetti privi di ipercinesia motoria.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel sesso femminile è più frequente la manifestazione disattentiva unita a strategie di camouflage, riducendo la visibilità clinica rispetto all'iperattività più comune nei maschi.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La maggiore frequenza di diagnosi nel sesso maschile (da 3:1 fino a 16:1) è legata al fatto che nelle femmine prevale la forma con disattenzione predominante, meno dirompente nel contesto scolastico, associata a una maggiore tendenza all'imitazione e al camouflage per nascondere i sintomi. Il primo distrattore risulta insidioso perché cita una manifestazione reale (combinata) e l'età soglia dei dodici anni, ma attribuisce erroneamente alle femmine la forma combinata anziché quella disattentiva. Il secondo distrattore richiama correttamente la prevalenza italiana, ma inventa un'esclusione diagnostica inesistente per chi non ha ipercinesia."
+    },
+    {
+      "domanda": "Due adolescenti con ADHD non hanno ricevuto né un riconoscimento precoce né un Piano Didattico Personalizzato: il primo ha una manifestazione con disattenzione predominante, il secondo con iperattività e impulsività predominanti. Quale evoluzione delle comorbidità è più probabile osservare?",
+      "opzioni": [
+        {
+          "testo": "Il primo presenta un rischio maggiore di sviluppare sintomi internalizzati come ansia e disturbi dell'umore, mentre il secondo tende più facilmente verso disturbi del comportamento.",
+          "corretta": true
+        },
+        {
+          "testo": "Il profilo disattentivo evolve tipicamente verso il disturbo oppositivo-provocatorio e le trasgressioni legali, mentre il profilo iperattivo conduce soprattutto a disturbi d'ansia.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambi i profili convergono necessariamente verso l'abbandono scolastico, perché l'assenza di supporto impedisce la maturazione della corteccia prefrontale dopo i dodici anni.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le traiettorie evolutive descritte mostrano che l'ADHD con disattenzione predominante espone maggiormente a sintomi internalizzati (ansia e disturbi dell'umore), laddove il profilo con iperattività e impulsività si associa più spesso a disturbi del comportamento come il disturbo oppositivo-provocatorio e i disturbi della condotta. Il secondo distrattore è un classico errore di inversione tra le due traiettorie cliniche. Il terzo distrattore è ingannevole perché collega l'abbandono scolastico (rischio reale ma non inevitabile per ogni individuo) a un blocco biologico della maturazione prefrontale, che è invece ritardata su base neurobiologica e non determinata dall'assenza del piano didattico."
+    },
+    {
+      "domanda": "Durante un'attività pratica, un bambino riesce a ignorare il rumore del corridoio concentrandosi sulla voce dell'insegnante, ma quando cambia all'improvviso la regola del gioco si blocca e non riesce a integrare le nuove istruzioni verbali con gli oggetti sul tavolo. Quale interpretazione è corretta?",
+      "opzioni": [
+        {
+          "testo": "È compromessa l'attenzione selettiva, poiché il bambino non riesce a mantenere il focus su uno stimolo prolungato nel momento in cui l'attività subisce una variazione.",
+          "corretta": false
+        },
+        {
+          "testo": "L'attenzione selettiva appare preservata, mentre risultano fragili funzioni esecutive come la flessibilità cognitiva e la memoria di lavoro necessarie per adattarsi e integrare più stimoli.",
+          "corretta": true
+        },
+        {
+          "testo": "L'attenzione sostenuta è deficitaria perché costituisce la funzione esecutiva primaria incaricata di inibire la risposta impulsiva e di modificare le strategie comportamentali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il bambino riesce a filtrare gli stimoli distraenti del corridoio (attenzione selettiva preservata), ma incontra difficoltà nel modificare la propria strategia davanti a un imprevisto (flessibilità cognitiva) e nell'integrare rapidamente stimoli uditivi e visivo-tattili simultanei (memoria di lavoro). Il terzo distrattore è molto insidioso perché confonde due livelli distinti sottolineati nella lezione: l'attenzione non è una funzione esecutiva, ma una capacità biologica di base che supporta le funzioni esecutive. Il primo distrattore scambia invece la definizione di attenzione selettiva con quella di attenzione sostenuta, oltre a non cogliere il ruolo della flessibilità cognitiva."
+    },
+    {
+      "domanda": "Uno studente osserva che un compagno con ADHD riesce a restare concentrato per quaranta minuti su un videogioco appassionante, ma in aula non riesce a seguire la spiegazione mentre prende appunti né a isolare la voce del docente dal brusio. Quale conclusione descrive correttamente questo fenomeno?",
+      "opzioni": [
+        {
+          "testo": "L'ADHD comporta una riduzione quantitativa globale delle risorse attentive, compensata momentaneamente soltanto quando gli stimoli esterni risultano molto intensi.",
+          "corretta": false
+        },
+        {
+          "testo": "La fatica nel filtrare il brusio dipende da un deficit della memoria di lavoro, mentre la durata sul videogioco dimostra il corretto funzionamento del fenomeno del cocktail party.",
+          "corretta": false
+        },
+        {
+          "testo": "L'ADHD non equivale a una minore quantità di attenzione, ma a un funzionamento qualitativo diverso in cui l'attenzione sostenuta può essere integra mentre fragili risultano quella selettiva e divisa.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nell'ADHD non si osserva un deficit uniforme di tutte le componenti attentive: un soggetto può mantenere una buona attenzione sostenuta su ciò che lo coinvolge, pur faticando a filtrare le interferenze (attenzione selettiva) o a gestire due compiti diversi insieme come ascoltare e scrivere (attenzione divisa). Il primo distrattore riflette proprio il luogo comune smentito dalla lezione, ovvero l'idea che l'ADHD sia una semplice mancanza quantitativa di attenzione. Il secondo distrattore è insidioso perché cita il fenomeno del cocktail party, che però riguarda proprio la difficoltà di filtrare una voce tra molte altre (attenzione selettiva), non la durata sul videogioco."
+    },
+    {
+      "domanda": "Un bambino di 9 anni con ADHD fatica ad attendere una ricompensa prevista per il fine settimana e agisce in modo impulsivo come un bambino più piccolo, pur avendo capacità cognitive adeguate. Quale base neurobiologica spiega questo comportamento?",
+      "opzioni": [
+        {
+          "testo": "La maturazione corticale e sinaptica della corteccia prefrontale, che nello sviluppo tipico si completa intorno ai 7 anni, nell'ADHD avviene verso i 10-12 anni, incidendo su controllo emotivo e gratificazione.",
+          "corretta": true
+        },
+        {
+          "testo": "La corteccia prefrontale opera in completa autonomia funzionale rispetto al resto dell'encefalo e matura solo dopo i 18 anni, generando una richiesta continua di gratificazione immediata.",
+          "corretta": false
+        },
+        {
+          "testo": "Il ritardo maturativo interessa esclusivamente l'ippocampo e i nuclei della base, impedendo alla corteccia prefrontale di attivare i meccanismi dell'attenzione sostenuta.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Gli studi di neuroimaging mostrano che lo spessore corticale e le sinapsi della corteccia prefrontale maturano intorno ai sette anni nei bambini senza ADHD, mentre nell'ADHD questo traguardo arriva più tardi tra i dieci e i dodici anni, spiegando la difficoltà a modulare emozioni, comportamenti e attesa della gratificazione. Il secondo distrattore contiene un errore concettuale centrale: la corteccia prefrontale non lavora come un laboratorio isolato, bensì in connessione costante con nuclei della base, cervelletto, amigdala e ippocampo, e inoltre indica un'età di maturazione errata. Il terzo distrattore sposta impropriamente il ritardo di maturazione corticale su altre strutture."
+    },
+    {
+      "domanda": "Durante l'esecuzione di un compito cognitivo attivo, gli esami funzionali di un soggetto con ADHD mostrano un'attivazione persistente della corteccia cingolata anteriore e posteriore. Perché questo rilievo è significativo?",
+      "opzioni": [
+        {
+          "testo": "Perché la corteccia cingolata dovrebbe attivarsi soprattutto durante i compiti attivi per guidare l'attenzione selettiva, e la sua persistenza rivela un eccesso di inibizione comportamentale.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché queste aree formano un network deputato al rilassamento e al pensiero riflessivo che nell'ADHD oscilla eccessivamente, faticando a spegnersi quando si affronta un compito attivo.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché l'attivazione simultanea della corteccia cingolata anteriore e posteriore rappresenta il marcatore strumentale specifico per confermare l'esposizione prenatale all'alcol.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La corteccia cingolata anteriore e posteriore fanno parte di un network cerebrale che normalmente si attiva quando ci rilassiamo o riflettiamo in assenza di azione attiva; nell'ADHD questo circuito presenta oscillazioni eccessive e difficoltà a spegnersi al momento opportuno, restando attivo anche durante il compito. Il primo distrattore è insidioso perché inverte esattamente la funzione del network, attribuendogli un ruolo di attivazione durante il compito attivo anziché a riposo. Il terzo distrattore confonde invece le ricerche sui network neurali con la sindrome feto-alcolica, per la quale peraltro non esistono test strumentali diagnostici."
+    },
+    {
+      "domanda": "Alla prima visita neuropsichiatrica di un bambino di 4 anni inviato dagli insegnanti per iperattività, lo specialista osserva attentamente il volto, l'armonia degli arti e cerca eventuali macchie cutanee prima di richiedere test neuropsicologici. Qual è la funzione di questo esame obiettivo?",
+      "opzioni": [
+        {
+          "testo": "Permette di emettere immediatamente la diagnosi definitiva di ADHD già durante il primo incontro, evitando la successiva fase di valutazione neuropsicologica standardizzata.",
+          "corretta": false
+        },
+        {
+          "testo": "Consente di escludere cause mediche o sindromi sottostanti che possono manifestarsi con sintomi di ADHD, come la sindrome alcolico-fetale, la neurofibromatosi di tipo 1 o la sclerosi tuberosa.",
+          "corretta": true
+        },
+        {
+          "testo": "Serve a quantificare clinicamente il trimestre gestazionale di esposizione all'alcol attraverso l'analisi cutanea, poiché la sindrome feto-alcolica non presenta tratti facciali tipici.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'esame obiettivo generale e neurologico, particolarmente accurato nei bambini piccoli, serve a verificare se i sintomi di ADHD siano espressione di altre condizioni mediche o genetiche: i tratti del volto (come filtro naso-labiale piatto e labbro superiore sottile) orientano verso la sindrome alcolico-fetale, le macchie scure verso la neurofibromatosi di tipo 1 e le macchie ipocromiche verso la sclerosi tuberosa. Il primo distrattore è sbagliato perché l'obiettivo della prima visita, salvo casi specifici, è formulare un sospetto diagnostico per poi avviare i test neuropsicologici. Il terzo distrattore è insidioso perché richiama la natura clinica della diagnosi feto-alcolica, ma nega erroneamente la presenza dei dismorfismi facciali tipici."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
