@@ -209,3 +209,59 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', monta); else monta();
 })();
+
+/* ============================================================
+   POP-UP DI NATALE (solo lezioni, solo in stagione)
+   Sostituisce l'invito al sostegno di sempre (ums.js, SEZIONE 20,
+   che in stagione si fa da parte): ogni volta che si apre una
+   lezione, 2 secondi dopo che compare il titolo arriva il gatto
+   e poi la scheda natalizia con le tre fasce.
+============================================================ */
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  if (!root.classList.contains('natale') || root.classList.contains('xn-semplice')) return;
+  var DOPO_TITOLO_MS = 2000;
+
+  var TESTA =
+    '<div class="xn-pop-testa">' +
+      '<div class="xn-pop-agrifoglio" aria-hidden="true"></div>' +
+      '<div class="xn-pop-kicker notranslate" translate="no">Una Mano Spensierata</div>' +
+      '<h2 class="xn-pop-titolo">Questo sito &egrave; completamente gratuito</h2>' +
+      '<p class="xn-pop-testo">Per Natale, regala un abbonamento a chi crede e combatte perch&eacute; l&rsquo;istruzione e la conoscenza di qualit&agrave; siano a disposizione di tutti, al di l&agrave; del background socio-economico e degli impegni lavorativi e familiari.</p>' +
+      '<p class="xn-pop-grazie">Grazie a tutti coloro che sosterranno questo sito.</p>' +
+      '<div class="xn-pop-da"><span>A partire da 1&nbsp;&euro; al mese</span></div>' +
+    '</div>';
+
+  function veste(ov) {
+    var card = ov.querySelector('.ums-bmc-card');
+    if (!card || card.querySelector('.xn-pop-testa')) return;
+    var x = card.querySelector('.ums-bmc-close');
+    if (x) x.insertAdjacentHTML('afterend', TESTA); else card.insertAdjacentHTML('afterbegin', TESTA);
+    ov.setAttribute('aria-label', 'Questo sito è completamente gratuito');
+  }
+
+  function titoloPronto() {
+    var t = document.getElementById('dyn-title');
+    return !!(t && !t.querySelector('.ums-skel') && (t.textContent || '').trim());
+  }
+
+  function avvia() {
+    var giri = 0, fatto = false;
+    var iv = setInterval(function () {
+      giri++;
+      var ov = document.getElementById('ums-bmc-overlay');
+      if (ov) veste(ov);
+      if (!fatto && ov && titoloPronto() && typeof window.umsApriSostegno === 'function') {
+        fatto = true; clearInterval(iv);
+        setTimeout(function () {
+          var o = document.getElementById('ums-bmc-overlay');
+          if (o && o.classList.contains('show')) return;   // già aperto a mano
+          window.umsApriSostegno();
+        }, DOPO_TITOLO_MS);
+      }
+      if (giri > 300) clearInterval(iv);                  // 60 s: lascio perdere
+    }, 200);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', avvia); else avvia();
+})();

@@ -5448,6 +5448,10 @@ if (!fileDaCaricare) {
         if (typeof window.umsApriSostegno === 'function') window.umsApriSostegno();
     }
     function avvia() {
+        // A Natale (html.natale) ci pensa js/ums-natale.js: pop-up natalizio a
+        // ogni lezione, 2 s dopo il titolo. Qui non faccio niente.
+        var r = document.documentElement;
+        if (r.classList.contains('natale') && !r.classList.contains('xn-semplice')) return;
         if (!tocca()) return;
         setTimeout(mostra, RITARDO_MS);
     }
