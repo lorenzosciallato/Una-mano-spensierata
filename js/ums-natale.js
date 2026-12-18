@@ -228,9 +228,9 @@
       '<div class="xn-pop-agrifoglio" aria-hidden="true"></div>' +
       '<div class="xn-pop-kicker notranslate" translate="no">Una Mano Spensierata</div>' +
       '<h2 class="xn-pop-titolo">Questo sito &egrave; completamente gratuito</h2>' +
-      '<p class="xn-pop-testo">Per Natale, regala un abbonamento a chi crede e combatte perch&eacute; l&rsquo;istruzione e la conoscenza di qualit&agrave; siano a disposizione di tutti, al di l&agrave; del background socio-economico e degli impegni lavorativi e familiari.</p>' +
-      '<p class="xn-pop-grazie">Grazie a tutti coloro che sosterranno questo sito.</p>' +
-      '<div class="xn-pop-da"><span>A partire da 1&nbsp;&euro; al mese</span></div>' +
+      '<p class="xn-pop-testo">Quest&rsquo;anno, sotto l&rsquo;albero, fai un regalo a chi si batte perch&eacute; un&rsquo;istruzione di qualit&agrave; sia davvero di tutti: di chi ha pochi mezzi, di chi lavora, di chi ha una famiglia a cui pensare.</p>' +
+      '<p class="xn-pop-grazie">Grazie, di cuore, a chi sceglier&agrave; di sostenerlo.</p>' +
+      '<div class="xn-pop-da"><span>Anche solo 1&nbsp;&euro; al mese</span></div>' +
     '</div>';
 
   function veste(ov) {
