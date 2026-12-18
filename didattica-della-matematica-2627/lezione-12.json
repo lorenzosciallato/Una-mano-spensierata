@@ -69,7 +69,39 @@
           "domanda": "Cosa cambia nel calcolo se le estrazioni avvengono senza reimmissione?",
           "risposta": "Senza reimmissione il primo gettone estratto rimane fuori dall'urna, quindi alla seconda estrazione il numero totale di gettoni scende da dieci a nove. Inoltre, il numero di casi favorevoli rimasti per il secondo evento dipende da quale colore è stato pescato al primo turno. Gli eventi diventano quindi dipendenti, la probabilità del secondo evento non è più immediata senza distinguere i casi e non si può usare il prodotto delle probabilità iniziali."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m0-t.mp3",
+          "testo": "Calcolo delle probabilità negli eventi composti: reimmissione e dipendenza"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m0-p0.mp3",
+            "testo": "All'interno del nucleo tematico Dati e previsioni delle Indicazioni nazionali, la probabilità e la statistica condividono lo stesso obiettivo di fondo: riuscire a individuare e fornire un grado di fiducia rispetto al verificarsi di un determinato evento. Ciò che le distingue è l'approccio metodologico, poiché la probabilità procede a priori attraverso valutazioni teoriche, mentre la statistica opera a posteriori partendo da dati raccolti, osservazioni e sperimentazioni."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m0-p1.mp3",
+            "testo": "Per calcolare la probabilità di eventi composti si traducono i connettivi logici del linguaggio in operazioni fra insiemi: l'intersezione corrisponde al connettivo e, l'unione al connettivo o inclusivo e l'evento complementare al connettivo non. Due relazioni hanno validità generale e valgono sempre: la probabilità dell'evento complementare è pari a uno meno la probabilità dell'evento di partenza, e la probabilità dell'unione di due eventi è uguale alla somma delle probabilità dei due singoli eventi meno la probabilità della loro intersezione."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m0-p2.mp3",
+            "testo": "Quest'ultima sottrazione ha una giustificazione geometrica intuitiva basata sulle aree: sommando l'area del primo insieme e quella del secondo, la zona comune dell'intersezione viene conteggiata due volte e deve quindi essere tolta una volta. Quando si eseguono estrazioni successive da un'urna, come nel caso di una scatola con dieci gettoni di cui cinque rossi, tre blu e due gialli, è essenziale distinguere tra estrazioni con reimmissione ed estrazioni senza reimmissione."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m0-p3.mp3",
+            "testo": "Nel caso con reimmissione, dopo aver estratto il gettone e osservato il colore, lo si reinserisce nella scatola prima dell'estrazione successiva: la composizione dell'urna non cambia mai e gli eventi sono indipendenti, cioè il verificarsi dell'uno non influenza l'altro. Solo in questa condizione di indipendenza la probabilità dell'intersezione equivale al prodotto delle singole probabilità."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m0-p4.mp3",
+            "testo": "Applicando questo modello alla richiesta di estrarre almeno un gettone giallo in due estrazioni, l'espressione almeno uno si traduce nell'unione inclusiva tra l'uscita del giallo alla prima estrazione e alla seconda estrazione. Ciascuna delle due probabilità vale due decimi e la probabilità della loro intersezione è il prodotto due decimi per due decimi, cioè un venticinquesimo; sottraendolo alla somma quattro decimi si ottiene nove venticinquesimi."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m0-p5.mp3",
+            "testo": "Se invece le estrazioni avvengono senza reimmissione, il primo gettone resta fuori dalla scatola: resta valida la formula generale dell'unione e resta due decimi la probabilità alla prima estrazione, ma cambia la probabilità alla seconda estrazione sia perché il totale scende a nove gettoni, sia perché il numero di gettoni gialli rimasti dipende dall'esito della prima estrazione. Di conseguenza gli eventi non sono più indipendenti e non è lecito calcolare l'intersezione moltiplicando semplicemente le probabilità iniziali, rendendo necessario ragionare in termini di probabilità condizionata."
+          }
+        ]
+      }
     },
     {
       "titolo": "Valenze didattiche ed etiche della probabilità nel primo ciclo",
@@ -87,7 +119,39 @@
           "domanda": "In che modo la probabilità esercita un valore etico e introduce il concetto di modello?",
           "risposta": "Sul piano etico, fornisce strumenti razionali per prendere decisioni consapevoli, smontando false credenze come quella del numero ritardatario al Lotto e dimostrando matematicamente che i giochi d'azzardo sono sempre sfavorevoli al giocatore. Sul piano epistemologico, chiarisce che urne, monete e dadi non sono esercizi astratti fini a se stessi, ma modelli paradigmatici applicabili a situazioni reali come sorteggi o scelte casuali."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m1-t.mp3",
+          "testo": "Valenze didattiche ed etiche della probabilità nel primo ciclo"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m1-p0.mp3",
+            "testo": "Progettare percorsi sulla probabilità nella scuola primaria richiede di interrogarsi non solo sul valore del contenuto all'interno del curricolo matematico, ma anche sul suo significato formativo più ampio. Sebbene la probabilità sia spesso trascurata o affrontata con insicurezza nella pratica scolastica, essa costituisce un'occasione didattica imperdibile per almeno quattro ragioni fondamentali."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m1-p1.mp3",
+            "testo": "In primo luogo, la probabilità è l'unico ambito della matematica — considerata per antonomasia la disciplina della certezza — in cui si lavora sistematicamente sull'incertezza. Porre a un bambino la domanda sulla probabilità di ottenere un numero minore di sei lanciando un dado porta a riconoscere una probabilità molto elevata, ma lanciando concretamente il dado può comunque uscire il sei: far comprendere la possibile coesistenza tra un'alta probabilità teorica e il verificarsi dell'evento contrario nella singola prova è un passaggio concettuale potentissimo."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m1-p2.mp3",
+            "testo": "In secondo luogo, la didattica della probabilità può e deve ancorarsi al vissuto e al linguaggio quotidiano degli studenti. I bambini usano già spontaneamente espressioni come di sicuro, è probabile, forse o è certo, ma raramente collegano queste parole a un concetto matematico strutturato."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m1-p3.mp3",
+            "testo": "Compito dell'insegnante è guidare questo allineamento chiedendo agli alunni di distinguere tra ciò che è probabile e ciò che è possibile, portandoli a scoprire il concetto dall'interno senza imporre definizioni astratte dall'alto e rendendoli consapevoli che la probabilità permea la realtà quotidiana al di fuori della scuola. In terzo luogo, la probabilità possiede un profondo valore etico come strumento di cittadinanza per prendere decisioni consapevoli e razionali."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m1-p4.mp3",
+            "testo": "Affrontare il tema del gioco d'azzardo consente di smontare convinzioni illusorie molto diffuse, come il cosiddetto tunnel della mente del numero ritardatario al Lotto o al Superenalotto, chiarendo che un numero ha oggi esattamente la stessa probabilità di uscire che aveva undici settimane fa. Inoltre, calcolando le probabilità, gli studenti comprendono che ogni gioco d'azzardo come la roulette o il gratta e vinci è strutturalmente sfavorevole per chi gioca, poiché deve garantire un margine a chi lo organizza, pur potendo confrontare razionalmente giochi con svantaggi diversi."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m1-p5.mp3",
+            "testo": "Infine, alla tipica domanda degli alunni sull'utilità pratica di lanciare monete, dadi o pescare da un'urna, si risponde introducendo l'idea di modello matematico: urne e monete sono situazioni paradigmatiche che rappresentano molteplici contesti reali, come l'estrazione a sorte di un alunno in una classe, mostrando che la matematica è l'arte di dire cose diverse con le stesse parole."
+          }
+        ]
+      }
     },
     {
       "titolo": "L'indagine statistica: concetti fondamentali e costruzione della tabella di frequenza",
@@ -105,7 +169,43 @@
           "domanda": "Come si controlla la correttezza dei calcoli in una tabella di frequenza?",
           "risposta": "La tabella di frequenza offre tre controlli immediati basati sulle somme delle colonne. La somma di tutte le frequenze assolute deve coincidere con la numerosità complessiva del campione. La somma delle frequenze relative deve sempre dare come risultato uno, mentre la somma delle frequenze percentuali deve sempre totalizzare il cento per cento."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-t.mp3",
+          "testo": "L'indagine statistica: concetti fondamentali e costruzione della tabella di frequenza"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-p0.mp3",
+            "testo": "La statistica condivide con la probabilità l'obiettivo di valutare il grado di fiducia nell'accadere di un evento, ma per farlo necessita di dati empirici, osservazioni e sperimentazioni attraverso una procedura chiamata indagine statistica. Ogni indagine si propone di studiare una caratteristica, ossia una proprietà di interesse, riferita a una determinata popolazione, ovvero l'insieme complessivo delle persone, degli oggetti o degli elementi che si vogliono analizzare."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-p1.mp3",
+            "testo": "La caratteristica indagata può essere quantitativa, quando è misurabile mediante numeri come l'altezza o il numero di ore di sonno, oppure qualitativa, quando descrive qualità non numeriche come il colore dei capelli, il colore della copertina di un quaderno o la materia scolastica preferita; queste due tipologie richiedono trattamenti analitici differenti. Poiché condurre una rilevazione sull'intera popolazione sarebbe nella maggior parte dei casi troppo dispendioso o addirittura proibitivo — si pensi allo studio dell'altezza di tutte le donne italiane tra i venticinque e i trent'anni — si ricorre all'analisi di un campione."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-p2.mp3",
+            "testo": "Il campione è un sottoinsieme della popolazione che deve essere rappresentativo, scelto in modo casuale ed eterogeneo, evitando distorsioni evidenti come selezionare esclusivamente atlete di una squadra di pallacanestro per stimare l'altezza media femminile. Un'indagine statistica completa si articola in quattro fasi successive: la raccolta dei dati, la loro organizzazione, l'elaborazione dei dati e infine l'inferenza statistica, che consiste nel dedurre informazioni e previsioni generali a partire da quanto osservato."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-p3.mp3",
+            "testo": "Nella fase iniziale di raccolta si ottengono dati grezzi e disaggregati, dai quali non è immediato trarre conclusioni, come l'elenco delle ore dormite ogni notte da venti studenti di una classe. Per rendere leggibili queste informazioni si passa alla fase di organizzazione costruendo una tabella di frequenza, ordinando i valori osservati dal minimo al massimo, ossia sei, sette, otto e nove ore."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-p4.mp3",
+            "testo": "Per ciascun valore si calcola innanzitutto la frequenza assoluta, definita come il numero di occorrenze di quel dato nel campione: cinque studenti dormono sei ore, sette dormono sette ore, sei dormono otto ore e due dormono nove ore. La somma delle frequenze assolute deve restituire esattamente la numerosità del campione, indicata con la lettera n e pari a venti."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-p5.mp3",
+            "testo": "Poiché una frequenza assoluta di cinque assume significati molto diversi in un campione di venti rispetto a uno di un milione, si introduce la frequenza relativa, calcolata dividendo ciascuna frequenza assoluta per la numerosità totale del campione. Nell'esempio si ottengono così zero virgola venticinque, zero virgola trentacinque, zero virgola trenta e zero virgola dieci, la cui somma è sempre esattamente uguale a uno."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m2-p6.mp3",
+            "testo": "Aggiungendo un'ultima colonna si ricava la frequenza percentuale moltiplicando per cento ogni frequenza relativa, ottenendo il venticinque, il trentacinque, il trenta e il dieci per cento, la cui somma deve sempre chiudere al cento per cento offrendo un utile strumento di verifica dei calcoli."
+          }
+        ]
+      }
     },
     {
       "titolo": "Elaborazione dei dati: grafici e indici di sintesi (moda, media e mediana)",
@@ -123,7 +223,47 @@
           "domanda": "Come cambia la regola di calcolo della mediana tra un campione di numerosità pari e uno di numerosità dispari?",
           "risposta": "Dopo aver ordinato tutti i dati ripetendoli secondo le rispettive frequenze, se il numero totale dei dati è dispari esiste un unico elemento centrale che corrisponde alla posizione data da n più uno diviso due. Se invece il campione ha numerosità pari, non c'è un singolo valore al centro della sequenza. In questo caso la mediana si calcola come media aritmetica dei due valori centrali situati alle posizioni n mezzi e n mezzi più uno."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-t.mp3",
+          "testo": "Elaborazione dei dati: grafici e indici di sintesi (moda, media e mediana)"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p0.mp3",
+            "testo": "Una volta organizzati i dati nella tabella di frequenza, la terza fase dell'indagine statistica consiste nella loro elaborazione, finalizzata a rendere leggibili le informazioni raccolte per poter valutare la fiducia nel verificarsi di un evento. Questa elaborazione avviene principalmente attraverso due strumenti complementari: la costruzione di grafici e l'individuazione degli indici di sintesi."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p1.mp3",
+            "testo": "I grafici permettono di visualizzare immediatamente l'andamento dei dati e di comunicarlo efficacemente, e possono essere realizzati anche in laboratorio scolastico utilizzando un foglio di calcolo come Excel. Selezionando le colonne dei dati e delle frequenze assolute o relative si possono generare diversi tipi di rappresentazione, ma occorre scegliere quella più coerente con la natura dei dati: nel caso delle ore di sonno, l'istogramma a colonne è molto adatto per mostrare la distribuzione delle frequenze, mentre un grafico a linee risulterebbe poco sensato perché suggerirebbe una continuità inesistente tra valori discreti; in alternativa si può ricorrere anche al grafico a torta."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p2.mp3",
+            "testo": "Accanto ai grafici, si individuano tre indici di sintesi fondamentali nella scuola primaria: moda, media e mediana. La moda è definita come il dato che presenta la maggiore frequenza, sia essa assoluta, relativa o percentuale, ed è l'unico tra i tre indici applicabile sia alle caratteristiche qualitative sia a quelle quantitative."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p3.mp3",
+            "testo": "L'errore più frequente consiste nell'indicare la frequenza stessa anziché il dato corrispondente: nell'esempio delle ore di sonno la moda è sette ore, perché è il valore associato alla frequenza massima di sette studenti, e ciò risulta immediatamente visibile anche sull'asse orizzontale dell'istogramma. La moda non è tuttavia sempre univoca: se più dati condividono la frequenza massima si parla di valori modali."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p4.mp3",
+            "testo": "La media aritmetica è invece definibile esclusivamente per caratteristiche quantitative ed esprime il valore più rappresentativo dell'indagine, ossia quello a cui un qualsiasi dato del campione ha la maggiore probabilità di avvicinarsi. Partendo dalla tabella di frequenza, la media si calcola come media ponderata moltiplicando ciascun valore per la rispettiva frequenza assoluta, sommando tutti i prodotti e dividendo per la numerosità del campione; in modo del tutto equivalente, si può sommare il prodotto di ciascun dato per la rispettiva frequenza relativa."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p5.mp3",
+            "testo": "Nel caso delle ore di sonno, il calcolo restituisce sette virgola venticinque ore, un valore rappresentativo anche se nessuno studente dorme esattamente sette ore e un quarto. Infine, la mediana, anch'essa valida solo per caratteristiche quantitative, rappresenta il valore centrale della raccolta dati."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p6.mp3",
+            "testo": "Per trovarla occorre disporre tutti i dati in ordine crescente ripetendo ciascuno tante volte quante sono le sue occorrenze. Se il numero totale di dati è dispari, esiste un unico valore centrale che occupa la posizione data da n più uno diviso due."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m3-p7.mp3",
+            "testo": "Se invece la numerosità è pari, come nel campione di venti studenti, non esiste un singolo elemento centrale e la mediana si ottiene calcolando la media dei due valori centrali alle posizioni n mezzi e n mezzi più uno, cioè il decimo e l'undicesimo valore, entrambi pari a sette."
+          }
+        ]
+      }
     },
     {
       "titolo": "Analisi didattica dei quesiti e gestione della discussione in classe",
@@ -141,7 +281,39 @@
           "domanda": "Come deve gestire l'insegnante nella discussione di classe la differenza tra esempi empirici e dimostrazione?",
           "risposta": "Partire da esempi numerici è una strategia naturale e utile per esplorare un problema, ma non può sostituire una giustificazione generale. L'insegnante deve mettere in luce la differenza tra chi generalizza indebitamente da pochi casi e chi si accorge che i singoli esempi non esauriscono gli infiniti casi possibili. Da questa consapevolezza può guidare la classe a individuare la proprietà strutturale che spiega il fenomeno, come le relazioni tra multipli e divisori."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m4-t.mp3",
+          "testo": "Analisi didattica dei quesiti e gestione della discussione in classe"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m4-p0.mp3",
+            "testo": "L'applicazione dei concetti di probabilità e statistica nella didattica passa attraverso l'analisi attenta di quesiti scolastici, prove standardizzate e strategie risolutive degli alunni. Un esempio significativo nell'ambito statistico riguarda i quesiti che confrontano dati omogenei attraverso rappresentazioni differenti, come nel caso dell'andamento degli stipendi annui di due aziende forniti per una tramite tabella e per l'altra tramite grafico."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m4-p1.mp3",
+            "testo": "L'analisi didattica di una simile prova mette in luce l'importanza del coordinamento tra registri di rappresentazione diversi e coinvolge sia il nucleo Dati e previsioni sia il nucleo Relazioni e funzioni, poiché stabilisce una relazione funzionale tra l'anno e lo stipendio. In ambito probabilistico, un classico quesito sul lancio di due monete chiede se tre ragazzi abbiano la stessa probabilità di lavare i piatti sapendo che il primo li lava con due croci, il secondo con due teste e il terzo con una testa e una croce."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m4-p2.mp3",
+            "testo": "Sebbene i bambini tendano istintivamente a rispondere di sì, lo spazio degli eventi è composto da quattro esiti equiprobabili: testa-testa, testa-croce, croce-testa e croce-croce. Chi vince o perde con una testa e una croce possiede quindi il doppio della probabilità rispetto agli altri due."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m4-p3.mp3",
+            "testo": "Questo problema rivela un ostacolo legato alla lingua italiana: le formulazioni appaiono simmetriche, ma dire due croci o due teste vincola implicitamente l'ordine di uscita di entrambe le monete, mentre dire una testa e una croce lascia libero l'ordine delle sequenze. Nella pratica scolastica della statistica, inoltre, risultano molto efficaci attività interdisciplinari come la lettura e verbalizzazione di tabelle reali tratte da fonti pubbliche come l'Istat o la progettazione di un questionario in classe, ad esempio sulla frequenza settimanale con cui si pratica sport o sulla materia scolastica preferita."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m4-p4.mp3",
+            "testo": "Quest'ultimo caso consente di far riflettere gli studenti sul fatto che su una caratteristica qualitativa non si può calcolare la media, ma si possono ricercare la moda o i valori modali; nel caso dello sport, invece, la presenza di risposte aperte come più di tre volte stimola la riflessione su come organizzare e codificare i dati in tabella in base allo scopo dell'indagine. Infine, la capacità di analizzare le produzioni degli studenti è centrale anche nei problemi aritmetico-algebrici, come nel quesito che chiede di esaminare due numeri A e B tali che il triplo di A sia uguale al doppio di B."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-12/ascolto-746e3f5cd2/m4-p5.mp3",
+            "testo": "Nella discussione di classe è fondamentale valorizzare il passaggio dalle prove empiriche alla generalizzazione: alcuni gruppi possono arrivare da pochi esempi a conclusioni affrettate e false sul fatto che uno dei due numeri sia sempre dispari, mentre altri riconoscono correttamente che verificare molti esempi non basta a garantire la certezza per tutti gli infiniti casi possibili, offrendo all'insegnante il gancio ideale per guidare la classe verso la giustificazione strutturale basata su multipli e divisori."
+          }
+        ]
+      }
     }
   ],
   "flashcards": [
@@ -372,5 +544,13 @@
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
     "url": "https://notebooklm.google.com/notebook/73082754-1883-489b-8577-f5737e470985"
+  },
+  "ascolto_tempi": "didattica-della-matematica-2627/lezione-12-ascolto.json",
+  "ascolto_info": {
+    "voce": "xtts_v2",
+    "impronta": "746e3f5cd2",
+    "motore": 2,
+    "minuti": 17.9,
+    "fatto": "2026-12-18"
   }
 }
