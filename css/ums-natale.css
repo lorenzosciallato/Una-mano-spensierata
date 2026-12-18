@@ -257,3 +257,71 @@ html.natale:not(.xn-semplice) body:not(.ums-master-open) .content-card{backgroun
 html.natale:not(.xn-semplice) body:not(.ums-master-open) .content-card::before{display:none;}
 html.natale.xn-giu #xn-stella{opacity:0; transition:opacity .4s;}
 html.natale:not(.xn-semplice) body.ums-master-open #dyn-title .ums-title-l2{padding:0 !important;}
+
+/* ---------- pop-up del sostegno, versione di Natale ---------- */
+html.natale #ums-bmc-overlay{background:rgba(6,12,24,.62);}
+html.natale #ums-bmc-overlay .ums-bmc-card{
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgba(216,188,133,.13) 0%, transparent 60%),
+    linear-gradient(180deg, #16294A 0%, var(--xn-notte-2) 55%, var(--xn-notte) 100%);
+  border:1px solid var(--xn-filo);
+  box-shadow:0 0 0 6px rgba(11,20,38,.55), 0 0 0 7px rgba(216,188,133,.22), 0 30px 70px rgba(0,0,0,.5);
+  color:#D9D3C7; padding:30px 26px 22px; max-width:430px;
+}
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-bmc-logo,
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-bmc-tag,
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-bmc-intro,
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-tier-desc{display:none;}
+html.natale #ums-bmc-overlay .ums-bmc-close{background:rgba(216,188,133,.12) !important; color:var(--xn-oro-lt); z-index:2;}
+html.natale #ums-bmc-overlay .ums-bmc-close:hover{background:rgba(216,188,133,.24) !important;}
+
+html.natale .xn-pop-testa{position:relative; text-align:center;}
+html.natale .xn-pop-agrifoglio{
+  width:74px; height:56px; margin:-6px auto 6px;
+  background:var(--xn-agrifoglio) center/contain no-repeat;
+  filter:drop-shadow(0 4px 10px rgba(0,0,0,.35));
+}
+html.natale .xn-pop-kicker{
+  display:flex; align-items:center; justify-content:center; gap:11px;
+  font-size:.6rem; font-weight:700; letter-spacing:.28em; text-transform:uppercase; color:var(--xn-oro);
+}
+html.natale .xn-pop-kicker::before, html.natale .xn-pop-kicker::after{content:''; width:24px; height:1px; background:var(--xn-oro); opacity:.7;}
+html.natale .xn-pop-titolo{
+  font-family:var(--font-display); font-weight:700; font-size:1.55rem; line-height:1.18;
+  margin:12px 6px 14px; padding-bottom:.06em;
+  background:linear-gradient(100deg, #C9A66B 0%, #F4E3BB 40%, #D8BC85 65%, #F1E2BE 100%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:var(--xn-oro-lt);
+}
+html.natale .xn-pop-testo{font-size:.86rem; line-height:1.62; color:#D9D3C7; margin:0 0 10px;}
+html.natale .xn-pop-grazie{font-family:var(--font-display); font-style:italic; font-size:.92rem; color:var(--xn-avorio); margin:0 0 16px;}
+html.natale .xn-pop-da{display:flex; align-items:center; gap:12px; margin:0 0 16px;}
+html.natale .xn-pop-da::before, html.natale .xn-pop-da::after{content:''; flex:1; height:1px; background:linear-gradient(90deg, transparent, var(--xn-filo));}
+html.natale .xn-pop-da::after{background:linear-gradient(90deg, var(--xn-filo), transparent);}
+html.natale .xn-pop-da span{
+  font-size:.66rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--xn-oro-lt);
+  border:1px solid var(--xn-filo); border-radius:999px; padding:5px 13px; white-space:nowrap;
+}
+
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-tier{
+  background:rgba(255,255,255,.04) !important; border:1px solid var(--xn-filo) !important;
+  padding:12px 16px; margin-bottom:9px; box-shadow:none;
+}
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-tier:hover{background:rgba(216,188,133,.10) !important; border-color:var(--xn-oro) !important; box-shadow:0 10px 26px rgba(0,0,0,.3);}
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-tier-nome{color:var(--xn-avorio);}
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-tier-prezzo{color:var(--xn-oro);}
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-tier.consigliato{
+  background:linear-gradient(180deg, rgba(148,39,58,.55), rgba(122,26,42,.55)) !important;
+  border-color:var(--xn-oro) !important; margin-top:16px;
+}
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-tier-badge{background:linear-gradient(100deg, #C9A66B, #F1E2BE 55%, #D8BC85); color:#2A1F10;}
+html.natale #ums-bmc-overlay .ums-bmc-card .ums-bmc-nota{color:rgba(217,211,199,.62); margin-top:12px;}
+@media (max-width:480px){
+  html.natale #ums-bmc-overlay .ums-bmc-card{padding:26px 20px 18px;}
+  html.natale .xn-pop-titolo{font-size:1.32rem;}
+  html.natale .xn-pop-testo{font-size:.82rem;}
+}
+@media (max-height:700px){
+  html.natale .xn-pop-agrifoglio{height:40px; margin-bottom:2px;}
+  html.natale .xn-pop-titolo{margin:8px 6px 10px;}
+  html.natale #ums-bmc-overlay .ums-bmc-card .ums-bmc-nota{display:none;}
+}
