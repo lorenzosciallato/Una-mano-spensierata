@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Fonetica2",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalle realizzazioni dei fonemi ai tratti soprasegmentali della catena del parlato",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere tra varianti libere e combinatorie di un fonema e riconoscere la geminazione intervocalica.",
+      "Applicare l'algoritmo in due passaggi per separare correttamente dittonghi e iati.",
+      "Analizzare la struttura della sillaba e padroneggiare le regole di divisione sillabica.",
+      "Classificare le parole italiane in base alla posizione dell'accento fonetico intensivo.",
+      "Comprendere il ruolo della prosodia, dell'intonazione e dell'enfasi nel parlato e la loro resa nello scritto."
+    ],
+    "concetto_fondamentale": "La fonetica italiana non riguarda soltanto la realizzazione isolata dei singoli suoni, ma comprende le variazioni legate al parlante o al contesto, l'organizzazione dei suoni in sillabe e la dimensione soprasegmentale (accento, intonazione, enfasi e tono) che struttura il significato nella catena del parlato.",
+    "nota_extra": "Per non sbagliare mai la divisione tra dittongo e iato, fissa bene l'algoritmo delle due domande: verifica prima se nella coppia vocalica è presente una i o una u, e poi controlla se quella i o quella u è accentata; per i dubbi ortografici tra una o due z, invece, affidati sempre al vocabolario.",
+    "domande_autovalutazione": [
+      "Qual è la differenza sostanziale tra una variante libera e una variante combinatoria, e quali fenomeni regionali o fonetici le esemplificano?",
+      "Perché la lettera z crea spesso difficoltà ortografiche in posizione intervocalica e cos'è l'ipercorrettismo ad essa legato?",
+      "Come funziona il criterio delle due domande per distinguere un dittongo (ascendente o discendente) da uno iato?",
+      "In che modo si distinguono elisione, troncamento e raddoppiamento fonosintattico nella catena del parlato?",
+      "Quali sono le parti che compongono una sillaba e quali gruppi consonantici non si separano mai nella sillabazione?",
+      "Quali strumenti usa la lingua scritta per recuperare i tratti prosodici che appartengono naturalmente al parlato?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "varianti-e-geminazione",
+      "titolo_breve": "1. Varianti fonetiche e geminazione",
+      "sottotitolo": "Allofoni liberi, allofoni combinatori e raddoppiamento consonantico",
+      "titolo_esteso": "1. Varianti fonetiche e geminazione",
+      "testo_modale": "<p>Un fonema può avere diverse realizzazioni fonetiche chiamate <strong>allofoni</strong> o <strong>varianti</strong>, che non cambiano il significato della parola. Si distinguono due grandi categorie:</p><ul><li><strong>Varianti libere</strong>: dipendono dal parlante, dalla sua provenienza geografica, dall'età, dall'umore o da particolari difficoltà di pronuncia (come la erre moscia). Ne sono esempi le consonanti aspirate calabresi e salentine di eredità greca, la <strong>gorgia toscana</strong> (spirantizzazione di un'occlusiva intervocalica che diventa fricativa), il <strong>rotacismo romanesco</strong> (passaggio di l a r, come in er al posto di il) e le diverse aperture della vocale e tra Nord, Centro e Sud.</li><li><strong>Varianti combinatorie</strong>: sono determinate esclusivamente dal contesto fonetico e sfuggono alla volontà del parlante, come accade per <strong>assimilazione anticipatoria</strong> in ancora o nell'opposizione tra s sorda in stentato e s sonora in sdentato.</li></ul><p>La <strong>geminazione</strong> è il raddoppiamento consonantico: in italiano l'opposizione tra consonante <strong>scempia</strong> e <strong>doppia</strong> è distintiva. I suoni corrispondenti ai digrammi e trigrammi <strong>gli</strong>, <strong>gn</strong>, <strong>sc</strong> e la <strong>z</strong> tra due vocali si pronunciano sempre doppi, anche quando la grafia ne registra una sola lettera (come in figlio, pesce o azione).</p>"
+    },
+    {
+      "id": "dittonghi-trittonghi-iati",
+      "titolo_breve": "2. Semiconsonanti, dittonghi e iati",
+      "sottotitolo": "Come riconoscere l'unione o la separazione sillabica di due vocali",
+      "titolo_esteso": "2. Semiconsonanti, dittonghi e iati",
+      "testo_modale": "<p>I <strong>dittonghi</strong> italiani nascono dall'unione, nella stessa sillaba e con un'unica emissione di fiato, di una vocale e di una semiconsonante, ovvero i suoni intermedi <strong>Jod</strong> (i) e <strong>Vav</strong> (u). Nei dittonghi l'accento cade sempre sulla vocale:</p><ul><li><strong>Dittonghi ascendenti</strong>: la semiconsonante precede la vocale (es. piatto, buono, ieri, fiore, giostra).</li><li><strong>Dittonghi discendenti</strong>: la vocale precede la semivocale (es. stai, poi, fauna, zaino, pneumatico).</li><li><strong>Trittonghi</strong>: rare combinazioni di due semiconsonanti e una vocale nella stessa sillaba (es. aiuola, tuoi, miei).</li></ul><p>Lo <strong>iato</strong> è invece l'incontro di due vocali che non formano dittongo e si dividono in sillabe distinte. Per distinguerlo dal dittongo basta applicare un semplice algoritmo a due domande: prima ci si chiede se nella coppia ci sia una i o una u (se la risposta è no, è iato, come in paese o leone); se la risposta è sì, ci si chiede se la i o la u sia accentata (se è accentata è iato, come in paura o poesia; altrimenti è dittongo).</p>"
+    },
+    {
+      "id": "sillaba-e-fonosintassi",
+      "titolo_breve": "3. Fonosintassi e struttura sillabica",
+      "sottotitolo": "Fenomeni della catena del parlato e regole di divisione in sillabe",
+      "titolo_esteso": "3. Fonosintassi e struttura sillabica",
+      "testo_modale": "<p>I <strong>fenomeni fonosintattici</strong> interessano il contatto tra parole nella catena continua del parlato: l'<strong>elisione</strong> è la caduta della vocale finale atona davanti a vocale, segnalata dall'apostrofo (l'albero, un'amica); il <strong>troncamento</strong> (o <strong>apocope</strong>) è la caduta di una vocale o sillaba finale davanti a vocale o consonante senza apostrofo (ciascun amico, bel ritratto, qual è); il <strong>raddoppiamento fonosintattico</strong> rafforza la consonante iniziale di una parola dopo una parola terminante in vocale (vado a ccasa).</p><p>La <strong>sillaba</strong> è formata obbligatoriamente da un <strong>nucleo</strong> (vocale o dittongo), eventualmente preceduto da un <strong>attacco</strong> e seguito da una <strong>coda</strong>. Una sillaba priva di coda è <strong>aperta</strong>, mentre una sillaba che termina per consonante è <strong>chiusa</strong> (o implicata). Nella divisione in sillabe:</p><ul><li>Le consonanti doppie si separano sempre; anche i suoni sempre intensi intervocalici si dividono sul piano fonetico, pur seguendo la grafia nella scrittura.</li><li>Due consonanti diverse contigue si dividono, tranne la <strong>s pura</strong> (s più consonante, es. di-sco) e i gruppi <strong>consonante più l o r</strong> (es. ca-pra, flo-ta).</li><li>Dittonghi e trittonghi restano sempre uniti, mentre gli iati si dividono sempre.</li></ul>"
+    },
+    {
+      "id": "accento-e-prosodia",
+      "titolo_breve": "4. Accento fonetico e prosodia",
+      "sottotitolo": "Classificazione accentuale delle parole e tratti soprasegmentali",
+      "titolo_esteso": "4. Accento fonetico e prosodia",
+      "testo_modale": "<p>A differenza dell'accento grafico diacritico (usato per distinguere omografi come è verbo ed e congiunzione), l'<strong>accento fonetico</strong> è un accento <strong>intensivo</strong> che conferisce maggiore intensità alla vocale e alla sillaba su cui cade, detta <strong>tonica</strong>. Le sillabe prive di accento sono <strong>atone</strong> e si chiamano <strong>protoniche</strong> se precedono la tonica o <strong>postoniche</strong> se la seguono. Contando dalla fine della parola, si distinguono parole <strong>tronche</strong> (ossitone, ultima sillaba), <strong>piane</strong> (parossitone, penultima, le più frequenti in italiano), <strong>sdrucciole</strong> (proparossitone, terzultima), <strong>bisdrucciole</strong> (quartultima) e <strong>trisdrucciole</strong> (quintultima, formate grazie ai <strong>clitici</strong> come in faglielo). I monosillabi non hanno accento proprio e si appoggiano alle parole vicine.</p><p>La <strong>prosodia</strong> raccoglie i tratti <strong>soprasegmentali</strong> che operano oltre la singola parola: <strong>intonazione</strong> (conclusiva, interrogativa, esclamativa, sospesa, incidentale o di citazione), <strong>intensità</strong>, <strong>durata</strong>, <strong>ritmo</strong> e <strong>tono della voce</strong>. L'<strong>enfasi</strong>, data da maggiore intensità e durata su un elemento nuovo, genera spesso <strong>dislocazioni a destra e a sinistra</strong>. Nello scritto questi tratti si perdono e vengono recuperati solo parzialmente con punteggiatura, lessico, ordine delle parole e tipografia.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Varianti fonetiche, allofoni e geminazione consonantica",
+      "testo": "Ogni fonema può realizzarsi concretamente in modi diversi chiamati varianti o allofoni, i quali producono differenze fonetiche prive di valore semantico, ossia incapaci di cambiare il significato di una parola. Le varianti si dividono in libere e combinatorie. Le varianti libere dipendono dalle scelte o dalle caratteristiche individuali del parlante, come l'età, la provenienza geografica, lo stato d'animo, la situazione comunicativa o particolari difficoltà articolatorie quali la erre moscia o alterazioni dovute a stanchezza o ebbrezza. Rientrano tra gli esempi di varianti libere o regionali le consonanti aspirate tipiche dei dialetti calabresi e del Salento, ereditate dall'influenza greca della Magna Grecia, la gorgia toscana, che consiste nella spirantizzazione di una consonante occlusiva intervocalica trasformata in costrittiva spirante o fricativa perché l'occlusione non si completa (come nella pronuncia aspirata di Coca-Cola), il rotacismo romanesco, ovvero il passaggio di l a r in parole come dolce o negli articoli (er invece di il), e la diversa apertura o chiusura della vocale e tra l'italiano settentrionale, che tende spesso a invertire le aperture rispetto allo standard (ad esempio tempo chiuso e casetta aperta), l'italiano meridionale, incline alle aperture, e quello del Centro Italia, più vicino allo standard toscano. Le varianti combinatorie, invece, sono determinate dal contesto fonetico e sfuggono sia alla scelta del parlante sia ai fattori socioculturali: un parlante non può decidere liberamente di alterarle senza sforzare l'articolazione. Ciò accade per assimilazione anticipatoria, meccanismo per cui un suono viene attratto nell'orbita articolatoria di quello successivo e vi si assimila, come nella nasale velare di ancora o nell'accostamento automatico tra suoni della stessa qualità sonora in stentato (con s sorda) rispetto a sdentato (con s sonora). Un altro fenomeno fondamentale è la geminazione, cioè il raddoppiamento di una consonante. L'italiano, a differenza di lingue come l'inglese o il tedesco e in modo affine al giapponese, riconosce un'opposizione distintiva tra consonante scempia e doppia. Alcuni suoni italiani, inoltre, in posizione intervocalica si pronunciano sempre doppi anche quando la grafia non li raddoppia: è il caso dei digrammi e trigrammi gli, gn e sc (come in figlio o pesce) e della lettera z. Proprio la z presenta una forte oscillazione grafica: pur avendo pronuncia doppia tra due vocali, si scrive semplice nei gruppi -zione, -zia, -zie, -zio (come azione, eccezione, grazia, inezia, liquirizia, idiozia, arguzia, dazio, trapezio, armistizio, equinozio, minuzioso, con poche eccezioni quali pazzia, razzia e gli spezzini rispetto a La Spezia), nelle parole composte in cui il secondo elemento inizia per z (prozia, protozoo, rizzappare) e nei prestiti greci o stranieri (azoto, bazar, gazebo, mazurca). Talvolta, per evitare una pronuncia percepita come troppo forte, alcuni parlanti cadono nell'ipercorrettismo addolcendo la z in sonora in parole come eccezione o grazia. Al contrario, la z si scrive doppia nei gruppi -ezza, -ozzo, -ozza, -uzzo, -uzza e nei suffissi -izzare, -izzazione, -izzatore (bellezza, tinozza, predicozzo, viuzza, merluzzo, nazionalizzare, tropicalizzazione, moralizzatore). Data questa complessità convenzionale, il vocabolario resta lo strumento decisivo per sciogliere ogni dubbio ortografico.",
+      "check_points": [
+        {
+          "domanda": "Che differenza passa tra variante libera e variante combinatoria?",
+          "risposta": "La variante libera dipende da scelte o caratteristiche personali e geografiche del parlante, come l'età, l'umore, i difetti di pronuncia o le inflessioni regionali come la gorgia toscana e il rotacismo romanesco. La variante combinatoria, invece, è imposta dal contesto fonetico circostante e si sottrae alla volontà del parlante. Questo accade per assimilazione anticipatoria, quando un suono si adatta alle caratteristiche articolatorie di quello che lo segue, come in ancora o nell'opposizione tra stentato e sdentato."
+        },
+        {
+          "domanda": "Quali suoni italiani sono sempre doppi tra due vocali e come si comporta la z?",
+          "risposta": "In posizione intervocalica si pronunciano sempre doppi i suoni rappresentati da gli, gn, sc (come in figlio e pesce) e la z, anche quando la grafia mostra una sola lettera. Per la z la grafia oscilla per convenzione: è semplice in parole con -zione, -zia, -zie, -zio, nei composti come prozia e nei forestierismi come bazar, mentre è doppia nei gruppi come -ezza, -ozzo, -uzzo e in -izzare. Tentare di addolcire queste z in sonore produce un errore di ipercorrettismo."
+        },
+        {
+          "domanda": "Cos'è la spirantizzazione nella gorgia toscana?",
+          "risposta": "La spirantizzazione è il processo fonetico alla base della gorgia toscana, per cui una consonante occlusiva collocata in posizione intervocalica viene resa come una consonante costrittiva spirante o fricativa. Ciò avviene perché gli organi articolatori non completano più la chiusura totale tipica dell'occlusiva, lasciando passare l'aria in modo continuo. Un esempio tipico è la pronuncia aspirata della occlusiva velare nella parola Coca-Cola."
+        }
+      ]
+    },
+    {
+      "titolo": "Semiconsonanti, dittonghi, trittonghi e iati",
+      "testo": "Le semiconsonanti sono suoni intermedi tra le vocali e le consonanti che si realizzano all'interno di un dittongo. In italiano sono rappresentate da due simboli specifici: lo Jod, corrispondente alla i, e il Vav, corrispondente alla u (spesso scritto anche con w ma pronunciato Vav). I dittonghi italiani costituiscono una delle maggiori innovazioni vocaliche rispetto al latino, dove esistevano dittonghi ma di natura diversa. Un dittongo è l'unione, nella stessa sillaba e con un'unica emissione di fiato, di una vocale e di una semiconsonante o viceversa, con l'accento che cade sempre sulla vocale piena e mai sulla semiconsonante. Quando la semiconsonante precede la vocale si ha un dittongo ascendente, come avviene in piatto, buono, ieri, piega, fiore, nuovo e giostra: in questa posizione il suono di i o u si avvicina maggiormente alla chiusura consonantica. Quando invece è la vocale a precedere l'elemento debole, come in stai, poi, fauna, noi, farei, zaino e pneumatico, si ha un dittongo discendente; in questo contesto il suono di i o u è più vicino a una vocale piena e viene chiamato più propriamente semivocale. Esistono inoltre i trittonghi, formazioni più rare costituite da due semiconsonanti e una vocale unite nella medesima sillaba, come in aiuola, tuoi e miei. Lo iato si verifica invece quando due vocali si incontrano senza formare un dittongo e appartengono quindi a due sillabe distinte, troncando la sillaba tra l'una e l'altra. Poiché il riconoscimento di dittonghi e iati genera spesso incertezze, è possibile applicare un algoritmo infallibile basato su due domande successive. La prima domanda verifica se nella coppia vocalica siano presenti una i o una u. Se la risposta è negativa, si tratta certamente di uno iato, come accade in paese, boato, canoa, leone, poeta e nella prima coppia di poesia. Se la risposta è affermativa, si passa alla seconda domanda, chiedendosi se su quella i o su quella u cada l'accento della parola. Se la i o la u è accentata, la coppia forma uno iato e le due vocali si separano, come in paura, zie e nella seconda coppia vocalica di poesia. Se invece la i o la u non è accentata, la coppia forma un dittongo e resta unita in una sola sillaba: l'accento infatti cade sull'altra vocale, come in ieri, giostra, zaino e pneumatico. Quest'ultimo esempio mostra quanto sia importante applicare il metodo anche ai dittonghi discendenti, spesso confusi con gli iati, ma dotati dello stesso statuto sillabico dei dittonghi ascendenti.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra dittongo ascendente, dittongo discendente e trittongo?",
+          "risposta": "Nel dittongo ascendente la semiconsonante (Jod o Vav) precede la vocale accentata, come in piatto o buono, assumendo un carattere articolatorio più vicino alla consonante. Nel dittongo discendente la vocale precede la semivocale, come in stai, zaino o pneumatico, con un suono più prossimo a quello vocalico. Il trittongo è invece una sequenza più rara di due semiconsonanti e una vocale nella stessa sillaba, come in aiuola o tuoi."
+        },
+        {
+          "domanda": "Come funziona l'algoritmo per distinguere un dittongo da uno iato?",
+          "risposta": "L'algoritmo prevede due domande in sequenza sulla coppia di vocali esaminata. Prima ci si chiede se siano presenti una i o una u: se non ci sono, si tratta sicuramente di uno iato e le vocali si dividono, come in paese. Se invece è presente una i o una u, ci si chiede se essa sia accentata: se porta l'accento è uno iato (come in paura), mentre se non è accentata forma un dittongo (come in ieri o giostra)."
+        },
+        {
+          "domanda": "Perché la parola poesia contiene due iati?",
+          "risposta": "Analizzando la prima coppia vocalica di poesia (oe) con la prima domanda dell'algoritmo, si nota che non sono presenti né una i né una u, quindi oe costituisce uno iato. Esaminando la seconda coppia (ia), è presente una i e, verificando la seconda domanda, si nota che l'accento della parola cade proprio su quella i. Di conseguenza anche ia forma uno iato e la parola si divide in quattro sillabe: po-e-si-a."
+        }
+      ]
+    },
+    {
+      "titolo": "Fenomeni fonosintattici e struttura della sillaba",
+      "testo": "Quando si parla, le parole non vengono isolate l'una dall'altra ma scorrono nella catena continua del parlato, generando fenomeni chiamati fonosintattici perché riguardano l'incontro tra parole adiacenti. Il primo è l'elisione, ossia la caduta della vocale finale non accentata di una parola davanti alla vocale con cui inizia la parola seguente, un fenomeno segnalato nello scritto dall'apostrofo come in l'albero (da lo albero) e un'amica (da una amica). Il secondo è il troncamento, detto anche apocope, che consiste nella caduta della vocale o dell'intera sillaba finale di una parola davanti sia a vocale sia a consonante, come in ciascun amico e bel ritratto; poiché non è un'elisione ma una forma tronca autonoma, il troncamento non richiede l'apostrofo, ed è questa la ragione per cui qual è si scrive senza apostrofo. Il terzo fenomeno è il raddoppiamento fonosintattico, tipico del parlato, per cui si raddoppia automaticamente la consonante iniziale di una parola collocata dopo una parola terminante in vocale, come nella pronuncia a ccasa o dall'acqua (da dà l'acqua). All'interno della parola, i suoni si organizzano in sillabe, definite come sequenze costituite da una vocale o da un dittongo, accompagnate eventualmente da una o più consonanti e pronunciate con un'unica emissione di fiato. Nella struttura teorica della sillaba l'elemento indispensabile è il nucleo, formato sempre dalla vocale o dal dittongo; prima del nucleo può trovarsi l'attacco consonantico e dopo il nucleo può esserci la coda consonantica. Se la coda manca, la sillaba termina per vocale ed è detta sillaba aperta; se la coda è presente, la consonante chiude la vocale e la sillaba è detta chiusa o implicata, come accade nella sillaba fan della parola elefante. Le parole formate da una sola sillaba si chiamano monosillabi, mentre quelle con due o più sillabe sono polisillabi (bisillabi, trisillabi, quadrisillabi e così via). La divisione in sillabe, fondamentale per andare a capo correttamente, segue regole precise: una vocale iniziale seguita da consonante forma sillaba da sola (a-mi-co); una consonante semplice fa sillaba con la vocale seguente (vi-vo); le consonanti doppie si separano sempre (let-te-ra), e sul piano puramente fonetico si dividono anche le consonanti sempre intense intervocaliche come z, sc, gn e gli (at-zio-ne sul piano fonetico, ma a-zio-ne secondo la grafia); due consonanti diverse contigue di solito si dividono (a-dep-to, den-te), tranne la s pura, cioè s seguita da consonante (di-sco, spa-zio), e i gruppi formati da consonante più l o consonante più r (ca-pra, sa-cro, flo-ta, gran-de), che sono inseparabili. Infine, dittonghi e trittonghi non si spezzano mai, mentre gli iati si dividono sempre.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra elisione e troncamento (apocope)?",
+          "risposta": "L'elisione è la caduta della vocale finale atona di una parola esclusivamente davanti a un'altra parola che inizia per vocale, e viene sempre segnalata graficamente con l'apostrofo, come in l'albero o un'amica. Il troncamento, detto anche apocope, è invece la caduta di una vocale o di una sillaba finale davanti sia a vocale sia a consonante, come in ciascun amico o bel ritratto, e non prevede l'apostrofo."
+        },
+        {
+          "domanda": "Come si struttura una sillaba e quando si definisce aperta o chiusa?",
+          "risposta": "Una sillaba è composta da un nucleo obbligatorio, costituito da una vocale o da un dittongo, che può essere preceduto da un attacco consonantico e seguito da una coda consonantica. Quando la sillaba termina per vocale ed è priva di coda si definisce aperta, come e, le e te in elefante. Quando invece presenta una consonante finale che chiude la vocale, come fan in elefante o dep in adepto, si definisce chiusa o implicata."
+        },
+        {
+          "domanda": "Quali gruppi di consonanti non si dividono mai nella sillabazione?",
+          "risposta": "Sebbene due consonanti diverse contigue di norma si separino (con la prima a chiusura della sillaba precedente e la seconda in apertura della successiva), esistono due eccezioni inseparabili. Non si dividono mai i gruppi formati dalla cosiddetta s pura, ossia s seguita da consonante come in di-sco, e i gruppi formati da consonante seguita da l oppure da r, come in ca-pra, sa-cro, flo-ta e gran-de."
+        }
+      ]
+    },
+    {
+      "titolo": "L'accento fonetico e la classificazione delle parole",
+      "testo": "L'accento può essere osservato da un punto di vista grafico oppure fonetico e fonologico. Sul piano grafico, l'italiano usa spesso l'accento con valore puramente diacritico o distintivo, cioè per differenziare nello scritto parole omografe che non hanno differenze di pronuncia legate a quell'accento, come avviene tra la e congiunzione e la è verbo, oppure tra la preposizione da e la terza persona del verbo dare (dà). L'accento fonetico vero e proprio, invece, è un accento intensivo: esso indica che la vocale su cui cade, chiamata vocale tonica, viene pronunciata con un'intensità maggiore rispetto alle altre vocali della parola. Ogni parola possiede un proprio accento fonetico, anche quando esso non viene rappresentato graficamente, come accade in poeta, dove l'intensità cade sulla e. Fanno eccezione i monosillabi, che non hanno un accento autonomo ma si appoggiano alla parola precedente o seguente, come dimostra il fatto che dà l'acqua si pronuncia unito con raddoppiamento fonosintattico. Nella scrittura italiana l'accento grafico fonetico si segna obbligatoriamente soltanto sulle parole tronche, mentre nei testi molto sorvegliati o scientifici può comparire facoltativamente all'interno di parola per sciogliere possibili ambiguità semantiche, come tra sèguito e seguìto, prìncipi e princìpi, sùbito e subìto. La sillaba che porta l'accento è detta sillaba tonica, mentre tutte le altre sillabe prive di accento sono dette atone; più precisamente, la sillaba atona che precede la tonica si chiama protonica (o pretonica) e quella che segue la tonica si chiama postonica, come in protesta, dove -te- è tonica, pro- è protonica e -sta è postonica. Contando sempre le sillabe a partire dalla fine della parola, le parole italiane si classificano in base alla posizione dell'accento. Una parola è tronca o ossitona quando l'accento cade sull'ultima sillaba, come in occupò. È piana o parossitona quando l'accento cade sulla penultima sillaba, come in occupato: questa è la stragrande maggioranza delle parole italiane, motivo per cui i parlanti italiani, in assenza di accento grafico finale, danno per scontata la pronuncia piana, diversamente dal francese che predilige l'accento sull'ultima sillaba. È sdrucciola o proparossitona quando l'accento cade sulla terzultima sillaba, come in occupa. Grazie alla morfologia italiana e all'uso dei clitici, cioè particelle pronominali che si attaccano alla fine della parola allungandola, esistono anche parole bisdrucciole, con accento sulla quartultima sillaba come occupala, e parole trisdrucciole, con accento sulla quintultima sillaba come faglielo.",
+      "check_points": [
+        {
+          "domanda": "Che differenza c'è tra accento diacritico e accento fonetico intensivo?",
+          "risposta": "L'accento diacritico ha una funzione puramente grafica e distintiva per evitare ambiguità tra parole scritte uguali, come è verbo rispetto a e congiunzione o dà rispetto a da, senza indicare una reale opposizione fonetica di intensità. L'accento fonetico è invece un accento intensivo presente in tutte le parole polisillabe, che segnala la vocale pronunciata con maggiore forza rispetto alle altre, anche quando non è scritto."
+        },
+        {
+          "domanda": "Come si classificano le parole in base alla posizione dell'accento?",
+          "risposta": "Contando sempre dall'ultima sillaba verso l'inizio, le parole sono tronche (ossitone) se l'accento cade sull'ultima sillaba, piane (parossitone) se cade sulla penultima, e sdrucciole (proparossitone) se cade sulla terzultima. Quando si aggiungono particelle pronominali clitiche alla fine della parola, si ottengono parole bisdrucciole con accento sulla quartultima sillaba, come occupala, e trisdrucciole sulla quintultima, come faglielo."
+        },
+        {
+          "domanda": "Cosa sono le sillabe protoniche e postoniche e come si comportano i monosillabi?",
+          "risposta": "All'interno di una parola, le sillabe prive di accento sono definite atone: quelle che precedono la sillaba tonica si chiamano protoniche (o pretoniche), mentre quelle che la seguono si chiamano postoniche. I monosillabi non possiedono un accento fonetico autonomo, nemmeno quando portano un accento grafico distintivo come dà, e nella catena del parlato si appoggiano alla parola che li precede o li segue."
+        }
+      ]
+    },
+    {
+      "titolo": "La prosodia e i tratti soprasegmentali tra parlato e scritto",
+      "testo": "La prosodia studia i tratti soprasegmentali della lingua, cioè tutti quei fenomeni sonori che superano il livello dei singoli segmenti costituiti dalle parole e contribuiscono insieme ai fonemi a costruire il significato comunicativo. Tra questi tratti rientrano l'accento, l'intonazione, l'intensità, la durata, il ritmo e il tono della voce, elementi che segnano una differenza fondamentale tra il canale parlato, dove sono naturalmente presenti, e il testo scritto, dove vanno perduti e possono essere recuperati solo in modo parziale. L'intonazione consiste nella curva melodica che indirizza il significato di un enunciato. Una frase come È andata così cambia completamente valore comunicativo a seconda del profilo intonativo: assume valore conclusivo se la curva discende verso la fine, interrogativo se la curva sale diventando più acuta sull'ultima vocale, ed esclamativo se l'ascesa è ancora più marcata e acuta. Esistono inoltre contorni intonativi specifici per una frase interrotta o sospesa (linea intonativa piatta), per un inciso o proposizione incidentale inserito nel discorso e per la citazione di parole altrui. In italiano l'intonazione è fondamentale perché permette di distinguere una domanda da un'affermazione senza modificare la sintassi, a differenza dell'inglese che ricorre all'inversione sintattica; d'altra parte, in italiano l'intonazione opera sull'intera frase, mentre nelle lingue tonali orientali come il cinese la variazione di tono su una singola vocale cambia il significato lessicale della parola stessa. Accanto all'intonazione agiscono l'intensità e la durata, che danno origine all'enfasi. Mentre l'intensità dell'accento di parola è fissa e non dipende dal parlante, l'enfasi è una scelta intenzionale con cui si dà rilievo a una parola o a una sillaba tramite voce più alta e maggiore durata per segnalare l'informazione nuova o contrastiva. Nella frase Benedetta mangia una mela, spostare l'enfasi su Benedetta, su mangia o su mela risponde a domande diverse e chiarisce quale elemento viene corretto o messo a fuoco. L'enfasi è anche alla base di costrutti sintattici tipici del parlato come le dislocazioni a destra e a sinistra, ad esempio La mela la mangia Benedetta. Il tono della voce rappresenta infine una qualità espressiva più intuitiva che misurabile, descritta tramite aggettivi qualificativi come nell'elenco stilato da Francesco Sabatini nel 1984 (tono pacato, minaccioso, sprezzante, arrabbiato, solenne, ironico, sarcastico e così via). Per restituire questi effetti sonori nello scritto si ricorre a strumenti compensativi: la punteggiatura (punti interrogativi ed esclamativi), la scelta lessicale esplicita che descrive l'emozione, l'ordine marcato delle parole come le dislocazioni, e marcatori testuali o tipografici quali le didascalie teatrali e il tutto maiuscolo per indicare una frase urlata.",
+      "check_points": [
+        {
+          "domanda": "Cosa sono i tratti soprasegmentali e quali profili può assumere l'intonazione?",
+          "risposta": "I tratti soprasegmentali sono fenomeni sonori come accento, intonazione, intensità, durata, ritmo e tono che agiscono oltre il livello delle singole parole. L'intonazione indirizza il senso dell'enunciato attraverso curve melodiche differenti: discendente per la conclusione, ascendente per la domanda, ancora più acuta per l'esclamazione, piatta in caso di interruzione, oppure modulata per segnalare incisi e citazioni. In italiano l'intonazione riguarda l'intera frase, diversamente dalle lingue tonali."
+        },
+        {
+          "domanda": "Che cos'è l'enfasi e in che modo influenza la sintassi?",
+          "risposta": "L'enfasi è il rilievo volontario dato a una sillaba o a una parola mediante maggiore intensità vocale e maggiore durata, usato di norma per mettere in evidenza l'informazione nuova o per correggere un'incomprensione. A differenza dell'accento lessicale, l'enfasi è decisa dal parlante e può spingere a modificare l'ordine lineare della frase. Essa è infatti all'origine delle dislocazioni a destra e a sinistra tipiche del parlato."
+        },
+        {
+          "domanda": "Come si possono recuperare nello scritto i tratti prosodici del parlato?",
+          "risposta": "Poiché la scrittura perde la dimensione sonora della prosodia, il testo scritto recupera questi segnali solo parzialmente attraverso la punteggiatura, come il punto esclamativo e il punto interrogativo. Si utilizzano inoltre un lessico specifico per esplicitare stati d'animo o intenzioni, l'ordine marcato delle parole tramite dislocazioni, e marcatori tipografici o testuali come le didascalie teatrali e il carattere tutto maiuscolo per suggerire il parlato urlato."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Che differenza c'è tra variante libera e variante combinatoria di un fonema?",
+      "back": "Le varianti, o allofoni, sono le diverse realizzazioni fonetiche possibili di un medesimo fonema, che non producono cambiamenti di significato. La variante libera dipende dalla scelta del parlante o da sue caratteristiche personali e ambientali, quali l'età, la provenienza geografica, l'umore, la situazione comunicativa o difetti di pronuncia come la erre moscia; ne sono esempi le consonanti aspirate calabresi e salentine, la gorgia toscana e il rotacismo romanesco. La variante combinatoria, al contrario, è imposta automaticamente dal contesto fonetico in cui il suono compare e si sottrae sia alla volontà del parlante sia ai fattori socioculturali. Ciò avviene per assimilazione anticipatoria, quando un suono viene attratto nell'orbita articolatoria del suono successivo e vi si conforma, come accade nella nasale di ancora o nella s di sdentato rispetto a stentato."
+    },
+    {
+      "front": "Che cos'è la gorgia toscana e quale processo fonetico la produce?",
+      "back": "La gorgia toscana è un fenomeno di variazione fonetica regionale ben riconoscibile, esemplificato dalla pronuncia aspirata di parole come Coca-Cola. Il processo fonetico alla sua base si chiama spirantizzazione ed è una trasformazione articolatoria che colpisce le consonanti occlusive collocate in posizione intervocalica, cioè tra due vocali. Nello specifico, una consonante occlusiva, caratterizzata da una chiusura completa del canale fonatorio, perde tale chiusura e viene pronunciata come una consonante costrittiva spirante o fricativa, lasciando passare l'aria con una sorta di aspirazione. Nonostante il nome possa apparire complesso, la spirantizzazione descrive proprio questo indebolimento dell'occlusione intervocalica che non cambia il significato delle parole ma costituisce una variante libera legata all'area geografica del parlante."
+    },
+    {
+      "front": "Perché la lettera z genera ambiguità ortografiche tra grafia semplice e doppia?",
+      "back": "In italiano la lettera z in posizione intervocalica viene pronunciata di norma come una consonante doppia o intensa, al pari di suoni come gli, gn e sc. Tuttavia, mentre la pronuncia è sempre rafforzata, la grafia oscilla secondo regole convenzionali che non riflettono direttamente il suono. Per questo motivo chi impara a scrivere è spesso portato a raddoppiare la z anche dove ne serve una sola, ad esempio nei gruppi con -zione come azione o eccezione, oppure in -zia, -zie e -zio come grazia, inezia e dazio. La z si scrive semplice anche nei composti il cui secondo elemento inizia per z, come prozia, e nei termini di origine greca o straniera come azoto e bazar, mentre si raddoppia in gruppi come -ezza, -ozzo, -uzzo e -izzare. L'addolcimento in sonora di queste z costituisce inoltre un errore di ipercorrettismo."
+    },
+    {
+      "front": "Come si distinguono le semiconsonanti Jod e Vav e quando si parla di semivocali?",
+      "back": "Le semiconsonanti sono suoni intermedi tra le vocali e le consonanti che si pronunciano all'interno di un dittongo insieme a una vocale piena. In italiano corrispondono ai simboli fonetici Jod, che rappresenta la i, e Vav, che rappresenta la u ed è talvolta trascritto anche con w ma letto Vav. La distinzione terminologica tra semiconsonante e semivocale dipende dalla posizione all'interno del dittongo. Quando la i o la u precede la vocale, dando luogo a un dittongo ascendente come in piatto, buono o ieri, il suo suono si avvicina maggiormente alla chiusura tipica delle consonanti e viene definita propriamente semiconsonante. Quando invece la i o la u segue la vocale, formando un dittongo discendente come in stai, poi o fauna, la sua articolazione è più vicina a quella di una vocale piena e prende il nome di semivocale."
+    },
+    {
+      "front": "Qual è l'algoritmo in due passaggi per distinguere un dittongo da uno iato?",
+      "back": "Per stabilire senza incertezze se due vocali vicine formino un dittongo (un'unica sillaba) oppure uno iato (due sillabe separate) si applica un algoritmo basato su due domande ordinate. La prima domanda consiste nel verificare se nella coppia vocalica siano presenti una i o una u. Se la risposta è negativa, si tratta immediatamente di uno iato e le due vocali vanno separate, come avviene in paese, boato o leone. Se la risposta è affermativa, si procede alla seconda domanda verificando se l'accento della parola cada proprio su quella i o su quella u. Se la i o la u è accentata, la sequenza è ancora uno iato e si divide, come in paura o nella coppia ia di poesia; se invece non è accentata, si tratta di un dittongo inseparabile, come in ieri, giostra, zaino e pneumatico."
+    },
+    {
+      "front": "Qual è la differenza tra elisione, troncamento e raddoppiamento fonosintattico?",
+      "back": "Elisione, troncamento e raddoppiamento fonosintattico sono fenomeni fonosintattici che si producono quando le parole entrano in contatto nella catena continua del parlato. L'elisione consiste nella caduta della vocale finale non accentata di una parola esclusivamente davanti alla vocale iniziale della parola successiva, ed è segnalata nella grafia dall'apostrofo, come in l'albero o un'amica. Il troncamento, chiamato anche apocope, è la caduta della vocale o della sillaba finale di una parola sia davanti a vocale sia davanti a consonante, come in ciascun amico o bel ritratto, e non richiede l'apostrofo (motivo per cui qual è si scrive staccato senza apostrofo). Il raddoppiamento fonosintattico è invece un fenomeno tipicamente orale per cui si pronuncia raddoppiata la consonante iniziale di una parola posta dopo una parola terminante in vocale, come in a ccasa."
+    },
+    {
+      "front": "Quali sono i componenti della sillaba e cosa distingue una sillaba aperta da una chiusa?",
+      "back": "La sillaba è una sequenza di suoni pronunciata con un'unica emissione di fiato, il cui elemento centrale e indispensabile è il nucleo, costituito sempre da una vocale oppure da un dittongo. Senza vocale o dittongo non può esistere alcuna sillaba. Il nucleo può essere preceduto da un attacco consonantico e può essere seguito da una coda consonantica, entrambi elementi facoltativi. Questa eventuale presenza della coda determina la classificazione della sillaba: quando una sillaba è priva di coda e termina quindi per vocale si definisce sillaba aperta, come le sillabe e, le e te nella parola elefante; quando invece una consonante segue il nucleo chiudendo la vocale si definisce sillaba chiusa o implicata, come accade nella sillaba fan di elefante oppure in dep di adepto e den di dente."
+    },
+    {
+      "front": "Quali regole governano la divisione in sillabe dei gruppi consonantici e dei gruppi vocalici?",
+      "back": "Nella divisione in sillabe, una vocale iniziale seguita da consonante fa sillaba a sé, una consonante semplice si unisce alla vocale successiva e le consonanti doppie si separano sempre. Quando si incontrano due consonanti diverse contigue, di regola si dividono attribuendo la prima alla sillaba precedente e la seconda alla successiva. Fanno tuttavia eccezione due gruppi inseparabili che fanno sillaba con la vocale che segue: la s pura, cioè s seguita da consonante come in di-sco e spa-zio, e i gruppi formati da consonante più l o consonante più r, come in ca-pra, sa-cro, flo-ta e gran-de. Per quanto riguarda le vocali, i dittonghi (sia ascendenti sia discendenti come pneu-ma-ti-co) e i trittonghi (come a-iuo-la) non si dividono mai, mentre gli iati si separano sempre, come in pa-e-se e pa-u-ra."
+    },
+    {
+      "front": "Come si classificano le parole italiane in base alla posizione dell'accento fonetico?",
+      "back": "L'accento fonetico italiano è un accento intensivo che conferisce maggiore forza articolatoria alla sillaba tonica rispetto alle sillabe atone, distinte in protoniche (prima della tonica) e postoniche (dopo la tonica). Contando sempre dalla fine della parola verso l'inizio, le parole si classificano in tronche o ossitone quando l'accento cade sull'ultima sillaba (occupò), piane o parossitone quando cade sulla penultima sillaba (occupato, categoria che comprende la stragrande maggioranza del lessico italiano), e sdrucciole o proparossitone quando cade sulla terzultima sillaba (occupa). Inoltre, grazie alla possibilità della morfologia italiana di aggiungere particelle pronominali clitiche alla fine della parola, si possono formare parole bisdrucciole con accento sulla quartultima sillaba, come occupala, e parole trisdrucciole con accento sulla quintultima sillaba, come faglielo. I monosillabi non hanno accento proprio e si appoggiano alle parole vicine."
+    },
+    {
+      "front": "Che cos'è la prosodia e quali elementi comprende nella comunicazione parlata e scritta?",
+      "back": "La prosodia riguarda i tratti soprasegmentali della lingua, cioè l'insieme degli effetti sonori che operano oltre i singoli segmenti delle parole e collaborano con i fonemi a determinare il significato del messaggio. Essa comprende l'accento, l'intonazione, l'intensità, la durata, il ritmo e il tono della voce. L'intonazione crea curve melodiche che distinguono enunciati conclusivi, interrogativi, esclamativi, sospesi, incidentali o citazioni, operando in italiano sull'intera frase anziché sulla singola parola come nelle lingue tonali. L'intensità e la durata producono l'enfasi, che mette in rilievo l'informazione nuova e genera dislocazioni a destra o a sinistra. Il tono della voce esprime infine atteggiamenti emotivi non misurabili. Poiché questi tratti si perdono nella scrittura, il testo scritto li recupera solo parzialmente tramite punteggiatura, lessico, ordine delle parole, didascalie e marcatori tipografici come il tutto maiuscolo."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un parlante calabrese che aspira alcune consonanti può decidere di correggere la propria pronuncia in un contesto formale, mentre un parlante italiano che pronuncia la parola 'ancora' non riesce a modificare la qualità della nasale prima della velare. Quale spiegazione rende conto di questa differenza?",
+      "opzioni": [
+        {
+          "testo": "Nel primo caso agisce una variante combinatoria legata al contesto regionale, mentre nel secondo interviene una variante libera imposta dall'ortografia.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel primo caso si tratta di una variante libera legata al parlante e controllabile, mentre nel secondo opera una variante combinatoria determinata dal contesto fonetico.",
+          "corretta": true
+        },
+        {
+          "testo": "Nel primo caso il parlante applica una spirantizzazione volontaria della consonante, mentre nel secondo si verifica una geminazione anticipata.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le consonanti aspirate regionali rientrano tra le varianti libere perché dipendono dalla provenienza o dalle abitudini del parlante, che può scegliere di correggerle. Al contrario, la nasale in 'ancora' è una variante combinatoria determinata per assimilazione anticipatoria dalla consonante velare seguente, quindi sfugge al controllo volontario. Il primo distrattore è insidioso perché inverte esattamente le due etichette: attribuisce alla variante regionale il carattere combinatorio e riduce a scelta libera un vincolo articolatorio."
+    },
+    {
+      "domanda": "Ascoltando un parlante toscano pronunciare 'Coca-Cola', uno studente nota che le consonanti occlusive tra due vocali perdono la chiusura completa e producono un suono aspirato continuo. A quale fenomeno corrisponde ciò che lo studente ha osservato?",
+      "opzioni": [
+        {
+          "testo": "Alla spirantizzazione, un processo che trasforma una consonante occlusiva intervocalica in una costrittiva fricativa senza cambiare il significato.",
+          "corretta": true
+        },
+        {
+          "testo": "Al rotacismo intervocalico, un processo che indebolisce l'articolazione delle occlusive trasformandole in vibranti sonore tra due vocali.",
+          "corretta": false
+        },
+        {
+          "testo": "All'assimilazione anticipatoria, un fenomeno combinatorio che adegua la consonante occlusiva alla qualità sonora della vocale precedente.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La gorgia toscana consiste proprio nella spirantizzazione dell'occlusiva intervocalica: gli organi articolatori non chiudono più completamente il canale, trasformando il suono occlusivo in una costrittiva spirante o fricativa. Questo mutamento fonetico non altera il significato della parola. Il distrattore più insidioso richiama il rotacismo, che però è un fenomeno diverso tipico del romanesco e riguarda il passaggio della laterale l alla vibrante r, non l'aspirazione delle occlusive."
+    },
+    {
+      "domanda": "Correggendo i compiti di un alunno, un insegnante trova scritto 'azzione' con due z, ma nota anche che un altro studente pronuncia 'grazia' e 'eccezione' con una z sonora addolcita. Come vanno interpretati questi due comportamenti?",
+      "opzioni": [
+        {
+          "testo": "Il primo errore deriva dalla regola ortografica dei gruppi in -zione, mentre il secondo riproduce correttamente la pronuncia intervocalica scempia.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo errore nasce da un raddoppiamento fonosintattico applicato alla grafia, mentre il secondo dipende dall'assimilazione anticipatoria della vocale.",
+          "corretta": false
+        },
+        {
+          "testo": "Il primo errore riflette la pronuncia effettivamente doppia della z intervocalica trasferita nella scrittura, mentre il secondo è un ipercorrettismo che evita il suono forte.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "In italiano la z tra due vocali si pronuncia intensa come una doppia, ma nei gruppi con -zione, -zia e simili la grafia convenzionale prevede una sola z: chi scrive 'azzione' trascrive quindi la resa fonetica reale ignorando la norma ortografica. La pronuncia sonora di 'grazia' ed 'eccezione' è invece un caso di ipercorrettismo, con cui in alcune aree si tenta di addolcire un suono percepito come troppo forte. Il primo distrattore è ingannevole perché scambia la norma ortografica per la causa dell'errore e considera scempia una consonante che in posizione intervocalica è invece intensa."
+    },
+    {
+      "domanda": "Uno studente deve dividere in sillabe le parole 'pneumatico' e 'poesia' e, applicando l'algoritmo visto a lezione, scopre che 'eu' resta unito mentre 'oe' e 'ia' si separano. Qual è la ragione esatta di questo diverso comportamento?",
+      "opzioni": [
+        {
+          "testo": "In 'pneumatico' le due vocali sono atone e formano uno iato debole, mentre in 'poesia' l'accento iniziale unisce la prima coppia.",
+          "corretta": false
+        },
+        {
+          "testo": "In 'pneumatico' la u non è accentata e forma un dittongo discendente, mentre in 'poesia' mancano i e u in 'oe' e la i di 'ia' porta l'accento.",
+          "corretta": true
+        },
+        {
+          "testo": "In 'pneumatico' la u precede la vocale tonica formando un dittongo ascendente, mentre in 'poesia' la presenza della o impedisce la fusione sillabica.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Secondo l'algoritmo, in 'pneumatico' nella coppia 'eu' è presente una u e l'accento della parola cade sulla a, quindi la u è atona e forma un dittongo discendente inseparabile. In 'poesia', invece, la prima coppia 'oe' non contiene né i né u (quindi è iato), mentre nella seconda coppia 'ia' l'accento cade proprio sulla i (generando un secondo iato). Il terzo distrattore è molto insidioso perché riconosce correttamente che 'eu' è un dittongo, ma inverte l'ordine delle lettere definendolo ascendente anziché discendente."
+    },
+    {
+      "domanda": "Mettendo a confronto la sequenza vocalica di 'piatto' con quella di 'zaino', quale differenza articolatoria e strutturale distingue i due dittonghi?",
+      "opzioni": [
+        {
+          "testo": "In 'piatto' la i segue la vocale comportandosi come semivocale piena, mentre in 'zaino' la i precede la vocale con chiusura consonantica.",
+          "corretta": false
+        },
+        {
+          "testo": "In 'piatto' le due vocali condividono lo stesso accento intensivo, mentre in 'zaino' la separazione sillabica impedisce la formazione di un'unica sillaba.",
+          "corretta": false
+        },
+        {
+          "testo": "In 'piatto' la semiconsonante Jod precede la vocale in un dittongo ascendente, mentre in 'zaino' la vocale precede la semivocale in un dittongo discendente.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "In 'piatto' la i (Jod) precede la vocale a ed è più vicina alla chiusura consonantica, dando origine a un dittongo ascendente; in 'zaino', invece, la vocale a precede la i, che assume un suono più vocalico e viene chiamata semivocale in un dittongo discendente. In entrambi i casi l'accento cade sulla vocale piena e le due lettere restano nella stessa sillaba. Il primo distrattore è particolarmente insidioso perché usa i termini tecnici corretti (semivocale, chiusura consonantica), ma ne inverte la distribuzione tra i due esempi."
+    },
+    {
+      "domanda": "Perché la forma 'un'amica' richiede l'apostrofo mentre 'qual è' e 'ciascun amico' si scrivono senza apostrofo, pur perdendo entrambi una vocale finale?",
+      "opzioni": [
+        {
+          "testo": "Perché in 'un'amica' avviene un'elisione davanti a vocale, mentre in 'qual è' e 'ciascun amico' opera un troncamento possibile anche davanti a consonante.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché 'un'amica' subisce un'apocope sillabica davanti a vocale, mentre 'qual è' mantiene l'accento diacritico sulla sillaba finale per evitare omografie.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché in 'un'amica' si verifica un raddoppiamento fonosintattico nella grafia, mentre in 'qual è' la vocale cade soltanto nella pronuncia veloce.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'elisione è la caduta della vocale finale atona davanti a una parola che inizia per vocale e viene segnalata dall'apostrofo, come in 'un'amica' da 'una amica'. Il troncamento, o apocope, è invece la caduta di una vocale o di una sillaba finale davanti sia a vocale sia a consonante, formando una parola tronca autonoma che non vuole l'apostrofo, come 'qual' in 'qual è' e 'ciascun' in 'ciascun amico'. Il secondo distrattore confonde proprio i due termini associando l'apocope a 'un'amica', mentre in realtà l'apocope è sinonimo di troncamento."
+    },
+    {
+      "domanda": "Analizzando le parole 'elefante' e 'disco', uno studente sostiene che la sillaba 'fan' e la sillaba 'di' hanno esattamente la stessa struttura di base. Quale correzione è necessaria?",
+      "opzioni": [
+        {
+          "testo": "La sillaba 'fan' è aperta perché la consonante finale si appoggia alla sillaba seguente, mentre 'di' è chiusa dalla s pura successiva.",
+          "corretta": false
+        },
+        {
+          "testo": "La sillaba 'fan' è chiusa perché possiede una coda consonantica dopo il nucleo, mentre 'di' è aperta perché la s pura forma sillaba con la consonante seguente.",
+          "corretta": true
+        },
+        {
+          "testo": "Entrambe le sillabe sono chiuse da una consonante, ma 'fan' manca di attacco consonantico mentre 'di' possiede un nucleo formato da un dittongo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La sillaba 'fan' ha un attacco (f), un nucleo vocalico (a) e una coda consonantica (n) che chiude la vocale, rendendola una sillaba chiusa o implicata. Al contrario, nella parola 'disco' il gruppo formato da s più consonante (s pura) non si divide e apre la seconda sillaba ('di-sco'), lasciando 'di' priva di coda e quindi aperta. Il primo distrattore è molto frequente tra gli studenti che, dividendo erroneamente 'dis-co' come per altri nessi consonantici, finiscono per invertire sillabe aperte e chiuse."
+    },
+    {
+      "domanda": "Confrontando il verbo 'dà' (in 'lui ti dà l'acqua') con la parola 'poeta' (che non ha accenti scritti), quale affermazione descrive correttamente il funzionamento dell'accento fonetico?",
+      "opzioni": [
+        {
+          "testo": "Il verbo 'dà' possiede un accento fonetico intensivo autonomo segnalato dalla grafia, mentre 'poeta' è privo di accento fonetico fino alla lettura.",
+          "corretta": false
+        },
+        {
+          "testo": "Entrambe le parole possiedono un accento diacritico, ma in 'poeta' esso cade sulla penultima sillaba e per convenzione si omette nello scritto.",
+          "corretta": false
+        },
+        {
+          "testo": "In 'dà' l'accento grafico è puramente diacritico e il monosillabo si appoggia alla parola seguente, mentre 'poeta' ha un accento intensivo sulla e.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "L'accento grafico su 'dà' ha valore esclusivamente diacritico (distintivo rispetto alla preposizione 'da'), perché i monosillabi non hanno un vero accento fonetico proprio e nella catena del parlato si appoggiano alla parola adiacente (provocando il raddoppiamento in 'dà l'acqua'). Al contrario, 'poeta' possiede un accento fonetico intensivo sulla e, anche se la grafia italiana non lo segnala non trattandosi di una parola tronca. Il primo distrattore è insidioso perché induce a credere che la presenza del segno grafico su 'dà' corrisponda a un reale accento intensivo autonomo."
+    },
+    {
+      "domanda": "Un parlante osserva che in italiano la maggior parte delle parole non richiede l'accento grafico finale, ma che forme lunghe come 'faglielo' spostano l'accento molto indietro rispetto alla fine della parola. Quale meccanismo spiega entrambi i fatti?",
+      "opzioni": [
+        {
+          "testo": "L'italiano ha per lo più parole piane con accento sulla penultima sillaba, e i clitici attaccati in coda generano parole trisdrucciole.",
+          "corretta": true
+        },
+        {
+          "testo": "L'italiano privilegia le parole tronche come il francese, e l'aggiunta di sillabe protoniche sposta l'accento sulla terzultima sillaba.",
+          "corretta": false
+        },
+        {
+          "testo": "L'italiano segna l'accento soltanto sulle parole sdrucciole, mentre i suffissi nominali trasformano le parole piane in bisdrucciole sulla quartultima sillaba.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In italiano la stragrande maggioranza delle parole è piana (parossitona), ragione per cui in assenza di accento grafico finale si dà per scontato che l'accento cada sulla penultima sillaba. Quando però si legano alla parola delle particelle pronominali clitiche, come in 'faglielo', la parola si allunga e l'accento viene a trovarsi sulla quintultima sillaba, dando luogo alle parole trisdrucciole. Il secondo distrattore confonde il comportamento dell'italiano con quello del francese (che invece è prevalentemente tronco) e chiama protoniche le particelle finali, che si trovano invece dopo la tonica."
+    },
+    {
+      "domanda": "Pronunciando 'Benedetta mangia una mela' per correggere qualcuno che aveva capito 'pera', il parlante alza intensità e durata sull'ultima parola, oppure riorganizza la frase in 'La mela la mangia Benedetta'. Che cosa dimostrano questi due comportamenti?",
+      "opzioni": [
+        {
+          "testo": "Dimostrano che l'italiano è una lingua tonale in cui l'altezza vocalica cambia il significato lessicale di una singola parola isolata.",
+          "corretta": false
+        },
+        {
+          "testo": "Dimostrano che l'enfasi prosodica segnala l'informazione nuova o contrastiva e può motivare strutture sintattiche tipiche del parlato come le dislocazioni.",
+          "corretta": true
+        },
+        {
+          "testo": "Dimostrano che l'accento fonetico della parola può essere spostato liberamente dal parlante per trasformare un'affermazione in una frase sospesa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'enfasi è un tratto soprasegmentale deciso dal parlante tramite maggiore intensità e durata per mettere in rilievo l'elemento nuovo o correggere un fraintendimento nel discorso. Questa esigenza espressiva non agisce solo sul piano sonoro, ma è anche alla base delle dislocazioni a destra e a sinistra che modificano l'ordine lineare della frase nel parlato. Il terzo distrattore è insidioso perché confonde l'enfasi volontaria sull'enunciato con l'accento lessicale della singola parola, che invece è fisso e non può essere spostato a piacere."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
