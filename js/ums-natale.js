@@ -229,7 +229,7 @@
       '<div class="xn-pop-kicker notranslate" translate="no">Una Mano Spensierata</div>' +
       '<h2 class="xn-pop-titolo">Questo sito &egrave; completamente gratuito</h2>' +
       '<p class="xn-pop-testo">Quest&rsquo;anno, sotto l&rsquo;albero, fai un regalo a chi si batte perch&eacute; un&rsquo;istruzione di qualit&agrave; sia davvero di tutti: di chi ha pochi mezzi, di chi lavora, di chi ha una famiglia a cui pensare.</p>' +
-      '<p class="xn-pop-grazie">Grazie, di cuore, a chi sceglier&agrave; di sostenerlo.</p>' +
+      '<p class="xn-pop-grazie">Grazie! Buone Feste 🎄🎁✨</p>' +
       '<div class="xn-pop-da"><span>Anche solo 1&nbsp;&euro; al mese</span></div>' +
     '</div>';
 
