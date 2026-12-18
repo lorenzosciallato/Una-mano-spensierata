@@ -1,25 +1,391 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "2 giugno 2027 – Esercizi di latitudine e longitudine geografica",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Coordinate geografiche, calcoli demografici, rappresentazioni grafiche, distribuzione spaziale e morfologia delle coste",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Calcolare e posizionare latitudine e longitudine su una griglia mediante il sistema sessagesimale.",
+      "Determinare l'incremento o decremento demografico medio annuo gestendo correttamente le frazioni d'anno.",
+      "Selezionare i dati utili per ricavare tassi, quozienti, indici e saldi demografici.",
+      "Costruire istogrammi a canne verticali e diagrammi cartesiani con serie storiche incomplete.",
+      "Calcolare la densità media del popolamento, descriverne i limiti e classificare i modelli di distribuzione spaziale e le forme costiere."
+    ],
+    "concetto_fondamentale": "L'analisi geografica quantitativa e morfologica richiede di mettere in relazione i dati corretti attraverso rapporti spaziali e temporali precisi, integrando il calcolo matematico con l'osservazione delle forme territoriali e dei processi che le generano.",
+    "nota_extra": "Prima di iniziare qualsiasi esercizio su griglia, numera subito tutti i paralleli e i meridiani lungo almeno due lati del foglio; nei problemi demografici e grafici, verifica invece unità di misura, frazioni su base 12 o 60 e valori massimi prima di tracciare gli assi o eseguire le divisioni.",
+    "domande_autovalutazione": [
+      "Perché nel calcolo delle coordinate geografiche conviene determinare prima la latitudine rispetto alla longitudine e come si gestiscono i primi?",
+      "In che modo si calcola l'incremento o decremento medio annuo quando l'intervallo temporale comprende un numero non intero di anni?",
+      "Qual è la regola generale per impostare il numeratore e il denominatore nei tassi demografici e come si ricava il saldo demografico complessivo?",
+      "Come vanno rappresentati su un diagramma cartesiano gli anni privi di rilevazione all'interno di una serie storica?",
+      "Perché la densità media del popolamento non è un parametro sufficiente da solo e quali modelli descrivono la distribuzione spaziale?",
+      "Quali differenze morfologiche e genetiche distinguono falesie, fiordi, valloni e rias?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "coordinate-geografiche",
+      "titolo_breve": "1. Latitudine e longitudine su griglia",
+      "sottotitolo": "Numerazione delle linee e stima sessagesimale dei primi",
+      "titolo_esteso": "1. Latitudine e longitudine su griglia",
+      "testo_modale": "<p>Il calcolo delle coordinate parte sempre dalla <strong>numerazione preventiva di tutti i paralleli e i meridiani</strong> presenti sul foglio a quadretti, individuando se ci si avvicina o ci si allontana dall'Equatore e dal meridiano di riferimento. Si determina prima la <strong>latitudine</strong>, parametro fisicamente oggettivo legato alla diversa lunghezza dei paralleli, e poi la <strong>longitudine</strong>.</p><ul><li><strong>Base sessagesimale:</strong> ogni grado è diviso in <strong>60 primi</strong>, quindi metà quadrato vale 30', un quarto 15', tre quarti 45', un terzo 20' e due terzi 40'.</li><li><strong>Precisione formale:</strong> se un punto giace esattamente su una linea, occorre indicare comunque <strong>00'</strong>; valori superiori a 59' rappresentano un errore concettuale.</li><li><strong>Esercizio inverso:</strong> date le coordinate, i gradi individuano la fascia e i primi permettono di tracciare le due linee che si incrociano nel punto esatto.</li></ul>"
+    },
+    {
+      "id": "dinamica-e-tassi-demografici",
+      "titolo_breve": "2. Variazioni e indicatori demografici",
+      "sottotitolo": "Incremento medio annuo, saldi, tassi e gestione dei dati",
+      "titolo_esteso": "2. Variazioni e indicatori demografici",
+      "testo_modale": "<p>Per calcolare l'<strong>incremento o decremento medio annuo</strong> si divide la variazione assoluta della popolazione per la popolazione iniziale, si moltiplica per 100 o per 1000 e si divide per il numero di anni trascorsi espressi in base 12 (ad esempio, sei mesi equivalgono a <strong>0,5 anni</strong>, non 0,6). Il risultato deve riportare il segno <strong>meno</strong> in caso di decremento o <strong>più</strong> in caso di incremento.</p><ul><li><strong>Regola del soggetto:</strong> nei tassi e nei quozienti il soggetto richiesto va sempre al <strong>numeratore</strong>, mentre la popolazione di riferimento va al denominatore.</li><li><strong>Dati inutili e mancanti:</strong> occorre scartare i dati superflui e ricavare quelli assenti per sottrazione (come i maschi dal totale meno le femmine per l'<strong>indice di mascolinità</strong>, o i non lavoratori per il <strong>tasso di dipendenza</strong>).</li><li><strong>Saldo demografico:</strong> si ottiene sommando il <strong>saldo naturale</strong> (nati meno morti) al <strong>saldo migratorio</strong> (immigrati meno emigrati).</li></ul>"
+    },
+    {
+      "id": "grafici-e-distribuzione-spaziale",
+      "titolo_breve": "3. Grafici, densità e distribuzione",
+      "sottotitolo": "Istogrammi con dati mancanti e modelli insediativi",
+      "titolo_esteso": "3. Grafici, densità e distribuzione",
+      "testo_modale": "<p>Nell'<strong>istogramma a canne verticali</strong> l'asse orizzontale ospita il tempo e l'asse verticale l'entità del fenomeno. Prima di disegnare le scale occorre sommare i sottogruppi per trovare il <strong>valore massimo del totale</strong> e individuare eventuali anni mancanti, che vanno comunque segnati sull'asse X collegando i totali adiacenti con una <strong>linea tratteggiata</strong> anziché continua.</p><ul><li><strong>Densità media:</strong> si calcola dividendo gli abitanti totali (numero di pallini per il valore di ciascun pallino) per l'<strong>area</strong> in km² (lato per lato, mai il perimetro).</li><li><strong>Limiti del parametro:</strong> la densità media consente confronti ma non descrive come le persone siano realmente disposte sul territorio.</li><li><strong>Modelli spaziali:</strong> le distribuzioni si classificano in <strong>sparsa</strong>, <strong>accentrata o aggregata</strong> e <strong>lineare</strong> (retta, a T, sinuosa), mai come casuali.</li></ul>"
+    },
+    {
+      "id": "geomorfologia-costiera",
+      "titolo_breve": "4. Morfologia ed evoluzione delle coste",
+      "sottotitolo": "Falesie, fiordi, valloni, rias e azione antropica",
+      "titolo_esteso": "4. Morfologia ed evoluzione delle coste",
+      "testo_modale": "<p>La costa è una zona dinamica modellata dall'interazione tra moto ondoso, correnti, maree, fiumi, ghiacciai e interventi umani. Tra le coste alte, la <strong>falesia</strong> subisce lo scalzamento al piede da parte delle onde e dei ciottoli sulla battigia, evolvendo come <strong>costa di arretramento</strong> per crolli successivi.</p><ul><li><strong>Fiordi:</strong> valli con sezione a <strong>U</strong> e pareti verticali scavate dall'erosione glaciale e poi invase dal mare, con valli laterali sospese (es. Scandinavia, Gran Bretagna).</li><li><strong>Valloni e rias:</strong> derivano entrambi da valli fluviali a <strong>V</strong> invase dal mare; i <strong>valloni</strong> (costa dalmata) sono paralleli alla linea di costa, mentre le <strong>rias</strong> (Spagna) sono perpendicolari.</li><li><strong>Azione antropica e forme elementari:</strong> scogliere soffolte o affioranti e rettificazioni modificano l'erosione; si distinguono coppie opposte come golfo/baia e promontorio/penisola, istmo e stretto.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Coordinate geografiche: latitudine, longitudine e uso della griglia",
+      "testo": "Il calcolo delle coordinate geografiche su una griglia a quadretti richiede innanzitutto un passaggio metodologico fondamentale: numerare immediatamente tutte le linee orizzontali dei paralleli e tutte le linee verticali dei meridiani lungo almeno due lati del foglio, partendo dai due riferimenti forniti. Questo accorgimento meccanico evita l'errore più frequente, cioè ruotare mentalmente il foglio o invertire il verso di crescita dei valori. Quando il meridiano di riferimento è indicato con 0 gradi, ci si trova sul meridiano fondamentale di Greenwich (o, in ambito italiano, si può richiamare Monte Mario come riferimento storico), per cui spostandosi verso destra i valori crescono a est mentre verso sinistra crescono a ovest. Se invece il meridiano dato non è lo zero, ad esempio 10 gradi est oppure 20 gradi ovest, bisogna verificare con attenzione se ci si sta avvicinando o allontanando dal meridiano fondamentale: procedendo verso sinistra da 10 gradi est i valori diminuiscono fino allo zero per poi passare a ovest, mentre procedendo verso sinistra da 20 gradi ovest i valori aumentano progressivamente. Lo stesso principio vale per i paralleli rispetto all'Equatore: a nord dell'Equatore i gradi aumentano salendo verso l'alto e diminuiscono scendendo verso il basso, mentre a sud dell'Equatore i valori aumentano scendendo verso il Polo Sud e diminuiscono salendo verso l'Equatore, con la possibilità di attraversare la linea equatoriale stessa se il punto di partenza è vicino a zero gradi. Nell'analisi di un punto segnato sulla griglia occorre ricavare per prima la latitudine, definita come distanza angolare dall'Equatore. La precedenza logica spetta alla latitudine perché è un dato fisicamente oggettivo: mentre i meridiani sono tutti circonferenze uguali tra loro, i paralleli sono tutti diversi per lunghezza, diminuendo progressivamente dall'Equatore verso i poli a eccezione delle coppie simmetriche nei due emisferi. Per esprimere sia la latitudine sia la longitudine non basta il grado intero, poiché il grado indica soltanto l'intera fascia compresa tra due linee; per individuare il punto preciso all'interno del quadrato si ricorre ai primi, ricordando che ogni grado è suddiviso secondo il sistema sessagesimale in 60 primi, esattamente come un'ora è divisa in 60 minuti. Di conseguenza, metà lato del quadrato corrisponde a 30 primi, un quarto a 15 primi, tre quarti a 45 primi, un terzo a 20 primi e due terzi a 40 primi. Un errore grave consiste nell'indicare valori come 70 o 80 primi, poiché dimostra di non padroneggiare la base 60. Quando un punto cade esattamente sopra una linea di parallelo o di meridiano è obbligatorio scrivere comunque 00 primi per distinguere la linea esatta dall'intera fascia. Nell'esercizio inverso, conoscendo le coordinate, si procede dalla fascia alla linea precisa tracciando le due rette corrispondenti a latitudine e longitudine fino al loro punto d'incrocio.",
+      "check_points": [
+        {
+          "domanda": "Perché è indispensabile numerare subito tutti i paralleli e i meridiani prima di leggere le coordinate?",
+          "risposta": "Numerare preliminarmente le linee orizzontali e verticali su almeno due lati della griglia elimina il rischio di confondere la direzione di crescita dei gradi. Questo passaggio risulta decisivo soprattutto quando i riferimenti forniti non coincidono con lo zero o si trovano nell'emisfero australe o a ovest del meridiano fondamentale. In tali casi, infatti, avvicinarsi all'Equatore o al meridiano di riferimento comporta una diminuzione dei valori numerici anziché un aumento."
+        },
+        {
+          "domanda": "Per quale ragione geografica si calcola la latitudine prima della longitudine?",
+          "risposta": "La latitudine rappresenta un dato fisicamente oggettivo legato alla forma stessa della Terra. A differenza dei meridiani, che hanno tutti la medesima lunghezza, i paralleli possiedono lunghezze diverse che si riducono progressivamente dal diametro massimo dell'Equatore fino ai punti polari. Per questo motivo la distanza angolare dall'Equatore costituisce il primo riferimento strutturale su cui impostare la lettura della posizione."
+        },
+        {
+          "domanda": "Come si ragiona sui primi e quale errore concettuale va evitato?",
+          "risposta": "Poiché ogni grado è suddiviso in 60 primi secondo il sistema sessagesimale, la posizione interna al quadrato della griglia si stima per frazioni di 60: 30 primi per la metà, 15 per un quarto, 45 per tre quarti, 20 per un terzo e 40 per due terzi. L'errore da evitare assolutamente è attribuire valori pari o superiori a 60, come 70 o 80 primi, che rivelano la confusione con il sistema decimale. Inoltre, se il punto giace esattamente su una linea, occorre specificare sempre 00 primi."
+        }
+      ]
+    },
+    {
+      "titolo": "Calcolo dell'incremento o decremento demografico medio annuo",
+      "testo": "Il calcolo dell'incremento o decremento medio annuo serve a mettere in relazione due rilevazioni della popolazione di un territorio effettuate in date diverse, trasformando una variazione assoluta in un tasso medio annuale comparabile. Il procedimento inizia confrontando i due dati temporali per capire immediatamente se si è verificato un aumento oppure una diminuzione. Nel caso concreto analizzato per il Paese X, la popolazione passa da 23.618.420 abitanti al 1° gennaio 2009 a 22.086.560 unità al 30 giugno 2016: poiché il valore finale è inferiore a quello iniziale, si tratta chiaramente di un decremento. Il primo passaggio matematico consiste nel calcolare la variazione assoluta mediante sottrazione, ottenendo una differenza di 1.531.860 abitanti in meno. Questo scarto rappresenta il numeratore del rapporto, poiché costituisce l'entità effettiva del cambiamento avvenuto nel periodo osservato, indipendentemente dal fatto che sia dovuto a saldi naturali o migratori non specificati. Al denominatore va collocata la popolazione iniziale di riferimento, cioè i 23.618.420 abitanti presenti all'inizio dell'intervallo nel 2009, perché la variazione va sempre rapportata alla base di partenza su cui si è prodotta. Dividendo 1.531.860 per 23.618.420 si ottiene la variazione relativa complessiva sull'intero arco temporale; per evitare numeri decimali scomodi ricchi di zeri iniziali, il rapporto viene moltiplicato per 100 al fine di esprimerlo in percentuale oppure per 1000 per esprimerlo in per mille. Tuttavia il problema richiede un valore medio annuo, quindi il risultato va ulteriormente diviso per il numero esatto di anni trascorsi tra le due date. Qui si annida un errore molto comune legato al calcolo della frazione di anno: dal 1° gennaio 2009 al 1° gennaio 2016 trascorrono esattamente 7 anni pieni, ma la rilevazione finale è fissata al 30 giugno 2016, aggiungendo quindi sei mesi pieni. Poiché l'anno è composto da 12 mesi e non da 10, il 30 giugno corrisponde statisticamente a metà anno, cioè a 6 dodicesimi ovvero 0,5 anni, portando il divisore temporale a 7,5 e mai a 7,6. Allo stesso modo, tre mesi corrispondono a 0,25 anni, nove mesi a 0,75 anni e undici mesi a 11 dodicesimi, evitando l'errore di scrivere la cifra del mese direttamente dopo la virgola. Eseguendo l'operazione completa con divisore 7,5 si ottiene un valore di 0,86% oppure di 8,64 per mille. Infine, è essenziale anteporre il segno meno davanti al risultato finale, scrivendo -0,86% o -8,64‰, oppure mantenere il segno negativo lungo tutto il procedimento, così da dichiarare in modo inequivocabile che la popolazione ha subito un decremento e non un incremento.",
+      "check_points": [
+        {
+          "domanda": "Quali termini vanno collocati rispettivamente al numeratore e al denominatore per calcolare la variazione demografica?",
+          "risposta": "Al numeratore va inserita la variazione assoluta della popolazione, ottenuta sottraendo la popolazione iniziale da quella finale o calcolandone lo scarto con il relativo segno. Al denominatore va invece collocata la popolazione iniziale di riferimento, ossia il numero di abitanti registrato alla prima data disponibile. Questo rapporto misura l'incidenza relativa del cambiamento rispetto alla dimensione originaria del territorio."
+        },
+        {
+          "domanda": "Perché l'intervallo dal 1° gennaio 2009 al 30 giugno 2016 equivale a 7,5 anni e non a 7,6?",
+          "risposta": "Tra il 1° gennaio 2009 e il 1° gennaio 2016 trascorrono sette anni interi, cui si aggiungono i sei mesi che arrivano fino al 30 giugno 2016. Poiché un anno solare si divide in dodici mesi e non in dieci, sei mesi rappresentano esattamente la metà dell'anno, cioè 6/12 pari a 0,5. Scrivere 7,6 costituirebbe un errore concettuale analogo a trattare i mesi come decimi invece che come dodicesimi."
+        },
+        {
+          "domanda": "Come si indica formalmente la differenza tra un incremento e un decremento nel risultato finale?",
+          "risposta": "La natura della variazione deve essere esplicitata attraverso il segno algebrico davanti al risultato finale, arrotondato in genere a due cifre decimali. Se la popolazione è diminuita si antepone il segno meno al valore percentuale o per mille, mentre se la popolazione è aumentata si antepone il segno più. È inoltre buona norma impostare chiaramente tutti i passaggi del calcolo per rendere leggibile il ragionamento seguito."
+        }
+      ]
+    },
+    {
+      "titolo": "Tassi, quozienti, saldi demografici e gestione dei dati inutili o mancanti",
+      "testo": "Gli esercizi sugli indicatori demografici valutano la capacità di selezionare le informazioni pertinenti, scartare eventuali dati inutili inseriti appositamente nel testo e ricavare per differenza i dati mancanti necessari al calcolo. La regola cardine che governa ogni tasso, quoziente o indicatore è che il soggetto specificato dalla domanda va sempre al numeratore, mentre la popolazione di riferimento va al denominatore. Considerando l'esempio di una città di 220.350 abitanti in cui 78.560 sono femmine e 140.500 (o 140.550 nella variante successiva) sono in età lavorativa, se viene chiesta la percentuale di popolazione in età lavorativa occorre dividere 140.500 per il totale di 220.350 e moltiplicare per 100, ignorando completamente il numero delle femmine che rappresenta in quel quesito un dato inutile. Analogamente, per trovare la percentuale di femmine si divide 78.560 per 220.350 e si moltiplica per 100. Quando invece viene richiesto l'indice di mascolinità, noto anche come sex ratio, manca il numero dei maschi: bisogna quindi ricavarlo per sottrazione togliendo le 78.560 femmine dai 220.350 abitanti totali, ottenendo 141.790 maschi. Mettendo il soggetto (i maschi) al numeratore e le femmine al denominatore si ottiene un rapporto di 1,80, che significa 1,8 maschi per ogni femmina, oppure 180 maschi ogni 100 femmine moltiplicando per 100, evidenziando un forte squilibrio demografico. Lo stesso rigore si applica ai flussi anagrafici annuali: se in un anno si registrano 4.320 immigrati e 9.680 emigrati, il tasso di immigrazione si calcola dividendo 4.320 per l'intera popolazione di riferimento (220.350) e moltiplicando per 100 (1,96%), mentre il tasso di emigrazione divide 9.680 per 220.350 per 100 (4,39%), senza mai dividere i due flussi tra loro. La differenza tra immigrati ed emigrati (4.320 meno 9.680) fornisce il saldo migratorio, pari a -5.360 unità, negativo perché le uscite superano gli ingressi. Allo stesso modo, conoscendo 1.250 nati e 970 morti nell'anno, i tassi di natalità (0,57%) e di mortalità (0,44%) si ottengono rapportando ciascun evento alla popolazione iniziale di 220.350 abitanti, senza sommare i nuovi nati al denominatore perché il fenomeno avviene nel corso dell'anno. La differenza tra nati e morti definisce il saldo naturale, positivo in questo caso; sommando algebricamente il saldo naturale e il saldo migratorio si ottiene il saldo demografico complessivo, equivalente a sommare chi si aggiunge all'anagrafe (nati più immigrati) e sottrarre chi esce (morti più emigrati). Infine, per il tasso di dipendenza si sottrae la popolazione in età lavorativa dal totale per ricavare i dipendenti (bambini e pensionati, pari a 79.800) e li si divide non per tutta la popolazione, bensì per i soli lavoratori (140.550), ottenendo 0,57 ovvero il 57%.",
+      "check_points": [
+        {
+          "domanda": "Come si imposta l'indice di mascolinità quando il testo fornisce solo gli abitanti totali e il numero delle femmine?",
+          "risposta": "Poiché il dato dei maschi non è fornito direttamente, occorre prima ricavarlo per sottrazione togliendo il numero delle femmine dalla popolazione totale. Successivamente si applica la regola del soggetto al numeratore, dividendo il numero dei maschi per il numero delle femmine. Il risultato può essere espresso come rapporto unitario (maschi per ogni femmina) oppure moltiplicato per 100 (maschi ogni 100 femmine)."
+        },
+        {
+          "domanda": "Qual è la differenza tra saldo naturale, saldo migratorio e saldo demografico complessivo?",
+          "risposta": "Il saldo naturale misura il bilancio biologico della popolazione ed è dato dalla differenza tra i nati e i morti, mentre il saldo migratorio misura gli spostamenti territoriali sottraendo gli emigrati agli immigrati. Il saldo demografico complessivo rappresenta la variazione totale effettiva dell'anno e si ricava sommando algebricamente il saldo naturale e il saldo migratorio. In alternativa, si può calcolare sommando nati e immigrati e sottraendo morti ed emigrati."
+        },
+        {
+          "domanda": "Quale denominatore si utilizza per il tasso di dipendenza e come si ricava il numeratore?",
+          "risposta": "Il numeratore è costituito dalla popolazione non attiva, ovvero bambini non ancora in età lavorativa e anziani pensionati, che si ricava sottraendo gli abitanti in età lavorativa dalla popolazione totale. A differenza dei tassi di natalità o migrazione, il tasso di dipendenza non si divide per il totale degli abitanti ma per i soli abitanti in età lavorativa. Il quoziente indica quante persone non lavoratrici gravano economicamente su ciascun lavoratore."
+        }
+      ]
+    },
+    {
+      "titolo": "Costruzione di istogrammi a canne verticali e gestione delle serie incomplete",
+      "testo": "La costruzione di un grafico cartesiano combinato con istogrammi richiede un'attenta fase di pianificazione preliminare prima di tracciare qualsiasi linea sul foglio. Nell'esercizio tipico viene fornita una tabella con i dati di maschi e femmine rilevati in diversi anni e si chiede di costruire un istogramma per maschi e femmine raffigurando sullo stesso diagramma anche l'andamento del totale della popolazione. Per convenzione, nell'istogramma a canne verticali l'asse orizzontale delle ascisse (X) ospita la variabile temporale, cioè gli anni, mentre l'asse verticale delle ordinate (Y) ospita l'entità del fenomeno espressa in numero di abitanti; nell'istogramma a canne orizzontali i due ruoli risulterebbero invertiti. Prima di graduare gli assi bisogna esaminare attentamente la sequenza temporale dei dati: nell'esempio proposto dal 1975 al 2015 con cadenza quinquennale (1975, 1980, 1990, 1995, 2000, 2005, 2015), saltano subito all'occhio due lacune temporali corrispondenti al 1985 e al 2010. Questi anni mancanti non devono essere ignorati né eliminati comprimendo l'asse orizzontale, perché altrimenti la scala temporale risulterebbe distorta: l'asse X va invece suddiviso regolarmente in tutti i nove intervalli quinquennali dal 1975 al 2015, lasciando lo spazio corrispondente al 1985 e al 2010 privo di barre. Il secondo controllo preliminare riguarda l'asse verticale: per evitare di accorgersi a metà lavoro che il grafico esce dal foglio, è indispensabile calcolare subito il totale della popolazione per ogni anno disponibile sommando femmine e maschi (60+56 nel 1975, 40+50 nel 1980, 44+32 nel 1990, 32+44 nel 1995, 40+48 nel 2000, 54+52 nel 2005 e 58+60 nel 2015). Individuato il valore massimo assoluto, che in questa serie è 118 nel 2015, si imposta l'asse delle ordinate fino a 120 suddividendolo in tacche regolari (ogni 5, 10 o 20 unità). A questo punto, in corrispondenza di ogni anno noto, si disegnano due barre verticali affiancate mantenendo sempre lo stesso ordine e usando preferibilmente due colori distinti per maschi e femmine, portandole all'altezza indicata sull'asse Y. Sopra ciascuna coppia di barre si segna un puntino all'altezza del rispettivo totale annuo. Infine, si collegano i puntini dei totali per mostrare l'evoluzione complessiva della popolazione: tra annate consecutive dotate di dati certi si traccia una linea continua, mentre nei tratti che attraversano gli anni privi di rilevazione (tra il 1980 e il 1990 e tra il 2005 e il 2015) è obbligatorio usare una linea tratteggiata, per segnalare visivamente che non si conosce l'andamento reale intermedio.",
+      "check_points": [
+        {
+          "domanda": "Come vanno posizionati gli assi in un istogramma a canne verticali e quali calcoli preliminari occorrono?",
+          "risposta": "Sull'asse orizzontale delle ascisse si riporta il tempo espresso in anni, mentre sull'asse verticale delle ordinate si riporta la quantità del fenomeno. Prima di disegnare le tacche è indispensabile sommare i dati di maschi e femmine per ciascun anno al fine di conoscere il totale massimo della serie. In questo modo si sceglie una scala verticale adeguata che contenga comodamente tutti i valori senza dover rifare il grafico."
+        },
+        {
+          "domanda": "Come si gestiscono sull'asse temporale gli anni privi di dati rilevati?",
+          "risposta": "Gli anni mancanti all'interno di una serie periodica regolare vanno comunque inseriti e distanziati correttamente sull'asse orizzontale, esattamente come quelli dotati di dati. In corrispondenza di tali anni non si disegna alcuna barra verticale perché i valori non sono noti. Mantenere gli spazi corretti preserva la proporzionalità temporale del diagramma cartesiano."
+        },
+        {
+          "domanda": "Quale differenza grafica distingue i collegamenti tra i totali in presenza e in assenza di dati intermedi?",
+          "risposta": "I puntini che rappresentano il totale della popolazione vengono uniti da una linea continua quando collegano due rilevazioni consecutive effettivamente presenti nella tabella. Quando invece il collegamento attraversa un anno mancante, come tra il 1980 e il 1990 o tra il 2005 e il 2015, la linea deve essere rigorosamente tratteggiata. Il tratteggio esprime l'incertezza statistica sull'andamento reale avvenuto nell'intervallo non misurato."
+        }
+      ]
+    },
+    {
+      "titolo": "Densità media del popolamento, limiti analitici e modelli di distribuzione spaziale",
+      "testo": "L'analisi quantitativa e qualitativa del popolamento su un territorio si articola in due passaggi distinti ma complementari: il calcolo della densità media e la descrizione del modello di distribuzione spaziale. La densità media del popolamento si definisce come il rapporto tra il numero totale degli abitanti di un territorio e la sua superficie, espressa in chilometri quadrati, con unità di misura indicata come ab/km² (con il numero due all'apice). Negli esercizi su griglie quadrate, ogni territorio contiene un certo numero di pallini e riporta la lunghezza del lato del quadrato insieme al valore demografico di ciascun pallino (ad esempio 1, 2, 4,5, 7 o 20 abitanti per pallino). Per trovare il numeratore si contano i pallini e li si moltiplica per il valore unitario assegnato: così 9 pallini con valore 1 danno 9 abitanti, mentre con valore 2 danno 18 abitanti. Per trovare il denominatore bisogna calcolare l'area del quadrato moltiplicando il lato per se stesso (1×1 uguale 1 km², 2×2 uguale 4 km², 12×12 uguale 144 km²), prestando massima attenzione a non commettere l'errore tipico di sommare i quattro lati calcolando il perimetro anziché l'area. Sebbene la densità media sia uno strumento indispensabile per confrontare realtà territoriali molto diverse per estensione assoluta — come accade confrontando scuole o province di dimensioni differenti — essa presenta un limite fondamentale: essendo una media aritmetica, non fornisce alcuna informazione su come gli abitanti siano effettivamente distribuiti nello spazio. Una stessa densità media può infatti nascondere situazioni opposte, come avviene nelle Marche dove la popolazione si concentra fortemente lungo la fascia costiera rispetto all'entroterra, oppure in un percorso universitario dove una stessa media voti può derivare da rendimenti molto diversi nel tempo. Per superare questo limite si ricorre alla descrizione del modello di distribuzione spaziale, che si divide in tre macrocategorie principali: sparso, accentrato (o aggregato, o centralizzato se posto al centro del riquadro) e lineare. All'interno di queste categorie occorre specificare i dettagli osservabili, ad esempio utilizzando i punti cardinali per segnalare un addensamento asimmetrico verso sud-est oppure distinguendo una distribuzione lineare retta e perpendicolare da una a T (come un incrocio stradale) o da una lineare sinuosa che segue le curve di un elemento naturale come un fiume. È infine un errore geografico gravissimo definire una distribuzione sparsa come «casuale»: in geografia nessun insediamento umano o fenomeno territoriale è casuale, poiché anche la dispersione apparente obbedisce sempre a cause precise come la morfologia collinare, la disponibilità d'acqua, l'organizzazione poderale o la proprietà fondiaria.",
+      "check_points": [
+        {
+          "domanda": "Come si calcola la densità media su un riquadro territoriale e qual è l'errore geometrico più frequente?",
+          "risposta": "La densità media si ottiene dividendo il numero totale degli abitanti — calcolato moltiplicando il numero dei pallini per il valore di ciascun pallino — per la superficie del quadrato espressa in chilometri quadrati. L'errore geometrico più frequente consiste nel calcolare il perimetro del quadrato sommando i quattro lati invece di calcolarne l'area moltiplicando il lato per se stesso. Il risultato finale va sempre espresso in abitanti per chilometro quadrato."
+        },
+        {
+          "domanda": "Perché la densità media del popolamento non è un parametro sufficiente da solo?",
+          "risposta": "Pur essendo molto utile per mettere a confronto territori di dimensioni assolute diverse, la densità media restituisce soltanto un valore medio statistico. Essa non rivela se gli abitanti siano concentrati in un unico polo, allineati lungo una costa o dispersi in piccoli nuclei sul territorio. Di conseguenza, due aree con la medesima densità media possono presentare assetti insediativi e geografici profondamente differenti."
+        },
+        {
+          "domanda": "Quali sono le macrocategorie dei modelli di distribuzione spaziale e perché non si deve mai scrivere «casuale»?",
+          "risposta": "Le tre macrocategorie principali sono la distribuzione sparsa, quella accentrata o aggregata e quella lineare, che possono essere ulteriormente precisate tramite i punti cardinali o aggettivi come sinuosa o a T. In geografia è vietato definire una distribuzione come casuale perché la collocazione di case, abitanti o attività non dipende mai dal caso. Anche un insediamento sparso risponde a logiche geografiche precise, quali la disponibilità idrica, il rilievo o la struttura agraria."
+        }
+      ]
+    },
+    {
+      "titolo": "Geomorfologia costiera: falesie, fiordi, valloni, rias e modellamento antropico",
+      "testo": "La fascia costiera è un ambiente dinamico in continuo movimento generato dall'interazione tra l'azione del mare — attraverso moto ondoso, correnti superficiali e maree — e la terraferma. Una prima macrodistinzione separa le coste alte dalle coste basse. Tra le coste alte spicca la falesia, caratterizzata da un versante ripido soggetto allo scalzamento al piede operato dalle onde e dai materiali trasportati lungo la linea di battigia, come ciottoli e sabbia. Questa pressione erosiva continua scava la base della parete rocciosa fino a provocarne il crollo nel lungo termine, rendendo la falesia una tipica costa di arretramento la cui velocità di evoluzione varia in base al tipo di roccia, all'energia del moto ondoso e all'ampiezza dell'onda di marea. Altre coste articolate derivano invece dall'invasione marina di valli precedentemente modellate da agenti continentali. I fiordi, diffusi lungo la penisola scandinava e in Gran Bretagna, sono il risultato dell'esarazione glaciale: hanno una caratteristica sezione trasversale a U, con pareti molto verticali e fondovalle relativamente piatto, esattamente come le valli alpine scavate dalle grandi calotte glaciali durante le ere glaciali e poi invase dal mare al termine della fusione. Poiché il ghiacciaio principale scava in profondità scorrendo verso il basso sotto la spinta della gravità, le valli laterali minori rimangono sospese in quota rispetto al solco principale. In un ghiacciaio alpino si distinguono inoltre il circo glaciale, bacino collettore dove si accumulano e si alimentano le nevi durante la stagione fredda mediante ripascimento, e il bacino ablatore, dove nella stagione calda prevalgono la fusione e le acque di scioglimento. I valloni e le rias condividono con i fiordi l'invasione da parte del mare in seguito a variazioni del livello marino, ma si differenziano nettamente per la loro origine fluviale: entrambi derivano infatti da valli scavate dai fiumi con sezione a V. Ciò che distingue le due forme è l'orientamento rispetto alla costa: i valloni, tipici della costa dalmata, croata, montenegrina e albanese lungo l'Adriatico, sono costituiti da valli fluviali parallele alla linea di costa, mentre le rias, caratteristiche soprattutto dell'ambiente spagnolo, corrispondono a valli fluviali perpendicolari alla linea di costa. Accanto ai processi naturali agisce infine il modellamento antropico attraverso opere come le scogliere soffolte o affioranti, che riducono l'erosione e deviano i punti di incidenza di maree e correnti, la rettificazione delle coste e la realizzazione di invasi artificiali. Sul piano descrittivo delle forme elementari di contatto tra terra e acqua si riconoscono infine coppie di opposti: l'insenatura marina nella terraferma (golfo o baia) si oppone alla sporgenza terrestre nel mare (promontorio o penisola), così come l'istmo, stretta striscia di terra tra due mari, si oppone allo stretto, braccio d'acqua compreso tra due terre.",
+      "check_points": [
+        {
+          "domanda": "Come si forma e come evolve una costa a falesia?",
+          "risposta": "La falesia è una costa alta sottoposta all'azione erosiva costante del moto ondoso e delle correnti lungo la linea di battigia. Le onde, trascinando sabbia e ciottoli, esercitano uno scalzamento alla base della parete rocciosa che ne mina la stabilità fino a causarne il crollo. Per questo motivo le falesie costituiscono coste di arretramento, la cui intensità erosiva dipende dalla litologia della roccia, dalla forza delle onde e dall'escursione di marea."
+        },
+        {
+          "domanda": "Quali differenze distinguono i fiordi dai valloni e dalle rias?",
+          "risposta": "I fiordi hanno origine glaciale e presentano una caratteristica sezione a U con pareti verticali e valli laterali sospese, invase dal mare dopo lo scioglimento dei ghiacciai. Valloni e rias derivano invece da valli fluviali con sezione a V successivamente sommerse dal mare. La distinzione tra questi ultimi due riguarda l'orientamento: i valloni sono paralleli alla linea di costa, mentre le rias sono perpendicolari ad essa."
+        },
+        {
+          "domanda": "In che modo l'azione antropica interviene sul modellamento delle coste e quali sono le principali forme opposte di contatto terra-mare?",
+          "risposta": "L'uomo modifica artificialmente le coste mediante scogliere soffolte o affioranti per contenere l'erosione e deviare correnti e maree, oltre che tramite rettificazioni e invasi artificiali. Sul piano morfologico elementare si contrappongono forme speculari: al golfo o alla baia, dove il mare entra nella terraferma, corrispondono il promontorio o la penisola, dove la terra si protende nel mare. Allo stesso modo l'istmo, lingua di terra tra due acque, è l'opposto dello stretto, canale d'acqua tra due terre."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Come si determinano latitudine e longitudine di un punto su una griglia a quadretti?",
+      "back": "Per determinare correttamente le coordinate su una griglia occorre innanzitutto numerare tutti i paralleli e i meridiani su almeno due lati, verificando se i valori crescono o decrescono rispetto all'Equatore e al meridiano fondamentale di riferimento. Si calcola prima la latitudine, che è la distanza angolare dall'Equatore ed è un parametro fisicamente oggettivo poiché i paralleli hanno lunghezze diverse dall'Equatore ai poli, a differenza dei meridiani che sono tutti uguali. Individuato il parallelo di riferimento sotto o sopra il punto, si stimano i primi ricordando che ogni grado è suddiviso in 60 primi: metà quadrato vale 30 primi, un quarto 15, tre quarti 45, un terzo 20 e due terzi 40. Se il punto cade esattamente sulla linea occorre scrivere 00 primi, evitando sempre valori superiori a 59."
+    },
+    {
+      "front": "Quali errori bisogna evitare nel calcolare i primi e nell'orientare una griglia geografica?",
+      "back": "L'errore più grave nell'orientamento consiste nel ruotare mentalmente il foglio leggendo la lettera N di Nord e immaginando che il Nord si trovi a sinistra, perdendo così il riferimento di Est e Ovest; in realtà ogni etichetta si riferisce alla singola linea di parallelo o meridiano. Un secondo errore frequente riguarda i paralleli a sud dell'Equatore o i meridiani a ovest di Greenwich, dove l'avvicinamento alle linee zero fa diminuire i numeri anziché aumentarli. Sul piano sessagesimale, l'errore più serio è scrivere valori come 70 o 80 primi, dimostrando di confondere la base 60 con il sistema decimale, oppure omettere 00 primi quando un punto coincide esattamente con una linea della griglia."
+    },
+    {
+      "front": "Come si calcola l'incremento o decremento demografico medio annuo con un intervallo non intero di anni?",
+      "back": "Per calcolare la variazione media annua si sottrae innanzitutto la popolazione iniziale da quella finale per ottenere la variazione assoluta, che va posta al numeratore tenendo conto che una diminuzione richiede il segno negativo. Al denominatore si inserisce la popolazione iniziale di riferimento, poi si moltiplica il rapporto per 100 (per ottenere la percentuale) o per 1000 (per il per mille). Il valore ottenuto va infine diviso per il numero di anni trascorsi espressi in dodicesimi: ad esempio, tra il 1° gennaio 2009 e il 30 giugno 2016 trascorrono 7 anni interi più 6 mesi, cioè mezzo anno, quindi si divide per 7,5 e mai per 7,6. Nel risultato finale occorre sempre indicare il segno meno per il decremento o più per l'incremento."
+    },
+    {
+      "front": "Qual è la regola per impostare i tassi demografici e come si calcola l'indice di mascolinità?",
+      "back": "In ogni tasso, quoziente o indicatore demografico il soggetto richiesto dal quesito va collocato al numeratore, mentre la popolazione di riferimento va al denominatore, scartando eventuali dati inutili presenti nel testo. Per i tassi di natalità, mortalità, immigrazione ed emigrazione, il numero dell'evento registrato nell'anno si divide per la popolazione iniziale totale e si moltiplica per 100, senza sommare i nuovi nati al denominatore. Nel caso dell'indice di mascolinità, o sex ratio, se il testo fornisce solo gli abitanti totali e le femmine, occorre prima ricavare i maschi per sottrazione e poi dividere il numero dei maschi per quello delle femmine, esprimendo il risultato come rapporto unitario oppure moltiplicato per 100."
+    },
+    {
+      "front": "Come si calcolano il saldo demografico complessivo e il tasso di dipendenza?",
+      "back": "Il saldo demografico complessivo combina due bilanci parziali: il saldo naturale, dato dalla differenza tra i nati e i morti, e il saldo migratorio, ottenuto sottraendo gli emigrati agli immigrati. Sommando algebricamente i due saldi — oppure sommando nati e immigrati e sottraendo morti ed emigrati — si conosce l'incremento o decremento effettivo della popolazione a fine anno, dove un saldo migratorio positivo può compensare un saldo naturale negativo. Il tasso di dipendenza mette invece in relazione chi non è in età lavorativa (bambini e anziani, ricavati sottraendo i lavoratori dalla popolazione totale) al numeratore con i soli abitanti in età lavorativa al denominatore, mostrando quante persone dipendono da ciascun lavoratore."
+    },
+    {
+      "front": "Come si costruisce un istogramma a canne verticali con totale sovrapposto in presenza di anni mancanti?",
+      "back": "Su un diagramma cartesiano per un istogramma a canne verticali si colloca il tempo sull'asse orizzontale e l'entità del fenomeno sull'asse verticale. Prima di tracciare le scale occorre calcolare il totale della popolazione per ogni anno disponibile sommando maschi e femmine, così da individuare il valore massimo assoluto e dimensionare adeguatamente l'asse delle ordinate. Sull'asse orizzontale vanno segnati tutti gli intervalli regolari previsti, compresi gli anni privi di dati come il 1985 e il 2010, lasciandoli privi di barre. Per ogni anno noto si disegnano due barre affiancate di colori diversi con sopra il puntino del totale: i totali adiacenti si uniscono con linea continua, mentre attraverso gli anni mancanti si usa una linea tratteggiata."
+    },
+    {
+      "front": "Come si calcola la densità media del popolamento su una griglia e quali sono i suoi limiti?",
+      "back": "La densità media del popolamento si calcola dividendo il numero totale di abitanti per la superficie del territorio espressa in chilometri quadrati. Negli esercizi su riquadri con pallini, il numeratore si ottiene moltiplicando il numero dei pallini per il valore demografico assegnato a ciascuno, mentre il denominatore si ricava calcolando l'area del quadrato (lato per lato) ed evitando l'errore di calcolare il perimetro. Pur essendo fondamentale per confrontare territori di ampiezza diversa, la densità media presenta un forte limite analitico e didattico: essendo un valore medio, non dice dove e come le persone siano effettivamente distribuite nello spazio, nascondendo forti squilibri interni tra aree costiere ed entroterra."
+    },
+    {
+      "front": "Quali sono i principali modelli di distribuzione spaziale e perché non esiste una distribuzione casuale?",
+      "back": "Per descrivere come la popolazione o gli elementi si dispongono sul territorio si usano tre macrocategorie: la distribuzione sparsa, quella accentrata o aggregata (detta anche centralizzata quando si colloca al centro) e quella lineare. Questa descrizione può essere affinata indicando l'orientamento tramite i punti cardinali, segnalando eventuali asimmetrie (ad esempio verso sud-est) oppure specificando se una linea è retta, perpendicolare, a T come un incrocio o sinuosa come i meandri di un fiume. In geografia è però vietato definire una distribuzione come casuale: anche gli insediamenti sparsi rispondono sempre a ragioni precise quali l'andamento collinare, la presenza d'acqua, l'organizzazione poderale o la proprietà dei terreni."
+    },
+    {
+      "front": "Che cos'è una falesia e qual è la differenza morfologica tra fiordi, valloni e rias?",
+      "back": "La falesia è una costa alta e ripida modellata dall'azione erosiva del moto ondoso e dei ciottoli lungo la battigia: lo scalzamento continuo alla base provoca crolli periodici, rendendola una costa di arretramento. I fiordi sono invece profonde insenature di origine glaciale, diffuse in Scandinavia e Gran Bretagna, caratterizzate da una sezione a U con pareti verticali, fondovalle piatto e valli laterali sospese, invase dal mare dopo la fusione delle calotte glaciali. Al contrario, valloni e rias derivano entrambi da valli fluviali a sezione a V sommerse dal mare, ma si distinguono per l'orientamento rispetto alla costa: i valloni della costa dalmata sono paralleli alla linea di costa, mentre le rias spagnole sono perpendicolari."
+    },
+    {
+      "front": "Come agiscono i ghiacciai alpini, l'uomo sulle coste e quali sono le forme opposte tra terra e mare?",
+      "back": "Un ghiacciaio alpino si articola in un circo glaciale, bacino collettore dove si accumulano le nevi con il ripascimento nella stagione fredda, e in un bacino ablatore dove nella stagione calda prevale la fusione che genera acque di scioglimento; muovendosi sotto la gravità, il ghiacciaio esercita una potente esarazione che scava valli a U. Sulle coste attuali interviene anche l'azione antropica mediante scogliere soffolte o affioranti che riducono l'erosione deviando maree e correnti, rettificazioni e invasi artificiali. Infine, nel rapporto tra acqua e terraferma si distinguono coppie opposte: al golfo e alla baia si oppongono il promontorio e la penisola, mentre all'istmo (striscia di terra tra due mari) si oppone lo stretto (canale d'acqua tra due terre)."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Uno studente trova su una griglia il parallelo indicato come 51° S e, per individuare un punto collocato più in basso sul foglio, numera le linee sottostanti come 50° S, 49° S e 48° S. Quale conseguenza produce questa impostazione?",
+      "opzioni": [
+        {
+          "testo": "Confonde la latitudine con la longitudine, attribuendo ai paralleli orizzontali una direzione tipica dei meridiani.",
+          "corretta": false
+        },
+        {
+          "testo": "Sposta la lettura verso l'Equatore anziché verso il Polo Sud, invertendo il verso reale di crescita dei paralleli australi.",
+          "corretta": true
+        },
+        {
+          "testo": "Applica il sistema decimale al posto di quello sessagesimale, alterando la suddivisione interna di ciascun quadrato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nell'emisfero australe, salire verso l'alto sul foglio avvicina all'Equatore (quindi i gradi diminuiscono: 50°, 49°, 48° S), mentre scendere verso il basso allontana dall'Equatore verso il Polo Sud facendo crescere i numeri (52°, 53°, 54° S). Lo studente ha quindi invertito il verso di numerazione. Il distrattore legato al sistema decimale cita una regola reale della lezione, ma riguarda il calcolo dei primi all'interno del quadrato e non l'orientamento dei paralleli."
+    },
+    {
+      "domanda": "In un esercizio di lettura delle coordinate, una crocetta si trova esattamente sopra la linea del parallelo 54° N, a metà distanza tra i meridiani 2° O e 3° O. Come va registrata correttamente la posizione?",
+      "opzioni": [
+        {
+          "testo": "Si indica 54° N omettendo i primi per la latitudine e circa 2° 50' O per la longitudine, dividendo il quadrato in centesimi.",
+          "corretta": false
+        },
+        {
+          "testo": "Si legge prima la longitudine 2° 30' O e poi la latitudine 54° 00' N, perché i meridiani hanno uguale lunghezza e offrono un riferimento stabile.",
+          "corretta": false
+        },
+        {
+          "testo": "Si indica 54° 00' N per la latitudine, specificando i primi nulli per individuare la linea precisa, e circa 2° 30' O per la longitudine.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Quando un punto giace esattamente sopra una linea della griglia occorre scrivere comunque 00', altrimenti l'indicazione del solo grado lascerebbe indeterminata l'intera fascia del quadrato; inoltre, poiché ogni grado vale 60 primi, la metà corrisponde a 30'. Il distrattore più insidioso inverte l'ordine e la motivazione fisica: si calcola prima la latitudine proprio perché i paralleli hanno lunghezze diverse dall'Equatore ai poli, rendendo la latitudine un dato fisicamente oggettivo."
+    },
+    {
+      "domanda": "Una studentessa calcola il decremento demografico medio annuo tra il 1° gennaio 2009 e il 30 giugno 2016 dividendo la variazione percentuale complessiva per 7,6 anziché per 7,5. Qual è l'errore concettuale alla base di questa scelta?",
+      "opzioni": [
+        {
+          "testo": "Tratta i mesi trascorsi come decimi di anno anziché come dodicesimi, ignorando che sei mesi equivalgono alla metà dell'anno.",
+          "corretta": true
+        },
+        {
+          "testo": "Utilizza la popolazione finale al denominatore invece di quella iniziale, alterando l'incidenza relativa della diminuzione.",
+          "corretta": false
+        },
+        {
+          "testo": "Omette il segno negativo davanti al risultato finale, rendendo impossibile distinguere un decremento da un incremento.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Dal 1° gennaio 2009 al 1° gennaio 2016 passano 7 anni interi, cui si aggiungono i 6 mesi fino al 30 giugno 2016. Poiché l'anno è composto da 12 mesi e non da 10, sei mesi corrispondono a 6/12, ossia 0,5 anni, portando il divisore a 7,5. Gli altri due errori richiamano regole importanti spiegate per lo stesso esercizio, ma non riguardano la trasformazione dei mesi in frazione decimale dell'anno."
+    },
+    {
+      "domanda": "Qual è la differenza metodologica che distingue il calcolo del tasso di dipendenza dal calcolo dei tassi di natalità o di emigrazione sullo stesso insieme di dati cittadini?",
+      "opzioni": [
+        {
+          "testo": "Il tasso di dipendenza richiede di aggiungere i nuovi nati alla popolazione al denominatore, mentre natalità ed emigrazione usano il dato iniziale.",
+          "corretta": false
+        },
+        {
+          "testo": "Il tasso di dipendenza rapporta i non lavoratori alla sola popolazione in età lavorativa, mentre natalità ed emigrazione dividono per l'intera popolazione.",
+          "corretta": true
+        },
+        {
+          "testo": "Il tasso di dipendenza scarta i dati sulle fasce d'età lavorativa presenti nel testo, mentre natalità ed emigrazione utilizzano i soli flussi anagrafici.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel tasso di dipendenza il numeratore (bambini e pensionati, ricavati sottraendo i lavoratori dal totale) va messo in rapporto esclusivamente con gli abitanti in età lavorativa, perché misura quante persone non attive gravano su ciascun lavoratore. Al contrario, i tassi di natalità ed emigrazione pongono al denominatore l'intera popolazione iniziale di riferimento. Il primo distrattore è insidioso perché riprende un dubbio frequente sull'aggiunta dei nati al denominatore, operazione che in realtà non va fatta."
+    },
+    {
+      "domanda": "In una città si registra un saldo naturale negativo, perché i morti superano i nati, ma alla fine dell'anno la popolazione complessiva aumenta. Quale condizione spiega questo esito?",
+      "opzioni": [
+        {
+          "testo": "L'indice di mascolinità supera il valore unitario, compensando il calo delle nascite attraverso una maggiore quota di popolazione maschile.",
+          "corretta": false
+        },
+        {
+          "testo": "Il calcolo del saldo demografico somma i nati agli emigrati e sottrae i morti agli immigrati, trasformando in aumento le uscite dalla città.",
+          "corretta": false
+        },
+        {
+          "testo": "Il saldo migratorio è positivo e supera in valore assoluto il deficit naturale, perché gli immigrati eccedono gli emigrati in misura maggiore.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Il saldo demografico complessivo è dato dalla somma algebrica tra il saldo naturale (nati meno morti) e il saldo migratorio (immigrati meno emigrati). Un saldo migratorio positivo sufficientemente ampio può quindi compensare un saldo naturale negativo e produrre un incremento totale della popolazione. Il secondo distrattore inverte i termini del saldo migratorio, mentre il primo confonde la dinamica demografica con la composizione per sesso."
+    },
+    {
+      "domanda": "Uno studente deve costruire un istogramma a canne verticali per maschi e femmine con il totale sovrapposto dal 1975 al 2015, ma si accorge che mancano i dati del 1985 e del 2010. Come deve procedere per rappresentare correttamente la serie?",
+      "opzioni": [
+        {
+          "testo": "Mantiene gli spazi per il 1985 e il 2010 sull'asse orizzontale senza disegnare barre, e collega i totali attraverso quei tratti con una linea tratteggiata.",
+          "corretta": true
+        },
+        {
+          "testo": "Elimina il 1985 e il 2010 dall'asse orizzontale per evitare vuoti visivi e unisce direttamente i totali adiacenti con una linea continua.",
+          "corretta": false
+        },
+        {
+          "testo": "Colloca gli anni sull'asse verticale e stima i valori mancanti facendo la media tra gli anni vicini per ottenere barre regolari.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In una serie storica regolare gli anni privi di rilevazione vanno comunque indicati e distanziati correttamente sull'asse orizzontale del tempo, lasciandoli privi di barre. Per mostrare l'andamento del totale, i puntini vanno uniti con una linea continua tra anni consecutivi noti e con una linea tratteggiata nei tratti privi di dati intermedi (1980-1990 e 2005-2015). Comprimere l'asse eliminando gli anni mancanti, come proposto dal secondo distrattore, falserebbe la scala temporale."
+    },
+    {
+      "domanda": "Due realtà territoriali presentano esattamente la stessa densità media espressa in abitanti per chilometro quadrato. Perché questo dato da solo risulta insufficiente per descriverne l'assetto insediativo?",
+      "opzioni": [
+        {
+          "testo": "La densità media si calcola usando il perimetro del territorio al denominatore, risultando influenzata dalla forma geometrica dei confini.",
+          "corretta": false
+        },
+        {
+          "testo": "La densità media esclude dal calcolo la popolazione non attiva, rendendo indispensabile affiancarle il tasso di dipendenza.",
+          "corretta": false
+        },
+        {
+          "testo": "La densità media è un valore statistico medio che consente confronti su scale diverse, ma non indica come gli abitanti siano distribuiti nello spazio.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Pur essendo molto utile per paragonare realtà di dimensioni assolute differenti, la densità media restituisce soltanto un rapporto aritmetico tra abitanti totali e superficie in km². Essa non dice se la popolazione sia concentrata lungo la costa, allineata o dispersa nell'entroterra, motivo per cui va integrata con l'analisi della distribuzione spaziale. Il primo distrattore è insidioso perché richiama un errore geometrico frequente negli esercizi, ma la formula corretta usa l'area (lato per lato) e non il perimetro."
+    },
+    {
+      "domanda": "Osservando un riquadro territoriale con pallini distribuiti in modo non allineato né riunito in un solo nucleo, uno studente scrive che la distribuzione è «casuale». Per quale motivo questa risposta viene corretta?",
+      "opzioni": [
+        {
+          "testo": "Quando i punti sono irregolari occorre usare l'espressione «lineare sinuoso», riservando altre categorie ai soli reticoli geometrici.",
+          "corretta": false
+        },
+        {
+          "testo": "In geografia gli insediamenti rispondono a fattori concreti come acqua, rilievo o organizzazione poderale, quindi vanno definiti sparsi.",
+          "corretta": true
+        },
+        {
+          "testo": "Una distribuzione priva di un centro geometrico esatto va classificata come «accentrata asimmetrica» precisando i punti cardinali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In geografia nessuna distribuzione territoriale di abitanti, case o attività è casuale: anche quando i punti appaiono dispersi sul riquadro, la loro collocazione dipende da cause precise come la morfologia collinare, la disponibilità d'acqua o la struttura agraria. La categoria corretta da utilizzare è quindi «sparsa». I distrattori confondono il modello sparso con due sottotipi reali delle altre macrocategorie, ovvero il modello lineare sinuoso e quello accentrato in un'area specifica."
+    },
+    {
+      "domanda": "Qual è la differenza principale che distingue una costa a valloni da una costa a rias, pur avendo entrambe subito l'invasione marina di valli preesistenti?",
+      "opzioni": [
+        {
+          "testo": "Entrambe derivano da valli fluviali a V, ma i valloni sono orientati parallelamente alla linea di costa mentre le rias sono perpendicolari.",
+          "corretta": true
+        },
+        {
+          "testo": "I valloni derivano dall'esarazione glaciale con sezione a U e pareti verticali, mentre le rias derivano da valli fluviali con sezione a V.",
+          "corretta": false
+        },
+        {
+          "testo": "Le rias si formano per lo scalzamento al piede operato dal moto ondoso su coste alte, mentre i valloni nascono da scogliere soffolte.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Sia i valloni (tipici della costa dalmata nell'Adriatico) sia le rias (diffuse in ambiente spagnolo) hanno origine fluviale e presentano valli a V successivamente invase dal mare. L'elemento distintivo risiede nel loro orientamento rispetto alla linea di costa: parallelo nei valloni e perpendicolare nelle rias. Il secondo distrattore è molto insidioso perché attribuisce ai valloni le caratteristiche dei fiordi, che invece hanno origine glaciale e sezione a U."
+    },
+    {
+      "domanda": "Lungo una costa alta rocciosa, l'azione ricorrente delle onde e dei ciottoli incide la base della parete lungo la battigia, mentre su un tratto adiacente vengono installate scogliere soffolte. Quali effetti producono rispettivamente i due fenomeni?",
+      "opzioni": [
+        {
+          "testo": "Le onde trasformano la falesia in una valle sospesa a U simile a un fiordo, mentre le scogliere soffolte impediscono la formazione di golfi.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo scalzamento al piede fa evolvere la falesia come costa di arretramento per crolli successivi, mentre le scogliere riducono l'erosione deviando maree e correnti.",
+          "corretta": true
+        },
+        {
+          "testo": "L'erosione alla battigia provoca il ripascimento naturale della costa alta, mentre le scogliere soffolte accelerano l'arretramento della parete rocciosa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La falesia subisce lo scalzamento alla base da parte del moto ondoso e dei materiali trasportati sulla battigia, evolvendo nel lungo termine come costa di arretramento tramite crolli. Al contrario, le scogliere soffolte o affioranti rappresentano interventi antropici volti a ridurre l'erosione e a spostare i punti di incidenza di maree e correnti. Il terzo distrattore inverte causa ed effetto, confondendo l'erosione con il ripascimento e attribuendo alle opere di difesa un effetto opposto."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
