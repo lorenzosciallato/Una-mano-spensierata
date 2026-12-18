@@ -1,28 +1,376 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "I linguaggi le lingue la comunicazione",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla comunicazione verbale e non verbale alle funzioni di Jakobson, fino agli assi della variazione e alle varietà dell'italiano contemporaneo.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere tra linguaggi non verbali (gesti, sguardi, tatto, suoni) e linguaggio verbale, comprendendone la natura convenzionale e culturale.",
+      "Identificare gli elementi costitutivi dell'atto comunicativo e collegarli alle sei funzioni della lingua individuate da Roman Jakobson.",
+      "Comprendere i concetti di repertorio linguistico, norma, standard e prestigio linguistico nella storia e nell'uso dell'italiano.",
+      "Analizzare i cinque assi della variazione linguistica (diacronia, diatopia, diastratia, diafasia, diamesia) e i poli di prossimità e distanza.",
+      "Riconoscere le principali varietà dell'italiano contemporaneo, distinguendo tra standard, neostandard, italiano regionale, geosinonimi, prestiti e regionalismi semantici."
+    ],
+    "concetto_fondamentale": "La lingua non è un blocco monolitico ma un sistema dinamico e convenzionale che assolve diverse funzioni comunicative e varia continuamente nel tempo, nello spazio, nella società, nelle situazioni e attraverso i mezzi espressivi.",
+    "nota_extra": "Per padroneggiare questa parte del programma, esercitati a riconoscere negli scambi quotidiani, nei messaggi scritti e nei testi mediatici la funzione linguistica dominante e i tratti di variazione (come il che polivalente, le dislocazioni o i geosinonimi).",
+    "domande_autovalutazione": [
+      "Quali sono gli otto elementi fondamentali che compongono un atto comunicativo e che ruolo svolgono rispettivamente il rumore e la ridondanza?",
+      "Come si collegano le sei funzioni della lingua di Roman Jakobson agli elementi costitutivi della comunicazione?",
+      "Che differenza esiste tra repertorio linguistico individuale e comunitario, e cosa si intende per diglossia?",
+      "In che modo si distinguono la norma linguistica, l'italiano standard, il sovrastandard letterario e l'italiano dell'uso medio o neostandard?",
+      "Quali sono i quattro assi sincronici della variazione linguistica secondo lo schema di Berruto e perché la diacronia non vi rientra?",
+      "Che differenza c'è tra geosinonimi, prestiti regionali regolarizzati e regionalismi semantici?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "comunicazione-jakobson",
+      "titolo_breve": "1. Comunicazione e funzioni",
+      "sottotitolo": "Gli elementi dell'atto comunicativo e il modello di Roman Jakobson.",
+      "titolo_esteso": "1. Comunicazione e funzioni",
+      "testo_modale": "<p>Ogni atto comunicativo si fonda su un insieme preciso di elementi che ne permettono la riuscita: un <strong>emittente</strong> invia un <strong>messaggio</strong> a un <strong>ricevente</strong> (o destinatario) attraverso un <strong>canale</strong> (come l'apparato fonatorio o la scrittura), facendo riferimento a un <strong>contesto</strong> (o referente) e utilizzando un <strong>codice condiviso</strong>, ovvero le regole comuni della lingua.</p><p>A questi fattori si aggiungono il <strong>rumore</strong>, cioè qualsiasi interferenza fisica o tecnica che ostacola la trasmissione, e la <strong>ridondanza</strong>, ossia gli elementi che rafforzano il messaggio, come il gesto ostensivo di indicare un oggetto mentre lo si nomina.</p><ul><li><strong>Funzione referenziale (contesto):</strong> trasmette informazioni oggettive sul mondo (es. un bollettino meteo).</li><li><strong>Funzione emotiva (emittente):</strong> esprime stati d'animo e reazioni personali.</li><li><strong>Funzione conativa o persuasiva (destinatario):</strong> mira a convincere o orientare il comportamento di chi ascolta.</li><li><strong>Funzione poetica (messaggio):</strong> cura l'organizzazione ritmica, fonica ed espressiva del testo.</li><li><strong>Funzione fàtica (canale):</strong> verifica e mantiene attivo il contatto comunicativo.</li><li><strong>Funzione metalinguistica (codice):</strong> usa la lingua per riflettere sulla lingua stessa.</li></ul>"
+    },
+    {
+      "id": "repertorio-norma-prestigio",
+      "titolo_breve": "2. Repertorio, norma e prestigio",
+      "sottotitolo": "Dalla pluralità dei volgari alla codificazione dello standard e al concetto di lingua per elaborazione.",
+      "titolo_esteso": "2. Repertorio, norma e prestigio",
+      "testo_modale": "<p>Il <strong>repertorio linguistico</strong> individuale è l'insieme dei codici e delle varietà che un parlante sa usare attivamente o comprendere almeno in modo passivo (lingua nazionale, dialetti, lingue straniere, registri). Il <strong>repertorio comunitario</strong> rappresenta invece le risorse linguistiche condivise e disponibili all'intera comunità.</p><p>Nel contesto italo-romanzo, tutte le varietà derivano dal latino. Per secoli ha prevalso la <strong>diglossia</strong>, ovvero la compresenza di una lingua riservata alle situazioni sociali alte (il latino) e di varietà usate nei contesti quotidiani e bassi (i volgari). La codificazione dello <strong>standard</strong> italiano è avvenuta su base scritta a partire dal prestigio del fiorentino trecentesco, fissato nel Cinquecento da Pietro Bembo e consolidato dal Vocabolario degli Accademici della Crusca nel Seicento.</p><ul><li><strong>Lingua vs dialetto:</strong> la distinzione è convenzionale e politico-sociale, non strutturale; anche il dialetto possiede lessico e regole grammaticali proprie.</li><li><strong>Lingua per elaborazione:</strong> è una lingua legata a un'identità nazionale, dotata di ufficialità e di una ricca tradizione letteraria e scientifica.</li><li><strong>Norma e standard:</strong> la norma è l'insieme delle regole accettate da una comunità in una fase storica; lo standard è la varietà più istituzionalizzata che vi aderisce, dotata di elevato <strong>prestigio linguistico</strong> simbolico e pratico.</li></ul>"
+    },
+    {
+      "id": "assi-variazione-linguistica",
+      "titolo_breve": "3. Gli assi della variazione",
+      "sottotitolo": "Tempo, spazio, società, situazione e mezzo nello schema di Berruto.",
+      "titolo_esteso": "3. Gli assi della variazione",
+      "testo_modale": "<p>La lingua varia secondo cinque parametri fondamentali. La <strong>variazione diacronica</strong> riguarda il mutamento lungo l'asse del tempo e richiede un'analisi storica evolutiva. Gli altri quattro assi appartengono alla dimensione <strong>sincronica</strong>, poiché possono essere fotografati in un preciso momento storico, come mostrato nello schema di Gaetano Berruto.</p><ul><li><strong>Diatopia:</strong> variazione legata allo spazio geografico e alla provenienza del parlante (es. l'intercalare piemontese <em>ne</em> o il meridionale <em>mo</em>).</li><li><strong>Diastratia:</strong> variazione legata agli strati e ai gruppi sociali, al livello di istruzione, alla professione o all'età (es. linguaggi settoriali medici e linguaggio giovanile).</li><li><strong>Diafasia:</strong> variazione legata alla situazione comunicativa, lungo la scala che va dalla massima formalità alla familiarità.</li><li><strong>Diamesia:</strong> variazione determinata dal mezzo fisico utilizzato, tipicamente l'opposizione tra scritto e parlato, con varietà ibride intermedie.</li></ul><p>Nella scelta diafasica incidono in modo decisivo i poli della <strong>prossimità</strong> (rapporto diretto, coinvolgimento, impliciti condivisi, forme colloquiali) e della <strong>distanza</strong> (ruoli istituzionali, comunicazione pubblica, esplicitazione dei riferimenti, registro controllato).</p>"
+    },
+    {
+      "id": "varieta-italiano-regionalismi",
+      "titolo_breve": "4. Varietà dell'italiano e regionalismi",
+      "sottotitolo": "Dall'italiano standard al neostandard, fino ai tratti regionali fonetici, sintattici e lessicali.",
+      "titolo_esteso": "4. Varietà dell'italiano e regionalismi",
+      "testo_modale": "<p>Nel repertorio italo-romanzo le varietà non sono compartimenti stagni, ma formano un <strong>continuum</strong> in cui i tratti circolano e possono risalire verso l'alto. Al vertice si colloca l'<strong>italiano standard</strong> (affiancato dal <strong>sovrastandard letterario</strong>), quasi esclusivamente scritto o proprio della dizione controllata; subito sotto si trova l'<strong>italiano dell'uso medio</strong> (Sabatini) o <strong>neostandard</strong> (Berruto), che accoglie tratti un tempo sconsigliati ma oggi accettati nella comunicazione corrente.</p><ul><li><strong>Tratti del neostandard:</strong> uso di <em>lui/lei</em> come soggetto al posto di <em>egli/ella</em>, <em>che polivalente</em> (es. <em>è una vita che ti aspetto</em>), dislocazioni a sinistra (<em>il pane vado a comprarlo io</em>) e a destra (<em>lo compro io il pane</em>) per dare enfasi informativa.</li><li><strong>Italiano popolare:</strong> varietà substandard marcata socialmente verso il basso, con tratti come le ristrutturazioni pronominali indistinte (<em>a lei gli ho detto</em>).</li><li><strong>Italiano regionale:</strong> varietà marcata diatopicamente nella pronuncia (es. <em>s</em> intervocalica sonora al Nord e sorda al Centro-Sud; raddoppiamento fonosintattico forte al Centro-Sud e debole al Nord), nella morfosintassi (<em>me/te</em> soggetto, <em>voi</em> allocutivo) e nel lessico (<strong>geosinonimi</strong>, <strong>prestiti regionali regolarizzati</strong> e <strong>regionalismi semantici</strong>).</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Linguaggi non verbali, linguaggio verbale e teoria della comunicazione",
+      "testo": "La comunicazione umana si realizza attraverso una pluralità di codici che comprendono sia i linguaggi non verbali sia il linguaggio verbale. I linguaggi non verbali non si servono di parole, ma sfruttano segnali visivo-gestuali, posizioni del corpo, sguardi, mimica facciale, arti visive, contatto tattile, suoni e rumori. Come documenta Bruno Munari nel suo Supplemento al dizionario italiano, in Italia la gestualità ha sviluppato vere e proprie espressioni codificate dotate di significato preciso: un gesto celeberrimo come quello delle cinque dita riunite a cono verso l'alto, scosse con maggiore o minore intensità a seconda che la domanda sia posta con gentilezza o impazienza, è ormai panitaliano, pur essendo stato molto diffuso nel Meridione. Tuttavia, la codificazione dei segni non verbali è strettamente legata alla cultura di appartenenza e può generare fraintendimenti interculturali: lo stesso gesto della mano a cono in Grecia esprime apprezzamento per qualcosa che si mangia o si osserva, mentre in Medio Oriente significa aspettare. Analogamente varia il tatto: le culture mediterranee ricorrono con naturalezza a strette di mano, abbracci ed effusioni in pubblico, mentre altre culture privilegiano la distanza fisica e l'inchino. Anche i segnali acustici non verbali rispondono a convenzioni precise: il battito delle mani segnala apprezzamento, ma in ambito accademico e nei convegni può essere sostituito dal bussare sul tavolo, mentre urli e fischi rientrano nei suoni vocali non articolati. Il linguaggio verbale si identifica invece con la lingua, che si esprime primariamente attraverso la voce articolata in foni e fonemi. I parlanti producono automaticamente vocali e consonanti combinando movimenti dell'apparato fonatorio: nelle vocali il canale fonatorio resta libero da interferenze, mentre nelle consonanti l'aria incontra ostacoli e articolazioni specifiche, come nel caso di suoni occlusivi o vibranti. Proprio combinando un numero limitato di suoni determinati e articolati, la lingua umana permette di formare migliaia di parole e infinite frasi, trasmissibili a distanza, al buio e oltre gli ostacoli fisici. Nella scrittura, l'umanità è giunta ai sistemi alfabetici dopo un lungo percorso attraverso dipinti, incisioni rupestri e pitture simboliche. Alla base del funzionamento della lingua vi è una convenzione sociale: il legame tra una parola come albero e il suo referente reale esiste perché una comunità ha stabilito tale corrispondenza. Per comprendere come avvenga in concreto lo scambio comunicativo, la teoria della comunicazione individua otto elementi essenziali. Vi sono innanzitutto un emittente, che produce e invia l'informazione parlando o scrivendo, e un ricevente, che la accoglie completando l'interazione. Il contenuto trasmesso costituisce il messaggio, il quale rimanda quasi sempre a un referente, ossia a un fatto o a un oggetto del mondo evocato dallo scambio. La comunicazione si svolge sempre all'interno di un contesto reale specifico (ad esempio un'edicola, una strada, una telefonata o una stanza chiusa) e viaggia lungo un canale fisico, come la voce prodotta dall'apparato fonatorio. Affinché il ricevente interpreti correttamente il messaggio, è indispensabile un codice condiviso, cioè l'insieme delle regole della lingua comune, esattamente come in una partita a scacchi occorre conoscere le regole per comprendere la mossa dell'alfiere. Infine intervengono due fattori opposti: il rumore, ovvero qualunque impedimento o sovrapposizione che disturba la trasmissione (il traffico cittadino, le voci di fondo o i disturbi audio in videoconferenza), e la ridondanza, costituita dagli elementi che rafforzano il messaggio per assicurarne la comprensione, come il gesto ostensivo di mostrare o indicare il giornale o il telefono proprio mentre se ne pronuncia il nome.",
+      "check_points": [
+        {
+          "domanda": "Perché i gesti e il tatto possono causare fraintendimenti tra culture diverse?",
+          "risposta": "I segnali non verbali, proprio come quelli verbali, non hanno un significato naturale universale ma dipendono dalla codificazione culturale della comunità che li usa. Un gesto panitaliano come la mano a cono con le punte delle dita riunite esprime una domanda o impazienza in Italia, ma in Grecia indica apprezzamento e in Medio Oriente significa aspettare. Lo stesso vale per la distanza interpersonale e il contatto tattile, che nelle culture mediterranee includono strette di mano e abbracci frequenti, mentre altrove lasciano spazio all'inchino."
+        },
+        {
+          "domanda": "Qual è la differenza articolatoria tra vocali e consonanti nel linguaggio verbale?",
+          "risposta": "Nel linguaggio verbale i suoni vengono prodotti attraverso l'apparato fonatorio combinando vocali e consonanti in modo automatico da parte del parlante. Quando si pronunciano le vocali, il canale fonatorio della bocca rimane libero e privo di ostacoli o interferenze al passaggio dell'aria. Al contrario, la produzione delle consonanti richiede movimenti articolatori più complessi della bocca, delle labbra e della lingua che restringono o chiudono temporaneamente il canale."
+        },
+        {
+          "domanda": "Che differenza c'è tra rumore e ridondanza in un atto comunicativo?",
+          "risposta": "Il rumore comprende tutto ciò che ostacola, altera o impedisce la corretta trasmissione e ricezione del messaggio lungo il canale, come il traffico stradale davanti a un'edicola o i disturbi audio di una videoconferenza. La ridondanza svolge la funzione opposta, perché raccoglie gli elementi aggiuntivi che rafforzano e chiariscono il messaggio riducendo il rischio di fraintendimenti. Un tipico esempio di ridondanza è il gesto ostensivo, ossia indicare o mostrare concretamente l'oggetto nel momento stesso in cui lo si nomina."
+        }
+      ]
+    },
+    {
+      "titolo": "Le sei funzioni della lingua secondo Roman Jakobson",
+      "testo": "Ogni volta che usiamo la lingua per parlare o scrivere perseguiamo uno scopo comunicativo specifico: informare, esprimere un'emozione, convincere qualcuno o verificare che l'interlocutore ci stia seguendo. Il linguista Roman Jakobson ha classificato questi scopi in sei funzioni fondamentali della lingua, dimostrando come ciascuna di esse sia strettamente collegata a uno dei sei elementi costitutivi dell'atto comunicativo. La prima è la funzione informativa o referenziale, che si collega al contesto e al referente esterno: si attiva quando il messaggio ha lo scopo puramente oggettivo di trasmettere dati o informazioni sulla realtà senza coinvolgimento emotivo né intenti persuasivi, come accade in un bollettino meteorologico, nell'orario dei treni, in un identikit o in un'affermazione fattuale come Domani pioverà. La seconda è la funzione emotiva, legata direttamente all'emittente: in questo caso il messaggio non punta a modificare il comportamento dell'interlocutore, ma serve a manifestare le reazioni personali, gli stati d'animo, le sensazioni o i giudizi positivi e negativi di chi parla, come nell'esclamazione Che giornata terribile. La terza è la funzione persuasiva o conativa, che si concentra invece sul destinatario: il messaggio è costruito per orientare, convincere o spingere il ricevente ad agire o a pensare in un certo modo, come avviene nelle telefonate di telemarketing, nella pubblicità che esalta un prodotto, nelle leggi, nei regolamenti e nei discorsi politici volti a ottenere il voto. La quarta è la funzione poetica, connessa al messaggio stesso e alla sua forma: si realizza quando l'emittente cura in modo particolare l'organizzazione ritmica, la musicalità, i suoni e le espressioni figurate del testo, attirando l'attenzione su come il messaggio è costruito. Essa caratterizza le poesie (come il celebre verso M'illumino d'immenso), i testi delle canzoni, i proverbi, i discorsi rievocativi e persino gli slogan pubblicitari che giocano con le parole per creare effetti sonori memorabili. La quinta è la funzione fàtica, chiamata anche funzione di contatto, che si lega al canale fisico della comunicazione: il suo obiettivo è aprire, mantenere, verificare o chiudere il contatto comunicativo tra emittente e ricevente. Rientrano in questa funzione le formule di saluto e commiato, gli incitamenti a prestare attenzione come Stammi a sentire, le domande di verifica telefonica come Pronto? Mi senti? Ci sei?, ma anche segnali non verbali come annuire di fronte a chi parla per confermare che il canale è attivo. La sesta è la funzione metalinguistica, incentrata sul codice condiviso: si attiva ogniqualvolta si usa la lingua per parlare della lingua stessa, spiegandone le regole, il significato delle parole o le caratteristiche grammaticali. Ne sono esempi i manuali di linguistica, le grammatiche, i vocabolari, le definizioni (come Cane, mammifero domestico o Nuovo è un aggettivo) e perfino la precisazione della lingua in cui si sta parlando; da questa funzione nasce il metalinguaggio, cioè il linguaggio tecnico adoperato per descrivere i fatti linguistici. Sebbene negli esempi didattici brevi sia facile isolare una funzione dominante, nella comunicazione reale le funzioni raramente compaiono da sole: un messaggio pubblicitario, per esempio, unisce abitualmente la funzione conativa (convincere all'acquisto) alla funzione poetica (rendere lo slogan ritmico ed efficace).",
+      "check_points": [
+        {
+          "domanda": "Come si distinguono la funzione emotiva e la funzione conativa rispetto agli elementi della comunicazione?",
+          "risposta": "La funzione emotiva è centrata sull'emittente, perché esprime direttamente i sentimenti, le reazioni e gli stati d'animo di chi produce il messaggio senza mirare a provocare una reazione specifica nell'altro. La funzione conativa o persuasiva è invece orientata sul destinatario, poiché tutta la costruzione del messaggio serve a convincerlo, influenzarne le opinioni o indirizzarne il comportamento. Nei due casi cambia dunque il polo comunicativo su cui si concentra l'attenzione del parlante."
+        },
+        {
+          "domanda": "Perché la funzione fàtica varia a seconda del canale utilizzato?",
+          "risposta": "La funzione fàtica ha lo scopo di aprire, controllare o chiudere il canale comunicativo per assicurarsi che la trasmissione sia attiva. Poiché dipende strettamente dal mezzo adoperato, le sue manifestazioni cambiano in base alla presenza fisica o meno degli interlocutori. In una conversazione faccia a faccia è sufficiente annuire o mantenere lo sguardo per confermare l'ascolto, mentre al telefono, mancando il contatto visivo, occorre ricorrere a formule verbali esplicite come Pronto o Mi senti."
+        },
+        {
+          "domanda": "Le funzioni di Jakobson si presentano sempre isolate nei testi reali?",
+          "risposta": "No, nella comunicazione reale e nei testi complessi le sei funzioni coesistono e collaborano quasi sempre tra loro, anche se una di esse può risultare dominante rispetto alle altre. Un esempio emblematico è lo slogan pubblicitario, che persegue principalmente uno scopo conativo per spingere il pubblico all'acquisto, ma utilizza spesso la funzione poetica attraverso rime, giochi di parole e musicalità per risultare più memorabile. Soltanto nelle frasi brevi usate a scopo didattico è possibile individuare una funzione in forma pressoché pura."
+        }
+      ]
+    },
+    {
+      "titolo": "Repertorio linguistico, storia dello standard, norma e prestigio",
+      "testo": "Concentrando l'analisi sul codice, diventa centrale il concetto di repertorio linguistico. Sul piano individuale, il repertorio è l'insieme dei codici e delle varietà che un singolo parlante sa usare attivamente o almeno comprendere: include dunque anche la competenza passiva, grazie alla quale una persona che non sa rispondere in un dialetto o in una lingua può comunque capire il messaggio e partecipare come destinatario alla comunicazione. Nel repertorio individuale rientrano la lingua nazionale, l'eventuale dialetto nativo, le lingue straniere conosciute e la padronanza di registri e stili diversi da adattare alle situazioni (come passare da Mi passi il sale? a Potrebbe gentilmente passarmi il sale?). Sul piano collettivo si parla invece di repertorio comunitario, inteso come una sorta di minimo comune multiplo delle varietà e delle risorse linguistiche condivise e riconosciute disponibili da una comunità di parlanti. Nel caso del repertorio linguistico italo-romanzo, l'espressione non indica soltanto l'italiano nazionale, ma l'intero contenitore geografico delle varietà e dei dialetti della penisola che derivano direttamente dal latino. L'assetto attuale è il frutto di una lunga evoluzione storica. Per secoli il territorio italiano è stato caratterizzato dalla diglossia, una condizione distinta dal bilinguismo in cui due codici convivono con funzioni rigidamente separate: una lingua alta riservata alle situazioni sociali elevate e formali (il latino) e una lingua bassa usata nella quotidianità (il volgare). Tra il X e il XIII secolo si affermò una pluralità di volgari locali, tanto diversi tra loro da rendere difficile la comprensione reciproca tra aree distanti come la Sicilia, la Campania, il Veneto e la Toscana. Inizialmente il siciliano fu il primo volgare a raggiungere grande dignità poetica, ma per ragioni storiche nel Trecento fu il fiorentino letterario a imporsi grazie al prestigio dei suoi autori. Nel Cinquecento, attraverso la questione della lingua e l'opera di Pietro Bembo, quel modello fiorentino venne scelto come canone dell'italiano, e nel Seicento la pubblicazione del primo Vocabolario degli Accademici della Crusca ne fissò la norma di riferimento. Fino all'Ottocento, tuttavia, l'italiano rimase una lingua prevalentemente scritta e padroneggiata dai letterati, non ancora parlata dalla massa della popolazione. La sua effettiva diffusione parlata si compì soltanto nel Novecento e nel secondo dopoguerra grazie all'alfabetizzazione scolastica, alla mobilità sociale e all'avvento dei mass media (giornali, radio, cinema, televisione). Questa espansione ha ridimensionato il ruolo funzionale dei dialetti, che non sono scomparsi ma sono stati riplasmati dall'influsso dell'italiano perdendo le voci più arcaiche, mentre si consolidavano gli italiani regionali come varietà intermedie. Da ciò emerge che la distinzione tra lingua e dialetto è puramente convenzionale: anche il dialetto è una lingua a tutti gli effetti, dotata di lessico e regole grammaticali proprie, come dimostra il fatto che l'italiano stesso derivi dal dialetto fiorentino. Ciò che cambia è il peso politico, la diffusione e lo statuto di lingua per elaborazione, cioè una lingua legata a una nazione, riconosciuta come ufficiale nelle situazioni alte e sostenuta da una tradizione letteraria e scientifica capace di creare nuovo lessico. In questo quadro si collocano i concetti di norma, standard e prestigio. La norma linguistica è l'insieme delle regole condivise e accettate da una comunità in una determinata fase storica; essa non è immobile né univoca, ma cambia lentamente, soprattutto nel lessico e molto più raramente nelle strutture grammaticali. Lo standard è la varietà più istituzionalizzata e codificata attraverso grammatiche e dizionari, quella che aderisce maggiormente alla norma, pur rimanendo concettualmente distinta dall'astrazione normativa e dalle sue oscillazioni. Il prestigio linguistico, infine, non è un giudizio qualitativo soggettivo, ma il valore simbolico e pratico attribuito dalla società a una varietà rispetto a un'altra. Le varietà non sono compartimenti stagni: tratti un tempo considerati popolari o sconsigliati possono risalire di prestigio entrando nell'uso medio.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra diglossia e repertorio linguistico comunitario?",
+          "risposta": "La diglossia è una situazione sociolinguistica specifica in cui due codici convivono con funzioni gerarchicamente separate, destinando una lingua alle situazioni sociali alte e l'altra ai contesti bassi e quotidiani, come avvenne per secoli tra latino e volgari. Il repertorio linguistico comunitario è invece un concetto più ampio che indica l'insieme complessivo delle varietà e delle risorse condivise da una comunità. Esso funziona come una sorta di minimo comune multiplo dei repertori individuali disponibili per la comunicazione collettiva."
+        },
+        {
+          "domanda": "Perché la distinzione tra lingua e dialetto è definita convenzionale e cos'è una lingua per elaborazione?",
+          "risposta": "Sul piano strettamente linguistico non esiste alcuna inferiorità strutturale del dialetto, poiché anch'esso possiede un proprio lessico e precise regole grammaticali interne, e lo stesso italiano nasce storicamente dal dialetto fiorentino. La differenza dipende invece da fattori storici, politici e sociali, ossia dalla diffusione e dal prestigio riconosciuto. Si definisce lingua per elaborazione una lingua associata a un'identità nazionale, dotata di ufficialità e sostenuta da una solida tradizione letteraria e scientifica."
+        },
+        {
+          "domanda": "In che modo l'espansione dell'italiano nel Novecento ha trasformato i dialetti?",
+          "risposta": "Con l'alfabetizzazione scolastica, la mobilità sociale e la diffusione dei mass media nel Novecento e nel dopoguerra, l'italiano è diventato una lingua realmente parlata dalla popolazione, ridimensionando lo spazio funzionale dei dialetti. I dialetti non sono però scomparsi, ma hanno subito un processo di italianizzazione che li ha riplasmati portando alla perdita dei vocaboli più arcaici e marcatamente locali. Parallelamente si sono consolidati gli italiani regionali, varietà intermedie che mostrano l'influenza del sostrato territoriale all'interno della lingua nazionale."
+        }
+      ]
+    },
+    {
+      "titolo": "Gli assi della variazione linguistica e i concetti di prossimità e distanza",
+      "testo": "Ogni lingua viva non è uniforme, ma si articola lungo cinque assi di variazione che corrispondono ad altrettanti parametri extralinguistici. Il primo asse è la variazione diacronica, legata al fattore tempo (dal greco dia attraverso e kronos tempo): essa studia come la lingua si trasforma nel corso della storia. Gli altri quattro assi appartengono invece alla dimensione sincronica, poiché permettono di analizzare e fotografare lo stato della lingua in un dato momento senza considerarne l'evoluzione storica. Il secondo asse è la variazione diatopica, determinata dallo spazio geografico di provenienza o di appartenenza dei parlanti: espressioni come Che bella giornata, ne! (con l'intercalare piemontese che chiede approvazione) oppure Sto venendo mo (con l'avverbio meridionale che significa adesso) rivelano immediatamente l'origine geografica di chi parla. Il terzo asse è la variazione diastratica, connessa agli strati e ai gruppi sociali, i cui indicatori principali sono il livello di istruzione, il tipo di professione (e nei paesi anglosassoni anche il reddito), nonché l'appartenenza generazionale o a gruppi specifici. Rientrano nella diastratia sia i linguaggi settoriali e specialistici delle professioni, come la frase medica La sintomatologia è compatibile con un quadro virale, sia i gerghi e il linguaggio giovanile, come l'espressione Quello lì ha aura. Il quarto asse è la variazione diafasica, che dipende dalla situazione comunicativa e dal rapporto tra gli interlocutori, spaziando dal registro più formale e controllato (Le sarei grato se...) a quello informale e familiare (se mi fai un favore). Il quinto asse è infine la variazione diamesica, legata al mezzo fisico o al canale impiegato per comunicare: la sua opposizione classica contrappone la lingua scritta (come una relazione tecnica) alla lingua parlata (come un messaggio vocale su WhatsApp), pur esistendo oggi numerose varietà ibride intermedie. Nello schema elaborato da Gaetano Berruto per rappresentare l'architettura dell'italiano contemporaneo, compaiono soltanto i quattro assi sincronici, perché l'insieme può essere paragonato a un'istantanea fotografica, mentre per includere la diacronia occorrerebbe un film composto da tante istantanee successive nel tempo. Nello schema di Berruto la diastratia si dispone verticalmente dall'alto verso il basso (dall'italiano colto all'italiano incolto o dei semicolti, definito italiano popolare), la diatopia si estende lungo l'asse orizzontale (dal centro privo di marcatezza regionale verso le varietà regionali sempre più marcate), mentre la diafasia attraversa diagonalmente il modello collegando lo scritto formale in alto al parlato informale in basso, il quale risulta spesso marcato sia diatopicamente sia diastraticamente. È fondamentale comprendere che le scelte linguistiche non dipendono meccanicamente dal solo mezzo usato (scritto o parlato), ma sono fortemente guidate nella diafasia dai due poli della prossimità e della distanza comunicativa. La prossimità caratterizza gli scambi basati su una relazione personale, un contatto diretto, un forte coinvolgimento emotivo e il ricorso a impliciti condivisi tra interlocutori che già si conoscono; in queste condizioni la lingua tende verso forme colloquiali e immediate, anche quando si usa il mezzo scritto, come avviene in un messaggio di auguri o in un post informale sui social network. La distanza comunicativa emerge invece quando intervengono ruoli istituzionali, comunicazioni pubbliche o scambi formali: in tal caso il parlante o lo scrivente esercita un controllo diafasico più rigoroso, esplicita i riferimenti temporali e contestuali anziché lasciarli impliciti (preferendo, ad esempio, l'esercizio che abbiamo svolto lo scorso mercoledì a l'esercizio dell'altro giorno) e adotta la lingua standard o persino il sovrastandard, anche in forma orale, come accade durante una conferenza accademica.",
+      "check_points": [
+        {
+          "domanda": "Perché nello schema di Berruto la diacronia non è rappresentata insieme agli altri quattro assi?",
+          "risposta": "Lo schema di Berruto fotografa la lingua nella sua dimensione sincronica, rappresentando in un'unica istantanea come le varietà coesistono e si distribuiscono in un preciso momento storico lungo gli assi diatopico, diastratico, diafasico e diamesico. La variazione diacronica riguarda invece il mutamento linguistico attraverso il tempo e non può essere racchiusa in un'unica fotografia statica. Per visualizzare la diacronia attraverso quel modello bisognerebbe immaginare un film costituito da una sequenza di schemi scattati in epoche diverse."
+        },
+        {
+          "domanda": "Cosa distingue la variazione diastratica dalla variazione diafasica?",
+          "risposta": "La variazione diastratica dipende dalle caratteristiche sociali relativamente stabili del parlante, come il grado di istruzione, la professione svolta o l'appartenenza a un gruppo generazionale, ed è visibile nei linguaggi settoriali o nel linguaggio giovanile. La variazione diafasica dipende invece dalla situazione comunicativa contingente e dal tipo di relazione tra gli interlocutori, portando uno stesso parlante a cambiare registro tra un contesto formale e uno familiare. In questo modo un parlante istruito può padroneggiare registri diversi adattandosi al contesto."
+        },
+        {
+          "domanda": "In che modo i concetti di prossimità e distanza relativizzano l'opposizione tra scritto e parlato?",
+          "risposta": "Prossimità e distanza mostrano che il registro linguistico non coincide automaticamente con il mezzo scritto o parlato. Un testo scritto, come un post sui social o un messaggio tra amici, può essere molto prossimo, colloquiale e ricco di impliciti condivisi. Al contrario, un discorso orale tenuto in una conferenza o in un contesto istituzionale si colloca sul polo della distanza comunicativa, richiedendo esplicitazione, controllo formale e adesione allo standard."
+        }
+      ]
+    },
+    {
+      "titolo": "Le varietà dell'italiano: standard, neostandard, regionale, geosinonimi e regionalismi",
+      "testo": "Secondo la classificazione proposta da Francesco Sabatini nel 1985, il repertorio italo-romanzo si articola in una gerarchia di varietà dotate di diverso prestigio linguistico: al vertice l'italiano standard (affiancato dal sovrastandard letterario), seguito dall'italiano neostandard o dell'uso medio, dall'italiano regionale, dall'italiano popolare, dal dialetto regionale o provinciale e infine dal dialetto locale. L'italiano standard rappresenta la varietà codificata al più alto livello di istituzionalità e formalità: è legato all'accesso ai diritti e ai privilegi sociali, richiede un lungo percorso di scolarizzazione, si realizza soprattutto nello scritto e nella comunicazione letteraria o pubblica formale, ed è sostanzialmente privo di marcatezza diatopica. Proprio per quest'ultima ragione, quasi nessuno lo parla spontaneamente nella vita quotidiana, fatta eccezione per i professionisti della dizione come gli attori di scuola tradizionale o gli annunciatori televisivi del passato. Accanto ad esso si pone il sovrastandard letterario, tipico della poesia e dei registri burocratici o aulici molto elevati (come Egli mi diede contezza dell'accaduto rispetto allo standard Egli mi riferì l'accaduto), dotato di altissimo prestigio simbolico ma di uso molto circoscritto. Poiché lo standard tradizionale risultava troppo distante dall'uso parlato reale, alla fine del Novecento i linguisti (Sabatini per l'italiano dell'uso medio, Berruto per il neostandard) hanno individuato una varietà panitaliana parlata in tutti i contesti e scritta nelle situazioni mediamente formali. Il neostandard è caratterizzato dalla risalita di prestigio di tratti un tempo vietati o sconsigliati dalle grammatiche. Tra questi figurano l'uso dei pronomi soggetto lui e lei al posto di egli ed ella, il che polivalente con valore temporale (come in È una vita che ti aspetto rispetto a Ti aspetto da una vita) e le dislocazioni sintattiche a sinistra (Il pane vado a comprarlo io) o a destra (Lo compro io il pane), che spostano un elemento della frase riprendendolo con un pronome clitico per dargli particolare enfasi informativa. Al di sotto di questa soglia si colloca l'italiano popolare, varietà substandard socialmente marcata verso il basso, in cui compaiono tratti non accolti dal neostandard come l'uso indistinto del pronome gli anche per il femminile (a lei gli ho detto anziché le ho detto) o ridondanze pronominali non accettate nello scritto formale. L'italiano regionale costituisce invece l'incontro tra la lingua nazionale e le macroaree geografiche, alimentato dal sostrato dialettale e oggi amplificato dai media e dai programmi televisivi con parlanti comuni. Sul piano fonetico e della pronuncia, l'italiano regionale si riconosce dall'intonazione o cadenza delle frasi e da tratti specifici: al Nord la s intervocalica tende alla pronuncia sonora (come in asilo pronunciato con s sonora), mentre al Centro-Sud prevale la s sorda; inoltre, le consonanti doppie e il raddoppiamento fonosintattico (come vado a casa pronunciato vado accasa) sono forti nel Centro-Sud e in Toscana, mentre al Nord risultano deboli con tendenza alla resa scempia. Sul piano morfosintattico emergono l'uso di me e te come pronomi soggetto (frequente al Nord, a Roma e in Toscana, ancora considerato substandard) e la sopravvivenza del voi allocutivo di cortesia nel Centro-Sud al posto del lei. Sul piano lessicale, infine, la dimensione regionale produce tre fenomeni fondamentali. I geosinonimi sono parole diverse usate nelle varie aree d'Italia per indicare lo stesso oggetto o referente: ne sono esempi la serie lavello, lavandino e acquaio (in cui lavello si è imposto per spinta commerciale e pubblicitaria), attaccapanni, appendino, gruccia e ometto, spigola e branzino, babbo e papà, formaggio e cacio, fino alle oltre venti varianti per la gomma da masticare (cicca, ciunga, ecc.). I prestiti regionali regolarizzati sono termini nati in una regione che, grazie al commercio, all'industria e alla cultura (soprattutto enogastronomica), diventano patrimonio comune dell'italiano nazionale: così dalla Lombardia giungono tapparella, risotto, panettone e grappa; dal Veneto gondola, anagrafe e catasto; dal Piemonte agnolotti e gianduiotti; dalla Liguria piovasco; dalla Sardegna pane carasau e malloreddus; dalla Toscana il cacciucco; dall'Emilia-Romagna la piadina e molti formati di pasta; dall'Abruzzo gli arrosticini; dalla Puglia trullo, cozza, scamorza, orecchiette, pasticciotto e frisella; dalla Calabria nduja; dalla Sicilia cannolo, cassata, arancino (o arancina tra Sicilia orientale e occidentale), ma anche voci non gastronomiche come rimpatriata, intrallazzo e quaquaraquà. I regionalismi semantici, infine, si hanno quando una stessa parola italiana assume significati diversi a seconda della regione: busta indica il sacchetto della spesa nel Centro-Sud ma la busta da lettere a Milano; ometto vale appendiabiti al Nord ma piccolo uomo altrove; comare significa pettegola in Toscana ma madrina nel Mezzogiorno; sciocco significa insipido in Toscana; vetrina indica l'armadio da cucina in Friuli e Toscana; villa designa i giardini pubblici al Sud; e in Sicilia tovaglia può significare asciugamano, mollica pangrattato, avvicinare andare a trovare e acchiappare litigare.",
+      "check_points": [
+        {
+          "domanda": "Cosa sono le dislocazioni a sinistra e a destra e perché vengono usate nel neostandard?",
+          "risposta": "Le dislocazioni sono costrutti sintattici in cui un elemento della frase viene spostato all'inizio (dislocazione a sinistra, come Il pane vado a comprarlo io) o alla fine (dislocazione a destra, come Lo compro io il pane) e ripreso da un pronome clitico. Un tempo erano considerate ridondanze estranee all'ordine rigido soggetto-verbo-oggetto, mentre oggi sono pienamente accolte nell'italiano dell'uso medio. La loro funzione comunicativa è mettere in particolare rilievo ed enfasi l'elemento tematizzato in risposta a un determinato contesto conversazionale."
+        },
+        {
+          "domanda": "Quali differenze fonetiche distinguono principalmente l'italiano regionale del Nord da quello del Centro-Sud?",
+          "risposta": "Oltre alla cadenza e all'intonazione complessiva della frase, due fenomeni fonetici distinguono nettamente le macroaree italiane. Il primo riguarda la s intervocalica, che nel Settentrione tende a essere pronunciata come sonora (con vibrazione delle corde vocali), mentre nel Centro e nel Sud prevale la pronuncia sorda. Il secondo riguarda il raddoppiamento fonosintattico e le consonanti doppie, molto forti in Toscana e nel Centro-Sud, ma deboli o rese come scempie nell'italiano settentrionale."
+        },
+        {
+          "domanda": "Che differenza passa tra geosinonimi e regionalismi semantici?",
+          "risposta": "I geosinonimi sono parole completamente diverse tra loro che, a seconda dell'area geografica italiana, servono a indicare lo stesso identico oggetto o referente, come nel caso di attaccapanni, gruccia, appendino e ometto oppure spigola e branzino. I regionalismi semantici rappresentano il fenomeno inverso: la parola è esattamente la stessa in tutta Italia, ma cambia significato a seconda della regione in cui viene usata. Ne è un esempio il termine busta, che nel Centro-Sud indica il sacchetto della spesa mentre a Milano si riferisce alla busta per le lettere."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Quali sono gli otto elementi costitutivi della comunicazione e come agiscono rumore e ridondanza?",
+      "back": "Secondo la teoria della comunicazione, un atto comunicativo richiede sei elementi strutturali di base più due fattori dinamici che influenzano la riuscita dello scambio. I sei elementi centrali sono l'emittente, che elabora e invia l'informazione; il ricevente o destinatario, che la accoglie; il messaggio, cioè il contenuto formulato; il referente o contesto, ossia l'oggetto o la situazione reale a cui il messaggio rimanda; il canale fisico attraverso cui viaggia il segnale (come la voce o la scrittura); e il codice condiviso, cioè il sistema di regole comuni come la lingua italiana. A questi si affiancano il rumore, che rappresenta qualsiasi interferenza fisica o tecnica capace di ostacolare la ricezione (come il traffico o un disturbo audio), e la ridondanza, costituita da segnali di rinforzo come i gesti ostensivi che aiutano a garantire la comprensione."
+    },
+    {
+      "front": "Come si associano le sei funzioni di Roman Jakobson agli elementi della comunicazione?",
+      "back": "Roman Jakobson ha individuato sei funzioni fondamentali della lingua, ciascuna legata in modo privilegiato a uno dei sei fattori dell'atto comunicativo. La funzione informativa o referenziale si collega al contesto e serve a trasmettere dati oggettivi sul mondo, come un bollettino meteo. La funzione emotiva si concentra sull'emittente ed esprime i suoi stati d'animo e le sue reazioni personali. La funzione persuasiva o conativa punta sul destinatario per convincerlo o orientarne il comportamento, come avviene nella pubblicità o nei discorsi politici. La funzione poetica riguarda il messaggio stesso, valorizzandone il ritmo, la musicalità e le figure espressive. La funzione fàtica o di contatto verifica e mantiene attivo il canale comunicativo (ad esempio Pronto? o l'annuire). Infine, la funzione metalinguistica si focalizza sul codice, impiegando la lingua per spiegare la lingua stessa."
+    },
+    {
+      "front": "Che differenza esiste tra repertorio linguistico individuale, repertorio comunitario e diglossia?",
+      "back": "Il repertorio linguistico individuale indica l'insieme di tutti i codici e di tutte le varietà che un singolo parlante sa usare attivamente o comprendere almeno a livello passivo, includendo la lingua nazionale, l'eventuale dialetto nativo, le lingue straniere conosciute e i diversi registri stilistici. Il repertorio comunitario rappresenta invece la somma condivisa, paragonabile a un minimo comune multiplo, delle risorse linguistiche disponibili e riconosciute all'interno di un'intera comunità. La diglossia descrive infine una situazione storica o sociolinguistica specifica, diversa dal bilinguismo paritario, in cui due codici convivono con funzioni rigidamente gerarchizzate: una lingua è riservata agli usi sociali alti e formali (come il latino per molti secoli), mentre l'altra è destinata esclusivamente alle situazioni comunicative basse e quotidiane (come i volgari locali)."
+    },
+    {
+      "front": "Quali tappe storiche hanno portato dal latino e dai volgari alla diffusione dell'italiano parlato?",
+      "back": "Dopo la fase di diglossia tra latino e parlato quotidiano, tra il X e il XIII secolo si sviluppò in Italia una pluralità di volgari locali spesso reciprocamente incomprensibili. Sebbene il siciliano avesse raggiunto per primo una grande dignità poetica, nel Trecento si affermò il prestigio letterario del fiorentino. Nel Cinquecento la questione della lingua e l'opera di Pietro Bembo consacrarono il fiorentino trecentesco come canone dell'italiano, mentre nel Seicento il primo Vocabolario della Crusca ne codificò la norma scritta. Tuttavia, fino all'Ottocento l'italiano rimase una lingua conosciuta quasi soltanto dai letterati. La sua effettiva trasformazione in lingua parlata di massa avvenne solo nel Novecento e nel secondo dopoguerra grazie alle politiche scolastiche di alfabetizzazione, alla mobilità sociale e all'impatto dei mass media come giornali, radio, cinema e televisione."
+    },
+    {
+      "front": "Che differenza c'è tra norma linguistica, italiano standard e prestigio linguistico?",
+      "back": "La norma linguistica è l'insieme delle regole condivise e accettate da una comunità di parlanti in una determinata epoca storica; non è immobile né assoluta, poiché evolve nel tempo soprattutto nel lessico e più lentamente nella grammatica. L'italiano standard è invece la varietà più istituzionalizzata e codificata attraverso grammatiche e dizionari, quella che aderisce maggiormente alla norma ed è priva di marcatezza diatopica, risultando tipica della scrittura formale e della dizione controllata. Il prestigio linguistico, infine, non esprime un giudizio di valore estetico o qualitativo intrinseco, ma misura il valore simbolico e pratico che la società attribuisce a una varietà rispetto a un'altra, spiegando perché alcuni tratti possano risalire dal basso verso il neostandard quando vengono progressivamente accettati dalla comunità."
+    },
+    {
+      "front": "Quali sono i cinque assi della variazione linguistica e come si collocano nello schema di Berruto?",
+      "back": "La lingua varia lungo cinque assi: la diacronia riguarda il mutamento nel tempo; la diatopia dipende dallo spazio geografico; la diastratia è legata agli strati sociali, al grado di istruzione, alla professione e al gruppo di appartenenza; la diafasia riflette la situazione comunicativa e il registro formale o informale; la diamesia dipende dal mezzo usato, principalmente scritto o parlato. Nello schema di Gaetano Berruto compaiono solo i quattro assi sincronici, che possono essere fotografati in un preciso momento storico, mentre la diacronia richiederebbe una sequenza temporale simile a un film. Nel modello, la diastratia procede verticalmente dall'italiano colto a quello popolare incolto, la diatopia si sviluppa orizzontalmente verso le varietà regionali marcate, e la diafasia taglia diagonalmente lo spazio tra scritto formale e parlato informale."
+    },
+    {
+      "front": "Come operano i concetti di prossimità e distanza nella variazione diafasica?",
+      "back": "I concetti di prossimità e distanza spiegano le scelte di registro all'interno della variazione diafasica oltre la semplice distinzione tra scritto e parlato. La prossimità comunicativa caratterizza gli scambi basati su una relazione personale e diretta, un forte coinvolgimento emotivo e il ricorso a impliciti condivisi tra persone che si conoscono bene; in questo caso emergono forme colloquiali e immediate anche nello scritto, come nei messaggi di auguri o nei post informali. La distanza comunicativa caratterizza invece gli scambi pubblici o legati a ruoli istituzionali: essa impone un controllo diafasico più elevato, l'esplicitazione dei riferimenti spazio-temporali e il ricorso alla lingua standard o sovrastandard, anche quando la comunicazione avviene oralmente, come accade durante una conferenza o una lezione formale."
+    },
+    {
+      "front": "Che cos'è l'italiano neostandard (o dell'uso medio) e quali tratti lo caratterizzano?",
+      "back": "L'italiano dell'uso medio (secondo la definizione di Francesco Sabatini) o neostandard (secondo Gaetano Berruto) è la varietà panitaliana parlata nella maggior parte dei contesti quotidiani e scritta nelle situazioni mediamente formali. Esso nasce dalla risalita di prestigio di numerosi tratti che in passato erano sconsigliati o vietati dalle grammatiche tradizionali, ma che si sono imposti nell'uso condiviso perché lo standard puro risultava quasi esclusivamente scritto. Tra i tratti caratteristici del neostandard rientrano l'impiego di lui e lei come pronomi soggetto al posto di egli ed ella, il che polivalente con valore temporale (come È una vita che ti aspetto) e le dislocazioni a sinistra o a destra che spostano un elemento della frase riprendendolo con un pronome per dargli enfasi comunicativa."
+    },
+    {
+      "front": "Come si riconosce l'italiano regionale sul piano fonetico e su quello morfosintattico?",
+      "back": "L'italiano regionale è una varietà intermedia tra l'italiano comune e il sostrato dialettale di una macroarea geografica, oggi resa molto visibile anche dai media. Sul piano fonetico, oltre all'accento e alla cadenza intonativa della frase, emergono due tratti distintivi: la s intervocalica tende alla pronuncia sonora (con vibrazione delle corde vocali) al Nord e alla pronuncia sorda al Centro-Sud, mentre le consonanti doppie e il raddoppiamento fonosintattico (come in vado a casa) sono forti nel Centro-Sud e in Toscana ma deboli al Nord. Sul piano morfosintattico, invece, l'uso informale di me e te in funzione di soggetto è tipico del Nord, di Roma e della Toscana, mentre l'uso del voi come pronome di cortesia al posto del lei sopravvive soprattutto nel Centro-Sud."
+    },
+    {
+      "front": "Qual è la differenza tra geosinonimi, prestiti regionali regolarizzati e regionalismi semantici?",
+      "back": "Questi tre fenomeni illustrano la ricchezza lessicale legata alla variazione geografica in Italia. I geosinonimi sono parole completamente diverse che nelle varie regioni indicano il medesimo oggetto o concetto, come lavello, lavandino e acquaio, oppure appendino, gruccia e ometto, o ancora le molteplici varianti per la gomma da masticare. I prestiti regionali regolarizzati sono invece termini nati in un'area specifica che, grazie al commercio, all'industria e soprattutto alla tradizione enogastronomica, si sono diffusi diventando parole dell'italiano nazionale (come panettone, gondola, piadina, nduja o cannolo). I regionalismi semantici si verificano infine quando una stessa parola italiana assume significati differenti a seconda della regione, come busta (sacchetto della spesa al Centro-Sud, busta da lettere al Nord) o tovaglia (asciugamano in Sicilia)."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un viaggiatore italiano in Grecia, per chiedere spiegazioni con impazienza a un passante, riunisce le cinque dita a cono verso l'alto e le scuote, ma ottiene un sorriso compiaciuto invece di una risposta chiarificatrice. Perché si verifica questo equivoco?",
+      "opzioni": [
+        {
+          "testo": "Perché il gesto delle dita a cono appartiene al linguaggio non verbale e non possiede una codificazione condivisa al di fuori dell'Italia meridionale.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché la codificazione culturale assegna allo stesso segnale visivo-gestuale significati diversi, rendendo quel gesto un segno di apprezzamento in Grecia.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché la mancanza di un canale acustico associato al movimento della mano impedisce al ricevente di individuare il referente del messaggio.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I gesti visivo-gestuali, esattamente come le parole del linguaggio verbale, hanno un significato convenzionale che varia da una cultura all'altra: in Grecia la mano a cono indica apprezzamento per ciò che si mangia o si osserva, mentre in Italia esprime una domanda. Il primo distrattore è sbagliato perché il gesto è ormai panitaliano e anche in Grecia possiede una codificazione precisa, seppure diversa. Il terzo distrattore è errato perché i segnali visivi comunicano in modo autonomo senza bisogno di un supporto acustico."
+    },
+    {
+      "domanda": "In un'edicola molto trafficata, un cliente chiede a voce un quotidiano indicando contemporaneamente il giornale esposto sul banco, mentre passa un tram rumoroso. Come si classificano i due fattori che agiscono sulla trasmissione del messaggio?",
+      "opzioni": [
+        {
+          "testo": "Il tram costituisce un'alterazione del codice linguistico condiviso, mentre l'indicazione manuale rappresenta il contesto fisico dello scambio.",
+          "corretta": false
+        },
+        {
+          "testo": "Il passaggio del tram è un disturbo del canale fonatorio dell'emittente, mentre il gesto della mano svolge la funzione fàtica di apertura del contatto.",
+          "corretta": false
+        },
+        {
+          "testo": "Il traffico del tram funge da rumore che ostacola la trasmissione, mentre l'indicare il giornale è un gesto ostensivo che introduce ridondanza.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nella teoria della comunicazione, il rumore comprende qualsiasi interferenza esterna che ostacola la ricezione del segnale, come il passaggio di un tram o le voci di fondo, mentre l'indicare l'oggetto mentre lo si nomina è un gesto ostensivo che rafforza il messaggio tramite ridondanza. Il secondo distrattore è particolarmente insidioso perché associa il gesto alla funzione fàtica, la quale serve invece a verificare che il contatto sia attivo e non a raddoppiare l'informazione sul referente. Anche il primo distrattore confonde piani diversi, poiché il tram non altera le regole del codice italiano."
+    },
+    {
+      "domanda": "Uno slogan pubblicitario recita con ritmo musicale e rime baciate un invito ad acquistare un nuovo caffè. Un'analisi che vi riconosca esclusivamente la funzione poetica sarebbe imprecisa perché:",
+      "opzioni": [
+        {
+          "testo": "Nei testi reali le funzioni cooperano tra loro e in uno slogan l'effetto musicale serve a sostenere lo scopo conativo di persuadere il destinatario.",
+          "corretta": true
+        },
+        {
+          "testo": "La funzione poetica riguarda soltanto i componimenti letterari e le canzoni, mentre i messaggi commerciali attivano unicamente la funzione referenziale.",
+          "corretta": false
+        },
+        {
+          "testo": "Le rime e la musicalità agiscono sul canale fisico della comunicazione, attivando quindi una funzione fàtica rivolta a mantenere l'attenzione.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le sei funzioni classificate da Jakobson raramente appaiono isolate nei testi complessi: uno slogan pubblicitario unisce tipicamente la funzione poetica (giochi di parole, ritmo, musicalità) alla funzione conativa o persuasiva, che resta lo scopo principale rivolto al destinatario. Il primo distrattore errato è fuorviante perché restringe la funzione poetica alla sola letteratura e attribuisce alla pubblicità una funzione puramente informativa. Il terzo distrattore confonde invece la cura formale del messaggio con il controllo del canale."
+    },
+    {
+      "domanda": "Durante una lezione, un docente chiede \"Mi state seguendo?\" e subito dopo precisa \"In questa frase la parola 'seguendo' è un gerundio\". Qual è la differenza decisiva tra le due battute secondo il modello di Jakobson?",
+      "opzioni": [
+        {
+          "testo": "La prima battuta attiva la funzione emotiva per coinvolgere gli studenti, mentre la seconda attiva la funzione referenziale perché fornisce un dato oggettivo.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima battuta mira a orientare il comportamento con funzione conativa, mentre la seconda si concentra sul messaggio con funzione poetica.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima battuta verifica l'efficienza del canale attivando la funzione fàtica, mentre la seconda riflette sul codice attivando la funzione metalinguistica.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La domanda \"Mi state seguendo?\" serve a controllare che il contatto comunicativo tra emittente e destinatari sia attivo, svolgendo quindi una funzione fàtica legata al canale. La precisazione grammaticale su \"seguendo\" usa invece la lingua per descrivere la lingua stessa, attivando la funzione metalinguistica incentrata sul codice. Il distrattore più insidioso è il primo, perché una spiegazione grammaticale può sembrare un'informazione neutra di tipo referenziale, ma quando l'oggetto del discorso è il funzionamento del codice la funzione dominante è quella metalinguistica."
+    },
+    {
+      "domanda": "Perché in linguistica si afferma che la distinzione tra \"lingua\" e \"dialetto\" è convenzionale, eppure l'italiano viene definito \"lingua per elaborazione\" a differenza dei dialetti italo-romanzi?",
+      "opzioni": [
+        {
+          "testo": "Perché i dialetti derivano dal latino parlato mentre l'italiano standard si è formato direttamente dal latino scritto della tradizione letteraria.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché entrambi possiedono lessico e regole grammaticali proprie, ma solo l'italiano gode di ufficialità politica, identità nazionale e tradizione letteraria e scientifica.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché i dialetti mancano di regole grammaticali interne stabili e si affidano soltanto al lessico quotidiano, rendendo impossibile la scrittura.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Sul piano strutturale anche il dialetto è una lingua a pieno titolo, dotata di lessico e grammatica propri, come dimostra il fatto che lo stesso italiano derivi dal dialetto fiorentino. Ciò che distingue una lingua per elaborazione è il suo statuto storico, politico e culturale: il legame con una nazione, l'uso ufficiale nelle situazioni alte e una ricca tradizione letteraria e scientifica che genera nuovo lessico. Il primo distrattore è ingannevole perché fa leva sull'origine latina, ma in realtà tanto l'italiano quanto i dialetti italo-romanzi discendono dal latino."
+    },
+    {
+      "domanda": "Uno studente osserva che il dialetto parlato oggi dai giovani nella sua città contiene molte meno parole arcaiche rispetto a quello parlato dai nonni e usa frequentemente strutture influenzate dall'italiano. Quale processo spiegato nella lezione rende conto di questo fenomeno?",
+      "opzioni": [
+        {
+          "testo": "L'espansione novecentesca dell'italiano tramite scuola e mass media ha ridimensionato l'uso dei dialetti, riplasmandoli sotto l'influsso della lingua nazionale.",
+          "corretta": true
+        },
+        {
+          "testo": "La persistenza della diglossia tra latino e volgare ha impedito ai dialetti di fissare una propria norma scritta attraverso vocabolari dedicati.",
+          "corretta": false
+        },
+        {
+          "testo": "L'italiano regionale ha sostituito integralmente i dialetti locali già nell'Ottocento grazie alla diffusione dei primi testi letterari a stampa.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nel Novecento e nel secondo dopoguerra, l'alfabetizzazione scolastica, la mobilità sociale e i mass media hanno diffuso l'italiano parlato riducendo lo spazio funzionale dei dialetti. Questi non sono scomparsi, ma sono stati riplasmati dall'italiano perdendo i vocaboli più arcaici e marcati, mentre si consolidavano gli italiani regionali. Il terzo distrattore è sbagliato per una questione cronologica e fattuale: nell'Ottocento l'italiano era ancora conosciuto quasi solo dai letterati e non aveva sostituito i dialetti."
+    },
+    {
+      "domanda": "Perché nello schema dell'architettura dell'italiano contemporaneo elaborato da Gaetano Berruto sono rappresentati gli assi diatopico, diastratico, diafasico e diamesico, ma manca l'asse diacronico?",
+      "opzioni": [
+        {
+          "testo": "Perché il modello di Berruto descrive unicamente l'italiano parlato informale, ambito in cui i mutamenti storici del lessico risultano trascurabili.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché lo schema fotografa la lingua nella sua dimensione sincronica in un momento dato, mentre la diacronia richiederebbe una sequenza di modelli nel tempo.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché la variazione diacronica riguarda soltanto il passaggio dal latino ai volgari medievali e non interessa le trasformazioni dell'italiano contemporaneo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Lo schema di Berruto rappresenta i quattro assi sincronici, che possono essere osservati simultaneamente come in un'istantanea fotografica della lingua. La diacronia studia invece l'evoluzione storica nel tempo e per essere visualizzata con lo stesso modello richiederebbe un film composto da tante istantanee successive. Il terzo distrattore è errato perché la lingua continua a mutare anche oggi, soprattutto attraverso il continuo ricambio lessicale."
+    },
+    {
+      "domanda": "Un docente invia una circolare scritta molto formale per comunicare la data di un esame (\"Si comunica che l'esame avrà luogo alle ore nove\") e poco dopo manda un messaggio scritto su una chat informale (\"Auguri cuoricini\"). Che cosa dimostra questo confronto?",
+      "opzioni": [
+        {
+          "testo": "Che la variazione diamesica determina automaticamente il registro linguistico, rendendo la scrittura più controllata rispetto alla comunicazione orale.",
+          "corretta": false
+        },
+        {
+          "testo": "Che la variazione diastratica del parlante cambia a seconda del destinatario, spostandosi dall'italiano colto all'italiano popolare incolto.",
+          "corretta": false
+        },
+        {
+          "testo": "Che il registro dipende dai poli di prossimità e distanza comunicativa nella diafasia, per cui anche un testo scritto può risultare molto colloquiale.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La scelta delle varietà non dipende soltanto dal mezzo scritto o parlato, ma è orientata nella diafasia dai concetti di prossimità (rapporto diretto, coinvolgimento, forme colloquiali) e distanza (ruoli istituzionali, controllo formale, esplicitazione). Per questo motivo un testo scritto in una chat o in un post può essere prossimo e colloquiale, mentre una conferenza orale può essere molto distante e formale. Il primo distrattore è insidioso perché esagera il peso della diamesia, trasformando una tendenza generale in un automatismo rigido."
+    },
+    {
+      "domanda": "In una conversazione quotidiana, un parlante dice \"Il pane vado a comprarlo io\" e poco dopo aggiunge \"A mia sorella gli ho già risposto\". Secondo la classificazione delle varietà esposta nella lezione, come vanno valutate le due frasi?",
+      "opzioni": [
+        {
+          "testo": "Entrambe rappresentano errori tipici dell'italiano popolare substandard che non sono stati accolti nell'italiano dell'uso medio.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima è una dislocazione a sinistra accolta nel neostandard per dare enfasi, mentre la seconda mostra una ristrutturazione pronominale ancora considerata popolare.",
+          "corretta": true
+        },
+        {
+          "testo": "La prima appartiene all'italiano standard tradizionale perché rispetta l'ordine soggetto-verbo-oggetto, mentre la seconda è un tratto del neostandard panitaliano.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le varietà del repertorio formano un continuum in cui alcuni tratti risalgono verso l'uso medio mentre altri restano marcati verso il basso. \"Il pane vado a comprarlo io\" è una dislocazione a sinistra che mette in rilievo il tema e risulta oggi pienamente accolta nel neostandard, a differenza dell'uso indistinto del pronome \"gli\" per il femminile singolare, che rimane legato all'italiano popolare. Il primo distrattore è sbagliato a metà perché accomuna due fenomeni che nella lezione ricevono un giudizio diverso."
+    },
+    {
+      "domanda": "Una persona originaria del Sud Italia entra in un negozio a Milano e chiede \"una busta\" per riporre gli acquisti, ma il commesso pensa inizialmente a una busta per le lettere. Da che cosa nasce questo piccolo malinteso lessicale?",
+      "opzioni": [
+        {
+          "testo": "Da un regionalismo semantico, poiché la stessa parola italiana \"busta\" assume significati diversi a seconda dell'area geografica.",
+          "corretta": true
+        },
+        {
+          "testo": "Da un geosinonimo, poiché nelle diverse regioni italiane vengono usate parole completamente differenti per indicare il medesimo oggetto.",
+          "corretta": false
+        },
+        {
+          "testo": "Da un prestito regionale regolarizzato, poiché il termine nato nel settore commerciale meridionale è entrato nell'uso nazionale con un senso ristretto.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Si parla di regionalismo semantico quando un identico significante italiano viene usato con accezioni diverse nelle varie aree del Paese, come accade per \"busta\" (sacchetto della spesa al Centro-Sud, busta da lettere a Milano) o \"comare\" (pettegola in Toscana, madrina al Sud). Il secondo distrattore è il più insidioso perché il geosinonimo riguarda la variazione lessicale nello spazio, ma funziona in modo speculare: indica lo stesso oggetto con parole diverse (come lavello, lavandino e acquaio). Il terzo distrattore descrive invece i termini regionali esportati stabilmente nell'italiano comune."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
-    "url": ""
+    "url": "https://notebooklm.google.com/notebook/71b8fdf5-c2b6-44b3-a606-5b1b671f3c28"
   }
 }
