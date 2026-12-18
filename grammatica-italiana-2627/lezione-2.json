@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Grafia2",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dal funzionamento di digrammi, trigrammi e valori della i fino alle regole su accenti, apostrofi e trasparenza ortografica.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Comprendere la differenza tra lettere diacritiche, segni diacritici, digrammi e trigrammi.",
+      "Distinguere i quattro possibili valori della lettera i nella grafia italiana.",
+      "Applicare correttamente le regole dell'accento grafico, inclusi i monosillabi diacritici e la distinzione tra accento grave e acuto.",
+      "Riconoscere l'uso dell'apostrofo nell'elisione, negli imperativi e nel dibattito normativo su qual è.",
+      "Valutare il grado di trasparenza dell'ortografia italiana nel rapporto tra grafemi e fonemi."
+    ],
+    "concetto_fondamentale": "In italiano il rapporto tra grafia e pronuncia è altamente trasparente ma non del tutto biunivoco: alcune lettere cambiano suono in base al contesto o si combinano con lettere e segni diacritici per modificare la pronuncia o disambiguare parole graficamente identiche.",
+    "nota_extra": "Per analizzare qualsiasi parola contenente la lettera i, applica sempre il doppio test: chiediti prima se la i si pronuncia oppure no, e poi verifica se serve a modificare il suono della consonante precedente oppure se è puramente superflua; per i dubbi sulle zone grigie della norma, consulta le schede di consulenza linguistica dell'Accademia della Crusca.",
+    "domande_autovalutazione": [
+      "Qual è la differenza funzionale tra la h nel verbo avere e la h nei gruppi ch e gh?",
+      "Come si distinguono un digramma e un trigramma, e perché in scena la i non serve mentre in sciarpa è indispensabile?",
+      "Quali sono i quattro valori che può assumere la lettera i in italiano e come si riconosce una i superflua o etimologica?",
+      "Qual è la regola scolastica per il plurale dei nomi in -cia e -gia e perché forme come ciliege o provincie sono comunque accettate?",
+      "Quando è obbligatorio l'accento grafico in italiano e quali monosillabi richiedono l'accento diacritico rispetto a quelli che lo rifiutano?",
+      "Perché la grafia qual è non prevede tradizionalmente l'apostrofo e quali argomenti sostengono invece la forma qual'è?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "diacritici-digrammi-trigrammi",
+      "titolo_breve": "1. Lettere diacritiche, digrammi e trigrammi",
+      "sottotitolo": "Come due o più lettere collaborano per rappresentare un solo suono o evitare ambiguità.",
+      "titolo_esteso": "1. Lettere diacritiche, digrammi e trigrammi",
+      "testo_modale": "<p>Una <strong>lettera diacritica</strong> non rappresenta un suono proprio (o non quello atteso in un determinato contesto), ma serve a modificare il valore fonetico della lettera vicina oppure a disambiguare graficamente parole altrimenti identiche.</p><ul><li><strong>Funzione distintiva pura:</strong> la <strong>h</strong> nelle voci del verbo avere non produce alcun mutamento fonetico, ma distingue graficamente il verbo da altre parole omofone.</li><li><strong>Funzione modificatrice e digrammi:</strong> in parole come <em>che</em> o <em>ghiro</em>, la <strong>h</strong> impedisce la lettura palatale di <em>c</em> e <em>g</em> davanti a <em>e</em> o <em>i</em>, formando i digrammi <strong>ch</strong> e <strong>gh</strong> (due lettere per un solo suono velare). Altri digrammi sono <strong>gn</strong> e <strong>sc</strong> davanti a vocale palatale (come in <em>scena</em>).</li><li><strong>Trigrammi:</strong> quando il suono palatale deve essere mantenuto davanti a vocali non palatali (<em>a</em>, <em>o</em>, <em>u</em>), interviene la <strong>i</strong> diacritica, dando origine a gruppi di tre lettere per un solo fonema, come <strong>sci</strong> in <em>sciarpa</em> o <strong>gli</strong> in <em>aglio</em> e <em>figlio</em>.</li></ul>"
+    },
+    {
+      "id": "valori-della-i-e-plurali",
+      "titolo_breve": "2. I quattro valori della i e i plurali in -cia/-gia",
+      "sottotitolo": "Dalla i vocalica e semiconsonantica alla i diacritica e superflua, fino alla norma sui plurali.",
+      "titolo_esteso": "2. I quattro valori della i e i plurali in -cia/-gia",
+      "testo_modale": "<p>La lettera <strong>i</strong> può svolgere quattro funzioni diverse nella grafia italiana, individuabili chiedendosi prima se il suono si sente e poi se modifica la consonante precedente.</p><ul><li><strong>Vocalica:</strong> si pronuncia pienamente come vocale (<em>cibo</em>, <em>ghiro</em>, <em>sci</em>).</li><li><strong>Semiconsonantica:</strong> si pronuncia all'interno di un dittongo assumendo una resa fonetica distinta (<em>piano</em>, <em>fiume</em>).</li><li><strong>Diacritica:</strong> non si pronuncia, ma determina il valore palatale del gruppo precedente (<em>ciao</em>, <em>giacca</em>, <em>sciarpa</em>, <em>aglio</em>).</li><li><strong>Superflua o etimologica:</strong> non si pronuncia e non è necessaria per il suono, perché la <em>e</em> successiva è già palatale (<em>scienza</em>, <em>grigie</em>).</li></ul><p>Nei plurali dei nomi in <strong>-cia</strong> e <strong>-gia</strong>, la regola scolastica prevede <em>-cie/-gie</em> dopo vocale e <em>-ce/-ge</em> dopo consonante; tuttavia, poiché davanti a <em>e</em> la <em>i</em> perde la sua funzione diacritica, varianti come <em>ciliege</em>, <em>valige</em> o <em>provincie</em> rappresentano semplici deroghe a una convenzione grafica e sono ampiamente accettate dall'uso.</p>"
+    },
+    {
+      "id": "vocali-e-accento-grafico",
+      "titolo_breve": "3. I sette suoni vocalici e l'accento grafico",
+      "sottotitolo": "Vocali aperte e chiuse, regole di obbligatorietà dell'accento e monosillabi diacritici.",
+      "titolo_esteso": "3. I sette suoni vocalici e l'accento grafico",
+      "testo_modale": "<p>I cinque grafemi vocalici dell'italiano corrispondono a <strong>sette suoni</strong>, perché <strong>e</strong> e <strong>o</strong> toniche possono avere timbro aperto (più vicino alla <em>a</em>, segnalato dall'accento <strong>grave</strong>) oppure chiuso (più vicino rispettivamente alla <em>i</em> e alla <em>u</em>, segnalato dall'accento <strong>acuto</strong>), mentre in posizione atona sono sempre chiuse.</p><ul><li><strong>Accento obbligatorio:</strong> si segna sulle parole tronche polisillabiche (<em>dirà</em>, <em>andrò</em>), sui composti di <em>che</em> con accento acuto (<em>affinché</em>, <em>benché</em>, <em>perché</em>, <em>poiché</em>), sui composti di <em>tre</em> (<em>ventitré</em>, ma non su <em>tre</em>) e sulla terza persona del passato remoto di verbi come <em>batté</em>, <em>poté</em>, <em>ripeté</em>.</li><li><strong>Monosillabi senza accento:</strong> non vogliono l'accento <em>su</em>, <em>do</em>, <em>sto</em>, <em>sta</em>, <em>fa</em>, <em>qui</em> e <em>qua</em>.</li><li><strong>Monosillabi con accento diacritico:</strong> l'accento distingue coppie omografe come <em>da</em> (preposizione) e <em>dà</em> (verbo), <em>di</em> e <em>dì</em>, <em>la/li</em> e <em>là/lì</em>, <em>ne</em> e <em>né</em>, <em>se</em> e <em>sé</em> (sempre con accento acuto come pronome, anche in <em>sé stesso</em>).</li></ul>"
+    },
+    {
+      "id": "apostrofo-e-trasparenza",
+      "titolo_breve": "4. L'apostrofo, il caso qual è e la trasparenza grafica",
+      "sottotitolo": "Elisione, imperativi apocopati, dibattito su qual è e stabilità del sistema ortografico italiano.",
+      "titolo_esteso": "4. L'apostrofo, il caso qual è e la trasparenza grafica",
+      "testo_modale": "<p>L'<strong>apostrofo</strong> è un segno grafico obbligatorio per indicare l'<strong>elisione</strong>, cioè la caduta della vocale finale di una parola davanti alla vocale iniziale della parola successiva. Si usa inoltre per convenzione in forme tronche come <em>po'</em> (da <em>poco</em>) e <em>mo'</em> (da <em>modo</em>), nonché nell'imperativo dei verbi <em>dare</em>, <em>dire</em>, <em>fare</em>, <em>stare</em> e <em>andare</em> (<em>da'</em>, <em>di'</em>, <em>fa'</em>, <em>sta'</em>, <em>va'</em>), che derivano storicamente dalla caduta della <em>i</em> di forme come <em>dai</em>, <em>stai</em> e <em>vai</em>.</p><p>Il caso di <strong>qual è</strong> oppone due visioni: la norma tradizionale lo considera un troncamento (<strong>apocope</strong>) di <em>qual</em> e rifiuta l'apostrofo, mentre linguisti come Salvatore Claudio Sgroi propongono di sdoganare <em>qual'è</em> come elisione di <em>quale è</em>, poiché <em>qual</em> non è più produttivo. Paolo d'Achille, pur non scandalizzandosi per l'uso informale con l'apostrofo, consiglia negli scritti formali la grafia tradizionale finché resta maggioritaria.</p><p>Nel complesso, l'ortografia italiana rimane estremamente <strong>trasparente</strong> e leggibile: lettere come <em>a, b, d, f, l, m, p, r, t, v</em> hanno un suono sempre univoco, e le residue ambiguità non compromettono la corrispondenza tra scrittura e pronuncia.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Corrispondenza tra grafia e suoni, segni diacritici, digrammi e trigrammi",
+      "testo": "Il sistema grafico italiano presenta un rapporto molto stretto tra lettere e suoni, ma tale corrispondenza non è del tutto univoca: non sempre a una singola lettera corrisponde un solo suono, né a un singolo suono corrisponde sempre la stessa lettera. In parole semplici come casa, la corrispondenza è perfetta perché alle quattro lettere corrispondono esattamente quattro suoni distinti. Già in una parola come cena, invece, pur restando quattro i suoni, la lettera iniziale c cambia valore fonetico e da suono duro velare diventa suono dolce palatale. Questo mutamento dipende dal contesto vocalico successivo: quando c o g sono seguite da una vocale palatale, cioè e oppure i, assumono il suono di affricata palatale, un tipo di suono che non esisteva nel latino classico (dove ad esempio Caesar si pronunciava con la velare iniziale) e che si è sviluppato nel passaggio dal latino all'italiano insieme ad altri suoni innovativi. Proprio perché il valore di alcune consonanti cambia a seconda della vocale che segue, la grafia italiana ricorre a segni e lettere diacritiche. Un segno diacritico, come l'accento, o una lettera diacritica serve a disambiguare forme graficamente uguali oppure a modificare il valore fonetico della lettera vicina senza rappresentare un suono autonomo. La lettera h davanti alle voci del verbo avere ha una funzione puramente distintiva: non modifica la pronuncia della parola, ma segnala immediatamente al lettore che si tratta del verbo avere e non di una preposizione o di una congiunzione. Diverso è il caso della h nei gruppi ch e gh, come in che o ghiro: qui la h ha un valore fonetico-diacritico fondamentale, perché impedisce che la c o la g vengano lette come palatali davanti a e o i, mantenendo invece il suono velare duro. In che sentiamo solo due suoni, ma utilizziamo tre lettere perché ch forma un digramma, ovvero una coppia di lettere che rappresenta un unico fonema. Anche in ghiro o laghi il gruppo gh costituisce un digramma e non un trigramma, perché la i successiva conserva il suo valore pieno di vocale e forma sillaba. Altri digrammi dell'italiano sono gn (che rende il suono nasale palatale) e sc davanti a vocale palatale, come in scena o scimmia: in scena i suoni sono quattro e le lettere cinque, e non serve inserire alcuna i dopo sc perché la e è già una vocale palatale sufficiente a garantire la pronuncia dolce. Quando invece il suono palatale deve precedere una vocale non palatale come a, o oppure u, interviene la i con funzione diacritica, dando vita ai trigrammi, cioè gruppi di tre lettere che indicano un solo fonema: è ciò che accade in sciarpa, sciopero, aglio, figlio, paglia e moglie, dove l'assenza della i trasformerebbe la lettura in scarpa o aglo.",
+      "check_points": [
+        {
+          "domanda": "Quali sono le due possibili funzioni di una lettera o di un segno diacritico?",
+          "risposta": "Un elemento diacritico può svolgere una funzione puramente distintiva oppure una funzione di modificazione fonetica. Nel primo caso, come avviene per l'accento su è verbo rispetto a e congiunzione o per la h nel verbo avere, il segno serve esclusivamente a disambiguare parole graficamente identiche senza alterarne la pronuncia. Nel secondo caso, come per la h in ch e gh o per la i in sciarpa e aglio, la lettera diacritica non si pronuncia autonomamente ma indica come deve essere letto il grafema o il gruppo di grafemi vicino."
+        },
+        {
+          "domanda": "Perché in ghiro il gruppo gh è un digramma mentre in aglio il gruppo gli è un trigramma?",
+          "risposta": "In ghiro soltanto la h svolge una funzione diacritica legandosi alla g per imporre il suono velare davanti alla i, mentre la i stessa mantiene il proprio valore pieno di vocale pronunciata. In aglio, al contrario, la i non si pronuncia come vocale autonoma, ma è indispensabile per conferire al gruppo gl il suono palatale davanti alla vocale o. Togliendo la i in ghiro salterebbe la sillaba, mentre togliendola in aglio cambierebbe la natura fonetica della consonante precedente."
+        },
+        {
+          "domanda": "Come si dimostra che il rapporto tra lettere e suoni in italiano non è sempre biunivoco?",
+          "risposta": "La mancata biunivocità emerge sia quando una stessa lettera rappresenta suoni diversi, sia quando uno stesso suono viene reso con grafie differenti. Per esempio, la lettera c rappresenta un suono velare in casa e un suono palatale in cena a seconda della vocale che segue. Allo stesso tempo, il suono velare iniziale di casa può essere rappresentato tanto dal grafema singolo c davanti a a, o, u quanto dal digramma ch davanti a e o i."
+        }
+      ]
+    },
+    {
+      "titolo": "I quattro valori della lettera i e il plurale dei nomi in -cia e -gia",
+      "testo": "Analizzare il comportamento della lettera i è uno dei passaggi più delicati per comprendere l'ortografia italiana e le difficoltà che incontrano gli apprendenti. In base alla funzione svolta all'interno della parola, la i può assumere quattro valori distinti: vocalico, semiconsonantico, diacritico e superfluo o etimologico. La i ha valore vocalico quando viene pronunciata pienamente come una normale vocale, come avviene in cibo, ghiro o sci. Ha invece valore semiconsonantico quando si pronuncia all'interno di un dittongo, come in piano o fiume: in questi casi il suono è percepibile all'orecchio, ma la sua realizzazione fonetica cambia e non corrisponde più alla vocale piena di cibo. La i ha poi valore diacritico quando non si pronuncia affatto, ma è indispensabile per determinare il suono palatale della consonante o del digramma che precede, come in ciao, giacca, sciarpa o aglio, parole che senza quella i si leggerebbero rispettivamente cao, gacca, scarpa e aglo. Infine, esiste una i definita superflua, tradizionale o etimologica, presente in parole come scienza o grigie: in questi casi la i non si pronuncia e non ha nemmeno alcuna funzione diacritica, poiché la e successiva è già una vocale palatale e garantirebbe comunque la pronuncia dolce di sc o g; la sua permanenza si deve unicamente a una convenzione grafica legata all'etimo latino o alla tradizione scritta. Per orientarsi davanti a una parola, risulta molto efficace una verifica in due passaggi: chiedersi innanzitutto se la i si sente oppure no nella pronuncia, per distinguere i valori vocalici e semiconsonantici da quelli muti, e in secondo luogo chiedersi se la i muta modifichi o meno il suono precedente. Proprio la presenza della i superflua genera spesso errori per analogia nei bambini, come scrivere scelto con la i o produrre forme verbali come aprito al posto di aperto sul modello di capito da capire: comprendere il meccanismo analogico alla base dell'errore permette di intervenire in modo costruttivo anziché limitarsi alla semplice censura. Un caso emblematico dell'ambiguità legata alla i superflua riguarda il plurale dei nomi terminanti al singolare in -cia e -gia, affrontato anche nelle schede di consulenza linguistica dell'Accademia della Crusca a partire dal titolo di Oriana Fallaci Un cappello pieno di ciliege. Al singolare, la i davanti alla a è necessaria come segno diacritico per indicare l'affricata palatale invece dell'occlusiva velare. Al plurale, tuttavia, la desinenza diventa -e, che essendo una vocale palatale fa decadere la funzione diacritica della i. La norma scolastica tradizionale codificata dopo gli anni Cinquanta prescrive di mantenere la i nei plurali quando c o g sono precedute da vocale (ciliegie, valigie) e di eliminarla quando sono precedute da consonante (province). Nonostante ciò, forme senza i dopo vocale come ciliege e valige, oppure con la i dopo consonante come provincie, sono oggi usate e largamente accettate, perché non violano una logica grammaticale profonda ma soltanto una convenzione grafica consolidata nel tempo.",
+      "check_points": [
+        {
+          "domanda": "Qual è il procedimento pratico in due fasi per riconoscere il valore della lettera i in una parola?",
+          "risposta": "Il primo passo consiste nel chiedersi se la i si sente oppure non si sente nella pronuncia: se viene articolata, si tratta di una i vocalica oppure semiconsonantica all'interno di un dittongo. Se invece la i non si sente, occorre fare una seconda domanda e verificare se la sua assenza cambierebbe il suono della consonante precedente. Se il suono cambierebbe, come in ciao o aglio, la i è diacritica; se il suono resterebbe identico, come in scienza o grigie, la i è superflua o etimologica."
+        },
+        {
+          "domanda": "Perché la i nei plurali dei nomi in -cia e -gia perde la sua funzione diacritica?",
+          "risposta": "Al singolare, la i davanti alla a è indispensabile per segnalare che la c o la g vanno pronunciate come affricate palatali e non come occlusive velari. Quando la parola passa al plurale, però, la vocale finale diventa una e, che è già di per sé una vocale palatale e implica automaticamente la pronuncia dolce della consonante precedente. Di conseguenza, la i non svolge più alcun ruolo fonetico e diventa tecnicamente superflua, riducendosi a un fatto di pura convenzione ortografica."
+        },
+        {
+          "domanda": "Come vanno interpretati gli errori dei bambini come aprito o scelto scritto con la i?",
+          "risposta": "Questi errori non nascono dal caso, ma da un ragionamento per analogia che dimostra l'esistenza di una grammatica interna attiva nell'apprendente. Così come il bambino ricava aprito da aprire sul modello di capito da capire, allo stesso modo inserisce la i in scelto perché associa automaticamente quel suono alla presenza grafica della i vista in altre parole con sc. Riconoscere l'origine analogica dell'errore consente all'insegnante di guidare la riflessione sulla morfologia e sulle eccezioni convenzionali."
+        }
+      ]
+    },
+    {
+      "titolo": "Il sistema vocalico a sette suoni e le regole dell'accento grafico",
+      "testo": "Sebbene l'alfabeto italiano disponga soltanto di cinque grafemi per rappresentare le vocali, i suoni vocalici effettivi della lingua sono sette. Mentre le lettere a, i e u mantengono sempre un'unica realizzazione stabile, le vocali e e o presentano ciascuna due timbri differenti: uno aperto e uno chiuso. Questa opposizione riguarda esclusivamente le vocali toniche, cioè quelle che si trovano nella sillaba su cui cade l'accento della parola; quando invece e oppure o sono atone, si pronunciano sempre chiuse. Dal punto di vista articolatorio, la e aperta si produce avvicinando l'impostazione della bocca a quella della a, mentre per ottenere la e chiusa ci si avvicina alla posizione della i. Analogamente, la o aperta si avvicina all'articolazione della a, mentre la o chiusa si realizza portando la bocca verso la posizione della u. Nella trascrizione o quando occorre segnalare graficamente il timbro vocalico, l'accento grave indica il suono aperto, mentre l'accento acuto segnala il suono chiuso. Storicamente, l'uso dell'accento grafico nella scrittura italiana si è stabilizzato tra il Seicento e il Settecento, circa un secolo dopo le Prose della volgar lingua, anche grazie al ruolo uniformante della stampa, dopo una fase iniziale in cui ciascuno lo adoperava senza criteri sistematici. Nell'italiano contemporaneo l'accento grafico non si segna su tutte le parole, ma è obbligatorio in casi precisi. È richiesto innanzitutto sulle parole tronche, dette anche ossitone, che hanno più di una sillaba e portano l'accento sull'ultima sillaba, come dirà, sarà, andrò o arriverà. È inoltre obbligatorio sulle congiunzioni composte con che, quali affinché, benché, cosicché, finché, giacché, perché, purché, poiché e sicché: in tutte queste parole l'accento deve essere rigorosamente acuto, perché la e finale ha pronuncia chiusa. L'accento è obbligatorio anche sui composti di tre, come ventitré, trentatré e quarantatré, mentre non va mai messo sul monosillabo semplice tre. Rientrano tra i casi obbligatori anche le terze persone singolari del passato remoto di verbi come battere, potere e ripetere, che danno batté, poté e ripeté. Al contrario, la norma vieta l'accento su una serie di monosillabi in cui il segno grafico risulterebbe inutile o è escluso per convenzione, ovvero su, do, sto, sta, fa, qui e qua. Esistono invece altri monosillabi in cui l'accento assume un fondamentale valore diacritico, servendo a evitare ambiguità tra parole omofone con funzione grammaticale diversa: è il caso di da preposizione rispetto a dà terza persona dell'indicativo presente del verbo dare, di di preposizione rispetto a dì sostantivo per giorno, di la articolo e li pronome rispetto agli avverbi di luogo là e lì, di ne pronome rispetto a né congiunzione negativa coordinata, e infine di se congiunzione rispetto a sé pronome, che richiede sempre l'accento acuto anche nelle espressioni sé stesso e sé medesimo.",
+      "check_points": [
+        {
+          "domanda": "Quando le vocali e e o possono avere una pronuncia aperta oppure chiusa, e come si distinguono graficamente?",
+          "risposta": "Le vocali e e o presentano la doppia realizzazione aperta o chiusa soltanto quando sono toniche, cioè quando si trovano nella sillaba su cui cade l'accento della parola. In posizione atona, invece, entrambe queste vocali sono sempre chiuse. Nei casi in cui l'accento viene segnato graficamente a fine parola, l'accento grave indica il timbro aperto, mentre l'accento acuto segnala il timbro chiuso, come accade nei composti di che."
+        },
+        {
+          "domanda": "In quali categorie di parole l'accento grafico è obbligatorio in italiano?",
+          "risposta": "L'accento grafico è obbligatorio sulle parole tronche polisillabiche come sarà o andrò e sulle congiunzioni composte con che come perché, benché e affinché, che richiedono sempre l'accento acuto. È inoltre obbligatorio sui composti di tre come ventitré, pur essendo vietato sul monosillabo tre, e sulle forme di terza persona singolare del passato remoto di verbi come batté, poté e ripeté. A questi si aggiungono i monosillabi in cui l'accento svolge una funzione diacritica distintiva."
+        },
+        {
+          "domanda": "Perché il monosillabo da può creare particolari ambiguità e come si distingue nelle sue diverse funzioni?",
+          "risposta": "Il monosillabo da può comparire in un testo con tre valori grammaticali differenti che vanno segnalati correttamente attraverso la grafia. Quando funge da preposizione semplice, come in vengo da casa, si scrive senza alcun segno; quando rappresenta la terza persona singolare dell'indicativo presente del verbo dare, richiede l'accento grafico diventando dà; infine, quando esprime l'imperativo del verbo dare, richiede l'apostrofo e si scrive da'."
+        }
+      ]
+    },
+    {
+      "titolo": "L'apostrofo tra elisione, imperativi e il dibattito su qual è",
+      "testo": "L'apostrofo è un segno puramente grafico che nella lingua italiana è obbligatorio per rappresentare l'elisione, vale a dire la caduta della vocale finale di una parola quando incontra la vocale iniziale della parola immediatamente successiva. Oltre ai normali contesti di elisione, l'apostrofo viene utilizzato in alcune forme verbali specifiche e in alcune forme tronche fissate dall'uso. In particolare, l'apostrofo è prescritto nell'imperativo di seconda persona singolare dei verbi dare, dire, fare, stare e andare, producendo le grafie da', di', fa', sta' e va', come nelle frasi da' questo a tua madre, di' a tuo padre, fa' come ti dico io, sta' buono e va' a quel paese. Per ricordare e comprendere facilmente la presenza dell'apostrofo in questi imperativi, è utile collegarli alle rispettive forme piene dai, stai e vai: eliminando la i finale rimane proprio il segno dell'apostrofo. Sempre per convenzione grafica, l'apostrofo è richiesto anche in due forme tronche molto caratteristiche, ossia mo' (da modo) e soprattutto po' (da poco), dove l'apostrofo segnala la caduta della sillaba finale. Un capitolo particolarmente discusso riguarda invece i casi in cui la norma tradizionale vieta l'apostrofo, primo fra tutti l'espressione qual è. Secondo la regola grammaticale tradizionale, qual è costituisce un'apocope, cioè un troncamento della forma qual davanti a consonante o vocale, analogamente a quanto accade per un o buon, e pertanto non deve essere scritto con l'apostrofo. Tuttavia, nella pratica quotidiana e soprattutto in età scolare la forma qual'è con l'apostrofo compare con grande frequenza. La ragione di questa oscillazione risiede nel fatto che la parola autonoma qual non è più produttiva nell'italiano contemporaneo: sopravvive soltanto cristallizzata in formule idiomatiche o locuzioni fisse come qualsivoglia o qual buon vento, mentre nessun parlante la impiega liberamente in frasi comuni. Al contrario, la forma piena quale è viva e produttiva, sicché chi scrive qual'è applica in modo logico e sensato la regola dell'elisione tra quale ed è. Proprio su questo punto si è sviluppato un interessante dibattito linguistico tra studiosi. Da un lato, il linguista Salvatore Claudio Sgroi ha proposto di sdoganare la grafia con l'apostrofo riconoscendola come una normale elisione; dall'altro, lo storico della lingua e presidente dell'Accademia della Crusca Paolo d'Achille ha espresso una posizione prudente. D'Achille riconosce che in rete o nella scrittura informale una forma come qual'è non desta scandalo e ammette che, se un giorno la violazione della regola dovesse diventare maggioritaria, la norma dovrà adeguarsi come è già avvenuto nella storia della lingua; tuttavia, poiché nell'uso complessivo la grafia qual è senza apostrofo risulta ancora maggioritaria, consiglia di mantenerla negli scritti più sorvegliati e formali. In ambito educativo, ciò invita a non presentare la regola come un divieto arbitrario, ma a comprendere che la comparsa dell'apostrofo nasce da un'applicazione analogica coerente delle regole dell'elisione.",
+      "check_points": [
+        {
+          "domanda": "Che cos'è l'elisione e in quali altri casi oltre all'elisione si usa obbligatoriamente l'apostrofo?",
+          "risposta": "L'elisione è la caduta della vocale finale di una parola quando questa si incontra con la vocale iniziale della parola successiva, e l'apostrofo è il segno grafico obbligatorio per rappresentarla. Oltre a questo caso generale, l'apostrofo si impiega nelle forme dell'imperativo di dare, dire, fare, stare e andare (da', di', fa', sta', va'), spiegabili attraverso la caduta della i finale di dai, stai e vai. Si usa inoltre per convenzione nelle forme tronche po' e mo'."
+        },
+        {
+          "domanda": "Perché molti parlanti e studenti tendono spontaneamente a scrivere qual'è con l'apostrofo?",
+          "risposta": "La tendenza a inserire l'apostrofo dipende dal fatto che la forma tronca qual non è più percepita come una parola viva e produttiva nell'italiano contemporaneo, essendo rimasta solo in poche espressioni idiomatiche cristallizzate come qualsivoglia. I parlanti utilizzano invece abitualmente la forma piena quale e, quando la uniscono al verbo è, applicano per analogia la regola generale dell'elisione tra due vocali a contatto. Non si tratta quindi di un errore casuale, ma di una deduzione grammaticale coerente."
+        },
+        {
+          "domanda": "Quali sono le due posizioni emerse nel dibattito linguistico tra Sgroi e Paolo d'Achille su qual è?",
+          "risposta": "Salvatore Claudio Sgroi sostiene l'opportunità di abbandonare il divieto tradizionale e accettare qual'è come regolare elisione di quale è. Paolo d'Achille adotta invece una linea prudente: pur riconoscendo la logicità della scelta elisiva e ammettendo che la norma potrebbe cambiare se l'uso con l'apostrofo diventasse dominante, consiglia di attenersi alla grafia tradizionale senza apostrofo nei testi formali e sorvegliati, poiché nella pratica scritta risulta ancora maggioritaria."
+        }
+      ]
+    },
+    {
+      "titolo": "Lettere stabili, suoni variabili e trasparenza dell'ortografia italiana",
+      "testo": "Nonostante le sottigliezze legate ai diacritici, ai valori della i, agli accenti e alle eccezioni convenzionali come i plurali in -cia/-gia o la grafia di qual è, il sistema ortografico italiano possiede un elevato grado di stabilità e leggibilità. Esiste innanzitutto un ampio gruppo di lettere alle quali corrisponde sempre e invariabilmente un unico suono nell'Alfabeto Fonetico Internazionale (IPA): si tratta delle lettere a, b, d, f, l, m, p, r, t e v. Ogni volta che queste lettere compaiono in una parola italiana, il lettore non deve compiere alcuna scelta fonetica perché il loro valore rimane univoco e costante. Le uniche lettere che possono generare variazioni di suono sono un numero limitato e circoscritto: le vocali e e o in posizione tonica, che oscillano tra timbro aperto e chiuso; le consonanti c e g, che alternano un suono duro occlusivo velare e un suono dolce affricato palatale in base al contesto vocalico o alla presenza di lettere diacritiche; e infine le consonanti s e z, che possono presentare realizzazioni sorde oppure sonore. In questa prospettiva d'insieme, la tradizione ortografica dell'italiano ha privilegiato soluzioni pratiche ed equilibrate, evitando di appesantire la scrittura con un eccesso di segni etimologici o diacritici superflui. Il risultato è una corrispondenza tra grafia e pronuncia decisamente alta rispetto ad altre lingue europee. Basti pensare al confronto con l'inglese, dove una parola scritta enough viene pronunciata inaf e dove lo scarto tra grafia e suono è così profondo da rendere popolari le gare di spelling, una pratica del tutto assente nella tradizione italiana proprio perché la grafia risulta generalmente prevedibile. Restano naturalmente alcune piccole ambiguità e fenomeni fonetici non segnalati direttamente dalla scrittura ordinaria, tra cui il raddoppiamento fonosintattico: quando si pronuncia l'espressione vado a casa, ad esempio, pur essendoci graficamente una sola c in casa, nella catena parlata il suono iniziale viene pronunciato rafforzato come una doppia. Nel panorama europeo, tuttavia, l'italiano mantiene un'ortografia trasparente ed estremamente leggibile, frutto di un solido equilibrio storico tra la codificazione linguistica del Cinquecento, la tradizione editoriale e la relativa stabilità fonetica della lingua nel corso dei secoli.",
+      "check_points": [
+        {
+          "domanda": "Quali lettere dell'alfabeto italiano mantengono sempre un suono univoco e quali invece possono variare?",
+          "risposta": "Le lettere che corrispondono sempre allo stesso suono univoco e stabile sono a, b, d, f, l, m, p, r, t e v. Possono invece assumere suoni diversi le vocali e e o quando sono toniche (aperte o chiuse), le consonanti c e g (velari dure o palatali dolci) e le consonanti s e z (sorde o sonore). Questo numero ridotto di variabili garantisce una grande prevedibilità nella lettura."
+        },
+        {
+          "domanda": "Che cosa significa affermare che l'italiano ha un'ortografia trasparente rispetto ad altre lingue come l'inglese?",
+          "risposta": "Un'ortografia trasparente è un sistema di scrittura in cui la corrispondenza tra grafemi e suoni è molto elevata e regolare, rendendo la lettura altamente prevedibile. A differenza dell'inglese, dove la distanza tra scrittura e pronuncia è spesso marcata (come in enough letto inaf) al punto da richiedere gare di spelling, l'italiano evita un eccesso di segni etimologici e conserva un legame chiaro tra come si scrive e come si legge. Ciò dipende dall'equilibrio tra codificazione cinquecentesca, storia editoriale e stabilità fonetica."
+        },
+        {
+          "domanda": "Che cos'è il raddoppiamento fonosintattico e perché costituisce un fenomeno non segnalato dalla grafia?",
+          "risposta": "Il raddoppiamento fonosintattico è un fenomeno della pronuncia per cui la consonante iniziale di una parola viene articolata come doppia quando è preceduta da determinate parole, come accade nella sequenza vado a casa dove la c di casa si pronuncia rafforzata. Pur essendo reale nel parlato, questo raddoppiamento non viene registrato nella grafia ordinaria, che continua a scrivere una sola c. Rientra quindi tra i fenomeni fonetici che mostrano i limiti minori della corrispondenza grafia-suono."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Che cos'è una lettera diacritica e quali funzioni può svolgere?",
+      "back": "Una lettera diacritica è una lettera che non rappresenta un suono autonomo, oppure non corrisponde al suono che ci si attenderebbe da essa in quel determinato contesto, ma svolge due possibili funzioni nella scrittura italiana. La prima è una funzione puramente distintiva o disambiguante: è il caso della h nelle forme del verbo avere, dove la lettera non modifica in alcun modo la pronuncia della parola, ma permette a chi legge di riconoscere immediatamente il verbo distinguendolo da altre parole graficamente simili o omofone. La seconda funzione è di tipo fonetico-modificatore: la lettera diacritica segnala che la consonante o il gruppo consonantico vicino deve essere letto con un suono diverso da quello standard, come avviene per la h nei digrammi ch e gh oppure per la i nei trigrammi sci e gli."
+    },
+    {
+      "front": "Qual è la differenza tra un digramma e un trigramma?",
+      "back": "Un digramma è un insieme di due lettere che, combinate tra loro, rappresentano un unico suono o fonema, mentre un trigramma è un insieme di tre lettere che svolge la medesima funzione di rendere un solo fonema. Esempi tipici di digrammi sono ch in che, gh in ghiro, gn e sc davanti alle vocali palatali e o i, come in scena o scimmia. In ghiro, infatti, soltanto la h è diacritica mentre la i conserva il suo pieno valore di vocale, quindi il gruppo consonantico resta a due lettere. Nei trigrammi come sci in sciarpa o gli in aglio e figlio, invece, la i non viene pronunciata come vocale ma si salda al gruppo precedente con funzione diacritica, risultando indispensabile per mantenere il suono palatale davanti a vocali non palatali come a, o oppure u."
+    },
+    {
+      "front": "Quali sono i quattro valori della lettera i in italiano?",
+      "back": "Nella grafia italiana la lettera i può assumere quattro valori differenti. Il primo è il valore vocalico, quando la i viene pronunciata pienamente come vocale, come in cibo, ghiro o sci. Il secondo è il valore semiconsonantico, che si verifica all'interno di un dittongo come in piano o fiume: la i si sente nella pronuncia, ma cambia realizzazione fonetica rispetto alla vocale piena. Il terzo è il valore diacritico, quando la i non si pronuncia affatto ma è necessaria per determinare il suono palatale del grafema o del digramma precedente, come in ciao, giacca, sciarpa o aglio. Il quarto è il valore superfluo, tradizionale o etimologico, presente in parole come scienza o grigie, in cui la i non si pronuncia e non modifica il suono precedente, poiché la e successiva garantisce già la pronuncia palatale."
+    },
+    {
+      "front": "Come si giustifica la regola e la tolleranza sui plurali in -cia e -gia?",
+      "back": "Nei nomi che terminano al singolare in -cia e -gia, la i davanti alla a ha una precisa funzione diacritica, necessaria per indicare che c e g rappresentano il suono palatale dolce e non quello velare duro. Al plurale, tuttavia, la desinenza cambia in -e, che essendo già una vocale palatale rende superflua la presenza della i per indicare la pronuncia corretta della consonante. La regola scolastica consolidata dopo gli anni Cinquanta prescrive di conservare la i dopo vocale (ciliegie, valigie) e di ometterla dopo consonante (province). Tuttavia, come chiarito dall'Accademia della Crusca anche in riferimento al titolo Un cappello pieno di ciliege di Oriana Fallaci, forme come ciliege, valige o provincie sono largamente usate e accettate perché trasgrediscono una pura convenzione grafica e non una regola logica."
+    },
+    {
+      "front": "Perché si dice che l'italiano ha cinque lettere vocaliche per sette suoni?",
+      "back": "Sebbene l'alfabeto italiano conti soltanto cinque grafemi per le vocali, ossia a, e, i, o, u, i suoni vocalici distinti nella pronuncia della lingua sono sette. Le vocali a, i e u possiedono infatti ciascuna un'unica realizzazione fonetica stabile, priva di opposizioni tra apertura e chiusura. Al contrario, le lettere e e o, limitatamente alla posizione tonica (cioè nella sillaba su cui cade l'accento della parola), possono essere pronunciate in due modi diversi: con timbro aperto oppure con timbro chiuso. La e e la o aperte si realizzano avvicinando la posizione della bocca a quella della a, mentre la e chiusa si avvicina alla i e la o chiusa si avvicina alla u. Quando invece e e o si trovano in posizione atona, risultano sempre e soltanto chiuse."
+    },
+    {
+      "front": "Qual è la differenza tra accento grave e accento acuto in italiano?",
+      "back": "In italiano la distinzione tra accento grave e accento acuto è legata al timbro aperto o chiuso della vocale su cui cade il segno grafico. L'accento grave si utilizza per segnalare una pronuncia aperta delle vocali e e o, mentre l'accento acuto indica una pronuncia chiusa. Sebbene nella scrittura corrente l'accento non venga segnato all'interno delle parole ma solo in casi specifici, soprattutto a fine parola, la distinzione diventa importante nelle parole tronche che terminano in e. Per esempio, tutte le congiunzioni composte con che, come affinché, benché, cosicché, finché, giacché, perché, purché, poiché e sicché, richiedono obbligatoriamente l'accento acuto perché la vocale finale viene pronunciata chiusa, così come avviene anche nei composti di tre come ventitré e nel pronome sé."
+    },
+    {
+      "front": "In quali casi è obbligatorio l'accento grafico e su quali monosillabi è invece vietato?",
+      "back": "L'accento grafico in italiano è obbligatorio in quattro grandi categorie: sulle parole tronche polisillabiche (dette ossitone), come dirà, sarà, andrò o arriverà; sulle congiunzioni composte con che (perché, benché, poiché, affinché, ecc.), tutte con accento acuto; sui composti del numero tre (ventitré, trentatré), mentre non si mette sul monosillabo tre; e sulla terza persona singolare del passato remoto di alcuni verbi come batté, poté e ripeté. A questi casi si aggiungono i monosillabi con accento diacritico, come dà verbo, dì giorno, là e lì avverbi, né congiunzione negativa e sé pronome. L'accento non va invece mai messo sui monosillabi su, do, sto, sta, fa, qui e qua, dove non sussiste alcun rischio di confusione graficamente rilevante."
+    },
+    {
+      "front": "Quando si usa l'apostrofo e come si distinguono le forme del monosillabo da?",
+      "back": "L'apostrofo è un segno esclusivamente grafico, obbligatorio in italiano per segnalare l'elisione, cioè la caduta della vocale finale di una parola davanti alla vocale iniziale della parola che segue. Oltre che nell'elisione, l'apostrofo si impiega nelle forme tronche convenzionali po' (da poco) e mo' (da modo) e negli imperativi di seconda persona singolare di dare, dire, fare, stare e andare, ossia da', di', fa', sta' e va', che derivano storicamente dalla caduta della i di forme come dai, stai e vai. Proprio il monosillabo da mostra come i segni diacritici e grafici disambiguino funzioni diverse: da senza alcun segno è la preposizione semplice, dà con l'accento è la terza persona presente indicativo del verbo dare, mentre da' con l'apostrofo rappresenta la forma dell'imperativo."
+    },
+    {
+      "front": "Quali sono i termini del dibattito linguistico sulla grafia di qual è?",
+      "back": "La questione della grafia corretta tra qual è e qual'è nasce dal conflitto tra norma tradizionale ed evoluzione dell'uso. Secondo la grammatica tradizionale, qual è costituisce un'apocope (troncamento) di qual e quindi rifiuta l'apostrofo. Tuttavia, poiché la forma qual non è più produttiva nell'italiano odierno (sopravvivendo solo in locuzioni cristallizzate come qualsivoglia o qual buon vento), chi scrive qual'è applica in modo logico la regola dell'elisione a partire dalla forma viva quale. Il linguista Salvatore Claudio Sgroi ha proposto di sdoganare qual'è come regolare elisione. Paolo d'Achille, presidente dell'Accademia della Crusca, pur non scandalizzandosi per l'uso in rete e ammettendo che la norma potrebbe cambiare se prevalesse l'apostrofo, consiglia di mantenere qual è negli scritti formali perché resta ancora l'uso maggioritario."
+    },
+    {
+      "front": "Perché l'ortografia italiana è considerata trasparente e quali fenomeni restano fuori dalla grafia?",
+      "back": "L'ortografia italiana è definita trasparente perché garantisce un'elevata leggibilità e una corrispondenza molto stretta tra grafemi e suoni, frutto dell'equilibrio tra la codificazione cinquecentesca, la storia editoriale e la stabilità fonetica. Lettere come a, b, d, f, l, m, p, r, t e v mantengono sempre un valore fonetico univoco nell'Alfabeto Fonetico Internazionale, e le variazioni riguardano soltanto e e o toniche, c e g, s e z. A differenza dell'inglese, dove lo scarto tra scrittura e pronuncia (come in enough letto inaf) rende necessarie le gare di spelling, in italiano la lettura è altamente prevedibile. Restano comunque alcuni fenomeni non registrati direttamente dalla grafia ordinaria, tra cui il raddoppiamento fonosintattico, visibile in espressioni come vado a casa dove la c iniziale si pronuncia doppia pur scrivendosi semplice."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Qual è la differenza funzionale che conta tra la lettera h presente nella voce verbale ha e quella presente nei gruppi ch e gh (come in che o ghiro)?",
+      "opzioni": [
+        {
+          "testo": "Nel verbo avere la h segnala una pronuncia aspirata di origine latina, mentre in ch e gh serve a evitare che la consonante precedente si legga come palatale.",
+          "corretta": false
+        },
+        {
+          "testo": "Nel verbo avere la h svolge una funzione puramente distintiva senza alterare i suoni, mentre in ch e gh modifica il valore fonetico della consonante vicina mantenendone il suono velare.",
+          "corretta": true
+        },
+        {
+          "testo": "In entrambi i casi la h modifica la lettura della vocale successiva, ma nel verbo avere forma un digramma autonomo mentre in che e ghiro fa parte di un trigramma.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La lettera diacritica h può avere due scopi diversi: davanti alle voci del verbo avere non produce alcun mutamento fonetico e serve soltanto a disambiguare graficamente la parola, mentre davanti a e o i nei gruppi ch e gh impedisce la lettura palatale di c e g garantendo il suono velare duro. La terza opzione è il distrattore più insidioso perché mescola i concetti di digramma e trigramma studiati nella lezione: in realtà la h davanti al verbo avere non forma alcun digramma fonetico, e ch o gh restano digrammi e non trigrammi."
+    },
+    {
+      "domanda": "Uno studente analizza le parole ghiro e aglio e conclude che entrambe contengono un trigramma perché vede tre lettere prima della vocale finale. Quale spiegazione corregge questa analisi?",
+      "opzioni": [
+        {
+          "testo": "In ghiro il gruppo gh è un digramma perché la i si pronuncia pienamente e forma sillaba, mentre in aglio il gruppo gli è un trigramma perché la i non si pronuncia e serve solo a rendere palatale il suono.",
+          "corretta": true
+        },
+        {
+          "testo": "In ghiro la i è superflua come in scienza e quindi non conta nel gruppo consonantico, mentre in aglio la i ha valore semiconsonantico all'interno di un dittongo ascendente.",
+          "corretta": false
+        },
+        {
+          "testo": "In entrambe le parole si ha un trigramma davanti alla vocale finale, ma in ghiro la h impedisce la lettura dolce della g mentre in aglio la i rende velare il gruppo consonantico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Per distinguere digrammi e trigrammi bisogna verificare se la i mantiene un valore vocalico pieno oppure svolge una funzione puramente diacritica. In ghiro, togliendo la i salterebbe la sillaba perché quella i si legge come vocale piena, quindi il gruppo diacritico è formato solo da g e h (digramma); in aglio, invece, la i è muta ma indispensabile per evitare la lettura aglo, formando un trigramma. La seconda opzione confonde la i vocalica di ghiro con la i superflua e la i diacritica di aglio con quella semiconsonantica dei dittonghi."
+    },
+    {
+      "domanda": "Per classificare la lettera i nelle parole scienza e grigie, un apprendente verifica che nella pronuncia essa non si sente. Quale ulteriore controllo gli permette di distinguerla dalla i di ciao o sciarpa?",
+      "opzioni": [
+        {
+          "testo": "Verificare se la i si trova in posizione tonica oppure atona, poiché nelle parole piane come scienza la i atona perde automaticamente il proprio valore fonetico.",
+          "corretta": false
+        },
+        {
+          "testo": "Controllare se la parola deriva direttamente dal latino classico, perché le parole di origine latina conservano la i con valore semiconsonantico invece che diacritico.",
+          "corretta": false
+        },
+        {
+          "testo": "Chiedersi se l'assenza della i cambierebbe il suono precedente: in ciao e sciarpa cambierebbe (cao, scarpa), mentre in scienza e grigie la e successiva è già palatale e la i è quindi superflua.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Quando la i non si sente nella pronuncia, il secondo passaggio necessario è chiedersi se la sua rimozione modificherebbe il valore fonetico della consonante che precede. In ciao e sciarpa la i è diacritica perché senza di essa si leggerebbe cao e scarpa, mentre in scienza e grigie la vocale e garantisce già la pronuncia palatale rendendo la i etimologica o superflua. La prima opzione può trarre in inganno perché richiama la distinzione tra sillabe toniche e atone, che però riguarda l'apertura di e e o e non la funzione diacritica della i."
+    },
+    {
+      "domanda": "Un insegnante nota che un bambino della scuola primaria ha scritto scielto con la i al posto di scelto. Alla luce di quanto emerge dalla lezione, come va interpretato questo errore?",
+      "opzioni": [
+        {
+          "testo": "È il risultato di una confusione con il raddoppiamento fonosintattico, per cui il bambino inserisce una vocale di appoggio per rendere più dolce la pronuncia iniziale.",
+          "corretta": false
+        },
+        {
+          "testo": "Deriva da un ragionamento per analogia legato a una grammatica interna attiva: il bambino associa il suono palatale alla presenza della i già incontrata in altre parole simili.",
+          "corretta": true
+        },
+        {
+          "testo": "Dipende dall'uso di una i etimologica appresa attraverso le forme del latino, che porta lo studente a conservare una grafia tradizionale ormai superflua.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Gli apprendenti non commettono errori come scielto o aprito (al posto di aperto, sul modello di capito da capire) in modo casuale, ma ragionano per analogia costruendo collegamenti tra suoni e grafie. Riconoscere questo meccanismo consente all'insegnante di intervenire spiegando le convenzioni ortografiche e la morfologia invece di limitarsi a censurare lo sbaglio. La terza opzione è il distrattore più insidioso perché richiama il concetto reale di i etimologica, che tuttavia spiega la grafia storica di parole come scienza e non le produzioni analogiche spontanee dei bambini."
+    },
+    {
+      "domanda": "Una studentessa legge il titolo Un cappello pieno di ciliege di Oriana Fallaci e chiede perché manchi la i prevista dalla regola scolastica per i nomi in -cia e -gia preceduti da vocale. Quale risposta rispecchia la spiegazione linguistica corretta?",
+      "opzioni": [
+        {
+          "testo": "La scrittrice applica una licenza poetica legata all'elisione, eliminando la i davanti alla e per evitare l'incontro tra due vocali palatali consecutive.",
+          "corretta": false
+        },
+        {
+          "testo": "La regola scolastica vale soltanto per i nomi in -cia e non per quelli in -gia, nei quali la g conserva la pronuncia dolce davanti alla e anche in assenza di vocale precedente.",
+          "corretta": false
+        },
+        {
+          "testo": "Al plurale davanti alla e palatale la i perde la sua funzione diacritica e diventa superflua; pertanto forme come ciliege trasgrediscono solo una convenzione grafica e sono ampiamente accettate.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Al singolare la i di ciliegia è indispensabile davanti ad a per indicare l'affricata palatale invece dell'occlusiva velare, ma al plurale la e finale è già palatale e rende la i foneticamente superflua. Come illustrato nelle schede dell'Accademia della Crusca, la norma consolidata dopo gli anni Cinquanta (che distingue base vocalica e base consonantica) è una convenzione grafica, sicché forme come ciliege, valige o provincie sono largamente tollerate dall'uso. La prima opzione è fuorviante perché invoca il concetto di elisione, che riguarda la caduta di una vocale finale tra due parole distinte e non la grafia interna dei plurali."
+    },
+    {
+      "domanda": "In che cosa differiscono le vocali e e o dalle vocali a, i e u nel sistema fonetico-grafico dell'italiano?",
+      "opzioni": [
+        {
+          "testo": "Le vocali e e o, quando si trovano nella sillaba tonica, possono avere due rese distinte (aperta o chiusa), portando a sette i suoni vocalici totali a fronte di cinque grafemi.",
+          "corretta": true
+        },
+        {
+          "testo": "Le vocali e e o cambiano apertura soltanto quando si trovano in sillaba atona a fine parola, mentre in posizione tonica mantengono un timbro stabile come a, i e u.",
+          "corretta": false
+        },
+        {
+          "testo": "Le vocali e e o assumono valore diacritico davanti alle consonanti velari, mentre a, i e u svolgono la funzione di modificare le consonanti palatali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Pur avendo cinque lettere vocaliche, l'italiano possiede sette suoni perché e e o toniche oscillano tra un timbro aperto (più vicino all'articolazione della a) e un timbro chiuso (più vicino a i per la e e a u per la o). Quando invece e e o sono atone risultano chiuse, mentre a, i e u non presentano questa doppia realizzazione. La seconda opzione è un'inversione precisa della regola: attribuisce alla posizione atona ciò che invece avviene esclusivamente nella sillaba tonica."
+    },
+    {
+      "domanda": "In un esercizio di scrittura, uno studente deve inserire l'accento grafico dove necessario nelle parole perche, ventitre, tre e fa. Quale scelta applica correttamente le regole dell'ortografia italiana?",
+      "opzioni": [
+        {
+          "testo": "Mettere l'accento grave su perché e ventitrè e l'accento acuto su tre e fà, per distinguere la terza persona del verbo fare dal sostantivo musicale.",
+          "corretta": false
+        },
+        {
+          "testo": "Mettere l'accento acuto su perché e ventitré, lasciando invece privi di accento grafico sia il monosillabo tre sia il monosillabo fa.",
+          "corretta": true
+        },
+        {
+          "testo": "Mettere l'accento acuto su perché, ventitré e tre per segnalare la vocale chiusa, lasciando senza accento soltanto fa in quanto monosillabo verbale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "I composti di che (come perché, benché, affinché) e i composti di tre (come ventitré) richiedono obbligatoriamente l'accento acuto perché la vocale finale ha pronuncia chiusa. Al contrario, il monosillabo semplice tre non prende l'accento, e lo stesso vale per il gruppo di monosillabi convenzionalmente esclusi come su, do, sto, sta, fa, qui e qua. La terza opzione è il distrattore più insidioso perché applica correttamente la regola del timbro chiuso a tre, ma dimentica che i monosillabi semplici come tre rifiutano l'accento grafico."
+    },
+    {
+      "domanda": "Un testo contiene le tre espressioni vengo da casa, Giulia dà un bacio e da' questo a tua madre. Quale criterio permette di giustificare le tre diverse grafie del monosillabo?",
+      "opzioni": [
+        {
+          "testo": "Senza segni indica la preposizione semplice, con l'accento segnala la terza persona del verbo dare e con l'apostrofo rappresenta l'imperativo del verbo dare.",
+          "corretta": true
+        },
+        {
+          "testo": "Senza segni indica l'imperativo presente, con l'accento segnala la preposizione di moto da luogo e con l'apostrofo indica l'elisione della forma verbale dai.",
+          "corretta": false
+        },
+        {
+          "testo": "Senza segni indica la preposizione semplice, con l'accento segnala la pronuncia aperta della vocale e con l'apostrofo indica il passato remoto troncato.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il monosillabo da è un esempio chiaro della funzione distintiva dei segni grafici in italiano: privo di segni funge da preposizione, con l'accento diacritico indica la terza persona singolare del presente indicativo (dà) e con l'apostrofo indica l'imperativo (da'), ricollegabile alla caduta della i di dai. La seconda opzione può confondere lo studente distratto perché cita correttamente il legame storico con la forma dai, ma scambia tra loro le funzioni della preposizione e dell'imperativo."
+    },
+    {
+      "domanda": "Nel confronto tra la posizione di Salvatore Claudio Sgroi e quella di Paolo d'Achille sul caso qual è / qual'è, qual è la ragione principale per cui d'Achille consiglia di mantenere la forma senza apostrofo nei testi formali?",
+      "opzioni": [
+        {
+          "testo": "Perché ritiene che la forma piena quale non possa subire elisione davanti a vocale in nessuna circostanza della grammatica italiana.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché considera l'uso dell'apostrofo un errore logico privo di giustificazione, dovuto soltanto alla fretta della scrittura digitale.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché nell'uso scritto complessivo la grafia tradizionale apocopata qual è risulta ancora maggioritaria, pur essendo comprensibile la logica elisiva di chi usa l'apostrofo.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Paolo d'Achille riconosce che chi scrive qual'è compie una scelta logica basata sull'elisione di quale è, tanto più che la forma tronca qual sopravvive ormai solo in espressioni cristallizzate come qualsivoglia. Tuttavia, finché la grafia tradizionale qual è (basata sull'apocope) resta maggioritaria nell'uso, il linguista sconsiglia di imporre dall'alto il cambiamento della norma negli scritti più sorvegliati e formali. La seconda opzione è il distrattore più insidioso perché richiama il riferimento di d'Achille agli smartphone e alla mancata rilettura, ma dimentica che lo studioso definisce comunque comprensibile e logica la scelta elisiva."
+    },
+    {
+      "domanda": "Uno studente osserva che in italiano non esistono gare di spelling come in inglese, ma nota anche che pronunciando vado a casa si sente una doppia c pur scrivendone una sola. Quale conclusione integra correttamente queste due osservazioni?",
+      "opzioni": [
+        {
+          "testo": "La scrittura italiana è basata sulla trascrizione fonetica dell'IPA, ma ammette il raddoppiamento grafico soltanto quando una parola termina in vocale tonica.",
+          "corretta": false
+        },
+        {
+          "testo": "L'italiano possiede un'ortografia altamente trasparente e prevedibile rispetto all'inglese, pur conservando fenomeni fonetici del parlato non registrati dalla grafia ordinaria come il raddoppiamento fonosintattico.",
+          "corretta": true
+        },
+        {
+          "testo": "L'italiano presenta una corrispondenza perfetta tra lettere e suoni nella lingua parlata, mentre le oscillazioni di lettura riguardano soltanto i prestiti stranieri e le consonanti s e z.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Grazie all'equilibrio tra la codificazione cinquecentesca, la tradizione editoriale e la stabilità fonetica di molte lettere (come a, b, d, f, l, m, p, r, t, v), l'italiano ha un'ortografia molto più trasparente dell'inglese, dove parole come enough creano forti scarti tra grafia e suono. Ciò non significa però che la corrispondenza sia assoluta: fenomeni della catena parlata come il raddoppiamento fonosintattico in vado a casa restano fuori dalla registrazione grafica ordinaria. La prima opzione è sbagliata perché l'ortografia corrente non coincide con la trascrizione IPA e il raddoppiamento fonosintattico in vado a casa avviene nel parlato senza tradursi in un raddoppiamento grafico."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
