@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Fonetica1",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dalla distinzione tra fono e fonema alla classificazione di vocali, consonanti, varianti e grafia",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere tra fonetica (foni concreti) e fonologia (fonemi distintivi) tramite la prova delle coppie minime.",
+      "Comprendere il sistema vocalico italiano a sette vocali attraverso i movimenti della lingua nel trapezio vocalico.",
+      "Classificare ogni consonante italiana secondo modo di articolazione, luogo di articolazione e tratto di sonorità.",
+      "Riconoscere le varianti combinatorie e libere determinate dal contesto fonetico o dalla pronuncia individuale.",
+      "Associare correttamente lettere, digrammi e trigrammi ai rispettivi suoni e simboli dell'alfabeto fonetico."
+    ],
+    "concetto_fondamentale": "Mentre la fonetica studia i suoni linguistici nella loro realtà fisica e articolatoria (foni), la fonologia individua le unità minime capaci di distinguere significati all'interno di un sistema linguistico (fonemi). Ogni suono dell'italiano può essere identificato con precisione osservando se incontra o meno un ostacolo nel canale espiratorio e quali organi fonatori intervengono.",
+    "nota_extra": "La fonetica si impara soprattutto comprendendo i meccanismi fisici: per ricordare i parametri di un suono, prova sempre a pronunciarlo isolatamente senza aggiungere vocali d'appoggio, toccando la gola per verificare la vibrazione delle corde vocali o tappando il naso per riconoscere le nasali.",
+    "domande_autovalutazione": [
+      "Qual è la differenza sostanziale tra un fono e un fonema, e come si rappresentano graficamente le rispettive trascrizioni?",
+      "Come funziona la prova di commutazione attraverso una coppia minima, e cosa distingue una coppia minima ad alta resa da una a bassa resa?",
+      "In che modo il grado di innalzamento e di avanzamento della lingua determinano la classificazione delle sette vocali toniche italiane?",
+      "Quali sono i tre parametri necessari per identificare univocamente qualsiasi consonante dell'italiano?",
+      "Perché la nasale in «anche» e la fricativa in «sdentato» cambiano realizzazione rispetto a «naso» e «sale» pur non creando nuovi fonemi?",
+      "Quali grafemi, digrammi e trigrammi dell'italiano presentano una corrispondenza non immediata con i suoni e con i simboli fonetici?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "fonetica-fonologia-coppie",
+      "titolo_breve": "1. Fono, fonema e coppie minime",
+      "sottotitolo": "La differenza tra suono fisico concreto e unità astratta con valore distintivo.",
+      "titolo_esteso": "1. Fono, fonema e coppie minime",
+      "testo_modale": "<p>La <strong>fonetica</strong> studia i suoni linguistici nella loro dimensione fisica e articolatoria: tali suoni concreti si chiamano <strong>foni</strong> e vengono trascritti nell'alfabeto fonetico internazionale tra <strong>parentesi quadre</strong>. La <strong>fonologia</strong> studia invece i suoni in quanto unità funzionali di un sistema linguistico: l'unità minima dotata di valore distintivo è il <strong>fonema</strong>, trascritto tra <strong>barre oblique</strong>.</p><ul><li><strong>Astrazione funzionale:</strong> come il grafema è l'unità minima della scrittura, il fonema è un'astrazione che permette di distinguere significati.</li><li><strong>Esempio della gorgia toscana:</strong> la pronuncia aspirata dell'occlusiva velare intervocalica (come in <em>Coca-Cola</em> resa con una aspirazione simile alla <em>h</em> inglese) modifica il fono nella trascrizione fonetica, ma lascia invariato il fonema in quella fonologica perché il significato della parola non cambia.</li><li><strong>Coppia minima:</strong> è la prova di commutazione che dimostra se un fono è un fonema dell'italiano. Se sostituendo un solo suono nella stessa posizione cambia il significato (es. <em>sale/sane</em>, <em>cane/cene</em>), i due suoni sono fonemi. Esistono coppie minime <strong>ad alta resa</strong> (molto frequenti) e <strong>a bassa resa</strong> (rare, come <em>pésca/pèsca</em> o <em>bótte/bòtte</em>).</li></ul>"
+    },
+    {
+      "id": "sistema-vocalico-trapezio",
+      "titolo_breve": "2. Il sistema vocalico italiano",
+      "sottotitolo": "Flusso d'aria libero, sonorità e posizione della lingua nel trapezio vocalico.",
+      "titolo_esteso": "2. Il sistema vocalico italiano",
+      "testo_modale": "<p>Le <strong>vocali</strong> si producono quando l'aria proveniente dai polmoni attraversa l'apparato fonatorio ed esce liberamente, senza incontrare ostacoli o ostruzioni. Tutte le vocali italiane sono <strong>sonore</strong>, poiché comportano sempre la vibrazione delle corde vocali. La vocale su cui cade l'accento è detta <strong>tonica</strong>, mentre le altre sono <strong>atone</strong> (e analogamente si distinguono sillaba tonica e sillabe atone).</p><ul><li><strong>Innalzamento/abbassamento (asse verticale):</strong> la <em>a</em> è una vocale <strong>bassa</strong>; <em>è</em> e <em>ò</em> aperte sono <strong>medio-basse</strong>; <em>é</em> e <em>ó</em> chiuse sono <strong>medio-alte</strong>; <em>i</em> e <em>u</em> sono <strong>alte</strong>.</li><li><strong>Avanzamento/arretramento (asse orizzontale):</strong> prendendo come riferimento la <em>a</em> <strong>centrale</strong>, la lingua avanza per le vocali <strong>anteriori</strong> (<em>i, é, è</em>) e arretra per quelle <strong>posteriori</strong> (<em>ò, ó, u</em>).</li><li><strong>Accenti grafici e semiconsonanti:</strong> l'accento <strong>grave</strong> segnala la <em>e</em> aperta, quello <strong>acuto</strong> la <em>e</em> chiusa (come in <em>perché</em>). Le <strong>semiconsonanti</strong> (o semivocali), come la <em>i</em> di <em>ieri</em> e la <em>u</em> di <em>uovo</em>, restringono il canale collocandosi a metà tra vocali e consonanti nei dittonghi.</li></ul>"
+    },
+    {
+      "id": "classificazione-consonanti",
+      "titolo_breve": "3. Classificazione delle consonanti",
+      "sottotitolo": "I tre parametri identificativi: modo, luogo di articolazione e sonorità.",
+      "titolo_esteso": "3. Classificazione delle consonanti",
+      "testo_modale": "<p>Nelle <strong>consonanti</strong> l'aria incontra sempre un ostacolo lungo il percorso verso l'esterno. Ogni fonema consonantico italiano è identificato univocamente dalla combinazione di tre coordinate.</p><ul><li><strong>Modo di articolazione (tipo di ostacolo):</strong> le <strong>occlusive</strong> (momentanee o esplosive) chiudono completamente il canale per un istante e non possono essere prolungate (es. <em>p, b, t, d, k, g</em>); le <strong>nasali</strong> sono un loro sottotipo in cui l'aria esce dal naso (<em>m, n, gn</em>). Le <strong>costrittive</strong> (fricative o spiranti) restringono il canale lasciando passare l'aria in modo continuo (<em>f, v, s, sc</em>), e vi rientrano anche la <strong>vibrante</strong> (<em>r</em>) e le <strong>laterali</strong> (<em>l, gl</em>). Le <strong>affricate</strong> fondono un'occlusiva e una costrittiva (<em>ts, dz, tʃ, dʒ</em>).</li><li><strong>Luogo di articolazione (punto dell'ostacolo):</strong> si distinguono consonanti <strong>bilabiali</strong>, <strong>labiodentali</strong>, <strong>dentali/alveolari</strong>, <strong>postalveolari</strong>, <strong>palatali</strong> e <strong>velari</strong> (sul velo palatino o palato molle).</li><li><strong>Tratto di sonorità o sordità:</strong> le consonanti sono <strong>sonore</strong> se le corde vocali vibrano, <strong>sorde</strong> se restano inerti (es. <em>p/b</em>, <em>t/d</em>, <em>f/v</em>, <em>k/g</em>).</li></ul>"
+    },
+    {
+      "id": "varianti-e-grafia",
+      "titolo_breve": "4. Varianti e rapporto grafia-suono",
+      "sottotitolo": "Adattamenti al contesto fonetico e corrispondenza tra lettere, digrammi e suoni.",
+      "titolo_esteso": "4. Varianti e rapporto grafia-suono",
+      "testo_modale": "<p>Un medesimo fonema può assumere realizzazioni concrete diverse senza cambiare significato. Quando l'adattamento è imposto automaticamente dal contesto fonetico si parla di <strong>varianti combinatorie</strong> (dovute ad attrazione articolatoria); quando dipende dal singolo parlante si parla di <strong>varianti libere</strong> (come la cosiddetta <em>r</em> moscia).</p><ul><li><strong>Esempi combinatori:</strong> in <em>anche</em> la nasale si sposta verso il velo palatino per preparare la velare seguente; in <em>sdentato</em> o <em>sbaglio</em> la fricativa iniziale diventa sonora per assimilazione alla consonante sonora successiva.</li><li><strong>Grafia diretta e complessa:</strong> consonanti come <em>b, d, f, l, m, n, p, r, t, v</em> hanno corrispondenza diretta. Altre variano in base al contesto: <em>c</em> e <em>g</em> possono essere occlusive velari o affricate postalveolari; la lettera <em>z</em> corrisponde sempre a un'affricata (sorda o sonora) e mai al simbolo <em>z</em>, che indica invece la fricativa alveolare sonora.</li><li><strong>Digrammi e trigrammi:</strong> sequenze di più lettere (come <em>ch, gh, gn, sc+e/i, sci+vocale, gl+i, ci/gi+a/o/u</em>) rappresentano un unico fonema.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Fonetica e fonologia: foni, fonemi e coppie minime",
+      "testo": "Lo studio dei suoni linguistici si articola in due discipline complementari ma ben distinte: la fonetica e la fonologia. La fonetica analizza i suoni nella loro concretezza fisica e articolatoria, osservando come vengono materialmente prodotti dall'apparato fonatorio umano. Le unità studiate dalla fonetica sono i foni, cioè le più piccole unità di suono linguistico indipendenti e isolabili all'interno di una sequenza sonora, realizzate attraverso l'apparato fonatorio in forma vocalica o consonantico a seconda del modo di articolazione. Per convenzione internazionale, quando si trascrive una parola sul piano strettamente fonetico utilizzando l'alfabeto fonetico internazionale, si racchiude la sequenza tra parentesi quadre. La fonologia adotta invece una prospettiva funzionale e sistemica: studia i suoni in quanto unità astratte dotate di valore distintivo all'interno di una determinata lingua. L'unità fondamentale della fonologia è il fonema, che si trascrive tra barre oblique. Così come il grafema costituisce l'unità minima sul piano della scrittura, il suffisso ema indica un'astrazione funzionale minima capace di distinguere significati sul piano sonoro. L'essere umano è in grado di articolare moltissimi foni diversi, alcuni dei quali hanno valore distintivo in altre lingue ma non in italiano; solo i foni che, alternandosi nella medesima posizione, determinano parole di significato differente accedono allo statuto di fonemi dell'italiano. Questa differenza tra resa concreta e valore astratto emerge chiaramente nel fenomeno fiorentino della gorgia, tecnicamente definito spirantizzazione dell'occlusiva intervocalica: quando una occlusiva velare si trova tra due vocali, come nella pronuncia di Coca-Cola, viene realizzata in forma aspirata simile a una h inglese. Nella trascrizione fonetica questa variante reale compare con il simbolo dell'aspirazione, mentre nella trascrizione fonologica rimane il fonema occlusivo velare, perché la pronuncia alterata non modifica il significato della parola. Per accertare con sicurezza se un fono sia un fonema della lingua italiana si ricorre alla prova di commutazione attraverso almeno una coppia minima, cioè una coppia di parole che si distinguono esclusivamente per un unico suono collocato nella stessa posizione. Confrontando sale e sane si osserva che il solo passaggio da l a n trasforma il significato della parola, dimostrando che entrambe sono fonemi dell'italiano; lo stesso accade tra sale e cane, tra cane e rane, oppure sul piano vocalico tra cane e cene, dove la sostituzione di a con e produce due parole diverse. Queste sono coppie minime ad alta resa, poiché la lingua offre moltissimi esempi analoghi. Esistono tuttavia anche coppie minime a bassa resa, molto più rare ma ugualmente decisive sul piano teorico: è il caso dell'opposizione tra e chiusa ed e aperta in pesca (attività del pescare) contro pesca (il frutto), nonché tra o chiusa e o aperta in botte (recipiente) contro botte (percosse), che certifica l'esistenza di sette fonemi vocalici tonici distinti.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra fono e fonema e come si distinguono nelle trascrizioni?",
+          "risposta": "Il fono è il suono linguistico considerato nella sua realtà fisica e articolatoria concreta, studiato dalla fonetica e trascritto tra parentesi quadre. Il fonema è invece un'astrazione funzionale studiata dalla fonologia, ossia la più piccola unità di suono dotata di valore distintivo in un sistema linguistico, e si trascrive tra barre oblique. Mentre un fono può variare nella pronuncia reale senza conseguenze sul senso, un fonema è tale perché la sua sostituzione altera il significato della parola."
+        },
+        {
+          "domanda": "Che cosa dimostra l'esempio della gorgia toscana su Coca-Cola?",
+          "risposta": "La gorgia toscana, tecnicamente definita spirantizzazione dell'occlusiva intervocalica, fa sì che un'occlusiva velare posta tra due vocali venga pronunciata in modo aspirato, simile a una h inglese. Questo fenomeno dimostra che la trascrizione fonetica registra il suono reale e diverso prodotto dal parlante, mentre la trascrizione fonologica mantiene invariato il fonema occlusivo velare originario. Poiché il cambio di pronuncia non genera un cambiamento di significato, la realizzazione aspirata rimane una semplice variante fonetica e non diventa un fonema autonomo."
+        },
+        {
+          "domanda": "Che cos'è una coppia minima e cosa distingue le coppie ad alta resa da quelle a bassa resa?",
+          "risposta": "Una coppia minima è una coppia di parole che differiscono per un solo suono nella stessa posizione e che servono come prova di commutazione per verificare se due foni siano fonemi della lingua. Le coppie minime ad alta resa sono quelle per cui esistono moltissimi esempi in italiano, come l'opposizione tra s e k o tra a ed e. Le coppie minime a bassa resa sono invece molto rare, ma sufficienti a confermare il valore distintivo di due fonemi, come avviene per la e aperta e chiusa in pesca o per la o aperta e chiusa in botte."
+        }
+      ]
+    },
+    {
+      "titolo": "Il sistema vocalico italiano: flusso d'aria, trapezio vocalico e accenti",
+      "testo": "La distinzione primaria all'interno dei suoni linguistici oppone le vocali alle consonanti sulla base del passaggio dell'aria nel canale fonatorio. Quando si articola una vocale, il flusso d'aria proveniente dai polmoni attraversa la bocca ed esce all'esterno in modo completamente libero, senza incontrare alcuna ostruzione, ostacolo o ingombro. La lingua cambia posizione per modulare la qualità timbrica del suono, ma non chiude né restringe mai il passaggio al punto da bloccare l'aria. Inoltre, tutte le vocali della lingua italiana sono sonore, poiché la loro emissione comporta invariabilmente la vibrazione delle corde vocali, a differenza delle consonanti che si dividono tra sorde e sonore. All'interno di una parola, la vocale su cui cade l'accento è chiamata vocale tonica, mentre le vocali prive di accento sono dette vocali atone; la stessa distinzione si applica alle sillabe, distinguendo la sillaba tonica da quelle atone, come nella parola vocali dove la sillaba centrale ca ospita la vocale tonica a mentre vo e li sono atone. Sul piano sistemico, l'italiano standard possiede sette vocali toniche, sebbene alcune varietà regionali, come quelle dell'estremo Meridione, presentino un sistema a cinque vocali con rese prevalentemente aperte, rendendo necessario esplicitare nella pronuncia standard distinzioni che i parlanti già possiedono o devono allenare. Per descrivere in modo rigoroso i movimenti compiuti dalla lingua durante l'articolazione vocalica si utilizza il trapezio vocalico, che rappresenta schematicamente il cavo orale lungo due assi perpendicolari corrispondenti ai parametri acustico-articolatori F1 ed F2. L'asse verticale (F1) misura il grado di innalzamento o abbassamento della lingua: nella pronuncia della a la lingua rimane piatta e adagiata in basso, definendo una vocale bassa; passando alle vocali medio-basse, ovvero la e aperta e la o aperta, la lingua si solleva leggermente; chiudendo ulteriormente l'articolazione si ottengono le vocali medio-alte, cioè la e chiusa e la o chiusa; infine, con la i e la u la lingua sale fino a sfiorare il palato, dando origine alle vocali alte. L'asse orizzontale (F2) misura invece il grado di avanzamento o arretramento della lingua rispetto alla posizione centrale occupata dalla a: spostando la lingua in avanti si articolano le vocali anteriori (i, e chiusa, e aperta), mentre ritraendola verso la parte posteriore del cavo orale si producono le vocali posteriori (o aperta, o chiusa, u). Per controllare fisicamente l'apertura o la chiusura delle vocali medie è utile sfruttare la vicinanza articolatoria nel trapezio: per ottenere una o chiusa si può partire dalla posizione di una u e provare a pronunciare una o senza spostare la lingua, mentre per una e chiusa si parte dalla i; al contrario, per produrre le varianti aperte ci si avvicina alla posizione della a. Nella scrittura corrente, suoni aperti e chiusi non hanno lettere diverse, ma l'accento grafico sulle parole tronche o nelle trascrizioni distingue il grado di apertura: l'accento grave, orientato dall'alto verso il basso da sinistra a destra, indica la e aperta, mentre l'accento acuto, orientato dal basso verso l'alto, segnala la e chiusa, come accade obbligatoriamente in parole come perché. Esistono infine le semiconsonanti o semivocali, cioè la i di ieri e la u di uovo: rispetto alle vocali piene di vino e uva, il canale orale si restringe in misura molto maggiore, collocando questi suoni a metà strada tra una vocale e una consonante all'interno dei dittonghi.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza articolatoria fondamentale tra vocali e consonanti e cosa significa che tutte le vocali sono sonore?",
+          "risposta": "Nelle vocali l'aria che esce dai polmoni attraversa l'apparato fonatorio senza incontrare alcun ostacolo o ostruzione, mentre nelle consonanti il flusso d'aria subisce sempre un'ostruzione o un restringimento significativo. Dire che tutte le vocali sono sonore significa che durante la loro articolazione le corde vocali entrano sempre in vibrazione. Questo tratto è costante per l'intero sistema vocalico italiano, a differenza delle consonanti che possono essere sia sonore sia sorde."
+        },
+        {
+          "domanda": "Come vengono classificate le sette vocali italiane lungo i due assi del trapezio vocalico?",
+          "risposta": "Lungo l'asse verticale (F1), che misura l'innalzamento o l'abbassamento della lingua, la a è una vocale bassa, la e e la o aperte sono medio-basse, la e e la o chiuse sono medio-alte, e la i e la u sono alte. Lungo l'asse orizzontale (F2), che misura l'avanzamento o l'arretramento rispetto alla a centrale, la i e le due e sono anteriori mentre la u e le due o sono posteriori. La combinazione dei due assi permette di collocare esattamente ogni vocale all'interno del cavo orale."
+        },
+        {
+          "domanda": "Qual è il ruolo dell'accento grave e dell'accento acuto e cosa sono le semiconsonanti?",
+          "risposta": "Poiché la grafia non usa lettere diverse per vocali aperte e chiuse, l'accento grave (discendente verso destra) indica la vocale aperta, mentre l'accento acuto (ascendente verso destra) indica la vocale chiusa, come nella grafia corretta di perché. Le semiconsonanti o semivocali, presenti nei dittonghi come la i di ieri e la u di uovo, sono suoni intermedi tra vocali e consonanti. In esse il canale articolatorio si chiude molto più che nelle vocali piene di vino e uva, creando un parziale restringimento."
+        }
+      ]
+    },
+    {
+      "titolo": "Classificazione delle consonanti: modo, luogo di articolazione e sonorità",
+      "testo": "Le consonanti sono suoni prodotti quando l'aria espiratoria proveniente dai polmoni incontra un ostacolo lungo il proprio percorso verso l'esterno. Per identificare e classificare con precisione ciascun fonema consonantico della lingua italiana occorre incrociare tre coordinate fondamentali: il modo di articolazione, il luogo di articolazione e il tratto di sonorità o sordità. Il modo di articolazione descrive il tipo di ostacolo che si frappone al passaggio dell'aria. Il primo gruppo è costituito dalle consonanti occlusive, chiamate anche momentanee o esplosive: in esse il canale espiratorio si chiude completamente per un breve istante e il suono si genera nel momento in cui l'aria viene rilasciata bruscamente, motivo per cui non può essere prolungato nel tempo; rientrano in questa categoria suoni come p, b, t, d, k e g. Un sottotipo specifico delle occlusive è rappresentato dalle consonanti nasali (m, n, gn), nelle quali avviene comunque una chiusura nel cavo orale ma l'aria continua a fluire passando attraverso il naso; per questo motivo risultano difficili da articolare quando si è raffreddati e sono sempre sonore. Il secondo modo di articolazione comprende le consonanti costrittive, dette anche fricative o spiranti: qui il canale espiratorio si restringe senza chiudersi del tutto, consentendo all'aria di continuare a passare e permettendo di prolungare il suono per diversi secondi senza perderne la qualità, come avviene per f, v, s sorda, s sonora (presente in parole come sdentato o sdraiato) e sc di scena. All'interno della macrocategoria delle fricative si collocano anche la vibrante r, prodotta dalla vibrazione della lingua, e le laterali l e gl, in cui la lingua blocca il centro del canale lasciando uscire l'aria dai lati. Il terzo modo di articolazione è formato dalle consonanti affricate, assenti nel latino classico e nate nel passaggio dal latino volgare all'italiano: esse nascono dalla stretta fusione di un elemento occlusivo iniziale e di un elemento costrittivo successivo, producendo quattro suoni complessivi (ts sorda, dz sonora, tʃ sorda di cena e dʒ sonora di giorno, dove la componente fricativa sonora corrisponde al suono francese di jour che in italiano non esiste come fonema isolato). La seconda coordinata è il luogo di articolazione, cioè il punto anatomico in cui si forma l'ostacolo. Partendo dall'esterno verso l'interno si incontrano le consonanti bilabiali, prodotte dall'unione di entrambe le labbra (p, b, m); le labiodentali, in cui i denti superiori toccano il labbro inferiore lasciando una fessura per il soffio (f, v); le dentali e alveolari, accorpate per comodità descrittiva quando la lingua batte sui denti o sugli alveoli ruvidi subito dietro gli incisivi superiori (t, d, n, s sorda, s sonora, l, r, ts, dz); le postalveolari, articolate tra gli alveoli e il palato duro (sc di scena, tʃ, dʒ); le palatali, in cui la lingua aderisce al palato duro (gn, gl e la semiconsonante j); e infine le velari, prodotte nella parte posteriore della bocca contro il palato molle o velo palatino (k, g), mentre l'italiano non utilizza suoni faringali o laringali presenti in altre lingue. La terza coordinata è il tratto di sonorità o sordità, determinato dalla vibrazione o dall'inerzia delle corde vocali durante l'articolazione. Le consonanti sorde non fanno vibrare le corde vocali, mentre le sonore sì; per verificarlo appoggiando la mano sulla gola occorre pronunciare la consonante da sola senza aggiungere una vocale d'appoggio, perché la vocale indurrebbe inevitabilmente la vibrazione. Proprio la sonorità distingue coppie di fonemi identici per modo e luogo, come p sorda e b sonora (occlusive bilabiali), t e d (occlusive dentali), k e g (occlusive velari), f e v (costrittive labiodentali), s sorda e s sonora (costrittive alveolari), nonché le rispettive coppie di affricate.",
+      "check_points": [
+        {
+          "domanda": "Quali sono i tre modi principali di articolazione delle consonanti e in cosa si differenziano?",
+          "risposta": "I tre modi principali sono le occlusive, le costrittive e le affricate. Nelle occlusive (momentanee o esplosive) il canale si chiude del tutto per un istante e il suono non può continuare, mentre nelle nasali l'occlusione orale si accompagna all'uscita dell'aria dal naso. Nelle costrittive (fricative o spiranti, cui si affiancano vibranti e laterali) il canale si restringe permettendo al suono di proseguire nel tempo, mentre le affricate fondono un'occlusiva iniziale con una costrittiva finale."
+        },
+        {
+          "domanda": "Come si ordinano i luoghi di articolazione delle consonanti italiane dall'esterno verso l'interno?",
+          "risposta": "Dall'esterno verso l'interno della bocca si trovano innanzitutto le bilabiali (entrambe le labbra) e le labiodentali (denti e labbra). Seguono le dentali e alveolari (denti e zona rugosa dietro gli incisivi), le postalveolari (tra alveoli e palato) e le palatali (sul palato duro). Nella zona più arretrata si collocano infine le velari, articolate contro il velo palatino o palato molle."
+        },
+        {
+          "domanda": "Come si verifica se una consonante è sorda o sonora e perché occorre evitare le vocali d'appoggio?",
+          "risposta": "Una consonante è sonora quando provoca la vibrazione delle corde vocali ed è sorda quando le corde restano inerti, fenomeno verificabile appoggiando una mano sulla gola durante l'emissione del suono. È essenziale non aggiungere alcuna vocale dopo la consonante mentre si fa questa prova, perché tutte le vocali sono sonore e farebbero vibrare le corde vocali falsando il risultato. Isolando il solo suono consonantico si coglie immediatamente la differenza tra coppie come p e b o t e d."
+        }
+      ]
+    },
+    {
+      "titolo": "Varianti combinatorie, varianti libere e pronuncia della S",
+      "testo": "Non ogni variazione nella realizzazione fisica di un suono corrisponde alla nascita di un nuovo fonema: molto spesso si è in presenza di semplici varianti dello stesso fonema, ossia di foni differenti che non alterano il significato delle parole. Le varianti più significative sul piano sistemico sono le varianti combinatorie, così chiamate perché non dipendono da una scelta espressiva o da un'abitudine individuale del parlante, bensì sono determinate automaticamente dal contesto fonetico della parola attraverso un meccanismo di attrazione articolatoria. Un esempio chiaro è offerto dalla consonante nasale n: nella parola naso, dove la n è seguita da una vocale, la lingua si appoggia comodamente nella zona dentale o alveolare senza incontrare difficoltà articolatorie; nella parola anche, invece, la n è seguita da una occlusiva velare k articolata nella zona del velo palatino. A causa della notevole distanza articolatoria tra i denti e la gola, la lingua si trova attratta all'indietro verso il velo palatino già mentre articola la nasale, producendo una n velare anziché dentale. Pur trattandosi di un fono diverso da quello di naso, esso non crea coppie minime né cambia il significato, restando sul piano fonologico una semplice variante combinatoria dello stesso fonema nasale. Un meccanismo analogo si verifica con la fricativa alveolare s davanti a un'altra consonante: quando precede una consonante sorda come la t in stento, la s viene articolata automaticamente come sorda; quando invece precede una consonante sonora come la d in sdentato o la b in sbaglio, risulta spontaneo pronunciare anche la s come sonora, perché passare bruscamente da una fricativa sorda a una occlusiva sonora richiederebbe uno sforzo articolatorio innaturale. Chi legge stento o sdentato non decide consapevolmente quale s usare, ma subisce l'influenza del suono successivo. Accanto alle varianti combinatorie esistono le varianti libere, che non sono vincolate al contesto fonetico della parola ma dipendono dalle caratteristiche individuali del parlante, come accade nel caso della cosiddetta r moscia: il fono prodotto è diverso dalla vibrante alveolare comune, ma il fonema resta identico. Un caso particolare riguarda infine la s in posizione intervocalica, cioè collocata tra due vocali, come in asilo o meraviglioso, dove la scelta tra realizzazione sorda e sonora funge spesso da tratto distintivo diatopico tra le aree d'Italia: nel Settentrione prevale la pronuncia sonora, mentre in altre regioni si tende alla realizzazione sorda; sebbene la dizione prescriva quasi sempre la resa sonora tra due vocali, l'italiano standard accetta entrambe le realizzazioni. Anche per la z, pur essendoci indicazioni di dizione che distinguono la resa sorda (come in mazzo) da quella sonora (come in zucchero, zona o brezza), nella pratica convivono oscillazioni areali.",
+      "check_points": [
+        {
+          "domanda": "Che cos'è una variante combinatoria e perché si verifica nella parola «anche»?",
+          "risposta": "Una variante combinatoria è una realizzazione fonetica diversa di uno stesso fonema determinata automaticamente dal contesto fonetico della parola e non dalla volontà del parlante. Nella parola «anche» la n precede una occlusiva velare articolata nella gola, creando una forte distanza articolatoria rispetto ai denti. Per attrazione articolatoria la lingua arretra verso il velo palatino già durante la nasale, generando un fono velare che però non muta il significato né crea un nuovo fonema."
+        },
+        {
+          "domanda": "Perché la S si pronuncia in modo diverso in «stento» rispetto a «sdentato» o «sbaglio»?",
+          "risposta": "In «stento» la s è seguita da una consonante occlusiva sorda (t), perciò si realizza naturalmente come fricativa alveolare sorda. In «sdentato» e «sbaglio», invece, la s precede consonanti sonore (d e b) e diventa automaticamente sonora per adattamento al contesto fonetico. Questa variazione è involontaria e rende più agevole la transizione articolatoria verso il suono successivo."
+        },
+        {
+          "domanda": "Che differenza c'è tra varianti libere e varianti combinatorie, e come si comporta la S intervocalica in italiano?",
+          "risposta": "Mentre le varianti combinatorie sono imposte dai suoni vicini nella parola, le varianti libere dipendono esclusivamente dal modo personale di pronunciare del singolo parlante, come nel caso della r moscia che resta comunque lo stesso fonema. La s intervocalica (come in asilo o meraviglioso) varia invece soprattutto su base geografica, risultando prevalentemente sonora al Nord e sorda altrove. Nonostante la dizione preferisca la resa sonora tra vocali, lo standard italiano accetta entrambe le pronunce."
+        }
+      ]
+    },
+    {
+      "titolo": "Corrispondenza tra grafia e suono: vocali, consonanti, digrammi e trigrammi",
+      "testo": "Mettere in relazione il sistema grafico dell'italiano con la sua resa fonetica e con i simboli dell'alfabeto fonetico internazionale permette di individuare sia le corrispondenze regolari sia le zone di maggiore ambiguità. Sul versante delle vocali, la a, la i e la u presentano un rapporto biunivoco e lineare, poiché ciascuna lettera corrisponde a un solo suono e a un simbolo fonetico coincidente con la forma grafica. Le vocali e ed o richiedono invece attenzione perché un unico grafema copre due distinti fonemi, uno chiuso e uno aperto: nell'alfabeto fonetico la e chiusa conserva il simbolo con l'occhiello chiuso simile alla lettera comune, mentre la e aperta ha un simbolo privo di chiusura analogo a un tre rovesciato, e una distinzione speculare distingue la o chiusa dalla o aperta. A queste si aggiungono le due semiconsonanti j (di ieri) e w (di uovo), che compaiono nei dittonghi. Sul piano consonantico esistono numerose lettere dalla corrispondenza univoca che non creano difficoltà: b, d, f, l, m, n, p, r, t e v mantengono lo stesso valore sonoro e simboli trasparenti. Altre consonanti risultano invece più complesse perché a una sola lettera corrispondono più suoni o simboli diversi. La lettera c può rappresentare sia l'occlusiva velare sorda di casa, cosa e cura, sia l'affricata postalveolare sorda di cena e cibo; analogamente, la lettera g corrisponde all'occlusiva velare sonora di gatto, gola e gusto oppure all'affricata postalveolare sonora di gita. La lettera q, sempre seguita da u, equivale sul piano fonetico alla stessa occlusiva velare sorda di casa (trascritta con il simbolo k, come in quando). La lettera s può corrispondere alla fricativa alveolare sorda di sale o alla fricativa alveolare sonora di sbaglio. Un punto particolarmente delicato riguarda la lettera z: nella trascrizione fonetica essa non corrisponde mai a un unico simbolo z (che indica invece la s sonora), bensì sempre a una coppia di simboli tipica delle affricate, ossia l'affricata alveolare sorda di azione e mazzo oppure quella sonora di zero e zona. Infine, il sistema italiano utilizza digrammi e trigrammi in cui due o tre lettere grafiche si combinano per esprimere un unico fonema. Quando c o g precedono e oppure i ma devono mantenere il suono velare, si inserisce la h diacritica nei digrammi ch e gh (come in che, chi, ghe, ghi), che corrispondono a un solo simbolo occlusivo. Il digramma gn esprime sempre la nasale palatale sonora di gnomo; il gruppo sc davanti a e oppure i rappresenta la fricativa postalveolare sorda di scena, e davanti a vocale posteriore o centrale (sciare, sciocco, asciutto) forma un trigramma in cui la i ha valore puramente grafico per un solo suono consonantico. Lo stesso accade nei gruppi ci e gi seguiti da a, o, u (come in giacca, giorno, giusto), dove la i segnala la natura affricata della consonante senza essere pronunciata come vocale autonoma, e nel digramma gl seguito da i o nel trigramma gli davanti a vocale (come in maglia e migliore), che corrispondono all'unico fonema laterale palatale.",
+      "check_points": [
+        {
+          "domanda": "Quali lettere dell'alfabeto italiano hanno corrispondenza diretta con il suono e quali invece presentano più realizzazioni?",
+          "risposta": "Tra le vocali hanno corrispondenza diretta a, i e u, mentre tra le consonanti non creano ambiguità b, d, f, l, m, n, p, r, t e v. Presentano invece più realizzazioni le vocali e ed o (ciascuna divisa in aperta e chiusa) e le consonanti c, g, s e z. Anche la q non ha un suono distinto dalla c velare, poiché in parole come quando si pronuncia esattamente come l'occlusiva velare sorda di casa."
+        },
+        {
+          "domanda": "Perché la lettera grafica Z richiede particolare attenzione nella trascrizione fonetica?",
+          "risposta": "La lettera z richiede attenzione perché nella trascrizione fonetica il simbolo singolo della z indica la fricativa alveolare sonora (come la s di sbaglio o sdraiato) e mai il suono della lettera z. La lettera grafica z si pronuncia invece sempre come un'affricata alveolare, sorda (come in azione) o sonora (come in zero). Di conseguenza, nella trascrizione fonetica è sempre rappresentata da due simboli uniti che riflettono la fusione tra occlusiva dentale e fricativa alveolare."
+        },
+        {
+          "domanda": "Che funzione hanno i digrammi e i trigrammi come ch, gn, sci e gli nel rapporto tra grafia e fonetica?",
+          "risposta": "I digrammi e i trigrammi permettono di rappresentare un unico fonema utilizzando due o tre lettere scritte. Nei gruppi ch e gh la lettera h funge da segno diacritico per mantenere la pronuncia occlusiva velare davanti a e ed i, mentre nei gruppi ci/gi o sci davanti a a, o, u la i segnala la resa affricata o fricativa postalveolare senza essere pronunciata. Analogamente, gn e gli (come in gnomo o migliore) associano più grafemi a un singolo suono palatale."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Qual è la differenza tra fonetica e fonologia (e tra fono e fonema)?",
+      "back": "La fonetica è la disciplina che studia i suoni linguistici nel loro aspetto fisico, concreto e articolatorio, analizzando come vengono prodotti dall'apparato fonatorio umano indipendentemente dal significato che veicolano; le sue unità minime sono i foni e la relativa trascrizione, basata sull'alfabeto fonetico internazionale, si racchiude tra parentesi quadre. La fonologia studia invece i suoni in quanto unità funzionali e distintive all'interno di un determinato sistema linguistico: la sua unità minima è il fonema, trascritto tra barre oblique. Così come il grafema è l'unità minima della scrittura, il fonema è un'astrazione funzionale che identifica solo quei foni capaci di opporre parole di significato diverso in uno stesso contesto fonetico, come dimostrano le coppie minime."
+    },
+    {
+      "front": "Che cos'è una coppia minima e qual è la differenza tra alta e bassa resa?",
+      "back": "Una coppia minima è una coppia di parole che si distinguono esclusivamente per un unico suono collocato nella stessa posizione, fungendo da prova di commutazione (una vera prova del nove) per stabilire se un fono abbia valore di fonema in italiano. Confrontando sale e sane si nota che il solo scambio tra l ed n cambia il significato, certificando entrambi come fonemi; lo stesso accade tra cane e cene per le vocali a ed e. Le coppie minime si dicono ad alta resa quando offrono moltissimi esempi nella lingua, mentre sono a bassa resa quando ricorrono in pochissimi casi, come l'opposizione tra e chiusa e aperta in pesca o tra o chiusa e aperta in botte."
+    },
+    {
+      "front": "Come funziona la gorgia toscana e perché chiarisce il concetto di fonema?",
+      "back": "La gorgia toscana, definita tecnicamente spirantizzazione dell'occlusiva intervocalica, si verifica quando un'occlusiva velare si trova collocata tra due vocali, come nella pronuncia fiorentina di Coca-Cola. In questo contesto l'occlusiva velare sorda viene realizzata in forma aspirata, simile a una h inglese, producendo un fono concretamente diverso rispetto alla pronuncia comune nel resto d'Italia. Questo fenomeno illustra con chiarezza la distinzione tra piano fonetico e piano fonologico: nella trascrizione fonetica tra parentesi quadre compare il simbolo dell'aspirazione reale, mentre nella trascrizione fonologica tra barre oblique resta il fonema occlusivo velare originario, poiché la diversa articolazione non muta il significato della parola."
+    },
+    {
+      "front": "Come si definiscono le vocali rispetto alle consonanti e quali sono i due assi del trapezio vocalico?",
+      "back": "Una vocale si produce quando l'aria proveniente dai polmoni attraversa l'apparato fonatorio e fuoriesce liberamente senza incontrare alcuna ostruzione o ostacolo, a differenza delle consonanti che richiedono sempre un impedimento al flusso espiratorio; inoltre tutte le vocali italiane sono sonore perché comportano sempre la vibrazione delle corde vocali. Il trapezio vocalico descrive le sette vocali toniche attraverso due assi che rappresentano i movimenti della lingua: l'asse verticale (F1) indica il grado di innalzamento o abbassamento (vocale bassa a, medio-basse e/o aperte, medio-alte e/o chiuse, alte i/u), mentre l'asse orizzontale (F2) indica il grado di avanzamento o arretramento rispetto alla a centrale (anteriori i, é, è; posteriori ò, ó, u)."
+    },
+    {
+      "front": "Quali sono i modi di articolazione delle consonanti italiane?",
+      "back": "Il modo di articolazione descrive il tipo di ostacolo incontrato dall'aria nel canale espiratorio e suddivide le consonanti in tre grandi categorie. Le occlusive (chiamate anche momentanee o esplosive) chiudono completamente il canale per un breve istante e rilasciano il suono in un'esplosione che non può essere prolungata (p, b, t, d, k, g); un loro sottotipo sono le nasali (m, n, gn), in cui l'aria continua a uscire dal naso. Le costrittive (fricative o spiranti) restringono il canale senza chiuderlo, permettendo al suono di continuare nel tempo (f, v, s, sc), e includono come macrocategoria la vibrante (r) e le laterali (l, gl). Infine le affricate fondono in un unico fonema un elemento occlusivo iniziale e uno costrittivo finale (ts, dz, tʃ, dʒ)."
+    },
+    {
+      "front": "Quali sono i luoghi di articolazione delle consonanti italiane?",
+      "back": "Il luogo di articolazione indica il punto preciso dell'apparato fonatorio in cui si colloca l'ostacolo al flusso d'aria. Procedendo dalle labbra verso la gola si incontrano le consonanti bilabiali, prodotte dall'unione di entrambe le labbra (p, b, m); le labiodentali, in cui i denti toccano il labbro lasciando passare l'aria (f, v); le dentali e alveolari, articolate sui denti o sugli alveoli ruvidi dietro gli incisivi (t, d, n, s sorda e sonora, l, r, ts, dz); le postalveolari, poste tra alveoli e palato (sc di scena, tʃ, dʒ); le palatali, prodotte appoggiando la lingua al palato duro (gn, gl, j); e le velari, articolate nella parte posteriore contro il velo palatino (k, g)."
+    },
+    {
+      "front": "Che cosa indica il tratto di sonorità o sordità e come si verifica?",
+      "back": "Il tratto di sonorità o sordità costituisce la terza coordinata necessaria per identificare univocamente ogni consonante italiana e dipende dal comportamento delle corde vocali durante l'articolazione. Una consonante è sonora quando le corde vocali entrano in vibrazione, mentre è sorda quando rimangono inerti. Per verificare fisicamente questo tratto basta appoggiare una mano sulla gola mentre si emette il suono isolato, facendo attenzione a non aggiungere alcuna vocale d'appoggio dopo la consonante, poiché le vocali sono tutte sonore e falserebbero la prova. Questo singolo tratto oppone coppie di fonemi altrimenti identici per modo e luogo, come p/b, t/d, k/g, f/v, s sorda/s sonora e le rispettive affricate."
+    },
+    {
+      "front": "Che cosa sono le varianti combinatorie e le varianti libere?",
+      "back": "Le varianti sono realizzazioni fonetiche diverse di un medesimo fonema che non determinano differenze di significato. Le varianti combinatorie non dipendono da una scelta del parlante, ma sono imposte automaticamente dal contesto fonetico della parola per attrazione articolatoria: così nella parola anche la nasale n arretra verso il velo palatino per preparare la velare k seguente, e in sdentato o sbaglio la fricativa s diventa sonora prima di consonanti sonore, a differenza di stento dove precede una sorda. Le varianti libere dipendono invece dalla pronuncia personale del singolo parlante indipendentemente dal contesto, come accade nella cosiddetta r moscia, che è un fono diverso ma resta sempre il fonema r."
+    },
+    {
+      "front": "Quali particolarità presentano la lettera Z e la S intervocalica tra grafia e fonetica?",
+      "back": "Nel rapporto tra scrittura e trascrizione fonetica la lettera z richiede particolare attenzione perché il simbolo singolo z dell'alfabeto fonetico non rappresenta mai la lettera z, bensì la fricativa alveolare sonora (ossia la s sonora di sbaglio o sdentato). La lettera grafica z si pronuncia sempre come un'affricata alveolare, sorda (come in azione o mazzo) o sonora (come in zero o zona), e si trascrive quindi sempre con due simboli uniti. Per quanto riguarda la s collocata tra due vocali, come in asilo o meraviglioso, la scelta tra resa sonora e sorda varia geograficamente: nel Settentrione prevale la pronuncia sonora, altrove quella sorda, e nello standard italiano sono accettate entrambe."
+    },
+    {
+      "front": "Come funzionano digrammi e trigrammi nel sistema grafico-fonetico italiano?",
+      "back": "I digrammi e i trigrammi sono combinazioni di due o tre lettere che nella pronuncia corrispondono a un unico fonema, riducendo il numero di suoni rispetto al numero di grafemi scritti. I digrammi ch e gh davanti a e oppure i utilizzano la h come segno diacritico per indicare l'occlusiva velare anziché l'affricata. Il digramma gn esprime la nasale palatale sonora di gnomo, mentre sc davanti a e/i e il trigramma sci davanti a vocale (come in sciare o sciocco) rappresentano l'unico fonema fricativo postalveolare sordo. Analogamente, nei gruppi ci/gi seguiti da a, o, u (come in giacca o giorno) la i è puramente grafica, e gl seguito da i o il trigramma gli (come in maglia o migliore) rendono la laterale palatale."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Durante l'analisi di una registrazione, uno studente nota che un parlante fiorentino pronuncia «Coca-Cola» aspirando la consonante iniziale di «Cola» come una h inglese, ma nella trascrizione fonologica tra barre oblique trova comunque il simbolo dell'occlusiva velare. Quale motivazione spiega questa scelta?",
+      "opzioni": [
+        {
+          "testo": "La trascrizione fonologica riproduce fedelmente l'ortografia standard della parola anziché l'articolazione individuale.",
+          "corretta": false
+        },
+        {
+          "testo": "L'aspirazione modifica la realizzazione fisica del suono, ma non altera il significato della parola e quindi non genera un nuovo fonema.",
+          "corretta": true
+        },
+        {
+          "testo": "La consonante aspirata costituisce un fonema autonomo dell'italiano, però viene esclusa dalle barre oblique per convenzione dialettale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La gorgia toscana è una spirantizzazione dell'occlusiva intervocalica che produce un fono concreto diverso, registrato solo nella trascrizione fonetica tra parentesi quadre. Sul piano fonologico, invece, il fonema resta l'occlusiva velare perché la pronuncia aspirata non cambia il senso della parola. L'idea che la trascrizione fonologica copi l'ortografia è sbagliata: essa rappresenta unità sonore astratte con valore distintivo, non lettere scritte."
+    },
+    {
+      "domanda": "Confrontando le coppie «sale/sane» e «pésca/pèsca», entrambe servono a dimostrare l'esistenza di fonemi distinti in italiano. Che cosa cambia in modo rilevante tra i due casi?",
+      "opzioni": [
+        {
+          "testo": "La prima coppia rappresenta un'opposizione molto frequente nel lessico, mentre la seconda è un caso raro che però basta a provare la distinzione.",
+          "corretta": true
+        },
+        {
+          "testo": "Nella prima coppia cambia un intero fonema consonantico, mentre nella seconda si osserva soltanto una variante libera di pronuncia regionale.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima coppia permette di isolare foni vocalici e consonantici, mentre la seconda riguarda esclusivamente la posizione dell'accento tonico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Entrambe le coppie funzionano come prova di commutazione: in «sale/sane» si tratta di una coppia minima ad alta resa, poiché l'opposizione tra i due fonemi ricorre in moltissime parole italiane. «Pésca/pèsca» è invece una coppia minima a bassa resa, molto più rara, ma sufficiente a certificare che e chiusa ed e aperta sono due fonemi distinti. Chi pensa che la seconda sia solo una variante regionale confonde la bassa frequenza di un'opposizione fonematica con l'assenza di valore distintivo."
+    },
+    {
+      "domanda": "Uno studente ha difficoltà a distinguere se la «o» di una parola sia chiusa o aperta e decide di partire articolando una «u» per poi pronunciare una «o» mantenendo lingua e bocca nella stessa posizione. Quale risultato ottiene e per quale ragione?",
+      "opzioni": [
+        {
+          "testo": "Produce una «o» aperta, perché la «u» abbassa la lingua verso il fondo del cavo orale avvicinandola alla posizione della «a».",
+          "corretta": false
+        },
+        {
+          "testo": "Ottiene una semiconsonante velare, perché il restringimento iniziale della «u» trasforma la vocale successiva in un suono consonantico.",
+          "corretta": false
+        },
+        {
+          "testo": "Produce una «o» chiusa, perché nel trapezio vocalico la «o» chiusa e la «u» occupano una posizione molto vicina per arretramento della lingua.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nel trapezio vocalico la «u» è una vocale alta posteriore e la «o» chiusa si trova subito sotto di essa come medio-alta posteriore, condividendo una configurazione molto simile della lingua e della bocca. Partire dalla «u» permette quindi di articolare con sicurezza una «o» chiusa, mentre per ottenere la variante aperta bisogna avvicinarsi alla «a». L'opzione sulla «o» aperta inverte il movimento verticale della lingua, poiché la «u» porta la lingua in alto contro il palato e non in basso."
+    },
+    {
+      "domanda": "Scrivendo al computer la parola tronca «perché» con l'accento grave sulla vocale finale, il correttore segnala un errore e propone la forma con l'accento acuto. Quale fenomeno fonetico giustifica questa correzione?",
+      "opzioni": [
+        {
+          "testo": "L'accento grave si usa sulle vocali chiuse per indicare che la lingua si alza verso il palato, mentre l'acuto segnala le vocali aperte.",
+          "corretta": false
+        },
+        {
+          "testo": "Nelle parole tronche l'accento acuto serve a segnalare che la sillaba finale è atona e priva di vibrazione delle corde vocali.",
+          "corretta": false
+        },
+        {
+          "testo": "La vocale finale della parola è una «e» chiusa e la convenzione grafica assegna l'accento acuto alle vocali chiuse e il grave a quelle aperte.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "In italiano la scrittura non dispone di lettere diverse per distinguere la «e» aperta da quella chiusa, ma sulle parole tronche impiega i due tipi di accento grafico proprio per segnalare il grado di apertura. L'accento acuto, che sale da sinistra verso destra, indica la vocale chiusa come in «perché», mentre l'accento grave, che scende, indica la vocale aperta. Il primo distrattore è insidioso perché inverte esattamente la corrispondenza tra l'orientamento grafico dell'accento e l'apertura vocalica."
+    },
+    {
+      "domanda": "Durante un esercizio in classe, uno studente prova a prolungare per diversi secondi il suono isolato della lettera «b» e quello della lettera «f», accorgendosi di riuscirci soltanto con il secondo. Come si spiega questa differenza?",
+      "opzioni": [
+        {
+          "testo": "La «b» è un'occlusiva che chiude del tutto il canale espiratorio per un istante, mentre la «f» è una costrittiva che lascia passare l'aria.",
+          "corretta": true
+        },
+        {
+          "testo": "La «b» è una consonante sonora che esaurisce subito la vibrazione delle corde vocali, mentre la «f» è sorda e richiede meno energia.",
+          "corretta": false
+        },
+        {
+          "testo": "La «b» è un'affricata composta da due momenti articolatori separati, mentre la «f» è una vibrante che sfrutta il movimento continuo della lingua.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La possibilità di prolungare un suono consonantico dipende dal modo di articolazione e non dalla sonorità. Le occlusive come «b» chiudono completamente il canale espiratorio e producono il suono solo nell'istante del rilascio, risultando momentanee; le costrittive o fricative come «f» restringono invece il canale senza chiuderlo, permettendo un flusso d'aria continuo. Il distrattore basato sulla sonorità è sbagliato perché esistono anche fricative sonore (come la «v») perfettamente prolungabili."
+    },
+    {
+      "domanda": "Una persona molto raffreddata con il naso chiuso nota che riesce a pronunciare chiaramente parole come «pala» o «tela», ma distorce in modo evidente i suoni iniziali di «mano» e «gnomo». Qual è la ragione articolatoria?",
+      "opzioni": [
+        {
+          "testo": "I suoni iniziali di «mano» e «gnomo» sono fricative che richiedono un restringimento del velo palatino incompatibile con il raffreddore.",
+          "corretta": false
+        },
+        {
+          "testo": "Sono sottotipi delle occlusive chiamati nasali, in cui il cavo orale si chiude ma l'aria deve poter defluire attraverso il naso.",
+          "corretta": true
+        },
+        {
+          "testo": "Pur essendo consonanti sorde, la «m» e il gruppo «gn» necessitano di una vibrazione aggiuntiva nelle cavità superiori per essere uditi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le consonanti nasali («m», «n», «gn») sono un sottotipo delle occlusive: pur creando un'occlusione nella bocca, lasciano fuoriuscire l'aria attraverso le cavità nasali, perciò risultano alterate quando il naso è ostruito. Al contrario, le occlusive orali come «p» e «t» convogliano l'aria solo nel cavo orale. Il terzo distrattore contiene un errore netto nella premessa, poiché tutte le consonanti nasali in italiano sono sonore e non sorde."
+    },
+    {
+      "domanda": "Nel confrontare la consonante iniziale di «cena» con quella di «scena», entrambe si articolano nella zona postalveolare e risultano sorde. Quale differenza articolatoria le separa?",
+      "opzioni": [
+        {
+          "testo": "La prima è una fricativa continua prodotta con la lingua contro i denti, mentre la seconda è un'occlusiva esplosiva di breve durata.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima è un'affricata che fonde un momento occlusivo iniziale e uno costrittivo, mentre la seconda è una costrittiva pura prolungabile.",
+          "corretta": true
+        },
+        {
+          "testo": "La prima è una variante combinatoria influenzata dalla vocale successiva, mentre la seconda richiede la vibrazione delle corde vocali.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Pur condividendo luogo di articolazione (postalveolare) e assenza di sonorità, le due consonanti differiscono per il modo di articolazione. Il suono iniziale di «cena» è un'affricata nata dalla fusione di una fase occlusiva dentale con una fase fricativa postalveolare, mentre il suono di «scena» è una costrittiva o fricativa pura che può essere mantenuta a lungo. Il primo distrattore inverte esattamente i due modi di articolazione, attribuendo la natura continua a «cena» anziché a «scena»."
+    },
+    {
+      "domanda": "Per verificare se la «t» sia sorda o sonora, uno studente appoggia la mano sulla gola e pronuncia ad alta voce la sillaba «ta», sentendo chiaramente una vibrazione. Perché la prova lo porta a una conclusione errata?",
+      "opzioni": [
+        {
+          "testo": "La «t» è un'occlusiva dentale sonora e la vibrazione percepita dipende dall'esplosione dell'aria contro gli incisivi superiori.",
+          "corretta": false
+        },
+        {
+          "testo": "Appoggiare la mano sulla gola permette di rilevare soltanto il luogo di articolazione velare e non l'attività delle corde vocali.",
+          "corretta": false
+        },
+        {
+          "testo": "La vocale d'appoggio aggiunta dopo la consonante è sonora e fa vibrare le corde vocali, mascherando il carattere sordo della «t» isolata.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Tutte le vocali italiane sono sonore e comportano la vibrazione delle corde vocali: pronunciando «ta», lo studente avverte la vibrazione della «a» e la attribuisce erroneamente alla consonante. Per verificare il tratto di sonorità occorre isolare il suono consonantico senza vocale d'appoggio, scoprendo così che «t» è l'occlusiva dentale sorda corrispondente alla sonora «d». Il primo distrattore confonde invece la «t» con la sua controparte sonora e scambia l'occlusione dentale con la vibrazione glottidale."
+    },
+    {
+      "domanda": "Considerando la «n» velare pronunciata in «anche» e la «r» moscia usata da un singolo parlante in ogni parola, entrambe differiscono dai suoni standard senza cambiare il significato. Qual è la distinzione fondamentale tra i due fenomeni?",
+      "opzioni": [
+        {
+          "testo": "La prima è una variante combinatoria causata dall'attrazione della velare seguente, mentre la seconda è una variante libera personale.",
+          "corretta": true
+        },
+        {
+          "testo": "La prima è una variante libera legata all'abitudine individuale, mentre la seconda è una variante combinatoria imposta dal contesto fonetico.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima costituisce un fonema autonomo dell'italiano standard, mentre la seconda è un semplice fono privo di valore nell'alfabeto fonetico.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In «anche» la nasale si adatta automaticamente alla consonante velare successiva per attrazione articolatoria, riducendo la distanza tra denti e velo palatino: si tratta quindi di una variante combinatoria determinata dal contesto della parola. La «r» moscia dipende invece dalle caratteristiche individuali del parlante indipendentemente dai suoni vicini, configurandosi come variante libera. Il primo distrattore è insidioso perché inverte esattamente le due etichette definitorie."
+    },
+    {
+      "domanda": "Trascrivendo foneticamente le parole «sdentato» e «azione», uno studente vorrebbe usare il simbolo fonetico «z» per la lettera «z» di «azione». Quale correzione deve applicare?",
+      "opzioni": [
+        {
+          "testo": "Deve usare il simbolo «z» per «azione» e un trigramma specifico per «sdentato», poiché la «s» davanti a consonante non ha un proprio simbolo.",
+          "corretta": false
+        },
+        {
+          "testo": "Il simbolo singolo «z» rappresenta la fricativa sonora di «sdentato», mentre la «z» grafica di «azione» corrisponde a un'affricata resa con due simboli.",
+          "corretta": true
+        },
+        {
+          "testo": "Deve impiegare il simbolo «z» in entrambe le parole, perché sia la «s» davanti a «d» sia la «z» intervocalica condividono lo stesso luogo alveolare.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Nell'alfabeto fonetico il simbolo «z» corrisponde alla fricativa alveolare sonora, cioè al suono della «s» davanti a consonante sonora come in «sdentato» o «sbaglio». La lettera grafica «z» dell'italiano, invece, non corrisponde a quel simbolo singolo perché si pronuncia come un'affricata alveolare (sorda in «azione», sonora in «zero») e si trascrive con due simboli uniti. Il terzo distrattore è fuorviante perché riduce due modi di articolazione diversi (fricativa e affricata) al solo luogo alveolare condiviso."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
