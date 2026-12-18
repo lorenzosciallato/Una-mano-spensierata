@@ -13,6 +13,8 @@
    Video:   video grande a sinistra, trascrizione e lavagna a destra.
    I riquadri si scambiano trascinandoli dalla barra, si allargano e
    stringono con le maniglie dorate, si nascondono con gli occhi.
+   Ogni riquadro si apre in grande col pulsante a due frecce: gli altri
+   restano accanto e quello che sta suonando non si ferma.
    Disposizione, sottolineature e lavagna restano su questo dispositivo.
    Trascrizioni: campi "podcast_sottotitoli" e "video_sottotitoli" del
    JSON della lezione (file preparati dal server, parola per parola).
@@ -66,7 +68,8 @@
     avanti: '<svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4.5h-4.5"/><text x="12" y="15.2" text-anchor="middle" font-size="7.2" font-weight="700" stroke="none" fill="currentColor">10</text></svg>',
     volume: '<svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="i-onda" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/><path class="i-muto" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>',
     schermo: '<svg viewBox="0 0 24 24"><path class="i-full" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="i-esci" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg>',
-    x: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>'
+    x: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+    apri: '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg>'
   };
   var MIC = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
   var PRESA = '<span class="ust-presa" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>';
@@ -201,6 +204,12 @@
     e.preventDefault();
     var d = document.createElement('div'); d.appendChild(document.createElement('br')); r.parentNode.insertBefore(d, r.nextSibling);
     var r2 = document.createRange(); r2.setStart(d, 0); r2.collapse(true); sel.removeAllRanges(); sel.addRange(r2); serializza();
+  });
+  // toccando il foglio vuoto il cursore può finire dentro la freccia, dove non si scrive: lo metto subito dopo
+  foglio.addEventListener('click', function () {
+    var s = getSelection(), n = s && s.isCollapsed && s.anchorNode, a = n && (n.nodeType === 1 ? n : n.parentNode).closest('.zn-a'); if (!a || !foglio.contains(a)) return;
+    var t = a.nextSibling; if (!t || t.nodeType !== 3) { t = document.createTextNode(' '); a.parentNode.insertBefore(t, a.nextSibling); }
+    var rg = document.createRange(); rg.setStart(t, Math.min(1, t.length)); rg.collapse(true); s.removeAllRanges(); s.addRange(rg);
   });
   foglio.addEventListener('click', function (e) {
     var x = e.target.closest('.zn-x'); if (!x) return;
@@ -357,13 +366,94 @@
     h.setAttribute('role', 'button'); h.tabIndex = 0; segna();
     function alterna(e) {
       if (!matchMedia('(max-width:900px)').matches) return;
-      if (e.target.closest('button')) return;
+      if (e.target.closest('button') || e.target.closest('.ust-banco.in-grande')) return;
       p.classList.toggle('aperta'); segna();
       if (p.classList.contains('aperta')) setTimeout(function () { p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
     }
     h.addEventListener('click', alterna);
     h.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); alterna(e); } });
   }
+
+  /* =================================================================
+     UN RIQUADRO IN GRANDE
+     È il banco intero che viene avanti sopra la pagina: il riquadro
+     scelto prende quasi tutto lo schermo, gli altri restano accanto,
+     vivi. Niente viene spostato nella pagina: così video e podcast
+     continuano a suonare senza ripartire.
+  ================================================================= */
+  var inGrande = null;
+  var PRIMA = { media: 0, tr: 1, testo: 1, board: 2 };
+  function riquadri(banco) { return $$('.ust-p', banco); }
+  function volo(banco, cambia) {
+    var prima = {}; riquadri(banco).forEach(function (p) { if (!p.classList.contains('spento')) prima[p.dataset.p] = p.getBoundingClientRect(); });
+    cambia();
+    if (RIDUCI) return;
+    riquadri(banco).forEach(function (p) {
+      var a = prima[p.dataset.p]; if (!a || !a.width || !p.animate) return;
+      var b = p.getBoundingClientRect(); if (!b.width) return;
+      p.style.transformOrigin = 'top left';
+      p.animate([{ transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + (a.width / b.width) + ',' + (a.height / b.height) + ')' }, { transform: 'none' }], { duration: 440, easing: 'cubic-bezier(.2,.7,.2,1)' });
+    });
+  }
+  function tastiGrande(banco) {
+    riquadri(banco).forEach(function (p) {
+      var b = $('.ust-grande', p); if (!b) return;
+      var on = banco.classList.contains('in-grande') && p.classList.contains('g0'), t = on ? 'Chiudi' : 'Ingrandisci';
+      b.innerHTML = on ? IC.x : IC.apri; b.title = t; b.setAttribute('aria-label', t + ': ' + $('.ust-h b', p).textContent);
+    });
+  }
+  function postiGrande(banco, p) {
+    var altri = riquadri(banco).filter(function (x) { return x !== p && !x.classList.contains('spento'); });
+    altri.sort(function (a, b) { return PRIMA[a.dataset.p] - PRIMA[b.dataset.p]; });
+    riquadri(banco).forEach(function (x) { x.classList.remove('g0', 'g1', 'g2'); });
+    p.classList.add('g0');
+    if (p.dataset.p === 'board' && !p.classList.contains('aperta')) { p.classList.add('aperta'); banco._socchiusa = p; }   // sul telefono parte chiusa
+    altri.forEach(function (x, i) { x.classList.add('g' + (i + 1)); });
+    banco.dataset.accanto = altri.length;
+    tastiGrande(banco);
+  }
+  function apriGrande(banco, p) {
+    volo(banco, function () {
+      if (!banco.classList.contains('in-grande')) {
+        // la pagina dietro resta ferma dov'è
+        banco._y = scrollY;
+        var posto = document.createElement('div'); posto.style.height = banco.offsetHeight + 'px'; banco.parentNode.insertBefore(posto, banco); banco._posto = posto;
+        // le sezioni tengono addosso l'animazione d'ingresso, ormai finita, che imprigionerebbe il riquadro: la tolgo
+        for (var c = banco.parentElement; c && c !== document.body; c = c.parentElement) { var cs = getComputedStyle(c); if (cs.animationName !== 'none' || cs.contentVisibility === 'auto') c.classList.add('ust-arrivata'); }
+      }
+      banco.classList.add('in-grande'); document.body.classList.add('ust-grande-on'); inGrande = banco;
+      postiGrande(banco, p); scrollTo({ top: banco._y, behavior: 'instant' });
+    });
+    banco.dispatchEvent(new Event('ust-grande'));
+  }
+  function chiudiGrande() {
+    var banco = inGrande; if (!banco) return; inGrande = null;
+    volo(banco, function () {
+      banco.classList.remove('in-grande'); document.body.classList.remove('ust-grande-on'); delete banco.dataset.accanto;
+      riquadri(banco).forEach(function (p) { p.classList.remove('g0', 'g1', 'g2'); });
+      if (banco._socchiusa) { banco._socchiusa.classList.remove('aperta'); banco._socchiusa = null; }
+      if (banco._posto) { banco._posto.remove(); banco._posto = null; }
+      scrollTo({ top: banco._y, behavior: 'instant' });
+    });
+    tastiGrande(banco); banco.dispatchEvent(new Event('ust-grande'));
+  }
+  // un riquadro è comparso o sparito mentre si sta in grande: gli altri si rimettono a posto
+  function aggiornaGrande(banco) { var p = banco.classList.contains('in-grande') && $('.ust-p.g0', banco); if (p) postiGrande(banco, p); }
+  function ingranditore(banco) {
+    riquadri(banco).forEach(function (p) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'ust-grande'; $('.ust-h', p).appendChild(b);
+      b.addEventListener('click', function (e) { e.stopPropagation(); if (banco.classList.contains('in-grande') && p.classList.contains('g0')) chiudiGrande(); else apriGrande(banco, p); });
+    });
+    banco.addEventListener('click', function (e) { if (e.target === banco) chiudiGrande(); });   // un tocco fuori dai riquadri
+    tastiGrande(banco);
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || !inGrande) return;
+    // se sopra c'è un'altra finestra (tutorial, stampa, video a tutto schermo) Esc chiude prima quella
+    var r = inGrande.getBoundingClientRect(), sopra = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    if (document.body.classList.contains('ust-gigante-on') || (sopra && !inGrande.contains(sopra))) return;
+    e.preventDefault(); e.stopImmediatePropagation(); chiudiGrande();
+  }, true);
 
   /* =================================================================
      LA STANZA
@@ -398,7 +488,7 @@
         '<div class="ust-maniglia ust-mv" data-m="col" role="separator" aria-orientation="vertical" aria-label="Allarga o stringi le colonne" tabindex="0"><i></i></div>' +
         '<div class="ust-maniglia ust-mh" data-m="row" role="separator" aria-orientation="horizontal" aria-label="Allarga o stringi le righe" tabindex="0"><i></i></div>' +
       '</div>';
-    griglia.parentNode.insertBefore(st, griglia); lavagnaATocco(st);
+    griglia.parentNode.insertBefore(st, griglia); lavagnaATocco(st); ingranditore($('.ust-banco', st));
     griglia.style.display = 'none'; griglia.setAttribute('aria-hidden', 'true');
 
     var banco = $('.ust-banco', st), corpoMedia = $('.ust-media', st), trBox = $('.ust-tr', st), foglio = $('.ust-sheet', st), torna = $('.ust-torna', st);
@@ -684,7 +774,7 @@
         var off = D.off.indexOf(id) >= 0;
         return '<button type="button" data-occhio="' + id + '" aria-pressed="' + !off + '" class="' + (off ? 'spento' : '') + '">' + (off ? IC.occhio0 : IC.occhio) + '<span>' + NOMI[id] + '</span></button>';
       }).join('');
-      requestAnimationFrame(maniglie);
+      requestAnimationFrame(maniglie); aggiornaGrande(banco);
       if (prima && !RIDUCI) $$('.ust-p', banco).forEach(function (p) {
         var a = prima[p.dataset.p]; if (!a || p.classList.contains('spento') || !p.animate) return;
         var b = p.getBoundingClientRect(); if (!b.width) return;
@@ -714,6 +804,8 @@
     }
     if (window.ResizeObserver) new ResizeObserver(function () { maniglie(); }).observe(banco);
     addEventListener('resize', maniglie);
+    // aprendo o chiudendo in grande la trascrizione resta sul punto della voce
+    banco.addEventListener('ust-grande', function () { setTimeout(function () { maniglie(); aMano = 0; if (cur >= 0) centra(true); }, 480); });
     function limita(v, a, b) { return Math.max(a, Math.min(b, v)); }
     $$('.ust-maniglia', banco).forEach(function (m) {
       m.addEventListener('pointerdown', function (e) {
@@ -745,7 +837,7 @@
     });
     // scambio: si prende un riquadro dalla sua barra e lo si lascia su un altro
     banco.addEventListener('pointerdown', function (e) {
-      if (stretto()) return;
+      if (stretto() || banco.classList.contains('in-grande')) return;
       var h = e.target.closest('.ust-h'); if (!h || e.target.closest('button')) return;
       var p = h.closest('.ust-p'), fant = document.createElement('div'), dest = null;
       fant.className = 'ust-fantasma'; fant.textContent = NOMI[p.dataset.p]; document.body.appendChild(fant);
@@ -813,6 +905,7 @@
         ['Scambia.', 'Trascina un riquadro dalla sua barra sopra un altro.'],
         ['Allarga o stringi.', 'Trascina le maniglie dorate; doppio clic per tornare com’era.'],
         ['Mostra o nascondi.', 'Con gli occhi in alto; «Rimetti in ordine» riporta tutto all’inizio.']);
+      passi.push(['Ingrandisci.', 'Con le due frecce un riquadro si apre in grande e ' + (isVideo ? 'il video' : 'la voce') + ' non si ferma. X o Esc per chiudere.']);
       if (trascr) passi.push(
         ['Sottolinea.', 'Seleziona nella trascrizione e premi «Sottolinea»: finisce nella lavagna.'],
         ['Riparti da una parola.', 'Toccala e ' + (isVideo ? 'il video riparte' : 'la voce riparte') + ' da lì.']);
@@ -882,7 +975,7 @@
         '<div class="ust-maniglia ust-mv" data-m="col" role="separator" aria-orientation="vertical" aria-label="Allarga o stringi le colonne" tabindex="0"><i></i></div>' +
         '<div class="ust-maniglia ust-mh" data-m="row" hidden><i></i></div>' +
       '</div>';
-    griglia.parentNode.insertBefore(st, griglia); lavagnaATocco(st);
+    griglia.parentNode.insertBefore(st, griglia); lavagnaATocco(st); ingranditore($('.ust-banco', st));
     var banco = $('.ust-banco', st), corpoT = $('.ust-testo', st), lav = $('.ust-lav', st);
 
     // il testo vero si sposta nel riquadro di sinistra: tutto quello che già funziona continua a funzionare
@@ -994,6 +1087,7 @@
       banco.style.setProperty('--cf', D.cf + 'fr'); banco.style.setProperty('--cf2', (1 - D.cf) + 'fr');
       $$('.ust-p', banco).forEach(function (p) { var on = vis.indexOf(p.dataset.p) >= 0; p.classList.toggle('spento', !on); p.style.gridArea = on ? ['a', 'b'][vis.indexOf(p.dataset.p)] : ''; });
       $('.ust-occhi', st).innerHTML = D.order.map(function (id) { var off = D.off.indexOf(id) >= 0; return '<button type="button" data-occhio="' + id + '" aria-pressed="' + !off + '" class="' + (off ? 'spento' : '') + '">' + (off ? IC.occhio0 : IC.occhio) + '<span>' + NOMI[id] + '</span></button>'; }).join('');
+      aggiornaGrande(banco);
       if (anima && !RIDUCI) $$('.ust-p', banco).forEach(function (p) {
         var a = prima[p.dataset.p]; if (!a || !a.width || p.classList.contains('spento') || !p.animate) return;
         var b = p.getBoundingClientRect(); if (!b.width) return;
@@ -1010,6 +1104,7 @@
     }
     if (window.ResizeObserver) new ResizeObserver(maniglia).observe(banco);
     addEventListener('resize', maniglia);
+    banco.addEventListener('ust-grande', function () { setTimeout(maniglia, 480); });
     var mv = $('.ust-mv', banco);
     mv.addEventListener('pointerdown', function (e) {
       e.preventDefault(); mv.setPointerCapture(e.pointerId); mv.classList.add('presa'); banco.classList.add('ridimensiona', 'r-col');
@@ -1026,7 +1121,7 @@
       salvaD(); applica(true);
     });
     banco.addEventListener('pointerdown', function (e) {
-      if (stretto()) return;
+      if (stretto() || banco.classList.contains('in-grande')) return;
       var h = e.target.closest('.ust-h'); if (!h || e.target.closest('button')) return;
       var p = h.closest('.ust-p'), fant = document.createElement('div'), dest = null;
       fant.className = 'ust-fantasma'; fant.textContent = NOMI[p.dataset.p]; document.body.appendChild(fant);
@@ -1038,6 +1133,7 @@
 
     function tutorial() {
       var passi = [];
+      passi.push(['Ingrandisci.', 'Con le due frecce il riquadro si apre in grande, l’altro resta accanto. X o Esc per chiudere.']);
       if (!stretto()) passi.push(['Allarga o stringi.', 'Trascina la maniglia dorata; doppio clic per tornare com’era.'], ['Scambia.', 'Trascina un riquadro dalla sua barra sopra l’altro.'], ['Mostra o nascondi.', 'Con gli occhi in alto.']);
       passi.push(['Sottolinea.', 'Seleziona una frase del riassunto e premi «Sottolinea»: finisce nella lavagna.'], ['Scrivi o detta.', 'Accanto alla freccia, sotto, dove vuoi: è il tuo quaderno. Col microfono detti invece di scrivere.'], ['Stampa.', 'La lavagna diventa un foglio di ripasso.']);
       var arte = '<svg viewBox="0 0 320 240" role="img" aria-label="Riassunto e lavagna affiancati"><g><rect x="8" y="8" rx="12" height="224" fill="#F7F4EF" stroke="#E8E4DC"><animate attributeName="width" dur="6s" repeatCount="indefinite" values="180;120;220;180" keyTimes="0;.33;.66;1"/></rect><rect x="8" y="8" rx="7" height="14" fill="#1A2F4F"><animate attributeName="width" dur="6s" repeatCount="indefinite" values="180;120;220;180" keyTimes="0;.33;.66;1"/></rect></g>' +
@@ -1268,6 +1364,40 @@
       '.night-mode .ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-thumb{border-color:#252935}',
       '.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:vertical:start:increment,.ust :is(.ust-b:not(.ust-media):not(.ust-testo), .ust-testo #dyn-riassuntone-container)::-webkit-scrollbar-button:vertical:end:decrement{display:none}',
       'body.ums-para-on .ust-testo #dyn-riassuntone-container{overflow-y:visible!important}',
+      /* un riquadro in grande: il banco intero sopra la pagina */
+      '.ust-grande{flex:none;margin-left:auto;display:grid;place-items:center;width:30px;height:30px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:inherit;cursor:pointer;transition:background .2s,transform .25s cubic-bezier(.34,1.56,.64,1)}',
+      '.ust-grande svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}',
+      '.ust-grande:hover{background:rgba(255,255,255,.32);transform:scale(1.08)}.ust-grande:focus-visible{outline:2px solid currentColor;outline-offset:2px}',
+      '.ust-p[data-p="board"] .ust-grande{background:rgba(26,47,79,.14)}.ust-p[data-p="board"] .ust-grande:hover{background:rgba(26,47,79,.26)}',
+      '.ust .ust-banco.in-grande{position:fixed!important;inset:20px;z-index:99999980;width:auto;max-width:none;height:auto!important;min-height:0!important;margin:0;gap:14px;align-items:stretch!important;grid-template-areas:none!important;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)!important;grid-template-rows:minmax(0,42%) minmax(0,1fr)!important}',
+      '.ust .ust-banco.in-grande[data-accanto="1"]{grid-template-rows:minmax(0,1fr)!important}.ust .ust-banco.in-grande[data-accanto="0"]{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}',
+      '.ust .ust-banco.in-grande::before{content:"";position:fixed;inset:0;z-index:-1;background:rgba(13,20,36,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:ustVelo .3s ease}@keyframes ustVelo{from{opacity:0}}',
+      '.ust .ust-banco.in-grande .ust-p{position:relative!important;top:auto!important;height:auto!important;overflow:hidden!important}',
+      '.ust .ust-banco.in-grande .g0{grid-area:1/1/-1/2!important}.ust .ust-banco.in-grande .g1{grid-area:1/2/2/3!important}.ust .ust-banco.in-grande .g2{grid-area:2/2/3/3!important}',
+      '.ust .ust-banco.in-grande .ust-maniglia,.ust .ust-banco.in-grande .ust-presa{display:none}.ust .ust-banco.in-grande .ust-h{cursor:default}',
+      '.ust .ust-banco.in-grande .g0 .ust-h{height:56px;padding:0 12px 0 20px}.ust .ust-banco.in-grande .g0 .ust-h b{font-size:1.15rem}.ust .ust-banco.in-grande .g0 .ust-grande{width:40px;height:40px}.ust .ust-banco.in-grande .g0 .ust-grande svg{width:20px;height:20px}',
+      '.ust .ust-banco.in-grande .g0 .ust-tr{font-size:1.14rem;padding-left:max(22px,calc(50% - 400px));padding-right:max(22px,calc(50% - 400px))}',
+      '.ust .ust-banco.in-grande .g0 .ust-sheet{font-size:1.12rem}',
+      '.ust .ust-banco.in-grande .g0 .ust-testo #dyn-riassuntone-container > *{max-width:76ch;margin-left:auto!important;margin-right:auto!important}',
+      '.ust-arrivata{content-visibility:visible!important;animation:none!important;transform:none!important;opacity:1!important}body.ust-grande-on .content-card:has(.in-grande){z-index:99999980!important}',
+      /* di lato c'è meno larghezza: i comandi del podcast vanno su due righe, i pulsanti del riassunto due per riga */
+      '@media (min-width:901px){.ust[data-tipo="podcast"] .ust-banco.in-grande[data-accanto="2"]:has(.g1[data-p="media"]){grid-template-rows:minmax(0,186px) minmax(0,1fr)!important}',
+      '.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-radio{padding:12px 20px}.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-ac{flex-direction:column;align-items:stretch;gap:8px}.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-ac-tempo{flex:none;order:0}.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-ac-tasti{justify-content:space-between}',
+      '.ust .ust-banco.in-grande .ust-p[data-p="testo"]:not(.g0) #ums-slide-toggle-box .ums-slide-toggle{grid-template-columns:repeat(2,minmax(0,1fr))}}',
+      'html:has(body.ust-grande-on),body.ust-grande-on{overflow:hidden!important}body.ust-grande-on #floating-highlighter{z-index:100000005!important}',
+      'body.ums-para-on .ust .ust-banco.in-grande .ust-testo,body.ums-para-on .ust .ust-banco.in-grande .ust-testo > div{overflow:hidden;min-height:0}',
+      'body.ums-para-on .ust .ust-banco.in-grande .ust-testo #dyn-riassuntone-container{flex:1;min-height:0;overflow-y:auto!important}',
+      '@media (max-width:900px){',
+      '.ust .ust-banco.in-grande{inset:0;display:flex!important;flex-direction:column;gap:0;background:#fff}.ust .ust-banco.in-grande::before{display:none}',
+      '.ust .ust-banco.in-grande .ust-p{border:0;border-radius:0;box-shadow:none}.ust .ust-banco.in-grande .ust-p:not(.g0){display:none}',
+      '.ust .ust-banco.in-grande .g0{order:2!important;flex:1 1 auto}.ust .ust-banco.in-grande .g0 > .ust-b{height:auto!important;min-height:0!important;max-height:none!important;flex:1 1 0!important}',
+      '.ust .ust-banco.in-grande .g0 .ust-testo{overflow:hidden!important}.ust .ust-banco.in-grande .g0 .ust-testo > div{min-height:0}.ust .ust-banco.in-grande .g0 .ust-testo #dyn-riassuntone-container{flex:1;min-height:0;overflow-y:auto!important}',
+      '.ust .ust-banco.in-grande .g0 .ust-apri{display:none}.ust .ust-banco.in-grande .g0 .ust-h{padding:0 12px 0 16px}',
+      /* sul telefono, sopra la trascrizione o la lavagna grande resta il video (o i comandi del podcast) */
+      '.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0):not(.spento){display:flex;order:1;flex:none}.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-h,.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-occhiello,.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-onde{display:none}',
+      '.ust .ust-banco.in-grande .ust-p[data-p="media"]:not(.g0) .ust-radio{padding:10px 14px;gap:4px}',
+      '.ust .ust-banco.in-grande .g0 .ust-schermo{aspect-ratio:auto!important;flex:1!important}',
+      '}',
       /* notte */
       '.night-mode .ust-p{background:#1C1F27;border-color:#2C3140}',
       '.night-mode .ust-tr{background:#1C1F27;color:#C9C9D2}',
@@ -1290,6 +1420,7 @@
       '.ust-p[data-p="board"]:not(.aperta) > :not(.ust-h){display:none!important}',
       '.ust-p[data-p="board"]:not(.aperta) .ust-h .ust-hbtn,.ust-p[data-p="board"]:not(.aperta) .ust-h .ust-sub{display:none}',
       '.ust-p[data-p="board"] .ust-h{cursor:pointer}',
+      '.ust-banco:not(.in-grande) .ust-apri + .ust-grande{margin-left:0}',
       '.ust-apri{display:inline-flex;margin-left:auto;padding:0 12px;height:30px;align-items:center;border-radius:999px;background:var(--navy);color:#fff;font:700 .74rem var(--font-body);white-space:nowrap}',
       '.ust-p[data-p="board"].aperta .ust-apri{background:rgba(26,47,79,.12);color:var(--night)}',
       '.ust-aiuto,#ums-rd .rd-aiuto{display:none!important}',
