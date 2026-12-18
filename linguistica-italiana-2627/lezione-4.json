@@ -1,28 +1,376 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "Lessico semantica",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Struttura del lessico, lettura del dizionario, teorie del significato e dinamiche tra polisemia e monosemia.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere i campi di studio di lessicologia, lessicografia e semantica e le unità minime di analisi.",
+      "Comprendere il concetto di frequenza d'uso, la composizione del vocabolario di base e la stratificazione del lessico italiano.",
+      "Saper interpretare le marche d'uso, la lemmatizzazione e la gerarchia dei significati in un dizionario come il GRADIT.",
+      "Analizzare il funzionamento del significato attraverso denotazione, connotazione, arbitrarietà e triangolo di Ogden e Richards.",
+      "Cogliere l'equilibrio tra polisemia, economia linguistica e monosemia nei linguaggi settoriali."
+    ],
+    "concetto_fondamentale": "Il lessico è un insieme aperto e storicamente stratificato in cui le parole, legate ai loro referenti da un rapporto arbitrario mediato dal significato, oscillano tra la polisemia della lingua comune e la monosemia dei linguaggi specialistici.",
+    "nota_extra": "Quando studi le voci del dizionario e le marche d'uso, esercitati a riconoscere su parole quotidiane come si passa dal significato concreto originario alle estensioni metaforiche e agli usi settoriali.",
+    "domande_autovalutazione": [
+      "Perché il lessico viene definito un insieme aperto e potenzialmente infinito, ma non effettivamente contabile?",
+      "Qual è la differenza tra parola, lessema, lemma, termine e unità polirematica?",
+      "In che modo la frequenza d'uso e l'antichità delle parole influenzano l'apprendimento linguistico e la ricchezza semantica?",
+      "Quali informazioni fornisce la struttura di una voce del GRADIT oltre alla semplice definizione?",
+      "Come si costruisce una definizione rigorosa utilizzando il genere prossimo e le differenze specifiche?",
+      "Perché la polisemia è indispensabile per l'economia della lingua e in che modo si oppone alla monosemia?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "lessico-unita",
+      "titolo_breve": "1. Lessico e unità di analisi",
+      "sottotitolo": "Confini tra lessicologia, lessicografia, semantica e unità lessicali.",
+      "titolo_esteso": "1. Lessico e unità di analisi",
+      "testo_modale": "<p>Il <strong>lessico</strong> (dal greco <em>lexis</em>, parola) è l'insieme delle parole di una lingua e costituisce un <strong>insieme aperto</strong>, opposto al sistema chiuso delle regole grammaticali. È studiato dalla <strong>lessicologia</strong>, mentre la <strong>lessicografia</strong> si occupa della tecnica di composizione dei dizionari e la <strong>semantica</strong> analizza il significato di parole, frasi e testi.</p><ul><li><strong>Parola o vocabolo</strong>: sequenza di fonemi o grafemi isolabile nella frase, dotata di significato proprio (tranne le parole grammaticali, che hanno funzione relazionale).</li><li><strong>Lessema e lemma</strong>: il lessema è l'unità astratta di base del lessico; il lemma è la forma convenzionale registrata nel dizionario.</li><li><strong>Termine</strong>: parola propria di un linguaggio settoriale con un solo significato preciso.</li><li><strong>Unità polirematiche</strong>: lessemi complessi dal significato unitario non scomponibile (es. <em>carta da forno</em>, <em>giardino pensile</em>).</li></ul>"
+    },
+    {
+      "id": "frequenza-dizionario",
+      "titolo_breve": "2. Frequenza d'uso e dizionario",
+      "sottotitolo": "Vocabolario di base, marche d'uso e stratificazione del lessico italiano.",
+      "titolo_esteso": "2. Frequenza d'uso e dizionario",
+      "testo_modale": "<p>Le parole non hanno tutte la stessa importanza comunicativa: il <strong>vocabolario di base</strong> dell'italiano comprende circa 7.000 parole (su una media di 10.000-12.000 conosciute da un adulto), ed è composto in larga parte da parole fondamentali antichissime (l'87% dello zoccolo duro di circa 4.000 parole era già in uso alla fine del Trecento).</p><p>Nel <strong>GRADIT</strong> di Tullio De Mauro ogni accezione è classificata tramite <strong>marche d'uso</strong> che ne indicano la vitalità e l'ambito:</p><ul><li><strong>FO, AU, AD, CO</strong>: fondamentale, ad alto uso, ad alta disponibilità e comune.</li><li><strong>TS, LE, RE, DI, ES</strong>: tecnico-specialistico, letterario, regionale, dialettale ed esotismo (forestierismo).</li><li><strong>BU, OB</strong>: di basso uso e obsoleto.</li></ul><p>La voce lessicografica integra inoltre la <strong>lemmatizzazione</strong> convenzionale, la trascrizione fonetica, la divisione in sillabe e la gerarchia storica dei significati.</p>"
+    },
+    {
+      "id": "significato-arbitrarieta",
+      "titolo_breve": "3. Significato e arbitrarietà",
+      "sottotitolo": "Dimensioni del significato, definizione e triangolo semiotico.",
+      "titolo_esteso": "3. Significato e arbitrarietà",
+      "testo_modale": "<p>Il significato si articola su più piani: <strong>lessicale</strong> (parole piene), <strong>grammaticale</strong> (parole vuote e morfemi) e <strong>frasale</strong> (dipendente dall'ordine degli elementi). Si distingue inoltre tra significato <strong>denotativo</strong>, descrittivo e oggettivo, e significato <strong>connotativo</strong>, legato alle risonanze emotive e valutative (come associare la <em>vipera</em> alla perfidia).</p><p>Definire una parola richiede di individuare il <strong>genere prossimo</strong> (iperonimo) e le <strong>differenze specifiche</strong> rispetto agli elementi della stessa categoria. Secondo il <strong>triangolo di Ogden e Richards</strong>, il rapporto tra <strong>significante</strong> (sequenza di suoni o grafemi) e <strong>referente</strong> (oggetto reale) non è diretto, ma mediato dal <strong>significato</strong>: il legame è quindi convenzionale e basato sull'<strong>arbitrarietà</strong> della lingua, con la sola parziale eccezione delle onomatopee.</p>"
+    },
+    {
+      "id": "polisemia-monosemia",
+      "titolo_breve": "4. Polisemia, monosemia e mutamento",
+      "sottotitolo": "Economia della lingua comune, precisione scientifica e vita delle parole.",
+      "titolo_esteso": "4. Polisemia, monosemia e mutamento",
+      "testo_modale": "<p>La condizione naturale delle lingue comuni è la <strong>polisemia</strong>: un'unica parola assume molteplici significati in base al contesto (come <em>penna</em>, che indica la piuma, lo strumento di scrittura o la chiavetta USB). La polisemia garantisce l'<strong>economia linguistica</strong>, evitando di dover memorizzare un vocabolo distinto per ogni concetto, anche se può generare ambiguità quando il contesto non è sufficiente.</p><p>Al polo opposto si colloca la <strong>monosemia</strong>, caratterizzata da un rapporto biunivoco tra parola e significato: è tipica dei linguaggi tecnico-scientifici, nati in italiano soprattutto con la prosa di Galileo nel Seicento. Essendo il livello più superficiale ed esposto della lingua, il lessico muta continuamente: come osservava Alfredo Panzini, le parole si comportano come <strong>organismi viventi</strong> che nascono, si riproducono per derivazione o alterazione, emigrano come prestiti e infine muoiono.</p>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "Fondamenti di lessicologia, lessicografia e semantica: le unità del lessico",
+      "testo": "Il lessico, termine derivante dal greco lexis (parola), indica l'insieme complessivo delle parole presenti in una lingua. La disciplina che lo studia scientificamente è la lessicologia, distinta dalla lessicografia, che riguarda invece la tecnica di compilazione dei dizionari, e dalla semantica, il ramo della linguistica dedicato all'analisi del significato delle parole, degli insiemi di parole, delle frasi e dei testi. A differenza del sistema delle regole grammaticali, che costituisce un inventario chiuso e ristretto in cui è molto difficile introdurre innovazioni, il lessico è un insieme aperto: nuove parole entrano costantemente attraverso i neologismi, mentre altre cadono in disuso diventando arcaismi. Proprio per questo dinamismo, oltre che per la capacità delle parole di generare derivati, alterati e composti, il lessico è potenzialmente infinito, ossia aperto in potenza, ma non è effettivamente infinito né contabile, anche a causa di fattori estrinseci come la limitatezza della memoria umana. Per analizzare questo sistema occorre distinguere diverse unità. La parola, o vocabolo, è una sequenza di fonemi nel parlato e di grafemi nello scritto, isolabile nella frase (nello scritto grazie agli spazi che la precedono e la seguono) e quasi sempre dotata di significato proprio; fanno eccezione le parole grammaticali, come articoli, preposizioni e congiunzioni, che possiedono un significato puramente funzionale privo di referente specifico. Sul piano delle unità minime, come il grafema appartiene alla grafia e il morfema alla morfologia quale unità minima portatrice di significato, il lessema rappresenta l'unità astratta di base del lessico, a cui corrisponde nel dizionario una registrazione convenzionale detta lemma. Quando una parola appartiene in modo esclusivo a una disciplina specifica e possiede un unico significato preciso al suo interno, si parla invece di termine, elemento essenziale dei linguaggi settoriali o sottocodici per garantire la precisione scientifica. Infine, il significato non risiede sempre nella singola parola: esistono lessemi complessi detti unità polirematiche, come giardino pensile, scienze della comunicazione o carta da forno, sequenze cristallizzate e non scomponibili il cui senso unitario non deriva dalla somma dei singoli componenti e non ammette variazioni (non si direbbe carta per il forno). Lo stesso principio governa i modi di dire, come stare con le mani in mano o non avere peli sulla lingua, e i proverbi, il cui studio quale espressione del costume popolare prende il nome di paremiologia.",
+      "check_points": [
+        {
+          "domanda": "Perché il lessico è definito un insieme aperto ma non contabile?",
+          "risposta": "Il lessico è aperto perché accoglie con facilità nuove parole (neologismi) e ne perde altre nel tempo (arcaismi), a differenza delle regole grammaticali che formano un sistema chiuso e stabile. Sebbene sia potenzialmente infinito grazie a processi produttivi come derivazione, alterazione e composizione, non è effettivamente infinito né contabile. Ciò dipende sia dal continuo ricambio tra entrate e uscite sia da limiti estrinseci, come la limitatezza della capacità umana di memorizzazione."
+        },
+        {
+          "domanda": "Che differenza c'è tra lessema, lemma e termine?",
+          "risposta": "Il lessema è l'unità di base astratta del lessico sul piano concettuale, mentre il lemma è la forma concreta e convenzionale sotto cui quel lessema viene registrato nel dizionario. Il termine, invece, non è un semplice sinonimo di parola o vocabolo, ma designa una parola propria di un linguaggio settoriale o sottocodice. A differenza delle parole comuni, il termine ha un significato unico e rigoroso all'interno della propria disciplina, rispondendo all'esigenza di precisione."
+        },
+        {
+          "domanda": "Cosa caratterizza le unità polirematiche rispetto alle combinazioni libere di parole?",
+          "risposta": "Le unità polirematiche sono lessemi complessi formati da più parole che si sono cristallizzate insieme per esprimere un significato unitario e specifico. Il loro senso globale non coincide con la semplice somma dei significati dei singoli elementi che le compongono. Di conseguenza non possono essere scomposte né modificate sostituendo o alterando i loro componenti, come dimostra l'esempio di carta da forno rispetto all'espressione non cristallizzata carta per il forno."
+        }
+      ]
+    },
+    {
+      "titolo": "Frequenza d'uso, vocabolario di base e stratificazione del lessico italiano",
+      "testo": "Non tutte le parole rivestono lo stesso peso nella comunicazione quotidiana: vocaboli come casa, acqua, sole, luna, mare o albero ricorrono costantemente nei discorsi e possiedono un'alta frequenza d'uso, mentre parole come cardiopatia, frattografia o meccanoterapia appartengono a fasce di bassa frequenza. Le parole ad alta frequenza formano il nucleo fondamentale della lingua e coincidono in larga parte con quelle più antiche, poiché designano referenti naturali, familiari e oggetti della cultura materiale essenziale presenti da sempre nell'esperienza umana. Delle circa 4.000 parole che costituiscono lo zoccolo duro dell'italiano, circa l'87% era già in uso alla fine del Trecento, un ulteriore 10% si è aggiunto tra XV e XVI secolo, mentre il Novecento ha contribuito soltanto per circa l'1%, introducendo soprattutto termini specialistici legati a scoperte scientifiche o nuovi oggetti, oltre a parole dotte recuperate dal latino. Il criterio della frequenza d'uso è centrale nella didattica dell'italiano come lingua straniera e nei vocabolari per l'età scolare, poiché consente di graduare l'apprendimento in modo razionale secondo una gerarchia funzionale: le prime 2.000 parole più frequenti permettono di comprendere circa l'80% degli enunciati, e le successive 2.000 aggiungono un ulteriore 5% circa di copertura. Per quanto riguarda la competenza lessicale complessiva, si stima che un adulto conosca in media tra le 10.000 e le 12.000 parole, con ampie oscillazioni determinate dalla variazione diastratica, cioè dal livello di scolarizzazione, dalla professione, dal possesso di metalinguaggi specialistici e dalle abitudini individuali come la lettura. All'interno di questo patrimonio si colloca il vocabolario di base dell'italiano, composto da circa 7.000 parole e noto a chi possiede un grado di istruzione almeno medio-inferiore, corrispondente a circa il 52% della popolazione. Dal punto di vista storico ed etimologico, l'intero lessico italiano si compone di quattro grandi componenti: le parole di tradizione ininterrotta, passate di bocca in bocca dalla latinità fino a oggi pur subendo trasformazioni fonetiche; le parole di trafila dotta, ripescate dal greco e dal latino soprattutto tra Quattrocento, Cinquecento e Seicento dopo essere uscite dall'uso vivo; i prestiti provenienti dalle lingue straniere e dalle varietà dialettali o regionali; infine le neoformazioni interne ottenute tramite processi morfologici produttivi come la derivazione per suffissi (fiore da cui fioraio) o prefissi (leggere da cui rileggere), la composizione e l'alterazione (casa da cui casetta).",
+      "check_points": [
+        {
+          "domanda": "Perché le parole fondamentali dell'italiano sono generalmente anche le più antiche?",
+          "risposta": "Le parole fondamentali designano elementi naturali, familiari e della cultura materiale essenziale, come acqua, sole, luna o albero, che appartengono da sempre al mondo umano. Per questo motivo la grande maggioranza dello zoccolo duro del lessico italiano, circa l'87% delle 4.000 parole più radicate, era già in uso alla fine del Trecento. I secoli successivi, fino al Novecento, hanno inciso soprattutto sull'ampliamento specialistico e tecnico."
+        },
+        {
+          "domanda": "Come si applica il principio di frequenza d'uso all'apprendimento linguistico?",
+          "risposta": "Nell'insegnamento dell'italiano a stranieri o ai bambini in età prescolare e scolare si segue una gerarchia di apprendimento basata sulla frequenza statistica. Si parte dalle parole più usate per garantire rapidamente un livello comunicativo funzionale, evitando di introdurre subito lessico raro o avanzato. Le prime 2.000 parole per frequenza coprono circa l'80% degli enunciati, mentre le successive 2.000 ne aggiungono circa un altro 5%."
+        },
+        {
+          "domanda": "Quali sono le principali fonti storiche e morfologiche che alimentano il lessico italiano?",
+          "risposta": "Il lessico italiano deriva anzitutto da parole latine di tradizione ininterrotta, trasmesse oralmente nel tempo, a cui si affiancano le parole di trafila dotta recuperate dal greco e dal latino tra Quattrocento e Seicento. Un altro contributo arriva dai prestiti provenienti da lingue straniere, dialetti e varietà regionali. Infine, il lessico si espande internamente grazie a processi morfologici produttivi come la derivazione tramite affissi, la composizione e l'alterazione."
+        }
+      ]
+    },
+    {
+      "titolo": "Il dizionario e le marche d'uso: come leggere una voce lessicografica",
+      "testo": "Uno strumento fondamentale per osservare la stratificazione del lessico è il Dizionario della lingua italiana di Tullio De Mauro, il GRADIT (edizione del 2007), che associa a ogni parola e a ogni singolo significato una precisa marca d'uso. Le marche principali individuano le fasce di frequenza e disponibilità: FO indica le parole fondamentali, AU quelle ad alto uso, AD quelle ad alta disponibilità e CO le parole comuni. Altre etichette segnalano l'ambito o la provenienza: TS marca i vocaboli tecnico-specialistici specificando la disciplina di riferimento; LE segnala l'uso esclusivamente letterario; RE e DI indicano rispettivamente i regionalismi e i dialettalismi che, pur avendo origine locale, sono riusciti a diffondersi nella varietà nazionale entrando nel dizionario; ES identifica gli esotismi o forestierismi; infine BU indica le parole di basso uso, ormai prossime a scomparire, e OB quelle obsolete, non più utilizzate. La consultazione di una voce lessicografica si fonda anzitutto sui criteri convenzionali di lemmatizzazione: i sostantivi sono registrati al singolare, gli aggettivi a quattro uscite al maschile singolare (bello per bello, bella, belli, belle) e i verbi all'infinito (andare per cercare forme come vado). Subito dopo il lemma, evidenziato in grassetto, compaiono informazioni fonetiche e ortografiche cruciali, come la trascrizione fonetica — che distingue ad esempio il suono velare duro in casa dall'affricata palatale in cencio, dove la i svolge una funzione puramente diacritica e non viene pronunciata —, l'apice che precede la sillaba accentata, la qualità aperta o chiusa delle vocali e e o toniche (come la e aperta di trocheo) e la divisione in sillabe, seguite dalla marca grammaticale (come s.f. o s.m.). I significati sono poi ordinati secondo una gerarchia cronologica e d'uso. Nella voce casa, al significato concreto fondamentale di edificio (1a) e appartamento (1b) seguono le estensioni metaforiche verso i concetti di famiglia, casata o patria. Nella voce trocheo compare invece la marca TS metrica, con un unico significato tecnico adattato dalla metrica classica a quella italiana. L'esempio di villa mostra come marche diverse convivano nella stessa parola: fondamentale nel senso moderno di dimora con giardino, ma obsoleta e letteraria nell'accezione boccacciana di tenuta agricola o in quella letteraria di borgo e città in Leopardi e Carducci. Infine, cencio illustra la compresenza di uso comune (straccio, abito lacero, persona debole per metafora), uso regionale toscano (i dolci di carnevale chiamati in altre aree chiacchiere o frappe), uso tecnico medico e basso uso. Proprio il confronto tra le varianti regionali di cencio dimostra che non esistono sinonimi assoluti, ma soltanto sinonimi relativi a un singolo e specifico significato della parola.",
+      "check_points": [
+        {
+          "domanda": "Cosa indicano le marche d'uso del GRADIT e come possono coesistere in una stessa voce?",
+          "risposta": "Le marche d'uso del GRADIT classificano la frequenza, la vitalità e l'ambito di impiego delle parole, distinguendo ad esempio tra fondamentali (FO), comuni (CO), tecnico-specialistiche (TS), letterarie (LE), regionali (RE) e obsolete (OB). Poiché le marche si applicano alle singole accezioni e non solo al lemma nel suo complesso, una stessa parola può avere marche diverse per significati differenti. Ad esempio, villa è fondamentale per indicare una casa signorile moderna, ma obsoleta e letteraria nel senso antico di tenuta agricola."
+        },
+        {
+          "domanda": "Quali informazioni fonetiche e convenzionali fornisce la testata di una voce del dizionario?",
+          "risposta": "La testata presenta anzitutto il lemma secondo criteri convenzionali di lemmatizzazione: singolare per i nomi, maschile singolare per gli aggettivi e infinito per i verbi. Seguono la trascrizione fonetica, che chiarisce la pronuncia reale segnalando l'accento tramite un apice, l'apertura o chiusura delle vocali e e o, e la presenza di eventuali lettere diacritiche mute come la i di cencio. Completano la testata la divisione in sillabe e la marca grammaticale di categoria e genere."
+        },
+        {
+          "domanda": "Perché in linguistica si afferma che non esistono sinonimi assoluti?",
+          "risposta": "I sinonimi sono sempre sinonimi relativi perché due parole possono equivalersi soltanto rispetto a una specifica accezione, ma non in tutti i contesti e significati possibili. Come mostra l'analisi della voce cencio, parole come chiacchiere o frappe sono sinonimi esclusivamente nell'accezione regionale di dolce carnevalesco, mentre straccio o strofinaccio valgono solo per il significato concreto di panno per pulire. Nel significato tecnico medico, invece, cencio non ammette alcun sinonimo."
+        }
+      ]
+    },
+    {
+      "titolo": "Il significato delle parole: tipologie, definizione e triangolo semiotico",
+      "testo": "Definire cosa sia il significato è un'operazione complessa che intreccia logica, linguistica, semiotica, filosofia e psicologia. In una formulazione minimale, il significato di una parola coincide con il concetto che essa esprime o con l'oggetto a cui rimanda. In linguistica si distinguono diversi livelli: il significato lessicale appartiene alle parole piene come amica; il significato grammaticale riguarda invece i morfemi grammaticali (come la desinenza -a di amica per il femminile singolare) e le parole semanticamente vuote, quali preposizioni, articoli e congiunzioni come del o perché, prive di referente autonomo; il significato della frase scaturisce infine dalla combinazione e dall'ordine sintattico delle parole, motivo per cui la mia amica è alta esprime un senso opposto a la mia amica è bassa pur condividendo quasi tutti gli elementi. Sul piano qualitativo occorre poi separare il significato denotativo, cioè il valore descrittivo, oggettivo e concettuale registrato per primo dal dizionario, dal significato connotativo, che racchiude le risonanze emotive, valutative e associative evocate dal termine, come accade quando si usa vipera non per indicare il serpente ma per qualificare una persona malvagia e perfida. Costruire la definizione di una parola rappresenta un'attività cognitiva articolata: occorre smontare il concetto accostandolo dapprima a una categoria più ampia e generica, detta genere prossimo o iperonimo (per esempio frutto per mela, pasta alimentare per spaghetti o coppia di lenti per occhiali), per poi elencare le differenze specifiche di forma, materia o funzione che distinguono quell'oggetto dagli altri membri dello stesso gruppo (come la forma cilindrica lunga e sottile per gli spaghetti o la montatura e le stanghette per gli occhiali). L'analisi semantica chiarisce infine il legame tra significante, significato e referente. Il significante è l'aspetto concreto della parola, la sequenza di suoni o di grafemi che può persino svuotarsi di senso se ripetuta ossessivamente; il significato è il contenuto mentale; il referente è l'entità della realtà extralinguistica. Non esiste alcuna ragione naturale per cui un albero o una casa portino proprio quel nome: la lingua si fonda sull'arbitrarietà, ossia su un accordo convenzionale e immotivato tra i parlanti. Anche le onomatopee, che sembrano imitare direttamente un suono reale come tic tac o bau, mostrano solo un'associazione parziale, tanto che il verso del cane cambia forma da una lingua all'altra (bau in italiano contro woof in inglese). Come schematizza il triangolo di Ogden e Richards, il rapporto tra il significante e il referente non è diretto — ed è rappresentato da una linea tratteggiata — ma è sempre mediato dal significato, l'immagine concettuale che consente di collegare il segno alla realtà.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra significato lessicale, grammaticale e denotativo/connotativo?",
+          "risposta": "Il significato lessicale è proprio delle parole piene che rimandano a concetti o oggetti, mentre il significato grammaticale caratterizza i morfemi flessivi e le parole funzionali prive di referente autonomo, come preposizioni e congiunzioni. Su un altro piano, il significato denotativo corrisponde al nucleo descrittivo e concettuale di base riportato dal dizionario. Il significato connotativo raccoglie invece i valori emotivi e le associazioni culturali evocate da una parola, come l'idea di perfidia legata a vipera."
+        },
+        {
+          "domanda": "Come si procede dal punto di vista logico-linguistico per definire una parola?",
+          "risposta": "Per elaborare una definizione precisa bisogna anzitutto ricondurre la parola a una categoria più generale e inclusiva, chiamata iperonimo o genere prossimo, come frutto per mela o pasta alimentare per spaghetti. Successivamente si individuano le differenze specifiche che distinguono il concetto definito da tutti gli altri appartenenti allo stesso gruppo, descrivendone ad esempio forma, struttura o funzione. Questo doppio passaggio permette di scomporre il significato in modo rigoroso e comprensibile."
+        },
+        {
+          "domanda": "Cosa dimostra il triangolo di Ogden e Richards riguardo al rapporto tra parola e realtà?",
+          "risposta": "Il triangolo di Ogden e Richards mostra che il legame tra il significante (la sequenza di suoni o lettere) e il referente (l'oggetto reale) non è diretto, bensì mediato dal significato mentale. Poiché non esiste alcuna motivazione naturale che unisca una sequenza fonica a un oggetto, il segno linguistico è arbitrario e convenzionale. Persino le onomatopee, pur nascendo dalla percezione di un suono, subiscono filtri linguistici convenzionali diversi da una lingua all'altra."
+        }
+      ]
+    },
+    {
+      "titolo": "Polisemia, monosemia ed evoluzione vitale del lessico",
+      "testo": "L'osservazione dei dizionari rivela che un medesimo segno linguistico assume spesso significati diversi a seconda del contesto d'uso: questo fenomeno prende il nome di polisemia. Un esempio emblematico è offerto dalla parola penna, che può indicare una parte del corpo di un uccello (il pellicano lucida le penne), uno strumento antico intinto nell'inchiostro, la moderna penna a sfera o una chiavetta USB, fino a cristallizzarsi in espressioni idiomatiche come la maestra dalla penna rossa, dove l'immagine rimanda alla severità nel correggere gli errori. La polisemia è particolarmente sviluppata nelle parole più antiche e più frequenti del lessico di base, come pane, acqua, casa, terra o amico, sulle quali nel corso del tempo si accumulano nuove accezioni generate soprattutto dal linguaggio figurato e dalla metafora. Dal punto di vista funzionale, la polisemia realizza un indispensabile principio di economia linguistica: se a ogni singolo significato dovesse corrispondere una parola distinta, il lessico crescerebbe in modo esponenziale diventando impossibile da memorizzare e da gestire. Questa economia comporta tuttavia un rovescio della medaglia, poiché può generare ambiguità quando il contesto comunicativo non basta a disambiguare l'accezione intesa, costringendo il parlante a specificare (ad esempio chiarendo che si richiede una penna USB e non una penna a sfera). Al polo opposto rispetto alla polisemia si colloca la monosemia, ovvero il rapporto esclusivo e biunivoco in cui a un segno corrisponde un unico significato. La monosemia non rappresenta la condizione naturale delle lingue comuni, bensì il frutto di un'esigenza artificiale e rigorosa tipica dei linguaggi settoriali e della ricerca scientifica, dove le comunità di studiosi necessitano di un linguaggio univoco e privo di ambiguità; in Italia la prosa scientifica in volgare nasce proprio nel Seicento con Galileo, che conia nuovi termini italiani superando il monopolio del latino. In generale, le lingue naturali sono continuamente modellate dalla pressione dell'uso, dai mutamenti sociali e culturali, dai contatti con altri idiomi e dal variare del gusto, ma questi cambiamenti risultano particolarmente visibili nel lessico, che è il livello più superficiale ed esposto del sistema linguistico: mentre un'alterazione o un errore nella morfologia o nella sintassi viene percepito immediatamente dai parlanti, l'ingresso o l'uscita di una parola passa quasi inosservato. Come scriveva Alfredo Panzini nella prefazione al suo Dizionario moderno del 1905, le parole somigliano a minuscoli organismi viventi dotati di una propria orbita e di uno spirito vitale: nascono in un preciso momento storico (la prima attestazione ricostruita dall'etimologia, che studia anche l'evoluzione dell'uso e dei nuovi sensi), si riproducono mediante derivazione e alterazione, emigrano entrando in altre lingue come forestierismi e infine, quando nessuno le adopera più, muoiono diventando arcaismi.",
+      "check_points": [
+        {
+          "domanda": "Quali vantaggi e quali rischi comporta la polisemia per il funzionamento della lingua?",
+          "risposta": "La polisemia garantisce l'economia linguistica, permettendo a una lingua di esprimere una quantità enorme di concetti attraverso un numero gestibile e memorizzabile di parole. Senza di essa, ogni accezione richiederebbe un vocabolo autonomo e il sistema diventerebbe ingestibile. Tuttavia, la concentrazione di più sensi in un'unica forma può produrre ambiguità comunicativa quando il contesto situazionale o linguistico non è sufficiente a chiarire il significato esatto."
+        },
+        {
+          "domanda": "In che senso la monosemia è legata ai linguaggi settoriali e alla storia della scienza?",
+          "risposta": "La monosemia consiste in un rapporto biunivoco ed esclusivo tra un segno e un solo significato, caratteristica estranea alla lingua comune ma indispensabile per i linguaggi settoriali. Essa nasce infatti dal bisogno di precisione e univocità delle comunità scientifiche e di ricerca per evitare fraintendimenti. In italiano questo modello si afferma a partire dal Seicento con Galileo, fondatore della prosa scientifica nazionale in volgare."
+        },
+        {
+          "domanda": "Perché il lessico è definito il livello più superficiale della lingua e come lo descrive Alfredo Panzini?",
+          "risposta": "Il lessico è il livello più superficiale della lingua perché è il più esposto e permeabile ai mutamenti sociali, culturali, storici e ai contatti con altre lingue, molto più della morfologia e della sintassi. Alfredo Panzini, nel Dizionario moderno del 1905, paragona le parole a organismi viventi. Esse nascono in un determinato momento, si riproducono per derivazione o alterazione, emigrano come prestiti e infine muoiono cadendo in disuso."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Qual è la differenza tra lessico, lessicologia, lessicografia e semantica?",
+      "back": "Il lessico, dal greco lexis (parola), è l'insieme aperto delle parole presenti in una lingua, in costante trasformazione tra nuove entrate e uscite. La lessicologia è la branca della linguistica che studia in modo scientifico la struttura, l'origine e il funzionamento del lessico. La lessicografia è invece la disciplina applicata che riguarda le tecniche e i criteri di progettazione e composizione dei dizionari. La semantica, infine, è il ramo della linguistica che indaga il significato non soltanto delle singole parole, ma anche degli insiemi di parole, delle frasi e dei testi. Pur avendo oggetti e metodi distinti, queste discipline operano in stretta connessione tra loro."
+    },
+    {
+      "front": "Come si distinguono parola, lessema, lemma e termine?",
+      "back": "La parola, detta anche vocabolo, è l'unità concreta isolabile nella frase, formata da una sequenza di fonemi nel parlato e di grafemi nello scritto, quasi sempre dotata di significato proprio tranne nel caso delle parole grammaticali. Il lessema è invece l'unità astratta di base del lessico sul piano concettuale, analoga al grafema per la grafia e al morfema per la morfologia. Il lemma rappresenta la forma convenzionale sotto cui un lessema viene registrato in un dizionario (ad esempio l'infinito per i verbi o il singolare per i nomi). Il termine, infine, non è un sinonimo generico di parola, ma designa un vocabolo proprio di un linguaggio settoriale, caratterizzato da un unico significato rigoroso all'interno di quella disciplina."
+    },
+    {
+      "front": "Cosa sono le unità polirematiche e la paremiologia?",
+      "back": "Le unità polirematiche, dette anche lessemi complessi, sono sequenze di più parole che si sono cristallizzate insieme nell'uso producendo un significato unitario, specifico e non scomponibile. Il senso complessivo di espressioni come giardino pensile, scienze della comunicazione o carta da forno non coincide con la somma letterale dei singoli elementi e non consente sostituzioni arbitrarie, motivo per cui non si dice carta per il forno. Lo stesso meccanismo vale per i modi di dire idiomatici, come stare con le mani in mano o non avere peli sulla lingua, e per i proverbi, il cui studio scientifico quale espressione dell'animo e del costume popolare prende il nome di paremiologia."
+    },
+    {
+      "front": "Com'è strutturato il vocabolario di base dell'italiano e qual è la sua origine storica?",
+      "back": "Il vocabolario di base dell'italiano comprende circa 7.000 parole ed è conosciuto da chi possiede un livello di istruzione almeno medio-inferiore, pari a circa il 52% della popolazione, mentre un adulto conosce in media tra 10.000 e 12.000 parole in base alla variazione diastratica e alle abitudini di lettura. Le parole ad alta frequenza che costituiscono il lessico fondamentale sono anche le più antiche, perché si riferiscono a elementi naturali, familiari e della cultura materiale essenziale. Delle circa 4.000 parole dello zoccolo duro italiano, l'87% era già in uso alla fine del Trecento, un ulteriore 10% si è aggiunto tra XV e XVI secolo e soltanto l'1% circa risale al Novecento."
+    },
+    {
+      "front": "Quali sono le principali marche d'uso utilizzate nel GRADIT di Tullio De Mauro?",
+      "back": "Nel GRADIT di Tullio De Mauro ogni parola e ogni singola accezione è accompagnata da una marca d'uso che ne descrive la frequenza e l'ambito sociale o settoriale. Le fasce di maggior circolazione sono indicate da FO (fondamentale), AU (ad alto uso), AD (ad alta disponibilità) e CO (comune). Le marche TS (tecnico-specialistico) e LE (letterario) segnalano rispettivamente i linguaggi settoriali e l'uso letterario, mentre RE (regionale) e DI (dialettale) individuano voci locali entrate nella varietà nazionale. Completano il quadro ES (esotismo, per i forestierismi), BU (di basso uso, per parole ormai rare) e OB (obsoleto, per significati e vocaboli non più usati)."
+    },
+    {
+      "front": "Che cosa si intende per sinonimia relativa?",
+      "back": "In linguistica si afferma che non esistono sinonimi assoluti, bensì soltanto sinonimi relativi, perché due parole non sono mai completamente intercambiabili in ogni contesto e in tutte le loro accezioni. La sinonimia si verifica infatti esclusivamente in relazione a un singolo e preciso significato della voce considerata. L'analisi della parola cencio nel dizionario lo dimostra chiaramente: termini come chiacchiere, frappe o bugie sono sinonimi di cencio soltanto nell'accezione regionale toscana di dolce carnevalesco, mentre straccio, canovaccio o strofinaccio equivalgono a cencio nel significato comune di panno per pulire; nell'accezione medico-specialistica, invece, la parola non possiede alcun sinonimo."
+    },
+    {
+      "front": "Quali sono le componenti storiche e morfologiche che formano il lessico italiano?",
+      "back": "Il lessico italiano si è costituito attraverso quattro canali principali. Il primo è rappresentato dalle parole di tradizione ininterrotta, trasmesse oralmente dalla latinità fino a oggi pur attraversando mutamenti fonetici. Il secondo è formato dalle parole di trafila dotta, attinte dal greco e dal latino classico e reintrodotte nella lingua soprattutto tra Quattrocento, Cinquecento e Seicento. Il terzo canale comprende i prestiti provenienti dalle lingue straniere (forestierismi) e dalle varietà dialettali o regionali. Il quarto è costituito dai meccanismi morfologici interni e produttivi di formazione delle parole: la derivazione mediante prefissi e suffissi (come fioraio da fiore o rileggere da leggere), la composizione e l'alterazione (come casetta da casa)."
+    },
+    {
+      "front": "Come si distinguono significato denotativo, significato connotativo e significato grammaticale?",
+      "back": "Il significato grammaticale riguarda le parole funzionali semanticamente vuote, come articoli, preposizioni e congiunzioni (ad esempio del o perché), prive di un referente concreto, nonché i morfemi grammaticali come la desinenza di genere e numero. Al contrario, le parole piene possiedono un significato lessicale che si sdoppia sul piano qualitativo in denotazione e connotazione. Il significato denotativo è quello descrittivo, concettuale e oggettivo, coincidente con la prima definizione fornita dal dizionario. Il significato connotativo raccoglie invece i valori emotivi, affettivi e le associazioni culturali evocate dalla parola: ad esempio, chiamare una persona vipera non denota il rettile, ma connota malvagità e perfidia."
+    },
+    {
+      "front": "Cosa afferma il principio di arbitrarietà e cosa rappresenta il triangolo di Ogden e Richards?",
+      "back": "L'arbitrarietà della lingua stabilisce che il legame tra il significante (la sequenza di suoni o di grafemi) e il significato (il concetto mentale) è immotivato e frutto di una convenzione sociale tra i parlanti: non esiste alcun motivo naturale per cui una casa si chiami casa. Persino le onomatopee, come tic tac o bau, mostrano solo un legame parziale con il suono reale, variando da lingua a lingua (ad esempio bau in italiano diventa woof in inglese). Il triangolo di Ogden e Richards visualizza questa struttura mostrando che il rapporto tra significante e referente (l'oggetto della realtà extralinguistica) non è diretto, bensì mediato necessariamente dal significato."
+    },
+    {
+      "front": "Come si oppongono polisemia e monosemia nel funzionamento della lingua?",
+      "back": "La polisemia è la condizione naturale della lingua comune, in cui una stessa parola accumula più significati diversi a seconda del contesto, come accade per penna (piuma d'uccello, strumento di scrittura o chiavetta USB). Essa cresce con l'antichità e la frequenza d'uso attraverso il linguaggio figurato e realizza il principio di economia linguistica, evitando di moltiplicare all'infinito i vocaboli da memorizzare, pur generando potenziale ambiguità in assenza di contesto chiaro. La monosemia, al contrario, è un rapporto esclusivo e biunivoco tra segno e significato: tipica dei linguaggi settoriali e dei termini scientifici, nasce dal bisogno di precisione assoluta, affermatosi in italiano soprattutto dal Seicento con Galileo."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Un linguista osserva che nell'arco di dieci anni sono entrati nell'uso comune centinaia di vocaboli nuovi legati alla tecnologia, mentre la struttura dei tempi verbali e delle preposizioni è rimasta invariata. Quale caratteristica del sistema linguistico spiega questa differenza?",
+      "opzioni": [
+        {
+          "testo": "Il lessico cresce in modo proporzionale alla scomparsa degli arcaismi, mentre la grammatica si trasforma solo per effetto dei forestierismi.",
+          "corretta": false
+        },
+        {
+          "testo": "Il lessico costituisce un insieme aperto e permeabile ai mutamenti esterni, laddove le regole grammaticali formano un repertorio ristretto e stabile.",
+          "corretta": true
+        },
+        {
+          "testo": "Le nuove parole modificano rapidamente la morfologia e la sintassi, rendendo invisibili i cambiamenti avvenuti sul piano del vocabolario.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il lessico è un insieme aperto in cui nuove coniazioni possono entrare facilmente, al contrario delle regole grammaticali che costituiscono un sistema chiuso e numericamente limitato. Proprio perché rappresenta il livello più superficiale della lingua, il lessico registra subito i mutamenti sociali e tecnologici senza intaccare l'impalcatura grammaticale. L'opzione sul bilanciamento tra arcaismi e neologismi è sbagliata perché le entrate e le uscite non seguono una proporzione fissa, né la grammatica muta semplicemente per effetto dei forestierismi."
+    },
+    {
+      "domanda": "In un manuale di medicina o di diritto si incontra spesso l'etichetta 'termine' invece del generico 'parola'. Qual è la differenza decisiva che giustifica questa distinzione in linguistica?",
+      "opzioni": [
+        {
+          "testo": "Il termine appartiene a un linguaggio settoriale e possiede un unico significato preciso, mentre la parola comune ammette più accezioni.",
+          "corretta": true
+        },
+        {
+          "testo": "Il termine corrisponde alla forma base registrata in grassetto nel dizionario, mentre la parola indica la variante flessa usata nella frase.",
+          "corretta": false
+        },
+        {
+          "testo": "Il termine nasce dalla cristallizzazione di più vocaboli in un blocco unico, mentre la parola mantiene un senso isolabile e autonomo.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "In linguistica 'termine' non è un semplice sinonimo di 'parola' o 'vocabolo', ma designa una parola propria di un sottocodice o linguaggio settoriale dotata di un solo significato univoco per garantire la precisione scientifica. Chi confonde il termine con la forma base del dizionario sta in realtà sovrapponendo questo concetto a quello di lemma, che indica invece la voce convenzionale sotto cui si registra un lessema. Allo stesso modo, la cristallizzazione di più vocaboli in un blocco unitario descrive le unità polirematiche e non i termini settoriali."
+    },
+    {
+      "domanda": "Uno studente straniero che conosce bene il significato di 'carta' e di 'forno' chiede perché non possa dire 'carta per il forno' per indicare il foglio da cucina. Qual è la ragione linguistica corretta?",
+      "opzioni": [
+        {
+          "testo": "La preposizione 'da' svolge una funzione grammaticale priva di referente, per cui può essere sostituita soltanto con un'altra parola vuota equivalente.",
+          "corretta": false
+        },
+        {
+          "testo": "L'espressione 'carta da forno' possiede un valore connotativo e metaforico che andrebbe perduto inserendo l'articolo determinativo nella sequenza.",
+          "corretta": false
+        },
+        {
+          "testo": "Si tratta di un'unità polirematica cristallizzata il cui significato unitario non deriva dalla somma delle parti e non ammette modifiche strutturali.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "'Carta da forno' è un'unità polirematica, cioè un lessema complesso formato da più parole che si sono fissate insieme nell'uso per esprimere un referente specifico. Poiché il suo significato è unitario e non scomponibile nella semplice somma dei componenti, la sequenza non può essere alterata sostituendo la preposizione o inserendo un articolo. Il richiamo alle parole grammaticali è fuorviante perché, pur essendo vero che le preposizioni hanno un significato funzionale, ciò non spiega perché una sequenza specifica sia diventata rigida e non modificabile."
+    },
+    {
+      "domanda": "Nel progettare un manuale di italiano per stranieri di livello iniziale, un autore sceglie di introdurre prima vocaboli come 'acqua', 'sole' e 'casa' rispetto a parole come 'cardiopatia' o 'frattografia'. Su quale principio si fonda questa scelta?",
+      "opzioni": [
+        {
+          "testo": "Le parole del lessico fondamentale sono state coniate in epoca recente per esigenze didattiche, risultando più trasparenti per chi studia una lingua.",
+          "corretta": false
+        },
+        {
+          "testo": "Le parole ad alta frequenza coprono la maggior parte degli enunciati quotidiani e consentono di raggiungere subito una comprensione funzionale.",
+          "corretta": true
+        },
+        {
+          "testo": "I vocaboli comuni appartengono alla trafila dotta e garantiscono la comprensione dei testi letterari fin dalle prime fasi dell'apprendimento.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La didattica dell'italiano per stranieri si basa su una gerarchia legata alla frequenza d'uso: le prime 2.000 parole più frequenti coprono circa l'80% degli enunciati e permettono di gestire le situazioni comunicative essenziali. L'opzione sulle parole recenti inverte invece i dati storici della lingua, perché le parole fondamentali sono proprio le più antiche, tanto che circa l'87% dello zoccolo duro italiano era già in uso alla fine del Trecento. Inoltre, i vocaboli di trafila dotta sono stati recuperati dal latino e dal greco per arricchire il lessico colto e specialistico, non per la comunicazione di base."
+    },
+    {
+      "domanda": "Consultando il GRADIT alla voce 'villa', un lettore nota che la prima accezione porta la marca 'FO' (fondamentale), mentre un'accezione tratta da Boccaccio è marcata con 'OB' (obsoleto) e 'LE' (letterario). Che cosa dimostra questo caso?",
+      "opzioni": [
+        {
+          "testo": "La vitalità e la frequenza d'uso riguardano i singoli significati di una parola, che possono restare attuali in un senso e scomparire in un altro.",
+          "corretta": true
+        },
+        {
+          "testo": "Il dizionario assegna le marche d'uso in modo rigido all'intero lemma, segnalando che l'intera parola sta uscendo dall'uso comune.",
+          "corretta": false
+        },
+        {
+          "testo": "Le parole nate come regionalismi letterari perdono la loro vitalità originaria e vengono classificate come obsolete nella varietà nazionale.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le marche d'uso del GRADIT descrivono la circolazione e l'ambito delle singole accezioni, non necessariamente del lemma nel suo insieme. Per questo motivo 'villa' resta fondamentale nel senso moderno di casa signorile con giardino, mentre è ormai obsoleta e confinata alla letteratura nell'accezione antica di tenuta agricola usata da Boccaccio. L'idea che la marca valga per l'intera parola è un errore frequente di chi guarda solo la testata della voce senza osservare l'articolazione interna dei significati."
+    },
+    {
+      "domanda": "In un dizionario, alla voce 'cencio', vocaboli come 'chiacchiere' e 'frappe' compaiono come sinonimi soltanto sotto il significato regionale di dolce carnevalesco e non sotto quello di straccio. Perché accade questo?",
+      "opzioni": [
+        {
+          "testo": "I sinonimi vengono raggruppati in base al genere prossimo condiviso, escludendo i termini tecnici e i regionalismi dalla prima fascia.",
+          "corretta": false
+        },
+        {
+          "testo": "I dizionari elencano i sinonimi esclusivamente per le parole ad alta disponibilità, evitando di ripeterli per i significati concreti più antichi.",
+          "corretta": false
+        },
+        {
+          "testo": "La sinonimia non è una proprietà assoluta tra due parole intere, ma una relazione relativa che vale solo per una specifica accezione.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "In linguistica non esistono sinonimi assoluti, ma soltanto sinonimi relativi: due parole possono sostituirsi a vicenda esclusivamente in rapporto a un singolo e preciso significato. Nel caso di 'cencio', 'chiacchiere' e 'frappe' equivalgono al termine solo nell'accezione regionale toscana di dolce fritto, mentre per il senso di panno usato nelle pulizie si ricorre a 'straccio' o 'canovaccio' e nel significato medico non ci sono sinonimi. Il richiamo al genere prossimo è fuori luogo perché riguarda la tecnica della definizione lessicografica, non la distribuzione dei sinonimi per accezione."
+    },
+    {
+      "domanda": "Per spiegare che cos'è uno spaghetto a qualcuno che non lo conosce, una persona dice: 'È una pasta alimentare di forma cilindrica, lunga e sottile, che si mangia specialmente asciutta'. Quale strategia logica ha applicato?",
+      "opzioni": [
+        {
+          "testo": "Ha isolato prima gli aspetti connotativi ed emotivi dell'oggetto per poi collegarli al suo significato grammaticale nella frase.",
+          "corretta": false
+        },
+        {
+          "testo": "Ha ricondotto il concetto a un iperonimo più generale e ha poi indicato le differenze specifiche rispetto agli altri elementi dello stesso gruppo.",
+          "corretta": true
+        },
+        {
+          "testo": "Ha ricostruito l'origine storica del vocabolo accostandolo a un'unità polirematica già nota nell'uso quotidiano.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La definizione di una parola richiede due passaggi logici: accostarla anzitutto a una categoria più ampia e generica (l'iperonimo o genere prossimo, qui 'pasta alimentare') e poi elencare le differenze specifiche di forma e uso che la distinguono da altri formati simili come i rigatoni. Questa scomposizione descrittiva appartiene al piano del significato denotativo, non a quello connotativo ed emotivo. Anche il riferimento all'etimologia o alle unità polirematiche è errato, poiché definire un oggetto significa analizzarne i tratti concettuali e non ricostruirne la storia."
+    },
+    {
+      "domanda": "Un osservatore nota che per imitare il verso del cane l'italiano usa 'bau' mentre l'inglese usa 'woof', pur trattandosi di onomatopee. Che cosa conferma questa differenza rispetto al triangolo di Ogden e Richards?",
+      "opzioni": [
+        {
+          "testo": "Le onomatopee stabiliscono un legame diretto e naturale tra significante e referente, aggirando la mediazione del significato mentale.",
+          "corretta": false
+        },
+        {
+          "testo": "Ripetendo più volte una parola onomatopeica il significante si svuota del proprio contenuto, lasciando percepire soltanto la sequenza sonora.",
+          "corretta": false
+        },
+        {
+          "testo": "Anche le parole imitative risentono della convenzionalità e dell'arbitrarietà linguistica, mantenendo un rapporto mediato dal significato.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Secondo il triangolo di Ogden e Richards, il rapporto tra il significante e il referente reale non è diretto, ma è sempre mediato dal significato mentale ed è governato dall'arbitrarietà convenzionale. Persino le onomatopee, pur nascendo dalla percezione di un suono, non fanno eccezione assoluta a questa regola, poiché ogni comunità linguistica filtra e codifica quel suono in modo diverso ('bau' contro 'woof'). L'opzione sullo svuotamento del significante per ripetizione cita un fenomeno reale descritto nella lezione, ma non spiega affatto la variazione tra lingue diverse."
+    },
+    {
+      "domanda": "Chiamare una persona 'vipera' invece di usare la parola per indicare il rettile sfrutta una precisa dimensione del significato. Quale differenza distingue questo uso da quello registrato per primo sul dizionario?",
+      "opzioni": [
+        {
+          "testo": "L'uso figurato attiva il significato connotativo legato a valutazioni emotive e associazioni negative, distinto dal valore descrittivo e oggettivo della denotazione.",
+          "corretta": true
+        },
+        {
+          "testo": "L'uso figurato trasforma il sostantivo in una parola grammaticale vuota di referente, mentre il dizionario registra solo il significato frasale.",
+          "corretta": false
+        },
+        {
+          "testo": "L'uso figurato riduce la parola a una condizione di monosemia, impedendo che il contesto modifichi l'interpretazione del parlante.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il primo significato registrato dal dizionario rappresenta il significato denotativo, cioè il concetto oggettivo e descrittivo (il serpente), mentre il rimando alla malvagità o alla perfidia appartiene al significato connotativo, fatto di associazioni emotive e valutative. Il distrattore sulla monosemia inverte il meccanismo reale: il linguaggio figurato non riduce i significati a uno solo, ma al contrario alimenta la polisemia moltiplicando le accezioni di una parola. Allo stesso modo, un sostantivo usato in senso metaforico conserva pieno valore lessicale e non diventa una parola grammaticale vuota."
+    },
+    {
+      "domanda": "Se per ogni nuova sfumatura d'uso di 'penna' (piuma d'uccello, strumento di scrittura, chiavetta USB) l'italiano imponesse di creare una parola distinta invece di estenderne i significati, quale sarebbe la conseguenza principale per la lingua?",
+      "opzioni": [
+        {
+          "testo": "La lingua comune diventerebbe più naturale ed efficiente, perché la monosemia elimina alla radice il bisogno di ricorrere al contesto.",
+          "corretta": false
+        },
+        {
+          "testo": "Si perderebbe il principio di economia linguistica, rendendo il vocabolario troppo esteso e difficile da memorizzare e gestire.",
+          "corretta": true
+        },
+        {
+          "testo": "Le regole della morfologia e della sintassi si modificherebbero con rapidità, rendendo subito riconoscibile l'ingresso dei neologismi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La polisemia realizza un principio indispensabile di economia linguistica, permettendo ai parlanti di esprimere moltissimi concetti senza dover memorizzare una parola diversa per ciascuno di essi. Se ogni accezione richiedesse un vocabolo autonomo, la crescita esponenziale del lessico renderebbe la lingua ingestibile rispetto ai limiti della memoria umana. L'idea che la monosemia sia più naturale per la lingua comune è errata: la monosemia è invece un'esigenza artificiale nata in ambito scientifico per evitare ambiguità."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
-    "url": ""
+    "url": "https://notebooklm.google.com/notebook/71b8fdf5-c2b6-44b3-a606-5b1b671f3c28"
   }
 }
