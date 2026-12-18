@@ -1,25 +1,373 @@
 {
-  "in_arrivo": true,
   "titolo_lezione": "5 ottobre 2026 – Metodologia della ricerca nella psicologia dello sviluppo",
-  "sottotitolo": "In arrivo",
+  "sottotitolo": "Dal metodo scientifico ai disegni di ricerca, agli strumenti di raccolta dati e ai bias cognitivi nell'osservazione.",
   "orientamento": {
-    "obiettivi": [],
-    "concetto_fondamentale": "In arrivo.",
-    "nota_extra": "",
-    "domande_autovalutazione": []
+    "obiettivi": [
+      "Distinguere l'approccio scientifico da quello non scientifico e comprendere le quattro fasi del metodo scientifico.",
+      "Conoscere i principali metodi di raccolta dei dati e i relativi vantaggi e limiti.",
+      "Differenziare i disegni di ricerca descrittivo, correlazionale e sperimentale, identificando variabili e gruppi.",
+      "Comprendere la differenza tra studi trasversali e longitudinali e tra ricerca quantitativa e qualitativa.",
+      "Riconoscere il ruolo delle lenti cognitive, dei bias e delle euristiche nell'osservazione della realtà."
+    ],
+    "concetto_fondamentale": "Una disciplina è scientifica non per il contenuto che studia, ma per il metodo rigoroso, oggettivo e sistematico con cui lo affronta. Nella psicologia dello sviluppo, padroneggiare metodi, disegni di ricerca e consapevolezza dei propri bias cognitivi consente di trasformare l'osservazione soggettiva in conoscenza verificabile.",
+    "nota_extra": "Per fissare la differenza tra variabile indipendente e dipendente, collegale sempre alla coppia causa-effetto: la variabile indipendente è ciò che viene manipolato (la causa), mentre la variabile dipendente è ciò che viene misurato per osservare il risultato (l'effetto).",
+    "domande_autovalutazione": [
+      "Quali caratteristiche distinguono un approccio scientifico da uno non scientifico?",
+      "Quali sono e in cosa consistono le quattro fasi del metodo scientifico?",
+      "Che differenza c'è tra osservazione in laboratorio e osservazione naturalistica, e quali limiti presentano questionari e interviste?",
+      "Come si struttura un disegno di ricerca sperimentale rispetto a uno descrittivo o correlazionale?",
+      "In che modo uno studio trasversale differisce da uno studio longitudinale?",
+      "Come influenzano l'osservazione il bias di attribuzione, l'effetto prima informazione, la proiezione e l'euristica della rappresentatività?"
+    ]
   },
-  "punti_chiave": [],
+  "punti_chiave": [
+    {
+      "id": "approccio-scientifico-fasi",
+      "titolo_breve": "1. Approccio scientifico e fasi del metodo",
+      "sottotitolo": "Oggettività, sistematicità e sequenza operativa della ricerca",
+      "titolo_esteso": "1. Approccio scientifico e fasi del metodo",
+      "testo_modale": "<p>La psicologia dello sviluppo è una branca della psicologia e si configura come una <strong>scienza</strong>. Ciò che definisce una scienza non è l'oggetto di studio in sé, bensì il <strong>metodo rigoroso</strong> con cui tale oggetto viene affrontato: l'enfasi non ricade sul cosa studiare, ma sul come farlo.</p><p>L'approccio scientifico si distingue da quello non scientifico (fondato su intuizioni e credenze personali) per <strong>oggettività</strong>, <strong>sistematicità</strong>, ripetibilità degli esperimenti e stabilità dei dati anche quando la verifica viene replicata da persone diverse in tempi differenti.</p><ul><li><strong>Concettualizzazione:</strong> definizione dell'oggetto di studio, analisi della letteratura scientifica esistente e formulazione delle ipotesi.</li><li><strong>Raccolta dei dati:</strong> attuazione dell'indagine o dell'esperimento stabilendo variabili e metodi.</li><li><strong>Trarre conclusioni:</strong> analisi dei dati raccolti per valutare se l'ipotesi iniziale sia confermata o smentita.</li><li><strong>Revisione e formulazione di una teoria:</strong> confronto dei dati e pubblicazione dei risultati.</li></ul>"
+    },
+    {
+      "id": "metodi-raccolta-dati",
+      "titolo_breve": "2. Metodi di raccolta dei dati",
+      "sottotitolo": "Strumenti osservativi, verbali, standardizzati, fisiologici e clinici",
+      "titolo_esteso": "2. Metodi di raccolta dei dati",
+      "testo_modale": "<p>Per raccogliere informazioni in modo sistematico la ricerca psicologica impiega strumenti differenti, scelti in base all'obiettivo dell'indagine.</p><ul><li><strong>Osservazione:</strong> può avvenire <strong>in laboratorio</strong> (condizioni standardizzate e strumenti di misura che garantiscono ripetibilità ed eliminazione dei fattori soggettivi) oppure in modo <strong>naturalistico</strong> (nel contesto di vita reale, come una classe scolastica, dove l'osservatore si inserisce fisicamente).</li><li><strong>Questionari e interviste:</strong> strumenti flessibili e rapidi (scritti i primi, orali le seconde, somministrabili di persona, al telefono o online) per rilevare opinioni, atteggiamenti e comportamenti tramite domande strutturate, non strutturate o semi-strutturate. Sono esposti al <strong>bias di desiderabilità sociale</strong>.</li><li><strong>Test standardizzati:</strong> procedure identiche e uniformi per tutti i partecipanti (come l'INVALSI o l'MMPI), che producono risultati oggettivi, affidabili e confrontabili.</li><li><strong>Misurazioni psicofisiologiche:</strong> rilevano risposte fisiologiche (frequenza e variabilità cardiaca, attività del sistema neuroendocrino e del sistema nervoso centrale e periferico) legate a emozioni, stress o attenzione.</li><li><strong>Caso singolo:</strong> studio approfondito e dettagliato di un solo individuo, impiegato soprattutto in psicologia clinica.</li></ul>"
+    },
+    {
+      "id": "disegni-ricerca-approcci",
+      "titolo_breve": "3. Disegni di ricerca e dimensione temporale",
+      "sottotitolo": "Descrivere, correlare, sperimentare e osservare nel tempo",
+      "titolo_esteso": "3. Disegni di ricerca e dimensione temporale",
+      "testo_modale": "<p>La struttura dell'indagine varia in funzione dell'obiettivo conoscitivo e della durata temporale adottata.</p><ul><li><strong>Disegno descrittivo:</strong> descrive caratteristiche, comportamenti e fenomeni (ad esempio registrando i comportamenti in classe con griglie osservative).</li><li><strong>Disegno correlazionale:</strong> studia relazioni e associazioni tra due o più variabili (come il rapporto tra stress e pressione sanguigna), senza stabilire un nesso causale.</li><li><strong>Disegno sperimentale:</strong> verifica gli effetti causali manipolando una <strong>variabile indipendente</strong> (la causa) per osservare i cambiamenti sulla <strong>variabile dipendente</strong> (l'effetto), confrontando un <strong>gruppo sperimentale</strong> sottoposto a trattamento con un <strong>gruppo di controllo</strong> privo di trattamento.</li></ul><p>Sul piano temporale si distinguono lo <strong>studio trasversale</strong> (un'istantanea scattata in un unico momento su più soggetti contemporaneamente) e lo <strong>studio longitudinale</strong> (un film che segue gli stessi soggetti nel tempo per coglierne l'evoluzione). Infine, la disciplina affianca alla ricerca <strong>quantitativa</strong> (basata su scale numeriche e oggettività) quella <strong>qualitativa</strong> (attenta all'unicità e all'originalità dell'esperienza individuale).</p>"
+    },
+    {
+      "id": "osservazione-bias-euristiche",
+      "titolo_breve": "4. Osservazione oggettiva, bias ed euristiche",
+      "sottotitolo": "Distinguere i fatti dalle interpretazioni soggettive",
+      "titolo_esteso": "4. Osservazione oggettiva, bias ed euristiche",
+      "testo_modale": "<p>Osservare la realtà in modo scientifico richiede di separare rigorosamente i <strong>fatti oggettivi</strong> dalle <strong>interpretazioni soggettive</strong>. Nella vita quotidiana, infatti, ogni situazione viene filtrata attraverso <strong>lenti cognitive</strong> costruite a partire da esperienze passate, conoscenze acquisite, emozioni e aspettative.</p><p>Queste lenti alimentano i <strong>bias</strong>, tendenze automatiche e prevedibili del sistema cognitivo che elaborano le informazioni tramite <strong>euristiche</strong>, ovvero scorciatoie mentali rapide.</p><ul><li><strong>Bias di attribuzione:</strong> spiegare il comportamento altrui attribuendolo a caratteristiche personali e trascurando il contesto.</li><li><strong>Effetto prima informazione:</strong> lasciare che la prima impressione ricevuta su una persona condizioni tutte le valutazioni successive.</li><li><strong>Effetto di proiezione:</strong> interpretare gli altri attribuendo loro i propri sentimenti, vissuti o stati d'animo.</li><li><strong>Euristica della rappresentatività:</strong> giudicare una persona o una situazione in base alla somiglianza con un modello mentale preesistente.</li></ul>"
+    }
+  ],
   "podcast_url": "",
   "video_sintesi_url": "",
   "riassuntone": [
     {
-      "titolo": "In arrivo",
-      "testo": "Questa lezione è in arrivo: la registrazione è già stata caricata e i materiali di studio saranno pronti a breve.",
-      "check_points": []
+      "titolo": "La psicologia dello sviluppo come scienza e il metodo scientifico",
+      "testo": "La psicologia dello sviluppo costituisce una branca specifica della psicologia e si definisce a pieno titolo come una scienza. Un aspetto fondamentale per comprendere il valore della metodologia della ricerca riguarda proprio il criterio che rende scientifica una disciplina: la scienza non si definisce in base al contenuto che studia, bensì in base al metodo rigoroso con cui affronta quel contenuto. L'attenzione si sposta quindi dal cosa studiare al come studiare un determinato fenomeno. Questa impostazione permette di tracciare un confine netto tra l'approccio scientifico e l'approccio non scientifico. L'approccio non scientifico si fonda sull'intuizione e sulle credenze personali di un individuo o di un gruppo di persone, risultando privo di garanzie di verifica condivisa. Al contrario, l'approccio scientifico si basa su un percorso strutturato che parte dall'osservazione della realtà, prosegue con la formulazione di ipotesi e arriva alla realizzazione di esperimenti, accompagnati da un costante lavoro di ricerca e revisione. Gli esperimenti condotti secondo il metodo scientifico sono ripetibili e i dati che producono sono verificabili in maniera oggettiva. Le due caratteristiche cardine che distinguono questo approccio sono l'oggettività e la sistematicità: ciò che viene analizzato può essere sottoposto a verifica da parte di persone diverse e in tempi differenti, mantenendo il dato stabile. Operativamente, il metodo scientifico si articola in una sequenza precisa di quattro fasi. La prima fase è la concettualizzazione, ovvero l'azione del concettualizzare: in questo momento si definisce l'oggetto di studio, individuando l'argomento o la tematica che si intende approfondire, si esamina la letteratura scientifica già esistente per conoscere le teorie e gli studi passati sullo stesso tema e si formulano ipotesi e domande di ricerca specifiche. La seconda fase è la raccolta dei dati, durante la quale si attua concretamente un'indagine o un esperimento, stabilendo quali variabili considerare e quali metodi utilizzare per rilevare le informazioni. La terza fase consiste nel trarre delle conclusioni: i dati raccolti vengono analizzati per valutare le ipotesi iniziali e stabilire se siano state confermate oppure smentite. Infine, la quarta fase prevede la revisione delle conclusioni della ricerca e la formulazione di una teoria, momento in cui i dati vengono confrontati e i risultati vengono pubblicati.",
+      "check_points": [
+        {
+          "domanda": "Cosa definisce una disciplina come scienza?",
+          "risposta": "Una scienza non si definisce dal contenuto che prende in esame, ma dal metodo rigoroso con cui affronta i contenuti. L'enfasi ricade quindi sul come studiare un fenomeno piuttosto che sul cosa studiare. Nella psicologia dello sviluppo questo significa adottare procedure oggettive, sistematiche e verificabili."
+        },
+        {
+          "domanda": "Qual è la differenza tra approccio scientifico e non scientifico?",
+          "risposta": "L'approccio non scientifico si basa sull'intuizione e sulle credenze personali di un gruppo di persone, senza possibilità di controllo oggettivo. L'approccio scientifico, invece, si fonda su osservazione, formulazione di ipotesi, esperimenti ripetibili e dati verificabili oggettivamente. La sua forza risiede nell'oggettività e nella sistematicità, grazie alle quali un dato resta stabile anche se verificato da persone diverse in tempi diversi."
+        },
+        {
+          "domanda": "Quali sono le quattro fasi del metodo scientifico?",
+          "risposta": "La prima fase è la concettualizzazione, che comprende la definizione dell'oggetto di studio, l'analisi della letteratura esistente e la formulazione delle ipotesi. Seguono la raccolta dei dati tramite esperimenti o indagini e la fase in cui si traggono conclusioni analizzando i dati per confermare o smentire le ipotesi. L'ultima fase è la revisione delle conclusioni e la formulazione di una teoria attraverso il confronto e la pubblicazione dei risultati."
+        }
+      ]
+    },
+    {
+      "titolo": "I metodi di raccolta dei dati nella ricerca psicologica",
+      "testo": "Durante la fase di raccolta dei dati, il ricercatore può avvalersi di diversi metodi di rilevazione, ciascuno dotato di caratteristiche specifiche. Il primo metodo è l'osservazione, che consente di rilevare informazioni e dati sul comportamento e si divide in osservazione in laboratorio e osservazione naturalistica. L'osservazione in laboratorio avviene in condizioni di standardizzazione, cioè uguali per tutti, e impiega strumenti di misura che assicurano due risultati fondamentali: la ripetibilità dei dati e l'eliminazione dei fattori soggettivi. L'osservazione naturalistica, invece, si svolge nel contesto di vita naturale dei soggetti, come ad esempio una classe scolastica in cui l'osservatore si inserisce fisicamente per osservare i bambini all'interno del loro gruppo o comunità. Un secondo ambito di strumenti è rappresentato da questionari e interviste, che differiscono per la modalità di somministrazione: i questionari sono in forma scritta, mentre le interviste hanno forma orale e verbale. Entrambi vengono utilizzati per indagare rapidamente una vasta gamma di argomenti quali atteggiamenti, comportamenti e opinioni, risultando strumenti flessibili somministrabili di persona, telefonicamente (come nelle interviste sulla soddisfazione dei clienti) oppure online tramite strumenti come Google Moduli. Le domande nei questionari possono essere strutturate (domande chiuse e predefinite a risposta multipla), non strutturate (domande aperte e personali che lasciano piena libertà al partecipante) oppure semi-strutturate, poste a metà strada perché seguono una traccia con un vincolo pur lasciando spazio alla risposta. Il limite principale di questionari e interviste è il bias di desiderabilità sociale, ovvero la tendenza dei partecipanti a fornire risposte ritenute socialmente giuste o accettabili anziché rispecchiare il proprio reale vissuto. Un ulteriore metodo è quello dei test standardizzati, procedure uniformi e identiche per tutti i partecipanti che garantiscono risultati affidabili, oggettivi e confrontabili, come avviene per l'INVALSI o per l'MMPI (Minnesota Multiphasic Personality Inventory), test di personalità con domande chiuse e oggettive somministrato alle forze dell'ordine per individuare eventuali disturbi psicologici o di personalità. Accanto a questi si collocano le misurazioni psicofisiologiche, che registrano le risposte fisiologiche legate a stati psicologici come emozioni, stress e attenzione: attraverso la frequenza e la variabilità cardiaca o tramite tecniche specifiche, esse valutano il funzionamento del sistema neuroendocrino, che regola il rilascio ormonale delle ghiandole, e del sistema nervoso centrale e periferico. Infine, il metodo del caso singolo si concentra sullo studio approfondito e dettagliato di un solo individuo ed è impiegato soprattutto in psicologia clinica per comprendere il funzionamento quotidiano di un soggetto con disturbi mentali o in una particolare situazione.",
+      "check_points": [
+        {
+          "domanda": "Che differenza c'è tra osservazione in laboratorio e osservazione naturalistica?",
+          "risposta": "L'osservazione in laboratorio si svolge in condizioni standardizzate e utilizza strumenti di misura specifici. Questo garantisce la ripetibilità della rilevazione e l'eliminazione dei fattori soggettivi. L'osservazione naturalistica avviene invece nel contesto di vita naturale, come una classe, dove l'osservatore si inserisce fisicamente per osservare il gruppo."
+        },
+        {
+          "domanda": "Quali tipi di domande possono comporre un questionario e qual è il limite di questionari e interviste?",
+          "risposta": "Un questionario può includere domande strutturate (chiuse a risposta multipla), non strutturate (aperte e libere) o semi-strutturate (che seguono una traccia con un vincolo ma lasciano spazio al partecipante). Il limite principale di questionari e interviste è il bias di desiderabilità sociale. Questo fenomeno porta le persone a dare risposte socialmente accettabili invece di descrivere il proprio reale comportamento o vissuto."
+        },
+        {
+          "domanda": "A cosa servono i test standardizzati, le misurazioni psicofisiologiche e il caso singolo?",
+          "risposta": "I test standardizzati, come l'INVALSI o l'MMPI, usano procedure identiche per tutti per ottenere dati oggettivi, affidabili e confrontabili. Le misurazioni psicofisiologiche registrano parametri come la frequenza cardiaca e l'attività del sistema nervoso e neuroendocrino in relazione a stress, emozioni o attenzione. Il caso singolo studia in modo dettagliato un solo individuo ed è usato soprattutto in ambito clinico per analizzarne il funzionamento quotidiano."
+        }
+      ]
+    },
+    {
+      "titolo": "I disegni di ricerca: descrittivo, correlazionale e sperimentale",
+      "testo": "Oltre ai singoli strumenti di raccolta dei dati, la metodologia della ricerca distingue tre principali tipologie di disegni di ricerca, ciascuna orientata a un diverso livello di conoscenza. Il primo è il disegno di ricerca descrittivo, il cui scopo è descrivere caratteristiche, comportamenti e fenomeni così come si manifestano. In un contesto educativo, ad esempio, un ricercatore può applicare un disegno descrittivo entrando in classe per osservare e registrare i comportamenti degli alunni mediante griglie osservative, interviste o altri strumenti. Il secondo è il disegno di ricerca correlazionale, che ha l'obiettivo di studiare le relazioni e le associazioni esistenti tra due o più variabili, come nel caso dell'analisi del legame tra il livello di stress e la pressione sanguigna. Questo disegno consente di verificare se due fenomeni variano insieme, senza però poter stabilire che l'uno sia la causa dell'altro. Per determinare un nesso causale è necessario ricorrere al terzo tipo, il disegno di ricerca sperimentale, che verifica gli effetti causali manipolando una variabile indipendente su una variabile dipendente. La variabile indipendente rappresenta ciò che viene manipolato o modificato dal ricercatore ed equivale alla causa, mentre la variabile dipendente rappresenta ciò che viene misurato per osservare l'effetto prodotto. Ad esempio, nello studio dell'impatto delle ore di sonno (quattro contro otto ore) sul punteggio ottenuto a un esame, le ore di sonno costituiscono la variabile indipendente e il punteggio all'esame la variabile dipendente; analogamente, il tempo di studio o la quantità di luce fornita a una pianta sono variabili indipendenti rispetto al voto scolastico o alla crescita della pianta, che rappresentano gli effetti misurati. L'esperimento si sviluppa attraverso cinque tappe precise: la formulazione di un'ipotesi di ricerca, l'identificazione della variabile indipendente e della variabile dipendente, la definizione dei gruppi, la somministrazione del trattamento e l'analisi dei dati con relative conclusioni. Nella definizione dei gruppi si distinguono il gruppo sperimentale, che riceve il trattamento da parte del ricercatore, e il gruppo di controllo, che non riceve alcun trattamento. Un esempio applicativo in ambito scolastico prevede di verificare se un percorso di educazione emotiva migliori la gestione della rabbia in due classi prime: dopo una prima intervista orale sulle emozioni in entrambe le classi (scelta al posto del questionario scritto perché gli alunni di prima non padroneggiano ancora la scrittura), una classe funge da gruppo sperimentale ricevendo durante l'anno attività su rabbia, tristezza e paura, mentre l'altra funge da gruppo di controllo senza trattamento. Al termine dell'anno si ripete la stessa intervista in entrambi i gruppi e si confrontano i risultati per stabilire se l'ipotesi iniziale sia validata oppure smentita.",
+      "check_points": [
+        {
+          "domanda": "Cosa distingue il disegno descrittivo da quello correlazionale?",
+          "risposta": "Il disegno descrittivo si limita a descrivere caratteristiche, comportamenti o fenomeni osservati in un contesto, ad esempio registrando ciò che accade in una classe tramite griglie osservative. Il disegno correlazionale, invece, studia le relazioni e le associazioni tra due o più variabili, come il legame tra stress e pressione del sangue. Nessuno dei due, tuttavia, permette di stabilire un rapporto di causa-effetto."
+        },
+        {
+          "domanda": "Qual è la differenza tra variabile indipendente e variabile dipendente nel disegno sperimentale?",
+          "risposta": "La variabile indipendente è l'elemento che il ricercatore manipola o modifica e rappresenta la causa ipotizzata del fenomeno. La variabile dipendente è invece ciò che viene misurato per osservare l'effetto di tale manipolazione. Ad esempio, manipolando le ore di sonno (variabile indipendente) si può misurare la variazione nel punteggio di un esame (variabile dipendente)."
+        },
+        {
+          "domanda": "Che ruolo hanno il gruppo sperimentale e il gruppo di controllo in un esperimento?",
+          "risposta": "Dopo aver formulato l'ipotesi e definito le variabili, il ricercatore suddivide i partecipanti in gruppo sperimentale e gruppo di controllo. Il gruppo sperimentale è quello che riceve il trattamento previsto dallo studio, mentre il gruppo di controllo non riceve alcun trattamento. Il confronto finale tra i due gruppi permette di verificare se l'ipotesi di ricerca sia confermata o smentita."
+        }
+      ]
+    },
+    {
+      "titolo": "Dimensione temporale e tendenze tra ricerca quantitativa e qualitativa",
+      "testo": "Quando si progetta una ricerca nella psicologia dello sviluppo occorre considerare anche la dimensione temporale, cioè la durata lungo la quale vengono raccolti i dati. In base alla durata si distinguono due approcci fondamentali: lo studio trasversale e lo studio longitudinale. Per comprendere intuitivamente il funzionamento di entrambi è utile ricorrere a due immagini esemplificative: l'approccio trasversale corrisponde a un'istantanea o a una fotografia, mentre l'approccio longitudinale corrisponde a un film. Nello studio trasversale il ricercatore raccoglie i dati in un unico momento preciso, osservando contemporaneamente persone o gruppi di persone per fotografare una determinata situazione in quell'istante. Un esempio di approccio trasversale è la somministrazione di un questionario in un singolo momento per rilevare la qualità del sonno di un gruppo di studenti. Al contrario, nello studio longitudinale il ricercatore raccoglie i dati sugli stessi identici soggetti nel corso del tempo, seguendoli attraverso rilevazioni ripetute esattamente come avviene nelle sequenze di un film. Questo approccio risulta indispensabile quando l'obiettivo è osservare un'evoluzione o un cambiamento nel tempo: ad esempio, è possibile condurre uno studio longitudinale sullo stesso gruppo di studenti dall'inizio del percorso universitario fino al terzo anno per monitorare come aumentano o diminuiscono i loro livelli di stress nel corso degli anni. Accanto alla distinzione temporale, la metodologia contemporanea riflette sulle tendenze emergenti rappresentate dal rapporto tra ricerca quantitativa e ricerca qualitativa. La ricerca di tipo quantitativo utilizza parametri e scale numeriche per misurare i fenomeni, risultando associata all'idea di oggettività. Poiché la psicologia è definita come una scienza, la disciplina tende progressivamente a spostarsi sempre più verso un atteggiamento quantitativo, privilegiando dati numerici e misurabili. La ricerca qualitativa, invece, non si focalizza su scale numeriche o parametri statistici, ma mira a rilevare informazioni profonde sull'unicità e sull'originalità della vita delle persone. Proprio questa tensione mette in luce un aspetto critico da tenere presente nella ricerca psicologica: orientandosi in misura crescente verso il solo approccio quantitativo, si rischia di perdere quella ricchezza qualitativa, originale e irripetibile che caratterizza l'esperienza umana.",
+      "check_points": [
+        {
+          "domanda": "Qual è la differenza tra studio trasversale e studio longitudinale?",
+          "risposta": "Lo studio trasversale raccoglie dati in un solo momento preciso osservando soggetti o gruppi contemporaneamente, proprio come un'istantanea fotografica. Lo studio longitudinale, invece, segue gli stessi soggetti nel corso del tempo con rilevazioni ripetute, funzionando come un film. Il primo descrive una condizione in un preciso istante, mentre il secondo permette di osservare cambiamenti ed evoluzioni."
+        },
+        {
+          "domanda": "In quali casi si sceglie uno studio longitudinale?",
+          "risposta": "Si sceglie uno studio longitudinale quando si desidera osservare un'evoluzione o un cambiamento sugli stessi individui lungo un arco temporale esteso. Un esempio è il monitoraggio degli stessi studenti dal primo al terzo anno per valutare come variano i loro livelli di stress. Questo approccio consente di cogliere trasformazioni che una singola rilevazione non potrebbe mostrare."
+        },
+        {
+          "domanda": "Cosa distingue la ricerca quantitativa da quella qualitativa e quale rischio comporta la tendenza attuale?",
+          "risposta": "La ricerca quantitativa impiega scale e parametri numerici ed è considerata oggettiva, mentre la ricerca qualitativa esplora l'unicità e l'originalità della vita delle persone senza ridurle a numeri. Oggi la psicologia tende sempre più verso il metodo quantitativo per rafforzare il proprio statuto scientifico. Tuttavia, questa spinta comporta il rischio di trascurare gli aspetti qualitativi e irripetibili dell'esperienza individuale."
+        }
+      ]
+    },
+    {
+      "titolo": "Osservazione oggettiva, lenti cognitive, bias ed euristiche",
+      "testo": "L'osservazione rappresenta uno dei pilastri della metodologia di ricerca, ma richiede un lavoro costante per distinguere i fatti oggettivi dalle interpretazioni soggettive. Quando osserviamo una scena o una realtà, infatti, tendiamo spontaneamente a costruirvi attorno una narrazione basata sulle nostre esperienze. Di fronte a una semplice immagine in cui compare in primo piano una bambina bionda con gli occhi abbassati, le sopracciglia ricurve e le mani conserte, e sullo sfondo sfocato si intravedono un uomo e una donna con l'indice alzato, la reazione immediata è spesso quella di vedere un litigio familiare che provoca disagio o senso di colpa nella bambina. Eppure, un'osservazione critica e oggettiva mostra che non esistono elementi certi per affermare che quelle persone siano imparentate o che stiano litigando: l'immagine fissa soltanto un istante, con gesti ed espressioni compatibili con molteplici scenari, inclusa una scena pubblicitaria. Questa tendenza a interpretare anziché limitarsi ai fatti deriva dal fatto che guardiamo la realtà attraverso lenti cognitive costruite dalle nostre esperienze personali, dalle conoscenze acquisite e dal nostro vissuto. Tali lenti influenzano il modo in cui percepiamo, valutiamo, giudichiamo ed elaboriamo le informazioni. In psicologia questi meccanismi assumono la forma di bias ed euristiche. Il bias è una tendenza automatica e prevedibile del sistema cognitivo a elaborare le informazioni secondo euristiche, producendo interpretazioni influenzate da esperienze passate, emozioni, aspettative e contesto. L'euristica è invece una scorciatoia mentale che conduce rapidamente a una risposta immediata e che può generare un bias. Tra i principali meccanismi cognitivi che condizionano l'osservazione rientra il bias di attribuzione, ossia la tendenza a spiegare il comportamento altrui basandosi soprattutto sulle caratteristiche personali e trascurando il contesto: ad esempio, giudicare irresponsabile chi arriva in ritardo a un appuntamento senza considerare eventuali imprevisti come il traffico. Un altro meccanismo è l'effetto prima informazione (indicato nei sottotitoli come effetto privacy), secondo cui la prima impressione ricevuta su una persona condiziona tutte le valutazioni successive, portando a interpretare positivamente i comportamenti di chi appare subito simpatico o a diffidare di chi appare antipatico. Si aggiunge poi l'effetto di proiezione, per cui si interpretano gli altri sulla base dei propri sentimenti ed esperienze, vedendo sé stessi nell'altro: una persona diffidente, per esempio, tenderà a pensare che gli altri non si fidino di lei. Infine, l'euristica della rappresentatività porta a giudicare una persona o una situazione in base a quanto somiglia a un modello mentale preesistente, come ritenere molto intelligente una persona silenziosa e con gli occhiali solo perché corrisponde al proprio stereotipo di riferimento. Riconoscere queste lenti cognitive è indispensabile per distanziarsi dal giudizio soggettivo e praticare un'osservazione realmente oggettiva.",
+      "check_points": [
+        {
+          "domanda": "Cosa distingue un'osservazione oggettiva da un'interpretazione soggettiva?",
+          "risposta": "L'osservazione oggettiva si limita a registrare i fatti visibili e verificabili, come posture, abbigliamento o gesti isolati, senza aggiungere supposizioni non dimostrate. L'interpretazione soggettiva, al contrario, inserisce significati, relazioni o cause non presenti nei dati, come presumere un legame familiare o un litigio osservando una fotografia priva di contesto. Allenarsi all'osservazione significa quindi saper separare il fatto dal giudizio personale."
+        },
+        {
+          "domanda": "Che rapporto esiste tra lenti cognitive, euristiche e bias?",
+          "risposta": "Le lenti cognitive sono filtri costruiti a partire dalle nostre esperienze personali, conoscenze e vissuti che orientano la percezione della realtà. All'interno di questo processo, l'euristica agisce come una scorciatoia mentale rapida che porta subito a una risposta. Il bias è la tendenza automatica e prevedibile del sistema cognitivo a elaborare le informazioni attraverso tali euristiche, generando interpretazioni condizionate da emozioni, aspettative e contesto."
+        },
+        {
+          "domanda": "Come operano il bias di attribuzione, l'effetto prima informazione, la proiezione e l'euristica della rappresentatività?",
+          "risposta": "Il bias di attribuzione attribuisce il comportamento altrui a tratti personali ignorando i fattori contestuali, mentre l'effetto prima informazione fa sì che la prima impressione su qualcuno condizioni tutti i giudizi successivi. L'effetto di proiezione consiste nel vedere negli altri i propri sentimenti o vissuti, come accade quando una persona diffidente presume la sfiducia altrui. Infine, l'euristica della rappresentatività porta a giudicare una persona in base alla somiglianza con un modello già presente nella propria mente."
+        }
+      ]
     }
   ],
-  "flashcards": [],
-  "il_super_quiz": [],
+  "flashcards": [
+    {
+      "front": "Cosa rende scientifica una disciplina come la psicologia dello sviluppo?",
+      "back": "La psicologia dello sviluppo è una branca della psicologia definita come scienza non in virtù del contenuto che studia, ma grazie al metodo rigoroso con cui affronta tale contenuto. L'elemento centrale non è quindi il cosa studiare, bensì il come farlo. A differenza dell'approccio non scientifico, che si poggia sull'intuizione e sulle credenze personali di un gruppo di individui, l'approccio scientifico si basa sull'osservazione sistematica, sulla formulazione di ipotesi e sulla realizzazione di esperimenti seguiti da un lavoro di ricerca e revisione. Le caratteristiche fondamentali che garantiscono la scientificità di questo percorso sono l'oggettività e la sistematicità: gli esperimenti devono essere ripetibili e i dati raccolti devono poter essere verificati oggettivamente, rimanendo stabili anche quando il controllo viene effettuato da ricercatori differenti e in momenti diversi."
+    },
+    {
+      "front": "Quali sono le quattro fasi del metodo scientifico?",
+      "back": "Il metodo scientifico si sviluppa attraverso una sequenza ordinata di quattro fasi fondamentali. La prima fase è la concettualizzazione, che consiste nel definire con precisione l'oggetto di studio, esaminare la letteratura scientifica esistente per conoscere le teorie e gli studi già svolti sull'argomento e formulare ipotesi e domande di ricerca. La seconda fase è la raccolta dei dati, nella quale si attua concretamente l'indagine o l'esperimento stabilendo le variabili da osservare e i metodi di rilevazione più adatti. La terza fase consiste nel trarre delle conclusioni: i dati raccolti vengono analizzati per valutare le ipotesi iniziali e stabilire se risultino confermate o smentite. La quarta fase riguarda la revisione delle conclusioni della ricerca e la formulazione di una teoria, momento in cui si confrontano i dati emersi e si pubblicano i risultati ottenuti."
+    },
+    {
+      "front": "Qual è la differenza tra osservazione in laboratorio e osservazione naturalistica?",
+      "back": "L'osservazione è un metodo di raccolta dati che può essere applicato secondo due modalità distinte: in laboratorio oppure in contesto naturalistico. L'osservazione in laboratorio si caratterizza per la standardizzazione, ossia per il mantenimento di condizioni identiche e controllate, e per l'impiego di specifici strumenti di misura. Questa impostazione consente di raggiungere due obiettivi essenziali nella ricerca scientifica: la ripetibilità della procedura e l'eliminazione dei fattori soggettivi che potrebbero alterare i dati. Al contrario, l'osservazione naturalistica viene condotta direttamente nel contesto di vita quotidiano e naturale dei partecipanti, come ad esempio all'interno di una classe scolastica. In questo caso il ricercatore si inserisce fisicamente nella comunità o nel gruppo di persone che intende studiare, osservandone i comportamenti spontanei senza modificare l'ambiente abituale."
+    },
+    {
+      "front": "Quali caratteristiche e limiti hanno questionari e interviste?",
+      "back": "Questionari e interviste sono strumenti di raccolta dati molto flessibili e rapidi, utilizzati per indagare un'ampia gamma di fenomeni quali opinioni, atteggiamenti e comportamenti. Si distinguono principalmente per la forma: i questionari sono scritti (cartacei oppure online, come tramite Google Moduli), mentre le interviste sono orali e verbali, somministrabili sia di persona sia per via telefonica. Nei questionari possono comparire domande strutturate (chiuse a risposta multipla), non strutturate (aperte e personali, che lasciano piena libertà) e semi-strutturate (che seguono una traccia con un vincolo pur lasciando spazio al partecipante). Il limite principale di entrambi gli strumenti è il bias di desiderabilità sociale, ovvero la tendenza dei rispondenti a fornire risposte ritenute socialmente giuste o accettabili anziché esprimere il proprio reale vissuto o comportamento."
+    },
+    {
+      "front": "Che cosa sono i test standardizzati, le misurazioni psicofisiologiche e il caso singolo?",
+      "back": "I test standardizzati sono strumenti basati su procedure uniformi e identiche per tutti i partecipanti, somministrati nello stesso modo e negli stessi tempi per ottenere risultati oggettivi, affidabili e confrontabili; ne sono esempi l'INVALSI e l'MMPI, test di personalità impiegato per le forze dell'ordine al fine di individuare eventuali disturbi psicologici o tracciare un identikit di personalità. Le misurazioni psicofisiologiche registrano invece le risposte fisiologiche associate a stati psicologici quali emozioni, stress o attenzione, monitorando parametri come la frequenza e la variabilità cardiaca e rilevando il funzionamento del sistema neuroendocrino (che regola le ghiandole ormonali) e del sistema nervoso centrale e periferico. Infine, il caso singolo è un metodo che prevede l'analisi dettagliata e approfondita di un solo individuo, utilizzato soprattutto nella psicologia clinica per comprendere il funzionamento quotidiano di un soggetto."
+    },
+    {
+      "front": "In cosa si differenziano il disegno descrittivo, quello correlazionale e quello sperimentale?",
+      "back": "I disegni di ricerca si distinguono in base all'obiettivo conoscitivo dell'indagine. Il disegno descrittivo ha lo scopo di osservare e descrivere con precisione caratteristiche, comportamenti e fenomeni, ad esempio registrando ciò che accade in una classe scolastica mediante griglie osservative o interviste. Il disegno correlazionale si propone invece di studiare le relazioni e le associazioni esistenti tra due o più variabili, come nel caso del rapporto tra stress e pressione sanguigna, senza però poter dimostrare un legame di causa-effetto. Il disegno sperimentale è l'unico che consente di determinare una causa, poiché verifica gli effetti causali manipolando una variabile indipendente su una variabile dipendente. Questo avviene attraverso la formulazione di un'ipotesi, l'identificazione delle variabili, la creazione di un gruppo sperimentale e di un gruppo di controllo, la somministrazione del trattamento e l'analisi finale dei dati."
+    },
+    {
+      "front": "Come si distinguono la variabile indipendente, la variabile dipendente e i gruppi in un esperimento?",
+      "back": "All'interno di un disegno di ricerca sperimentale è essenziale distinguere due tipi di variabili. La variabile indipendente è ciò che viene manipolato o modificato attivamente dal ricercatore e rappresenta la causa ipotizzata del fenomeno; la variabile dipendente è invece ciò che viene misurato per osservare l'effetto di tale manipolazione. Ad esempio, se si studia l'effetto delle ore di sonno sul rendimento a un esame, le ore di sonno sono la variabile indipendente e il punteggio ottenuto è la variabile dipendente. Per verificare tale relazione causale, il ricercatore suddivide i partecipanti in due gruppi: il gruppo sperimentale, che riceve il trattamento previsto (come un percorso annuale di educazione emotiva), e il gruppo di controllo, che non riceve alcun trattamento. Il confronto finale tra i risultati dei due gruppi permette di validare o smentire l'ipotesi iniziale."
+    },
+    {
+      "front": "Qual è la differenza tra studio trasversale e studio longitudinale?",
+      "back": "In base alla durata della rilevazione, la ricerca adotta due approcci temporali distinti: lo studio trasversale e lo studio longitudinale. Lo studio trasversale può essere paragonato a un'istantanea o a una fotografia, poiché raccoglie i dati in un unico momento preciso osservando contemporaneamente persone o gruppi diversi. Questo approccio permette di cogliere la situazione in quell'istante specifico, come accade quando si somministra un questionario sulla qualità del sonno in un solo momento. Lo studio longitudinale funziona invece come un film, perché raccoglie i dati sugli stessi identici soggetti nel corso del tempo attraverso rilevazioni ripetute. Risulta particolarmente utile per osservare un'evoluzione o un cambiamento progressivo, come nel caso di una ricerca che segua gli stessi studenti dall'inizio del percorso universitario fino al terzo anno per analizzare le variazioni dei loro livelli di stress."
+    },
+    {
+      "front": "Cosa distingue la ricerca quantitativa dalla ricerca qualitativa?",
+      "back": "La ricerca quantitativa e la ricerca qualitativa rappresentano due orientamenti metodologici complementari nello studio dei fenomeni psicologici. La ricerca quantitativa si basa sull'impiego di scale e parametri numerici per misurare le variabili oggetto di studio ed è associata a un ideale di oggettività e rigore misurabile. Proprio perché la psicologia si definisce come una scienza, la tendenza contemporanea vede uno spostamento sempre più marcato verso l'approccio quantitativo. La ricerca qualitativa, al contrario, non si concentra su parametri numerici o statistici, ma si dedica a rilevare informazioni profonde sull'unicità, sulla complessità e sull'originalità della vita delle persone. Questa contrapposizione evidenzia un punto di attenzione cruciale: privilegiando in modo esclusivo l'approccio quantitativo si corre il rischio di perdere la dimensione qualitativa, originale e irripetibile dell'esperienza individuale."
+    },
+    {
+      "front": "Che cosa sono le lenti cognitive, i bias e le euristiche nell'osservazione?",
+      "back": "Quando osserviamo la realtà, tendiamo a interpretarla anziché limitarci ai soli fatti oggettivi, perché utilizziamo lenti cognitive costruite dalle nostre esperienze personali, conoscenze e vissuti. Queste lenti alimentano i bias, tendenze automatiche e prevedibili del sistema cognitivo che elaborano le informazioni tramite euristiche, cioè scorciatoie mentali rapide influenzate da emozioni, aspettative e contesto. Tra i meccanismi principali vi è il bias di attribuzione, che spiega il comportamento altrui tramite caratteristiche personali ignorando il contesto, come giudicare irresponsabile chi è in ritardo senza pensare al traffico. Vi sono inoltre l'effetto prima informazione, in cui la prima impressione condiziona i giudizi futuri, l'effetto di proiezione, che porta a vedere sé stessi e i propri sentimenti negli altri, e l'euristica della rappresentatività, che giudica persone o situazioni in base alla somiglianza con un modello mentale preesistente."
+    }
+  ],
+  "il_super_quiz": [
+    {
+      "domanda": "Due discipline affrontano lo stesso tema dello sviluppo infantile, ma soltanto una viene considerata scientifica. Che cosa determina questa distinzione?",
+      "opzioni": [
+        {
+          "testo": "Il fatto che la disciplina scientifica si concentri su fenomeni biologici misurabili anziché su intuizioni educative.",
+          "corretta": false
+        },
+        {
+          "testo": "Il ricorso a un metodo rigoroso, sistematico e oggettivo che rende gli esperimenti ripetibili e i dati stabili nel tempo.",
+          "corretta": true
+        },
+        {
+          "testo": "La presenza di una fase iniziale in cui vengono raccolte le opinioni di un gruppo ampio di partecipanti.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Una disciplina è scientifica non per il contenuto che studia, ma per il metodo con cui lo affronta: l'enfasi ricade sul come studiare un fenomeno, garantendo oggettività, sistematicità e ripetibilità dei risultati. La prima opzione è insidiosa perché suggerisce che contino gli oggetti biologici esaminati, mentre anche i fenomeni psicologici possono essere studiati scientificamente se affrontati con il metodo adeguato. La terza opzione descrive una pratica di rilevazione che, da sola, non distingue un approccio scientifico da uno basato su credenze condivise."
+    },
+    {
+      "domanda": "Prima di entrare in aula per raccogliere dati sulle emozioni dei bambini, un ricercatore consulta gli studi precedenti sul tema e formula un'ipotesi precisa. In quale fase del metodo scientifico si trova?",
+      "opzioni": [
+        {
+          "testo": "Nella fase di revisione delle conclusioni, poiché sta confrontando il proprio lavoro con le teorie già pubblicate.",
+          "corretta": false
+        },
+        {
+          "testo": "Nella fase di raccolta dei dati, in quanto sta stabilendo le variabili necessarie per avviare l'indagine.",
+          "corretta": false
+        },
+        {
+          "testo": "Nella fase di concettualizzazione, che unisce la definizione dell'oggetto di studio all'analisi della letteratura e alle ipotesi.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "La concettualizzazione è la prima fase del metodo scientifico e comprende la definizione dell'oggetto di studio, l'esame della letteratura scientifica esistente e la formulazione delle ipotesi. Il distrattore più insidioso è la prima opzione, perché il confronto con i dati e le teorie torna anche nella quarta fase: tuttavia, nella fase finale la revisione serve a valutare e pubblicare i risultati ormai ottenuti, non a impostare la ricerca. Anche la raccolta dei dati appartiene a un momento successivo, quando si attua concretamente l'indagine."
+    },
+    {
+      "domanda": "Qual è la differenza metodologica più rilevante tra l'osservazione svolta in laboratorio e quella naturalistica?",
+      "opzioni": [
+        {
+          "testo": "La prima standardizza le condizioni con strumenti di misura per garantire ripetibilità, mentre la seconda si cala nel contesto di vita reale.",
+          "corretta": true
+        },
+        {
+          "testo": "La prima si concentra su parametri fisiologici dell'individuo, mentre la seconda impiega griglie osservative su gruppi numerosi.",
+          "corretta": false
+        },
+        {
+          "testo": "La prima elimina i fattori soggettivi affidandosi all'intuizione del ricercatore, mentre la seconda richiede condizioni uguali per i partecipanti.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'osservazione in laboratorio si caratterizza per la standardizzazione delle condizioni e l'uso di strumenti di misura, che assicurano la ripetibilità dei dati e l'eliminazione dei fattori soggettivi; l'osservazione naturalistica, invece, prevede che l'osservatore si inserisca fisicamente nel contesto reale dei soggetti, come una classe. La seconda opzione è fuorviante perché confonde il luogo e il grado di controllo dell'osservazione con il tipo di strumento o con le misurazioni psicofisiologiche. La terza opzione inverte le caratteristiche dei due metodi, attribuendo la standardizzazione al contesto naturale."
+    },
+    {
+      "domanda": "In un caso in cui un questionario online sui comportamenti educativi ottenga risposte molto simili e conformi alle aspettative sociali, quale limite metodologico potrebbe spiegare il risultato?",
+      "opzioni": [
+        {
+          "testo": "L'effetto prima informazione, che porta i partecipanti a farsi influenzare dalla prima domanda letta nel modulo.",
+          "corretta": false
+        },
+        {
+          "testo": "La scelta di domande semi-strutturate, che vincolano eccessivamente la risposta rispetto a quelle chiuse a scelta multipla.",
+          "corretta": false
+        },
+        {
+          "testo": "Il bias di desiderabilità sociale, per cui le persone rispondono secondo ciò che ritengono accettabile anziché secondo il proprio vissuto.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Questionari e interviste sono strumenti rapidi e flessibili, ma risultano esposti al bias di desiderabilità sociale, cioè la tendenza dei partecipanti a fornire la risposta considerata socialmente giusta invece di descrivere il proprio reale comportamento. Il distrattore più insidioso è il primo, perché richiama un altro meccanismo psicologico reale trattato nella lezione: tuttavia, l'effetto prima informazione riguarda il modo in cui chi osserva giudica una persona nel tempo, non la distorsione delle risposte in un questionario. Anche il riferimento alle domande semi-strutturate è errato, poiché queste lasciano comunque spazio di espressione rispetto alle domande chiuse."
+    },
+    {
+      "domanda": "Uno studente vuole rilevare le variazioni del livello di stress di alcuni bambini durante un compito, osservando le risposte del sistema nervoso e della frequenza cardiaca. Quale metodo sta utilizzando?",
+      "opzioni": [
+        {
+          "testo": "Le misurazioni psicofisiologiche, che registrano le reazioni fisiologiche legate a stati psicologici come stress ed emozioni.",
+          "corretta": true
+        },
+        {
+          "testo": "I test standardizzati, poiché offrono procedure uniformi e risposte oggettive confrontabili tra partecipanti diversi.",
+          "corretta": false
+        },
+        {
+          "testo": "Lo studio del caso singolo, perché esamina in profondità il funzionamento quotidiano e clinico di ciascun bambino.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Le misurazioni psicofisiologiche registrano risposte fisiologiche, come la frequenza e la variabilità cardiaca, oltre al funzionamento del sistema nervoso centrale e periferico e del sistema neuroendocrino, collegandole a stati psicologici quali stress, emozioni o attenzione. La seconda opzione è il distrattore più insidioso perché anche i test standardizzati mirano all'oggettività, ma lo fanno attraverso prove e domande uniformi (come l'INVALSI o l'MMPI) e non tramite indici corporei. Il caso singolo, infine, indica un'analisi approfondita di un solo individuo in ambito clinico."
+    },
+    {
+      "domanda": "Uno studio rileva un'associazione tra livelli elevati di stress e aumento della pressione sanguigna. Perché questo disegno correlazionale non basta per affermare che lo stress causi l'aumento della pressione?",
+      "opzioni": [
+        {
+          "testo": "Perché il disegno correlazionale analizza un solo individuo alla volta e non prevede confronti tra gruppi numerosi.",
+          "corretta": false
+        },
+        {
+          "testo": "Perché studia il legame tra due variabili senza manipolarne una per verificarne l'effetto causale sull'altra.",
+          "corretta": true
+        },
+        {
+          "testo": "Perché le rilevazioni psicofisiologiche sulla pressione sanguigna sono influenzate dal bias di desiderabilità sociale dei partecipanti.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il disegno correlazionale esamina le relazioni e le associazioni tra due o più variabili, ma solo il disegno sperimentale consente di stabilire un nesso di causa-effetto manipolando una variabile indipendente su una variabile dipendente. La prima opzione confonde il disegno correlazionale con il metodo del caso singolo, che è invece uno strumento di raccolta dati su un singolo soggetto. La terza opzione mescola impropriamente le misurazioni fisiologiche con un limite tipico di questionari e interviste."
+    },
+    {
+      "domanda": "Una ricercatrice introduce un percorso di educazione emotiva nella classe 1A per migliorare la gestione della rabbia, mentre nella classe 1B non svolge alcuna attività, confrontando poi le due classi a fine anno. Quale affermazione descrive correttamente l'esperimento?",
+      "opzioni": [
+        {
+          "testo": "La gestione della rabbia è la variabile indipendente manipolata dalla ricercatrice, mentre la classe 1B funge da gruppo sperimentale.",
+          "corretta": false
+        },
+        {
+          "testo": "Il percorso di educazione emotiva è la variabile dipendente misurata a fine anno, mentre la classe 1A rappresenta il gruppo di controllo.",
+          "corretta": false
+        },
+        {
+          "testo": "Il percorso di educazione emotiva è la variabile indipendente applicata al gruppo sperimentale, mentre la classe 1B è il gruppo di controllo.",
+          "corretta": true
+        }
+      ],
+      "spiegazione": "Nell'esperimento, la variabile indipendente è ciò che viene manipolato dal ricercatore (la causa, ovvero il percorso di educazione emotiva), mentre la variabile dipendente è ciò che viene misurato per osservarne l'effetto (la gestione della rabbia). La classe 1A riceve il trattamento ed è quindi il gruppo sperimentale, mentre la classe 1B, priva di trattamento, costituisce il gruppo di controllo. Sia la prima sia la seconda opzione rappresentano errori classici di inversione tra causa ed effetto e tra i ruoli dei due gruppi."
+    },
+    {
+      "domanda": "Un team universitario somministra oggi lo stesso questionario sulla qualità del sonno a studenti del primo, secondo e terzo anno per confrontare la situazione attuale nei tre gruppi. Che tipo di studio sta conducendo?",
+      "opzioni": [
+        {
+          "testo": "Uno studio longitudinale, perché coinvolge studenti appartenenti a tre anni di corso differenti per osservare un'evoluzione.",
+          "corretta": false
+        },
+        {
+          "testo": "Uno studio trasversale, perché raccoglie i dati in un unico momento preciso su più gruppi contemporaneamente.",
+          "corretta": true
+        },
+        {
+          "testo": "Uno studio qualitativo, perché utilizza un questionario per esplorare l'esperienza soggettiva legata al sonno.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "L'approccio trasversale corrisponde a un'istantanea fotografica, poiché rileva i dati in un unico momento preciso osservando persone o gruppi diversi contemporaneamente. Il distrattore più insidioso è il primo: il fatto che siano coinvolti tre anni di corso può far pensare a uno studio longitudinale, ma quest'ultimo richiede di seguire gli stessi identici soggetti nel corso del tempo, come in un film, per osservarne il cambiamento. Anche la terza opzione è errata, poiché la dimensione temporale non coincide con la distinzione tra ricerca qualitativa e quantitativa."
+    },
+    {
+      "domanda": "Quale critica viene evidenziata rispetto alla tendenza della psicologia contemporanea a privilegiare la ricerca quantitativa?",
+      "opzioni": [
+        {
+          "testo": "Nel ricercare l'oggettività tramite scale numeriche, si rischia di trascurare l'unicità e l'originalità della vita delle persone.",
+          "corretta": true
+        },
+        {
+          "testo": "L'uso di scale numeriche impedisce di ripetere gli esperimenti e rende i dati instabili se verificati da altri ricercatori.",
+          "corretta": false
+        },
+        {
+          "testo": "L'approccio quantitativo si concentra troppo sui casi clinici individuali, perdendo la capacità di confrontare gruppi ampi.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "La ricerca quantitativa si fonda su scale e parametri numerici associati all'oggettività scientifica, ma uno spostamento sbilanciato verso di essa può far perdere la dimensione qualitativa, attenta all'unicità e all'originalità dell'esperienza umana. La seconda opzione è insidiosa perché chiama in causa criteri reali del metodo scientifico, ma li attribuisce al posto sbagliato: i dati quantitativi favoriscono proprio la confrontabilità e la verifica. La terza opzione inverte la natura dei due approcci, attribuendo al quantitativo ciò che è tipico del caso singolo o qualitativo."
+    },
+    {
+      "domanda": "Un educatore vede un genitore arrivare in ritardo a un colloquio e conclude subito che si tratti di una persona irresponsabile, senza considerare un possibile imprevisto nel traffico. Quale meccanismo cognitivo sta agendo?",
+      "opzioni": [
+        {
+          "testo": "L'euristica della rappresentatività, perché l'educatore sta confrontando il genitore con un modello mentale di persona silenziosa.",
+          "corretta": false
+        },
+        {
+          "testo": "Il bias di attribuzione, perché spiega il comportamento altrui tramite tratti personali trascurando il contesto.",
+          "corretta": true
+        },
+        {
+          "testo": "L'effetto di proiezione, perché l'educatore sta attribuendo al genitore i propri sentimenti di diffidenza e ansia.",
+          "corretta": false
+        }
+      ],
+      "spiegazione": "Il bias di attribuzione è la tendenza automatica a spiegare il comportamento di un'altra persona facendo leva sulle sue caratteristiche personali e sottovalutando i fattori contestuali, come il traffico. Il distrattore più insidioso è la terza opzione, poiché sia la proiezione sia il bias di attribuzione portano a formulare un giudizio sull'altro senza prove oggettive: tuttavia, nella proiezione si attribuiscono agli altri i propri stati d'animo o vissuti, non una spiegazione centrata sul tratto personale anziché sul contesto. L'euristica della rappresentatività riguarda invece il giudizio basato sulla somiglianza con un modello preesistente."
+    }
+  ],
   "assistente_ia": {
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
