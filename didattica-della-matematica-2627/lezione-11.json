@@ -69,7 +69,39 @@
           "domanda": "Cosa giustifica il termine sottrattivo (n - 1) nella formula 3n - (n - 1)?",
           "risposta": "Contando 3 lati per ciascuno degli n triangoli è come se si considerassero tutte le figure staccate l'una dall'altra. Così facendo, però, ogni lato condiviso tra due triangoli adiacenti viene contato due volte anziché una. Poiché in una fila di n triangoli i punti di giunzione sono esattamente uno in meno rispetto al numero di figure, occorre sottrarre n - 1 lati."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m0-t.mp3",
+          "testo": "Sequenze geometriche, processi di conteggio ed errori tipici"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m0-p0.mp3",
+            "testo": "L'analisi delle sequenze geometriche parte dall'osservazione di una successione di figure formate da triangoli equilateri costruiti con stecchini, in cui ogni triangolo condivide esattamente un lato con il successivo. Prima ancora di calcolare valori numerici, è essenziale saper descrivere verbalmente la configurazione in modo che chi non la vede possa ricostruirla, spostando così l'attenzione dal prodotto finale al processo che lo genera."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m0-p1.mp3",
+            "testo": "Quando si chiede quanti stecchini compongano la figura 10 (21 stecchini), la figura 27 o la figura 130 (261 stecchini), emergono due grandi famiglie di approcci: quello puramente aritmetico basato su una tabella e quello geometrico basato sul conteggio visivo dei lati. Nell'approccio tabellare si associa al numero di figura (1, 2, 3, 4) il numero di stecchini (3, 5, 7, 9) e si individua una regolarità numerica: il numero di stecchini è il doppio del numero della figura più uno, oppure la somma del numero della figura e del suo successivo, ossia n + (n + 1)."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m0-p2.mp3",
+            "testo": "Tuttavia, una relazione ricavata solo da pochi casi in tabella non garantisce di per sé che la regola continui a valere per la figura 130 o la figura 270 senza una giustificazione strutturale. La validazione arriva proprio collegando la formula al modo in cui si contano gli stecchini nella figura."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m0-p3.mp3",
+            "testo": "Una prima strategia consiste nel contare tutti i 3 lati di ciascuno degli n triangoli, come se fossero separati, per poi sottrarre i lati in comune che altrimenti verrebbero contati due volte: poiché n triangoli adiacenti condividono n - 1 lati, si ottiene 3n - (n - 1), che per n = 10 dà 3 · 10 - 9 = 21 e per n = 130 dà 3 · 130 - 129 = 261. Una seconda strategia conta tutti i 3 lati del primo triangolo a sinistra e solo 2 lati per ognuno dei successivi n - 1 triangoli, portando a 3 + 2(n - 1)."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m0-p4.mp3",
+            "testo": "Una terza strategia, corrispondente direttamente a 2n + 1, conta 2 lati aperti per ciascun triangolo e aggiunge infine 1 solo stecchino per chiudere l'ultima figura. Al contrario, impostare una proporzione diretta come 10 : 21 = 130 : x (che porta all'errato risultato 273) è concettualmente sbagliato: la proporzionalità diretta varrebbe solo se i triangoli fossero tutti separati tra loro o tutti privi del lato di chiusura, ma la condivisione dei lati rompe la proporzionalità."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m0-p5.mp3",
+            "testo": "Anche formule come 3 · 129 + 1 risultano errate perché non corrispondono a nessuna configurazione geometrica coerente."
+          }
+        ]
+      }
     },
     {
       "titolo": "Generalizzazione ai poligoni regolari di k lati",
@@ -87,7 +119,31 @@
           "domanda": "Perché è importante verificare l'equivalenza algebrica tra nk - (n - 1) e (k - 1)n + 1?",
           "risposta": "Verificare che entrambe le espressioni si sviluppano in nk - n + 1 garantisce che strategie di conteggio visivo diverse conducano esattamente allo stesso risultato numerico per qualunque n e k. Inoltre, il legame con l'immagine fornisce una dimostrazione convincente della validità della formula anche per figure molto grandi, come la 270ª, senza doverle disegnare."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m1-t.mp3",
+          "testo": "Generalizzazione ai poligoni regolari di k lati"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m1-p0.mp3",
+            "testo": "Il passo successivo nello studio della sequenza consiste nel sostituire il triangolo equilatero con un poligono regolare generico di k lati, chiamato modulo, mantenendo la regola secondo cui ogni poligono della fila condivide esattamente un lato con il successivo. Esplorando casi particolari come il quadrato (k = 4), il pentagono regolare (k = 5) e l'esagono (k = 6), emerge una regolarità immediata nelle formule: passando da k = 3 a k = 4 la legge diventa 3n + 1, per k = 5 diventa 4n + 1 e così via, mostrando che il coefficiente di n è sempre pari a k - 1, ossia un lato in meno rispetto al numero di lati del singolo poligono."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m1-p1.mp3",
+            "testo": "Per convincersi che questa generalizzazione valga per qualunque valore di n e di k senza dover disegnare centinaia di figure, è fondamentale ricondurre ciascuna espressione simbolica alla sua strategia di conteggio geometrico. Seguendo il metodo del conteggio separato con sottrazione delle giunzioni, ciascuno degli n poligoni contribuisce con k lati e si devono sottrarre gli n - 1 lati condivisi tra poligoni consecutivi, ottenendo la formula nk - (n - 1)."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m1-p2.mp3",
+            "testo": "Seguendo invece il metodo del primo modulo completo, il primo poligono contribuisce con tutti i suoi k lati, mentre ciascuno dei restanti n - 1 poligoni contribuisce con k - 1 lati, portando all'espressione k + (k - 1)(n - 1). Infine, secondo la strategia dei moduli aperti con chiusura finale, si contano k - 1 lati per ogni singolo poligono (come una sequenza di forme aperte simili a una C nel caso dei quadrati) e si aggiunge 1 lato finale di chiusura, scrivendo (k - 1)n + 1."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m1-p3.mp3",
+            "testo": "Sviluppando i calcoli algebrici, tutte e tre le espressioni si riducono esattamente alla stessa forma canonica S = nk - n + 1. Questa equivalenza algebrica dimostra un principio didattico centrale: espressioni simboliche diverse possono essere algebricamente identiche pur raccontando processi cognitivi e percorsi di conteggio visivo molto differenti tra loro."
+          }
+        ]
+      }
     },
     {
       "titolo": "Analisi funzionale della formula nel nucleo Relazioni e funzioni",
@@ -105,7 +161,35 @@
           "domanda": "Come si collega il grafico cartesiano alla negazione della proporzionalità diretta?",
           "risposta": "Una relazione di proporzionalità diretta è rappresentata nel piano cartesiano da una retta passante per l'origine (0, 0). Le rette ottenute per S in funzione di n intersecano invece l'asse y nel punto (0, 1), rendendo evidente anche dal punto di vista grafico che la legge è lineare ma non proporzionale."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m2-t.mp3",
+          "testo": "Analisi funzionale della formula nel nucleo Relazioni e funzioni"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m2-p0.mp3",
+            "testo": "La formula S = nk - n + 1 permette di approfondire il nucleo tematico delle relazioni e funzioni, mostrando come una medesima legge matematica possa essere letta da prospettive diverse a seconda di quale grandezza si sceglie come variabile indipendente e quale si mantiene costante. Nel primo caso si studia la relazione tra il numero di stecchini S (posto sull'asse delle ordinate y) e il numero di moduli n della figura (posto sull'asse delle ascisse x), fissando di volta in volta il numero di lati k del poligono."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m2-p1.mp3",
+            "testo": "Poiché il poligono più semplice ha 3 lati (k ≥ 3), si ottiene una famiglia di funzioni lineari della forma y = (k - 1)x + 1: in particolare y = 2x + 1 per i triangoli, y = 3x + 1 per i quadrati, y = 4x + 1 per i pentagoni e y = 5x + 1 per gli esagoni. Nel piano cartesiano (considerando il primo quadrante, dove per il problema reale x e y assumono valori interi positivi), tutte queste funzioni sono rappresentate da rette che non passano per l'origine, confermando visivamente che non si tratta di proporzionalità diretta."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m2-p2.mp3",
+            "testo": "Tutte le rette della famiglia condividono un punto fisso comune di coordinate (0, 1), che corrisponde al lato di chiusura costante presente nella formula; all'aumentare di k, il coefficiente angolare (k - 1) cresce e le rette si inclinano progressivamente avvicinandosi all'asse y, poiché a parità di numero di figure un poligono con più lati richiede più stecchini. Nel secondo caso si ribalta il punto di vista: si fissa il numero di moduli n e si lascia variare k (posto ora sull'asse x) per osservare come cambia il numero di stecchini S (sull'asse y)."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m2-p3.mp3",
+            "testo": "Si ottiene la famiglia di rette y = nx - (n - 1): per n = 1 si ha y = x, per n = 2 si ha y = 2x - 1, per n = 3 si ha y = 3x - 2, per n = 4 si ha y = 4x - 3 e per n = 5 si ha y = 5x - 4. Anche in questa prospettiva le relazioni sono lineari, ma cambiano le proprietà geometriche della famiglia: tutte le rette passano per il punto comune (1, 1), mentre l'ordinata all'origine -(n - 1) diventa sempre più bassa al crescere di n."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m2-p4.mp3",
+            "testo": "Aumentando il numero di figure n, il coefficiente angolare cresce e le rette ruotano in senso antiorario schiacciandosi verso l'asse y, rispecchiando il fatto che a parità di lati del modulo l'aggiunta di figure incrementa rapidamente il numero totale di stecchini."
+          }
+        ]
+      }
     },
     {
       "titolo": "Dati e previsioni: probabilità, statistica e operazioni sugli eventi",
@@ -123,7 +207,39 @@
           "domanda": "Perché la probabilità che il dado rosso o il dado blu diano 3 è 11/36 e non 12/36?",
           "risposta": "Nella tabella a doppia entrata delle 36 coppie possibili, la riga in cui il dado rosso vale 3 contiene 6 coppie favorevoli e la colonna in cui il dado blu vale 3 ne contiene altre 6. Tuttavia, la coppia in cui entrambi i dadi danno 3 appartiene sia alla riga sia alla colonna e verrebbe contata due volte sommandole semplicemente. Escludendo il doppio conteggio si ottengono esattamente 11 casi favorevoli su 36."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m3-t.mp3",
+          "testo": "Dati e previsioni: probabilità, statistica e operazioni sugli eventi"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m3-p0.mp3",
+            "testo": "Il nucleo tematico Dati e previsioni raccoglie due branche fondamentali della matematica: la probabilità e la statistica. Entrambe condividono lo stesso obiettivo di fondo, ossia stabilire con quale grado di fiducia ci si può attendere che un determinato evento si verifichi, ma si distinguono nettamente per il metodo con cui raggiungono tale valutazione."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m3-p1.mp3",
+            "testo": "La probabilità adotta un approccio teorico a priori: non ha bisogno di attendere che gli esperimenti vengano eseguiti, poiché determina la probabilità di un evento attraverso il rapporto tra il numero di casi favorevoli e il numero di casi possibili. Per esempio, la probabilità di estrarre una carta di bastoni da un mazzo di 40 carte è 10/40, così come la probabilità di ottenere 3 lanciando un dado equilibrato a sei facce è 1/6."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m3-p2.mp3",
+            "testo": "La statistica, invece, adotta un approccio a posteriori basato sull'osservazione empirica: per stimare la probabilità dello stesso esito occorre eseguire un numero N molto elevato di prove e calcolare il rapporto tra il numero di volte in cui l'evento si è effettivamente verificato e il numero totale di prove effettuate. Su pochi tentativi i due approcci possono divergere, mentre per un numero altissimo di prove tendono a convergere."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m3-p3.mp3",
+            "testo": "Nella statistica è inoltre cruciale la scelta del campione, che deve essere ampio e rappresentativo della popolazione studiata per evitare distorsioni, come accadrebbe misurando l'altezza delle sedicenni soltanto in una palestra di basket. Per formalizzare il calcolo probabilistico, la matematica utilizza gli insiemi come modello degli eventi: gli eventi elementari corrispondono a singoli esiti (come R3, il dado rosso dà 3), mentre gli eventi composti si costruiscono tramite operazioni insiemistiche legate ai connettivi logici."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m3-p4.mp3",
+            "testo": "L'intersezione A ∩ B corrisponde al connettivo 'e' e si verifica quando accadono entrambi gli eventi; se gli eventi sono indipendenti, cioè l'accadere dell'uno non influenza l'altro, vale la regola del prodotto P(A ∩ B) = P(A) · P(B). L'unione A ∪ B corrisponde al connettivo 'o' inclusivo e si verifica quando accade almeno uno dei due eventi; se gli eventi sono incompatibili, le probabilità si sommano."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m3-p5.mp3",
+            "testo": "Il complementare Ā corrisponde al connettivo 'non' e rappresenta il non verificarsi di A, con probabilità sempre pari a P(Ā) = 1 - P(A). Nel lancio simultaneo di un dado rosso e uno blu (36 coppie possibili in una tabella a doppia entrata), si verifica così che P(R3) = 1/6, P(R3 ∩ B2) = 1/6 · 1/6 = 1/36, P(R3 ∪ B3) = 11/36 (contando 6 esiti sulla riga del 3 rosso e 6 sulla colonna del 3 blu, sottraendo l'esito comune per non contarlo due volte) e P(R̄2) = 5/6."
+          }
+        ]
+      }
     },
     {
       "titolo": "Estrazioni ripetute con e senza reimmissione e controlli di plausibilità",
@@ -141,7 +257,35 @@
           "domanda": "Quali controlli di plausibilità vanno fatti dopo aver calcolato una probabilità?",
           "risposta": "Il primo controllo consiste nel verificare che il valore numerico ottenuto non superi mai 1 e non sia negativo, poiché ogni probabilità deve appartenere all'intervallo tra 0 e 1. Inoltre, se l'evento ha una reale possibilità di verificarsi, il risultato non può essere 0. Questi rapidi controlli permettono di individuare immediatamente errori di calcolo o di impostazione."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m4-t.mp3",
+          "testo": "Estrazioni ripetute con e senza reimmissione e controlli di plausibilità"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m4-p0.mp3",
+            "testo": "L'applicazione del modello insiemistico a prove ripetute emerge con chiarezza nel problema di una scatola contenente 10 gettoni indistinguibili al tatto: 5 rossi, 3 blu e 2 gialli, da cui si effettuano due estrazioni successive. Per formalizzare correttamente gli eventi conviene introdurre notazioni indicizzate per l'ordine di estrazione, come R1 (primo gettone estratto rosso), R2 (secondo gettone estratto rosso), G1, G2, B1 e B2."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m4-p1.mp3",
+            "testo": "Quando le estrazioni avvengono con reimmissione, dopo aver osservato il primo gettone lo si rimette nella scatola prima della seconda prova: questa situazione è analoga al lancio di un dado o di una moneta, poiché la composizione dell'urna resta invariata (sempre 10 gettoni) e gli eventi risultano indipendenti. Pertanto, la probabilità di estrarre due gettoni rossi (evento R1 ∩ R2) si calcola moltiplicando le singole probabilità: P(R1) · P(R2) = (5/10) · (5/10) = 1/4."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m4-p2.mp3",
+            "testo": "Se invece le estrazioni avvengono senza reimmissione, la composizione della scatola cambia dopo il primo pescaggio: qualora il primo gettone estratto sia rosso (evento con probabilità 5/10), nella scatola rimangono 9 gettoni totali di cui soltanto 4 rossi. Gli eventi non sono più indipendenti e la probabilità di ottenere due gettoni rossi diventa (5/10) · (4/9) = 2/9, risultando leggermente inferiore rispetto al caso con reimmissione."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m4-p3.mp3",
+            "testo": "Per calcolare la probabilità di estrarre due gettoni di colore diverso (nel caso con reimmissione), conviene evitare di elencare tutte le possibili coppie miste sfruttando invece l'evento complementare sulla seconda estrazione: l'evento equivale a dire che il primo è rosso e il secondo non è rosso, oppure il primo è giallo e il secondo non è giallo, oppure il primo è blu e il secondo non è blu, ovvero (R1 ∩ R̄2) ∪ (G1 ∩ Ḡ2) ∪ (B1 ∩ B̄2). Poiché al primo pescaggio i tre colori sono eventi incompatibili tra loro, l'unione si traduce nella somma dei tre contributi: (5/10) · (5/10) + (2/10) · (8/10) + (3/10) · (7/10), dove è importante notare che il secondo fattore 5/10 rappresenta concettualmente i 5 gettoni non rossi (1 - 5/10), così come 8/10 rappresenta 1 - 2/10 e 7/10 rappresenta 1 - 3/10."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-11/ascolto-3f8e2c4d3e/m4-p4.mp3",
+            "testo": "Al termine di qualsiasi calcolo probabilistico è buona norma eseguire un controllo di plausibilità: il risultato deve essere strettamente compreso tra 0 e 1, poiché valori maggiori di 1 (come 27) sono impossibili per definizione e il valore 0 indicherebbe un evento impossibile."
+          }
+        ]
+      }
     }
   ],
   "flashcards": [
@@ -372,5 +516,13 @@
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
     "url": "https://notebooklm.google.com/notebook/73082754-1883-489b-8577-f5737e470985"
+  },
+  "ascolto_tempi": "didattica-della-matematica-2627/lezione-11-ascolto.json",
+  "ascolto_info": {
+    "voce": "xtts_v2",
+    "impronta": "3f8e2c4d3e",
+    "motore": 2,
+    "minuti": 16.5,
+    "fatto": "2026-12-19"
   }
 }
