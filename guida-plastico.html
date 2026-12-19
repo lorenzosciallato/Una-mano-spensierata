@@ -486,11 +486,11 @@ function fillSheet(mode){
     return;
   }
   const all = p.files.map((f,i)=>({f,i})), g = all.filter(x=>x.f.kind==='guida');
-  const V = [['s','sagome','Con le sagome','un foglio per strato'],['r','risparmio','Risparmio','mappe, senza sagome'],['i','isoipse','Solo isoipse','il minimo assoluto']]
+  const V = [['m','mappe','Mappe e isoipse','gli strati si ricavano dalle isoipse'],['s','sagome','Con le sagome','un foglio per strato'],['r','risparmio','Risparmio','mappe, senza sagome'],['i','isoipse','Solo isoipse','il minimo assoluto']]
     .map(v=>({k:v[0],kind:v[1],name:v[2],sub:v[3],items:all.filter(x=>x.f.kind===v[1])})).filter(v=>v.items.length);
   const cv = V.find(v=>v.k===fileTab) || V[0], tab = cv.k, s = cv.items;
   const row = ({f,i}, n, main) => `<div class="doc ${main?'main':''}" style="--n:${n}">
-      <span class="ic">${main?IC.book:IC.layers}</span><span class="t">${esc(main?'La guida passo passo':f.label.replace(/^(Sagome|Risparmio|Solo isoipse)\s*/,'').replace(/^./,c=>c.toUpperCase()))}</span>
+      <span class="ic">${main?IC.book:IC.layers}</span><span class="t">${esc(main?'La guida passo passo':f.label.replace(/^(Mappe e isoipse|Sagome|Risparmio|Solo isoipse)\s*/,'').replace(/^./,c=>c.toUpperCase()))}</span>
       <span class="m">${f.pages} pagine · ${mbFmt(f.mb)}</span>
       <div class="acts">
         <button class="act pri" data-a="view" data-i="${i}">${IC.view}Sfoglia</button>
@@ -506,7 +506,7 @@ function fillSheet(mode){
     : `Le sagome vanno stampate <b>senza ingrandirle né rimpicciolirle</b>: nella finestra di stampa scegli «Dimensioni effettive» o «100%», poi misura col righello la barra di controllo sulla prima pagina: deve essere lunga 5 cm.`;
   body.innerHTML = `<div class="pane">
     <div class="label row"><span>La guida</span><button class="howlink" id="howlink">${IC.info}Come si usa</button></div>${g.map((x,n)=>row(x,n,true)).join('')}
-    ${V.length>1 ? `<div class="label">Che cosa vuoi stampare? · ${V.length} versioni</div>${tabs}<div class="label sub">${s.length>1?'Scegli il formato':'Il file'}</div>` : `<div class="label">${s.length>1?'Le sagome · scegli il formato':'Le sagome'}</div>`}<div id="flist">${s.map((x,n)=>row(x,n+1,false)).join('')}</div>
+    ${V.length>1 ? `<div class="label">Che cosa vuoi stampare? · ${V.length} versioni</div>${tabs}<div class="label sub">${s.length>1?'Scegli il formato':'Il file'}</div>` : `<div class="label">${(s.length&&s.every(x=>x.f.kind==='mappe'))?(s.length>1?'Mappe e isoipse · scegli il formato':'Mappe e isoipse'):(s.length>1?'Le sagome · scegli il formato':'Le sagome')}</div>`}<div id="flist">${s.map((x,n)=>row(x,n+1,false)).join('')}</div>
     <div class="hint">${IC.info}<span>${hint}</span></div>
     <button class="forget" id="forget">Chiudi con la password su questo dispositivo</button></div>`;
   body.scrollTop = 0; requestAnimationFrame(()=>{ body.scrollTop = 0; });
@@ -544,7 +544,7 @@ async function printPdf(p, f, btn){
   try{
     if(btn) btn.disabled = true;
     const blob = await getPdf(p, f, progress(btn)), u = URL.createObjectURL(blob);
-    const tip = f.kind==='guida' ? '' : ' Per le sagome scegli «Dimensioni effettive» o «100%».';
+    const tip = f.kind==='guida' ? '' : ' Per i fogli da stampare scegli «Dimensioni effettive» o «100%».';
     if(inlinePrint){
       let fr = document.querySelector('.printframe'); if(fr) fr.remove();
       fr = document.createElement('iframe'); fr.className = 'printframe'; fr.title = 'Stampa'; fr.src = u;
