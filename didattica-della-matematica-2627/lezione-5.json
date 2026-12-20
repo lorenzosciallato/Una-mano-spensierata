@@ -69,7 +69,47 @@
           "domanda": "Qual è il legame tra la moltiplicazione a gelosia e quella per rette e nodi?",
           "risposta": "Entrambi gli algoritmi scompongono entrambi i fattori in decine e unità e generano esattamente gli stessi prodotti parziali: 14 centinaia, 21 decine, 10 decine e 15 unità. Nella gelosia questi valori sono collocati nelle caselle della tabella divise in diagonale, mentre in rette e nodi corrispondono al conteggio delle intersezioni tra segmenti di diverso colore. I gruppi misti (21 e 10) si sommano perché rappresentano entrambi il prodotto tra decine e unità."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-t.mp3",
+          "testo": "Confronto tra i quattro algoritmi di moltiplicazione ed espressioni aritmetiche"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p0.mp3",
+            "testo": "L'analisi comparata di quattro diversi algoritmi di moltiplicazione applicati alla medesima operazione, 75 per 23 uguale a 1725, consente di spostare l'attenzione dal semplice funzionamento meccanico delle procedure alla comprensione profonda del perché matematico che genera il risultato. Nella moltiplicazione in colonna tradizionale, il diagramma finale mostra due numeri intermedi fondamentali, 225 e 1500, la cui somma restituisce 1725."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p1.mp3",
+            "testo": "Per rendere conto esattamente di ciò che accade nello schema, l'espressione aritmetica più fedele mantiene intatto il primo fattore 75 e scompone il secondo fattore 23 in 3 più 20, applicando la proprietà distributiva per ottenere 75 per 3 più 75 per 20. Sebbene sia matematicamente lecito scomporre ulteriormente anche il 75 in 70 più 5, così facendo si perderebbero i riferimenti visivi diretti ai due addendi 225 e 1500 presenti nel diagramma in colonna."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p2.mp3",
+            "testo": "Diversa è la logica della moltiplicazione a gelosia, costruita su una tabella a doppia entrata in cui ogni casella è divisa diagonalmente per separare le decine dalle unità. Qui entrambi i fattori vengono scomposti secondo il valore posizionale, trasformando 75 per 23 in (70 più 5) per (20 più 3)."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p3.mp3",
+            "testo": "I prodotti parziali che emergono nelle caselle sono 14 (da 7 per 2, ossia 14 per 100), 10 (da 5 per 2, ossia 10 per 10), 21 (da 7 per 3, ossia 21 per 10) e 15 (da 5 per 3). La somma lungo le diagonali ricostruisce le singole cifre posizionali di 1725."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p4.mp3",
+            "testo": "Questo schema separa con chiarezza decine e unità, consentendo di calcolare i prodotti parziali in qualsiasi ordine e di estendere facilmente la struttura a numeri di tre cifre tramite una tabella tre per tre. La moltiplicazione egizia si fonda invece sul raddoppiamento progressivo continuo: si affianca il primo fattore 75 al numero 1 e si raddoppiano entrambe le colonne ottenendo 2 e 150, 4 e 300, 8 e 600, 16 e 1200, fermandosi prima di 32 poiché 32 supera il secondo fattore 23."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p5.mp3",
+            "testo": "Applicando la scomposizione additiva e la proprietà associativa, si riscrive 23 come somma di potenze di due presenti nella tabella, ossia 16 più 4 più 2 più 1, e tramite la proprietà distributiva si somma 1200 più 300 più 150 più 75. In casi particolari, come moltiplicare per 31, è persino possibile spingersi fino a 32 e poi sottrarre 1, giustificando la scorciatoia attraverso le proprietà delle operazioni."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p6.mp3",
+            "testo": "Infine, la moltiplicazione per rette e nodi traduce le cifre in fasci di segmenti paralleli di colori distinti per decine e unità: sette segmenti neri e cinque celesti per 75, incrociati con due neri e tre celesti per 23. Contando le intersezioni per ciascuna combinazione cromatica si ottengono 15 nodi celeste-celeste, 21 e 10 nodi negli incroci misti tra nero e celeste, e 14 nodi nero-nero."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m0-p7.mp3",
+            "testo": "Emerge così che gli elementi numerici prodotti da rette e nodi coincidono esattamente con quelli della gelosia, e i due gruppi di incroci misti vengono sommati tra loro perché condividono il medesimo ruolo posizionale di decine moltiplicate per unità."
+          }
+        ]
+      }
     },
     {
       "titolo": "Implicazioni didattiche del confronto, flessibilità dei segni e cultura di classe",
@@ -87,7 +127,39 @@
           "domanda": "Come viene inteso l'errore nella cultura di classe e nel laboratorio di matematica?",
           "risposta": "Nel laboratorio di matematica, inteso secondo le Indicazioni Nazionali del 2012 come situazione di sperimentazione e negoziazione di significati, l'errore è considerato un evento naturale del processo di scoperta. Come in una caccia al tesoro, verificare un'ipotesi che si rivela infondata non è un fallimento da evitare a tutti i costi, ma un'informazione utile per proseguire. Questo clima favorisce l'argomentazione e la discussione aperta."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m1-t.mp3",
+          "testo": "Implicazioni didattiche del confronto, flessibilità dei segni e cultura di classe"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m1-p0.mp3",
+            "testo": "Esaminare algoritmi di calcolo differenti non risponde a una mera curiosità storica, ma riveste una funzione didattica ed educativa centrale. Il primo beneficio consiste nel mettere in discussione ciò che appare ovvio per abitudine: poiché nella pratica scolastica si tende a eseguire la moltiplicazione sempre in colonna, si finisce per percepirla come l'unica procedura esistente."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m1-p1.mp3",
+            "testo": "Acquisire consapevolezza dell'esistenza di alternative contrasta il pensiero unico, abituando a interrogarsi sul funzionamento delle regole anziché accettarle passivamente. Sul piano inclusivo e dell'apprendimento, conoscere più algoritmi per la moltiplicazione, così come per la divisione o per la risoluzione dei problemi, offre al docente risorse preziose per supportare studenti che incontrano difficoltà specifiche con la procedura standard: cambiare rappresentazione o algoritmo può sbloccare la comprensione e valorizzare stili cognitivi differenti, fermo restando che una scelta consapevole richiede di aver maturato una padronanza di base."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m1-p2.mp3",
+            "testo": "Un secondo aspetto cruciale riguarda il rapporto con i segni utilizzati nelle rappresentazioni. Nell'algoritmo per rette e nodi, l'uso di colori diversi per decine e unità funge da segno che permette di distinguere qualitativamente gli incroci e il loro valore posizionale."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m1-p3.mp3",
+            "testo": "Tuttavia, nella pratica didattica occorre evitare che lo studente resti ingabbiato nei segni stessi, come accade quando i bambini interiorizzano rigidamente associazioni del tipo che le decine debbano essere sempre rosse e le unità sempre blu, o quando applicano meccanicamente schemi fissi per i problemi come dati, domanda, disegno e svolgimento. Il segno è utile finché sostiene il ragionamento, ma diventa un ostacolo se paralizza; per questo è necessario educare alla flessibilità."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m1-p4.mp3",
+            "testo": "Tutto ciò si inserisce nella costruzione di una specifica cultura di classe, che richiede tempi lunghi e coerenza metodologica. A differenza di una tradizione scolastica in cui la matematica era priva di parole e ridotta a esecuzioni silenziose alla lavagna, l'approccio laboratoriale promosso dalle Indicazioni Nazionali del 2012 concepisce il laboratorio non come spazio fisico, bensì come situazione in cui si ipotizza, si sperimenta, si negoziano significati e si argomenta."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m1-p5.mp3",
+            "testo": "In tale cultura di classe, l'errore non va demonizzato ma vissuto in modo naturale, esattamente come accade in una caccia al tesoro in cui cercare un indizio nel posto sbagliato non genera frustrazione ma orienta il passo successivo. Proporre situazioni non deterministiche e confrontare strategie diverse abitua gli studenti a sostenere e giustificare il proprio punto di vista."
+          }
+        ]
+      }
     },
     {
       "titolo": "La Teoria della Mediazione Semiotica: artefatto, strumento e potenziale semiotico",
@@ -105,7 +177,35 @@
           "domanda": "Che cosa si intende per potenziale semiotico di un artefatto?",
           "risposta": "Il potenziale semiotico è l'insieme di tutte le relazioni che intercorrono tra l'artefatto, la consegna data agli studenti, il sapere matematico che si intende veicolare, gli schemi d'uso attivabili e i segni prodotti durante l'attività. Prima di proporre l'attività in classe, il docente deve svolgere un'analisi a priori di questo potenziale. Questo gli permette di anticipare le possibili reazioni degli studenti e guidarli verso l'obiettivo didattico."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m2-t.mp3",
+          "testo": "La Teoria della Mediazione Semiotica: artefatto, strumento e potenziale semiotico"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m2-p0.mp3",
+            "testo": "La teoria della mediazione semiotica costituisce uno dei contributi più originali della ricerca italiana in didattica della matematica, formalizzata in un articolo del 2008 da due ricercatrici attive tra Modena e Siena. Il punto di partenza è la distinzione tra artefatto e strumento."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m2-p1.mp3",
+            "testo": "Un artefatto è qualsiasi oggetto, reale o virtuale, che permette di svolgere un compito e raggiungere uno scopo, senza essere legato biunivocamente a una sola funzione: come una clava poteva servire all'uomo primitivo per cacciare, fare rumore o difendersi, così in classe un quadernone, un righello o la linea dei numeri possono prestarsi a compiti molteplici. L'artefatto in sé è oggettivo; esso si trasforma in strumento nel momento in cui un soggetto specifico lo carica di una componente soggettiva, ovvero degli schemi d'uso, che rappresentano le modalità concrete con cui l'individuo o il gruppo impiega l'oggetto per risolvere la consegna."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m2-p2.mp3",
+            "testo": "Di conseguenza, uno stesso artefatto può dare origine a strumenti diversi. L'esempio della consegna aperta di misurare la lunghezza del banco utilizzando un quadernone mostra chiaramente questo meccanismo: alcuni studenti aprono il quadernone per lungo per riportarlo meno volte, altri lo dispongono in verticale o in orizzontale, attivando schemi d'uso differenti per mediare il concetto di misura standardizzata."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m2-p3.mp3",
+            "testo": "Analogamente, chiedendo di disegnare un rettangolo su un foglio a quadretti con l'artefatto righello, emergono schemi d'uso distinti che sfruttano proprietà geometriche diverse: c'è chi traccia un segmento orizzontale, poi uno verticale consecutivo e chiude la figura sfruttando la perpendicolarità incorporata nella carta quadrettata (che funge anch'essa da artefatto portatore dell'angolo di novanta gradi), e chi invece traccia due segmenti paralleli e congruenti e ne congiunge gli estremi sfruttando prima il parallelismo e poi la perpendicolarità. Inoltre, uno stesso artefatto come il righello può essere usato per compiti differenti, ad esempio confrontare la lunghezza di due pezzi di spago allineandoli sullo zero senza nemmeno leggere la misura numerica, oppure misurando ciascuno o calcolandone la differenza."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m2-p4.mp3",
+            "testo": "L'insieme complessivo delle relazioni tra l'artefatto, il compito assegnato, il sapere matematico in gioco, gli schemi d'uso attivati e i segni prodotti costituisce il potenziale semiotico dell'artefatto. Quando un docente progetta un'attività, deve compiere un'analisi a priori di tale potenziale semiotico, prevedendo quali comportamenti, schemi e segni emergeranno dalla consegna."
+          }
+        ]
+      }
     },
     {
       "titolo": "Lo schema della mediazione semiotica, evoluzione dei segni e cicli didattici",
@@ -123,7 +223,35 @@
           "domanda": "Come si articola un ciclo didattico nella teoria della mediazione semiotica?",
           "risposta": "Il ciclo inizia con la consegna aperta proposta dal docente e prosegue con il lavoro degli studenti sull'artefatto, svolto preferibilmente a coppie o in piccoli gruppi per stimolare la comunicazione e quindi la produzione esplicita di segni. Successivamente, l'insegnante raccoglie e analizza queste produzioni individuali o di gruppo. La fase conclusiva è la discussione matematica collettiva, in cui il docente guida la condivisione dei segni situati per farli evolvere in segni matematici."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m3-t.mp3",
+          "testo": "Lo schema della mediazione semiotica, evoluzione dei segni e cicli didattici"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m3-p0.mp3",
+            "testo": "Il nucleo operativo della teoria della mediazione semiotica è racchiuso in uno schema strutturale che pone al centro l'artefatto come mediatore, ossia ponte, su due dimensioni fondamentali. Da un lato l'artefatto media tra il mondo dell'allievo, fatto di esperienze e conoscenze iniziali, e il mondo della cultura ufficiale rappresentata dal docente, cioè il sapere sapiente."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m3-p1.mp3",
+            "testo": "Dall'altro lato media tra ciò che è di competenza dell'insegnante, ovvero la formulazione della consegna e la scelta del sapere matematico da veicolare, e ciò che viene prodotto dallo studente durante l'attività: i segni. In questo contesto teorico, il termine segno assume un'accezione semantica molto ampia, comprendendo qualsiasi manifestazione esterna prodotta dal discente mentre affronta il compito o riflette su di esso: parole, espressioni facciali, gesti, suoni, disegni, grafici o tracce materiali."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m3-p2.mp3",
+            "testo": "Questi segni si distinguono in due categorie principali con passaggi intermedi. I segni situati sono strettamente ancorati allo specifico artefatto e alla consegna particolare: nell'esempio della misurazione del banco con il quadernone, sono segni situati le tacche fatte sul bordo, il gesto di riportare il quadernone o espressioni deittiche come 'l'ho riportato dieci volte'; analogamente, sulla linea dei numeri, l'archetto disegnato per rappresentare uno spostamento è un segno situato comprensibile solo dentro quel diagramma."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m3-p3.mp3",
+            "testo": "L'obiettivo didattico consiste nel far evolvere tali segni situati in segni matematici, cioè espressioni universali, indipendenti dal compito contingente e dall'artefatto utilizzato, comprensibili da chiunque, come l'enunciato 'il banco è lungo 136 centimetri' o la scrittura aritmetica 143 meno 50 meno 3. Come sottolineano le ricercatrici nell'articolo del 2008, tuttavia, la funzione di mediazione semiotica non si attiva automaticamente con il solo uso dell'oggetto: richiede un insegnante consapevole del potenziale semiotico, capace di integrare i significati matematici ufficiali con i significati personali degli studenti."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m3-p4.mp3",
+            "testo": "Ogni soggetto possiede infatti immagini personali dei concetti (come associare l'idea di funzione esclusivamente a una curva sul piano cartesiano, trascurando le funzioni a punti), e il docente deve partire da queste ancore per armonizzarle con il sapere sapiente senza ignorarle né creare conflitti. Operativamente, tale evoluzione avviene orchestrando cicli didattici scanditi in fasi precise: il docente propone la consegna; gli studenti lavorano con l'artefatto a coppie o in piccolo gruppo affinché la necessità di comunicare favorisca l'emergere di segni situati; infine il docente analizza le produzioni e guida una discussione matematica collettiva per far evolvere i segni situati in segni matematici condivisi."
+          }
+        ]
+      }
     },
     {
       "titolo": "La griglia dei numeri: percorsi, validazione e transizione verso l'algebra",
@@ -141,7 +269,39 @@
           "domanda": "Cosa sono le rappresentazioni non canoniche di un numero emerse con la griglia?",
           "risposta": "Sono scritture aritmetiche diverse dalla forma decimale standard che tuttavia identificano esattamente lo stesso valore numerico. Nell'attività dalla casella 16 alla 82, espressioni come 16 + 10×3 + 9×4 oppure 16 + 10×7 - 4 rappresentano tutte il numero 82 in modi differenti. Questo aiuta gli studenti a comprendere che gli oggetti matematici non sono monolitici, ma possono essere visti in modi diversi a seconda dell'obiettivo."
         }
-      ]
+      ],
+      "ascolto": {
+        "titolo": {
+          "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m4-t.mp3",
+          "testo": "La griglia dei numeri: percorsi, validazione e transizione verso l'algebra"
+        },
+        "paragrafi": [
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m4-p0.mp3",
+            "testo": "La griglia dei numeri, costituita da una tavola quadrata di dieci righe e dieci colonne contenente i numeri da 1 a 100, rappresenta un artefatto particolarmente ricco per attività didattiche flessibili. Il docente può scegliere se introdurla descrivendone subito la struttura per righe e colonne oppure lasciarla esplorare autonomamente agli studenti."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m4-p1.mp3",
+            "testo": "Un compito significativo consiste nell'associare alle otto direzioni di movimento sulla griglia altrettante frecce colorate: ad esempio, salire di una casella (freccia gialla) corrisponde a meno 10, salire in diagonale a destra (freccia oro) a meno 9, scendere di una casella (freccia verde) a più 10, scendere in diagonale a sinistra (freccia grigia) a più 9, spostarsi a sinistra (freccia viola) a meno 1 e a destra (freccia rossa) a più 1. Agli studenti viene chiesto di tracciare un percorso dalla casella 16 alla casella 82 usando solo i movimenti consentiti e di tradurre poi tale percorso grafico in una scrittura aritmetica."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m4-p2.mp3",
+            "testo": "Questo quesito aperto non possiede un'unica soluzione e genera immediatamente discussione: un gruppo può scendere con la freccia verde fino a 46 e poi usare la grigia fino a 82 scrivendo 16 + 10×3 + 9×4; un altro può scendere fino a 86 e spostarsi a sinistra con la viola scrivendo 16 + 10×7 - 4 (dove il -4 traduce quattro applicazioni della freccia -1); un altro ancora può scrivere 16 + 3 + 9×7. Oltre a stimolare il confronto su criteri impliciti come l'assenza di diagonali o il minor numero di cambi di direzione, l'attività mostra che il numero 82 può essere espresso tramite molteplici rappresentazioni non canoniche oltre alla scrittura decimale standard."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m4-p3.mp3",
+            "testo": "Emerge inoltre il problema cruciale della validazione: per stabilire se un percorso o un'espressione siano validi non basta verificare che il risultato aritmetico sia 82, come accadrebbe scrivendo 16 + 66. Occorrono tre condizioni formulate sia geometricamente sia aritmeticamente: raggiungere la casella finale 82, utilizzare esclusivamente operazioni corrispondenti alle frecce consentite e non uscire mai dai confini della griglia (sei passi a destra da 16 porterebbero fuori tavola)."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m4-p4.mp3",
+            "testo": "L'attività si presta anche al percorso inverso, chiedendo di disegnare il tracciato a partire dall'espressione aritmetica per esercitare il passaggio tra registri di rappresentazione. Infine, la griglia favorisce una transizione naturale dall'aritmetica all'algebra: inizialmente i bambini leggono ogni freccia come un'operazione ancorata alla casella di partenza, ad esempio 16 - 10 o 16 + 1; ragionando invece su una casella vuota, la freccia si trasforma in un operatore generale indipendente dal punto di partenza (-10, +1, +10), aprendo spontaneamente alla generalizzazione simbolica del tipo 'un qualsiasi numero più 10', ossia x + 10."
+          },
+          {
+            "audio": "https://media.unamanospensierata.com/didattica-della-matematica-2627/lezione-5/ascolto-efcab47634/m4-p5.mp3",
+            "testo": "Lavorare con griglie completamente vuote (come trovare il percorso dalla palma al tesoro) o parzialmente vuote per confrontare affermazioni di studenti fittizi consente inoltre di scardinare le rigidità del contratto didattico."
+          }
+        ]
+      }
     }
   ],
   "flashcards": [
@@ -372,5 +532,13 @@
     "nome": "Assistente IA",
     "sottotesto": "Chatta con l'intera lezione",
     "url": "https://notebooklm.google.com/notebook/73082754-1883-489b-8577-f5737e470985"
+  },
+  "ascolto_tempi": "didattica-della-matematica-2627/lezione-5-ascolto.json",
+  "ascolto_info": {
+    "voce": "xtts_v2",
+    "impronta": "efcab47634",
+    "motore": 2,
+    "minuti": 18.0,
+    "fatto": "2026-12-20"
   }
 }
