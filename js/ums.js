@@ -5430,7 +5430,7 @@ if (!fileDaCaricare) {
 // ====================================================================
 (function () {
     var SEMPRE = false;       // fase di prova finita: pop-up NON a ogni apertura
-    var UNA_SU = 4;           // il pop-up (con gatto) compare 1 volta su 4
+    var UNA_SU = 7;           // il pop-up (con gatto) compare 1 volta su 7
     var RITARDO_MS = 15000;
     var CONT_KEY = 'ums_aiuto_contatore';
 
@@ -5448,8 +5448,8 @@ if (!fileDaCaricare) {
         if (typeof window.umsApriSostegno === 'function') window.umsApriSostegno();
     }
     function avvia() {
-        // A Natale (html.natale) ci pensa js/ums-natale.js: pop-up natalizio a
-        // ogni lezione, 2 s dopo il titolo. Qui non faccio niente.
+        // A Natale (html.natale) ci pensa js/ums-natale.js: pop-up natalizio
+        // 1 lezione su 7, 2 s dopo il titolo. Qui non faccio niente.
         var r = document.documentElement;
         if (r.classList.contains('natale') && !r.classList.contains('xn-semplice')) return;
         if (!tocca()) return;

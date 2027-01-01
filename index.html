@@ -548,7 +548,7 @@ body.instant #appview, body.instant #topbar, body.instant #top-controls{transiti
   box-shadow:0 2px 8px rgba(179,38,58,.35);}
 </style>
 <link rel="stylesheet" href="css/ums-natale.css?v=20261218c">
-<script src="js/ums-natale.js?v=20261218c"></script>
+<script src="js/ums-natale.js?v=20270101a"></script>
 </head>
 <body class="splash">
 <!-- ================================================================
@@ -884,6 +884,9 @@ const ANNO_MATERIE = {
       'gestione-della-classe-multietnica-e-plurilingue','classe-multietnica',
       'lingua-inglese-v','inglese-v']
 };
+// Materie del 2025/26 da mostrare PER PRIME nel loro anno di corso quando si
+// guarda un'annualita' nuova (finche' la nuova edizione non c'e'), in quest'ordine.
+const PRIMA_LE_VECCHIE = { 1: ['didattica','storiaeducazione','educazionemusicale'] };
 const ORDINALE = {1:'Primo',2:'Secondo',3:'Terzo',4:'Quarto',5:'Quinto'};
 
 function cartellaDi(c){
@@ -991,6 +994,10 @@ function renderCourses(){
       const kv = k(c.name);
       if(nuove.some(kn => kn === kv || kn.indexOf(kv) === 0 || kv.indexOf(kn) === 0)) return;
       perAnno[annoDi(cartellaDi(c))].push(i); quante++;
+    });
+    Object.keys(PRIMA_LE_VECCHIE).forEach(a => {
+      const posto = i => { const p = PRIMA_LE_VECCHIE[a].indexOf(cartellaDi(courses[i])); return p < 0 ? 99 : p; };
+      perAnno[a].sort((x,y) => posto(x) - posto(y));   // le altre restano com'erano
     });
   }
   [1,2,3,4,5,0].forEach(anno => {

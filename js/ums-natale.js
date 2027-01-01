@@ -213,15 +213,25 @@
 /* ============================================================
    POP-UP DI NATALE (solo lezioni, solo in stagione)
    Sostituisce l'invito al sostegno di sempre (ums.js, SEZIONE 20,
-   che in stagione si fa da parte): ogni volta che si apre una
-   lezione, 2 secondi dopo che compare il titolo arriva il gatto
-   e poi la scheda natalizia con le tre fasce.
+   che in stagione si fa da parte): 1 lezione aperta su 7,
+   2 secondi dopo che compare il titolo arriva il gatto e poi la
+   scheda natalizia con le tre fasce (stesso contatore di ums.js).
 ============================================================ */
 (function () {
   'use strict';
   var root = document.documentElement;
   if (!root.classList.contains('natale') || root.classList.contains('xn-semplice')) return;
   var DOPO_TITOLO_MS = 2000;
+  var UNA_SU = 7;                          // come UNA_SU in ums.js, SEZIONE 20
+  var CONT_KEY = 'ums_aiuto_contatore';    // stesso contatore dell'invito di sempre
+
+  function tocca() {
+    var n = 0;
+    try { n = parseInt(localStorage.getItem(CONT_KEY) || '0', 10) || 0; } catch (e) {}
+    n++;
+    try { localStorage.setItem(CONT_KEY, String(n)); } catch (e) {}
+    return n % UNA_SU === 0;
+  }
 
   var TESTA =
     '<div class="xn-pop-testa">' +
@@ -247,13 +257,14 @@
   }
 
   function avvia() {
-    var giri = 0, fatto = false;
+    var giri = 0, fatto = false, turno = tocca();
     var iv = setInterval(function () {
       giri++;
       var ov = document.getElementById('ums-bmc-overlay');
       if (ov) veste(ov);
       if (!fatto && ov && titoloPronto() && typeof window.umsApriSostegno === 'function') {
         fatto = true; clearInterval(iv);
+        if (!turno) return;                                // non è la volta buona
         setTimeout(function () {
           var o = document.getElementById('ums-bmc-overlay');
           if (o && o.classList.contains('show')) return;   // già aperto a mano
